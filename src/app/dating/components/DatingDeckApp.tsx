@@ -17,6 +17,7 @@ import {
 import type { ExamPrompt } from '@/utils/examPrompts';
 import type { PartFilter, SkillFilter } from '@/app/prompts/types';
 import { ExamHintDrawer } from '@/components/ExamHintDrawer';
+import { ExamToolsBar } from '@/components/ExamToolsBar';
 import { useHintOpen } from '@/hooks/useHintOpen';
 import { DatingPromptContent } from './DatingPromptContent';
 
@@ -474,6 +475,7 @@ export function DatingDeckApp({
     };
 
     const handleTouchStart = (e: TouchEvent) => {
+      if (document.getElementById('vstep-main-content')?.dataset.vstepHighlightMode === 'true') return;
       if (swipePhaseRef.current !== 'idle' || e.touches.length !== 1) return;
       const touch = e.touches[0];
       touchStateRef.current = {
@@ -579,6 +581,7 @@ export function DatingDeckApp({
 
   // Desktop mouse horizontal swipe (completely separated from mobile touch)
   const handleMouseDown = (e: React.MouseEvent<HTMLElement>) => {
+    if (document.getElementById('vstep-main-content')?.dataset.vstepHighlightMode === 'true') return;
     if (swipePhaseRef.current !== 'idle' || !currentCard || e.button !== 0) return;
 
     mouseStateRef.current = {
@@ -765,8 +768,9 @@ export function DatingDeckApp({
           )}
         </div>
 
-        {/* Right Floating Controls: Shuffle, Fullscreen & Close */}
+        {/* Right Floating Controls: ExamTools (in fullscreen), Shuffle, Fullscreen & Close */}
         <div className="pointer-events-auto flex items-center gap-1.5">
+          {isFullscreen && <ExamToolsBar inlineOnly />}
           {activeQueue.length > 1 && (
             <button
               type="button"

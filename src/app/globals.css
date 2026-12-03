@@ -434,3 +434,74 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: var(--muted-foreground);
 }
+
+/* VSTEP Exam Tools: Content-only Font Scaling (A- / A+) */
+main#vstep-main-content[data-vstep-scaled="true"] {
+  --text-xs: calc(0.75rem * var(--vstep-font-scale, 1));
+  --text-sm: calc(0.875rem * var(--vstep-font-scale, 1));
+  --text-base: calc(1rem * var(--vstep-font-scale, 1));
+  --text-lg: calc(1.125rem * var(--vstep-font-scale, 1));
+  --text-xl: calc(1.25rem * var(--vstep-font-scale, 1));
+  --text-2xl: calc(1.5rem * var(--vstep-font-scale, 1));
+  --text-3xl: calc(1.875rem * var(--vstep-font-scale, 1));
+  --text-4xl: calc(2.25rem * var(--vstep-font-scale, 1));
+  font-size: calc(1rem * var(--vstep-font-scale, 1));
+}
+
+main#vstep-main-content[data-vstep-scaled="true"] .speaking-editor {
+  font-size: calc(15px * var(--vstep-font-scale, 1));
+}
+
+main#vstep-main-content[data-vstep-scaled="true"] .cm-editor {
+  font-size: calc(15px * var(--vstep-font-scale, 1)) !important;
+}
+
+main#vstep-main-content[data-vstep-scaled="true"] [class*="text-[13px]"] {
+  font-size: calc(13px * var(--vstep-font-scale, 1));
+}
+
+main#vstep-main-content[data-vstep-scaled="true"] [class*="text-[13.5px]"] {
+  font-size: calc(13.5px * var(--vstep-font-scale, 1));
+}
+
+main#vstep-main-content[data-vstep-scaled="true"] [class*="text-[14px]"] {
+  font-size: calc(14px * var(--vstep-font-scale, 1));
+}
+
+main#vstep-main-content[data-vstep-scaled="true"] [class*="text-[14.5px]"] {
+  font-size: calc(14.5px * var(--vstep-font-scale, 1));
+}
+
+main#vstep-main-content[data-vstep-scaled="true"] [class*="text-[15px]"] {
+  font-size: calc(15px * var(--vstep-font-scale, 1));
+}
+
+main#vstep-main-content[data-vstep-scaled="true"] [class*="text-[15.5px]"] {
+  font-size: calc(15.5px * var(--vstep-font-scale, 1));
+}
+
+/* VSTEP Exam Tools: Yellow Marker Highlight Mode */
+main#vstep-main-content[data-vstep-highlight-mode="true"] {
+  --selection-bg: #fde047;
+  --selection-foreground: #0f172a;
+}
+
+main#vstep-main-content[data-vstep-highlight-mode="true"] article,
+main#vstep-main-content[data-vstep-highlight-mode="true"] article * {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+mark.vstep-user-highlight {
+  background-color: #fef08a;
+  color: #0f172a;
+  border-radius: 2px;
+  padding: 0 1px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.dark mark.vstep-user-highlight {
+  background-color: #facc15;
+  color: #0f172a;
+}

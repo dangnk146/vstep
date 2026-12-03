@@ -14,6 +14,7 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 import { useTheme } from '@/components/ThemeProvider';
+import { ExamToolsBar } from '@/components/ExamToolsBar';
 
 import { READING_TESTS } from '@/app/reading/readingTests';
 
@@ -128,7 +129,7 @@ export default function Sidebar() {
             <span className="grid h-8 w-8 place-items-center rounded-lg bg-primary/10 text-primary">
               <GraduationCap className="h-4 w-4" />
             </span>
-            <span className="hidden md:inline">VSTEP Prep</span>
+            <span className="hidden xl:inline">VSTEP Prep</span>
           </Link>
           {[
             { name: 'Ngân hàng đề', href: '/prompts', icon: Sparkles },
@@ -179,17 +180,19 @@ export default function Sidebar() {
         </nav>
 
         <div className="flex shrink-0 items-center gap-1 sm:gap-1.5">
+          <ExamToolsBar />
+
           <Link
             href="/mindmap"
             className={`flex h-8 shrink-0 items-center gap-1.5 rounded-lg border transition-colors cursor-pointer sm:h-9 ${
               pathname === '/mindmap' || pathname.startsWith('/mindmap/')
                 ? 'border-amber-500 bg-transparent text-amber-600 dark:text-amber-400'
                 : 'border-border bg-transparent text-muted-foreground hover:border-amber-500/50 hover:text-foreground'
-            } p-0.5 sm:pl-2.5 sm:pr-0.5`}
+            } p-0.5 xl:pl-2.5 xl:pr-0.5`}
             aria-label="Mindmap Ý tưởng & Từ vựng VSTEP"
             title="Mindmap Ý tưởng VSTEP"
           >
-            <span className="hidden whitespace-nowrap text-[11px] font-bold sm:inline">
+            <span className="hidden whitespace-nowrap text-[11px] font-bold xl:inline">
               Mindmap
             </span>
             <span
