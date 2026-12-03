@@ -1,0 +1,125 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "hnue02-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HNUE 08/02/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 1.1: Formal Email to Airport Staff About Lost Luggage",
+    "Nội dung chi tiết": "You recently traveled by plane, and your suitcase went missing upon arrival at the airport. You have received an email from the airport Lost & Found staff asking for details so they can search for your bag. Write a formal email responding to the airport staff:\n\n- Provide clear details about your flight (flight number, date, and route)\n- Describe your lost suitcase in detail (size, color, brand, and important items inside)\n- Provide your personal contact information and ask how they will notify or deliver the bag once found",
+    "Mã trường": "HNUE",
+    "Đợt thi": "02/2026",
+    "id": "hnue02-writing-task1-1",
+    "skill": "writing",
+    "school": "HNUE",
+    "batch": "02/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HNUE 08/02/2026 (Sáng)",
+    "title": "Task 1.1: Formal Email to Airport Staff About Lost Luggage",
+    "content": "You recently traveled by plane, and your suitcase went missing upon arrival at the airport. You have received an email from the airport Lost & Found staff asking for details so they can search for your bag. Write a formal email responding to the airport staff:\n\n- Provide clear details about your flight (flight number, date, and route)\n- Describe your lost suitcase in detail (size, color, brand, and important items inside)\n- Provide your personal contact information and ask how they will notify or deliver the bag once found",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:19+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Formal",
+      "purpose": "Provide Flight Details + Describe Lost Suitcase + Share Contact Info & Request Update",
+      "opening": {
+        "template": "Formal",
+        "fill": "provide detailed information about my flight and my lost suitcase so your team can locate it as soon as possible"
+      },
+      "body": [
+        {
+          "requirement": "Provide clear details about your flight",
+          "frame": "I. [Formal] Thư Trả lời Thông tin (Reply to Inquiry)",
+          "answer": "First of all, I would like to inform you that I traveled on flight VN215 from Ho Chi Minh City to Hanoi on February 7th, arriving at Noi Bai Airport at 4:30 PM.",
+          "reason": "Sharing the exact flight number and luggage tag code helps your staff trace where my bag was misplaced quickly.",
+          "example": "My checked baggage receipt number is VN884210, and I waited at baggage belt number 3 for nearly an hour without seeing my suitcase."
+        },
+        {
+          "requirement": "Describe your lost suitcase and important items inside",
+          "frame": "I. [Formal] Thư Trả lời Thông tin",
+          "answer": "Regarding the suitcase itself, it is a medium-sized dark blue hard-shell Samsonite suitcase with four wheels and a bright red ribbon tied on the top handle.",
+          "reason": "Finding this bag is very urgent for me because it contains all my warm winter clothes, a pair of running shoes, and printed documents needed for my conference tomorrow.",
+          "example": "There is also a white name tag attached to the side handle showing my full name and email address."
+        },
+        {
+          "requirement": "Provide personal contact info and request delivery update",
+          "frame": "B. Request + D. Provide Information",
+          "answer": "As to my contact details, you can reach me anytime on my mobile phone at 0912-345-678 or via this email. I would appreciate it if you could inform me as soon as it is found and deliver it to my hotel at 25 Hang Bai Street.",
+          "reason": "Direct delivery to my hotel is fast and convenient while I attend my work schedule in the city.",
+          "example": "Please let me know if you need a copy of my boarding pass or ID card to solve this problem smoothly."
+        }
+      ],
+      "closing": {
+        "template": "Formal",
+        "topic": "locating my lost suitcase"
+      },
+      "reusedVocab": [
+        "First of all, I would like to inform you that",
+        "Regarding",
+        "As to",
+        "I would appreciate it if you could",
+        "fast and convenient",
+        "solve the problem"
+      ],
+      "extraVocab": [
+        "[+] baggage tag",
+        "[+] hard-shell suitcase",
+        "[+] boarding pass"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "hnue02-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HNUE 08/02/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 2.1: Advantages and Disadvantages of Online Shopping",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Online shopping has become extremely popular worldwide because it is highly convenient and time-saving. However, many people remain concerned about poor product quality and the negative impact on traditional local stores.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of online shopping. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HNUE",
+    "Đợt thi": "02/2026",
+    "id": "hnue02-writing-task2-1",
+    "skill": "writing",
+    "school": "HNUE",
+    "batch": "02/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HNUE 08/02/2026 (Sáng)",
+    "title": "Task 2.1: Advantages and Disadvantages of Online Shopping",
+    "content": "Read the following statement:\n\n\"Online shopping has become extremely popular worldwide because it is highly convenient and time-saving. However, many people remain concerned about poor product quality and the negative impact on traditional local stores.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of online shopping. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:20+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Positive or Negative / Adv-Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + Câu #10 (Mua sắm online -) + 24 cụm từ đa năng (#18, #21)",
+      "intro": {
+        "debai": "online shopping",
+        "ld1": "enjoy great convenience, save travel time, and compare prices easily",
+        "ld2": "risk low product quality and hurt traditional local stores"
+      },
+      "body1": {
+        "focus": "Ưu điểm: Nhanh chóng, tiết kiệm thời gian đi lại và dễ so sánh giá cả cho người bận rộn",
+        "frame": "Mở: On the one hand, online shopping brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make online shopping appealing to many busy shoppers.",
+        "point": "A very important point to consider is that shopping on e-commerce apps is fast and convenient for busy people in modern-day society. This means that workers and students can order clothes, books, or groceries from home in just five minutes without wasting time in traffic jams or long checkout lines. Another point I would like to make is that online platforms allow buyers to compare prices and use discount vouchers easily. This is because of the fact that seeing dozens of shops on one screen helps customers find items that fit comfortably within their budget.",
+        "example": "For instance, my brother was working overtime all week and had no free time to visit shopping malls before Tet. Therefore, he decided to order new clothes and household gifts on Shopee in the evening. As a result, he finally saved hours of travel and received everything right at his front door. If he had not shopped online, he would not have prepared for the holiday on time."
+      },
+      "body2": {
+        "focus": "Nhược điểm: Rủi ro chất lượng hàng kém không giống ảnh quảng cáo và gây khó khăn cho cửa hàng truyền thống",
+        "frame": "Mở: On the other hand, the disadvantages of online shopping are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that poor product quality and harm to traditional shops can create serious drawbacks if ignored.",
+        "point": "In fact, shopping on e-commerce apps often tempts buyers to waste money on cheap items that look nothing like the advertised photos. This happens because when customers cannot touch fabrics or test electronics in person, it easily leads to receiving broken goods or wrong sizes. In addition, rapid growth in online shopping reduces foot traffic in traditional brick-and-mortar stores, forcing many small family shops to lose sales or even close down.",
+        "example": "For example, I was excited by a cheap winter jacket ad online and bought it without checking real reviews. For this reason, I got to receive a thin, poorly sewn shirt that was completely unusable. If I had not experienced that disappointment, I would not have been able to know why checking trusted sellers and supporting local shops matters."
+      },
+      "conclusion": "In conclusion, online shopping brings both pros and cons. While shoppers can benefit from time-saving convenience and easy price comparison, they also need to handle poor product quality and the decline of traditional stores. Therefore, both consumers and e-commerce platforms should check quality carefully and support fair competition.",
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "fit comfortably within their budget",
+        "Shopping on e-commerce apps often tempts buyers to waste money on cheap items that look nothing like the advertised photos",
+        "tech companies and platforms"
+      ],
+      "extraVocab": [
+        "[+] discount vouchers",
+        "[+] traditional stores",
+        "[+] trusted sellers"
+      ]
+    }
+  }
+]

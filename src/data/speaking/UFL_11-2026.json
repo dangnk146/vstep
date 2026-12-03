@@ -1,0 +1,214 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "ufl11-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFL 29/11/2026",
+    "Tiêu đề đề bài": "Topic 1: Family & Free Time",
+    "Nội dung chi tiết": "1. What do you usually do in your free time with your family?\n2. How much time a week do you spend with your family?\n3. Do you often talk with your family members, and who are you closest to in your family?",
+    "Mã trường": "UFL",
+    "Đợt thi": "11/2026",
+    "id": "ufl11-speaking-part1-1",
+    "skill": "speaking",
+    "school": "UFL",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFL 29/11/2026",
+    "title": "Topic 1: Family & Free Time",
+    "content": "1. What do you usually do in your free time with your family?\n2. How much time a week do you spend with your family?\n3. Do you often talk with your family members, and who are you closest to in your family?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:18+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Family & Free Time",
+      "reusedSource": "Bộ đề 1 (Leisure Activities & Family) + Trục Mental health + Cụm đa năng (#23)",
+      "questions": [
+        {
+          "q": "What do you usually do in your free time with your family?",
+          "pillar": "Bộ đề gốc",
+          "answer": "In my free time, my family usually cooks delicious meals together, watches comedy movies, or goes on a picnic at the weekend.",
+          "reason": "Doing these activities brings a lot of merits to our mental health because it strengthens bonds within our family and makes us feel peaceful and happy.",
+          "example": "Every Sunday afternoon, we prepare a big hotpot dinner together and laugh while watching our favorite TV show."
+        },
+        {
+          "q": "How much time a week do you spend with your family?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Although I am busy with studying during the week, I still spend about ten to twelve hours a week with my family.",
+          "reason": "My family means the world to me, so spending quality time together helps us build a strong sense of belonging through face-to-face interaction.",
+          "example": "We always eat dinner together for an hour every weekday evening and spend most of Sunday relaxing at home."
+        },
+        {
+          "q": "Do you often talk with your family members, and who are you closest to in your family?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Yes, I talk with my family every day, and I am closest to my mom.",
+          "reason": "My mom is understanding and supportive; she loves me unconditionally, teaches me important life skills, and is always beside me when I face difficulties.",
+          "example": "Whenever I feel stressed about school exams, I sit down with my mom in the kitchen and share everything openly with her."
+        }
+      ],
+      "reusedVocab": [
+        "strengthen bonds within a family",
+        "feel peaceful",
+        "My family means the world to me",
+        "spend quality time with family",
+        "build a strong sense of belonging through face-to-face interaction",
+        "understanding and supportive",
+        "love me unconditionally",
+        "always beside me when I face difficulties",
+        "share everything with her"
+      ],
+      "extraVocab": [
+        "[+] hotpot dinner",
+        "[+] weekday evening"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "ufl11-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFL 29/11/2026",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Choosing an Advertising Channel for Beauty Products",
+    "Nội dung chi tiết": "Situation: Your company is launching a new line of beauty products and needs to choose the best way to advertise them. There are three options to choose from:\n- Advertising on Facebook and TikTok (quảng cáo trên Facebook và TikTok)\n- Hiring a KOL / influencer (thuê người nổi tiếng / KOL quảng bá)\n- Advertising at a shopping mall (quảng cáo tại trung tâm thương mại)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "UFL",
+    "Đợt thi": "11/2026",
+    "id": "ufl11-speaking-part2-1",
+    "skill": "speaking",
+    "school": "UFL",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFL 29/11/2026",
+    "title": "Part 2 - Situation 1: Choosing an Advertising Channel for Beauty Products",
+    "content": "Situation: Your company is launching a new line of beauty products and needs to choose the best way to advertise them. There are three options to choose from:\n- Advertising on Facebook and TikTok (quảng cáo trên Facebook và TikTok)\n- Hiring a KOL / influencer (thuê người nổi tiếng / KOL quảng bá)\n- Advertising at a shopping mall (quảng cáo tại trung tâm thương mại)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:19+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My company is launching a new line of beauty products and needs to choose the best way to advertise them.",
+      "chosen": {
+        "option": "Advertising on Facebook and TikTok",
+        "khen1Code": "KHEN-0",
+        "khen1Text": "because it is super easy to start right away, fast and convenient for busy teams, and fits comfortably within our marketing budget.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Advertising on Facebook and TikTok helps our brand make the most of new technology to reach thousands of target customers every day.",
+          "reason": "Young shoppers spend hours scrolling on social media, so short tutorial videos can clearly show how to use the beauty products and let customers order directly with one click.",
+          "example": "For example, our team can post 30-second skincare videos on TikTok and answer buyers' questions immediately in the comment section."
+        },
+        "khen3Code": "KHEN-0",
+        "khen3Text": "great for reducing business pressure because our marketing spending and customer results stay strictly under our control, allowing us to adjust ads quickly."
+      },
+      "rejected": [
+        {
+          "option": "Hiring a KOL / influencer",
+          "cheCode": "CHÊ-2",
+          "reason": "hiring a famous KOL costs a huge amount of money that will burden our company budget, and if that celebrity has a personal scandal, it can immediately damage our brand reputation."
+        },
+        {
+          "option": "Advertising at a shopping mall",
+          "cheCode": "CHÊ-1",
+          "reason": "renting booths or big banners in a shopping mall is very expensive and only reaches people who walk past that single building, so it is much less flexible than online ads."
+        }
+      ],
+      "reusedVocab": [
+        "super easy to start right away",
+        "fast, convenient for busy people",
+        "fit comfortably within our budget",
+        "make the most of new technology",
+        "stay strictly under our control",
+        "costs too much money / burden our budget"
+      ],
+      "extraVocab": [
+        "[+] target customers",
+        "[+] skincare videos",
+        "[+] brand reputation"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "ufl11-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFL 29/11/2026",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Negative Effects of Overusing Smartphones",
+    "Nội dung chi tiết": "Topic: Negative effects of overusing smartphones\nSuggestions:\n- Affecting physical and mental health (ảnh hưởng sức khỏe)\n- Talking less with people around (nói chuyện ít hơn với mọi người)\n- Loss of concentration (mất tập trung)\n- [Your own ideas]\n\nFollow-up questions:\n1. Why are young people today so dependent on their smartphones?\n2. Do you think children under 12 should be allowed to own smartphones? Why or why not?\n3. How can people reduce their daily smartphone screen time?",
+    "Mã trường": "UFL",
+    "Đợt thi": "11/2026",
+    "id": "ufl11-speaking-part3-1",
+    "skill": "speaking",
+    "school": "UFL",
+    "batch": "11/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế UFL 29/11/2026",
+    "title": "Part 3 - Topic 1: Negative Effects of Overusing Smartphones",
+    "content": "Topic: Negative effects of overusing smartphones\nSuggestions:\n- Affecting physical and mental health (ảnh hưởng sức khỏe)\n- Talking less with people around (nói chuyện ít hơn với mọi người)\n- Loss of concentration (mất tập trung)\n- [Your own ideas]\n\nFollow-up questions:\n1. Why are young people today so dependent on their smartphones?\n2. Do you think children under 12 should be allowed to own smartphones? Why or why not?\n3. How can people reduce their daily smartphone screen time?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:20+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "technology",
+      "coreTopic": "negative effects of overusing smartphones",
+      "mindmapPoints": [
+        {
+          "cue": "Affecting physical and mental health",
+          "wordForm": "V / V-ing",
+          "sentence": "Overusing smartphones seriously harms both our physical and mental health.",
+          "expand": "because staring at bright phone screens late at night causes eye strain, neck pain, poor sleep, and reduces outdoor physical exercise.",
+          "impact": "Therefore, it is harmful to our daily energy and overall well-being."
+        },
+        {
+          "cue": "Talking less with people around",
+          "wordForm": "V / V-ing",
+          "sentence": "Spending too much time on phones makes people talk less with family and friends around them.",
+          "expand": "For example, during family dinners, many teenagers look down at TikTok instead of having warm face-to-face interaction with their parents.",
+          "impact": "Clearly, it is harmful to family bonds and social relationships."
+        },
+        {
+          "cue": "Loss of concentration",
+          "wordForm": "N",
+          "sentence": "Frequent phone notifications cause a serious loss of concentration at school and work.",
+          "expand": "This is because checking messages every few minutes interrupts our focus and slows down how fast we finish important tasks.",
+          "impact": "So, it has negative effects on students' academic grades and work productivity."
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Why are young people today so dependent on their smartphones?",
+          "formula": "what",
+          "answer": "There are some main reasons, such as convenient entertainment, social media habits, and daily study needs.",
+          "reason": "Smartphones combine messaging, games, videos, and online lessons in one small device, so young people feel bored or anxious without checking them.",
+          "example": "For example, many students use their phones from the moment they wake up to check class schedules and scroll through Facebook."
+        },
+        {
+          "q": "Do you think children under 12 should be allowed to own smartphones? Why or why not?",
+          "formula": "do you think",
+          "answer": "No, I don't think children under 12 should own personal smartphones.",
+          "reason": "Young kids still lack proper guidance and self-control, so too much screen time can harm their eyes, reduce outdoor play, and expose them to unsafe content.",
+          "example": "For instance, if parents want to contact young kids after school, a simple call-only watch or shared family tablet at home is much safer."
+        },
+        {
+          "q": "How can people reduce their daily smartphone screen time?",
+          "formula": "should/how",
+          "answer": "I think both individuals and families or schools have a role to play in reducing phone overuse.",
+          "reason": "On a personal level, people should limit daily screen time, turn off unnecessary notifications, and do outdoor sports instead. At the same time, parents and schools can support children by setting clear phone-free rules during meals and classes.",
+          "example": "For example, putting all phones in a basket during family dinner helps everyone talk happily together."
+        }
+      ],
+      "reusedVocab": [
+        "screen time can affect health and social development",
+        "reduced outdoor activities",
+        "face-to-face interaction",
+        "improve productivity",
+        "lack proper guidance and self-control",
+        "limiting daily screen time",
+        "schools and families"
+      ],
+      "extraVocab": [
+        "[+] eye strain",
+        "[+] phone notifications",
+        "[+] phone-free rules"
+      ]
+    }
+  }
+]
+

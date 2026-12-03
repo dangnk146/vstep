@@ -963,5 +963,154 @@
         "increased tourist activities may damage natural habitats"
       ]
     }
+  },
+  {
+    "STT": "15",
+    "Mã câu hỏi": "ajc11-speaking-part2-5",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 07/11/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Part 2 - Situation 5: Choosing a Venue for a Family Reunion",
+    "Nội dung chi tiết": "Situation: Your big family is planning a family reunion this weekend and needs to choose the best place to gather. There are three options to choose from:\n- A family member's house (nhà của một thành viên trong gia đình)\n- A park with a picnic area (một công viên có khu vực dã ngoại)\n- A resort (một khu nghỉ dưỡng)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "AJC",
+    "Đợt thi": "11/2026",
+    "id": "ajc11-speaking-part2-5",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế AJC 07/11/2026 (Chiều - Ca 2)",
+    "title": "Part 2 - Situation 5: Choosing a Venue for a Family Reunion",
+    "content": "Situation: Your big family is planning a family reunion this weekend and needs to choose the best place to gather. There are three options to choose from:\n- A family member's house (nhà của một thành viên trong gia đình)\n- A park with a picnic area (một công viên có khu vực dã ngoại)\n- A resort (một khu nghỉ dưỡng)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:12+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My big family is planning a family reunion this weekend and needs to choose the best place to gather.",
+      "chosen": {
+        "option": "A family member's house",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "because it is easy for all relatives to meet up, fits comfortably within our family budget, and everyone can cook, sit down, and chat comfortably without complicated preparation.",
+        "khen2Pillar": "Peace & Privacy",
+        "khen2ARE": {
+          "answer": "Holding our reunion at a family member's house offers a quiet, cozy environment and strengthens family bonds.",
+          "reason": "Elderly grandparents and little children can rest inside air-conditioned rooms whenever they feel tired, and everyone can talk freely through warm face-to-face interaction without noisy strangers around.",
+          "example": "For example, we can gather at my grandparents' spacious house on Sunday morning, cook traditional hotpot together in the kitchen, and share family stories in the living room."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "the best way to help all of us forget about work pressure, refresh our minds, and take meaningful family photos together."
+      },
+      "rejected": [
+        {
+          "option": "A resort",
+          "cheCode": "CHÊ-1",
+          "reason": "booking a resort for a large family costs far too much money, and traveling to a distant resort takes hours on crowded roads, which is tiring for older grandparents."
+        },
+        {
+          "option": "A park with a picnic area",
+          "cheCode": "CHÊ-6",
+          "reason": "gathering outdoors in a public park depends heavily on the weather—if it rains suddenly or gets boiling hot, it becomes very uncomfortable for elderly relatives and young kids."
+        }
+      ],
+      "reusedVocab": [
+        "easy to meet up, so everyone can sit down, share good food, and chat comfortably",
+        "fit comfortably within our budget",
+        "quiet, cozy environment",
+        "face-to-face interaction",
+        "forget about work pressure, refresh our minds, and take meaningful photos together",
+        "costs too much money",
+        "especially when it rains heavily"
+      ],
+      "extraVocab": [
+        "[+] elderly grandparents",
+        "[+] spacious house",
+        "[+] boiling hot"
+      ]
+    }
+  },
+  {
+    "STT": "16",
+    "Mã câu hỏi": "ajc11-speaking-part3-5",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 07/11/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Part 3 - Topic 5: Benefits of Travelling",
+    "Nội dung chi tiết": "Topic: Benefits of travelling\nSuggestions:\n- Relieving stress and refreshing the mind (giảm căng thẳng & thư giãn tinh thần)\n- Broadening knowledge of new cultures and foods (mở mang kiến thức văn hóa & ẩm thực)\n- Strengthening bonds with family and friends (gắn kết tình cảm với gia đình & bạn bè)\n- [Your own ideas]\n\nFollow-up questions:\n1. Do you prefer travelling alone or with family and friends? Why?\n2. What are some negative impacts of tourism on popular destinations?\n3. How can tourists travel in a more environmentally friendly way?",
+    "Mã trường": "AJC",
+    "Đợt thi": "11/2026",
+    "id": "ajc11-speaking-part3-5",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "11/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế AJC 07/11/2026 (Chiều - Ca 2)",
+    "title": "Part 3 - Topic 5: Benefits of Travelling",
+    "content": "Topic: Benefits of travelling\nSuggestions:\n- Relieving stress and refreshing the mind (giảm căng thẳng & thư giãn tinh thần)\n- Broadening knowledge of new cultures and foods (mở mang kiến thức văn hóa & ẩm thực)\n- Strengthening bonds with family and friends (gắn kết tình cảm với gia đình & bạn bè)\n- [Your own ideas]\n\nFollow-up questions:\n1. Do you prefer travelling alone or with family and friends? Why?\n2. What are some negative impacts of tourism on popular destinations?\n3. How can tourists travel in a more environmentally friendly way?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:13+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "benefits of travelling",
+      "mindmapPoints": [
+        {
+          "cue": "Relieving stress and refreshing the mind",
+          "wordForm": "V / V-ing",
+          "sentence": "Travelling provides a great escape to relieve stress and refresh our mind.",
+          "expand": "because in today's hectic world, stepping away from daily work lets us forget our worries, recharge our batteries, and enjoy much-needed downtime.",
+          "impact": "Therefore, it is good for our mental health and positive mood."
+        },
+        {
+          "cue": "Broadening knowledge of new cultures and foods",
+          "wordForm": "V / V-ing",
+          "sentence": "Travelling gives people the opportunity to broaden their horizons and learn about new cultures.",
+          "expand": "For example, visiting coastal cities or historic towns lets us taste authentic local cuisine and gain a deeper understanding of local people and traditions.",
+          "impact": "Clearly, it is beneficial to our general knowledge."
+        },
+        {
+          "cue": "Strengthening bonds with family and friends",
+          "wordForm": "V / V-ing",
+          "sentence": "Taking trips together brings people closer and strengthens relationships.",
+          "expand": "This is because sharing fun meals, exploring landmarks, and taking photos together creates happy memories through real face-to-face interaction.",
+          "impact": "So, it has positive effects on family harmony and friendship."
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Do you prefer travelling alone or with family and friends? Why?",
+          "formula": "do you think",
+          "answer": "I definitely prefer travelling with my family or close friends rather than going alone.",
+          "reason": "Travelling with loved ones is safer, lets us split hotel and food costs comfortably, and makes every moment happier when we share it together.",
+          "example": "For example, last summer my friends and I went to Da Nang, shared a beachfront homestay, and had an amazing time eating seafood together."
+        },
+        {
+          "q": "What are some negative impacts of tourism on popular destinations?",
+          "formula": "what",
+          "answer": "There are some negative impacts, such as environmental damage, littering, and overcrowded streets.",
+          "reason": "Increased tourist activities produce huge amounts of plastic waste, damage natural habitats, and push up local living prices for residents.",
+          "example": "For instance, during national holidays, some famous beaches become covered with plastic bottles left behind by careless visitors."
+        },
+        {
+          "q": "How can tourists travel in a more environmentally friendly way?",
+          "formula": "should/how",
+          "answer": "I think both tourists and local authorities have a role to play in promoting green tourism.",
+          "reason": "On a personal level, travelers should carry reusable water bottles, avoid littering, and use public buses. At the same time, local authorities can support them by providing more recycling bins and controlling tourist crowds.",
+          "example": "For example, taking a local train or renting bicycles to explore an old town cuts air pollution and keeps the area peaceful."
+        }
+      ],
+      "reusedVocab": [
+        "In today's hectic world, it's important to find ways to unwind and relax",
+        "provides that escape, allowing us to forget our worries and enjoy some much-needed downtime",
+        "broaden my horizons",
+        "gain a deeper understanding of people, culture, and tradition",
+        "brings people together and strengthens relationships",
+        "cause environmental damage; increased tourist activities may damage natural habitats",
+        "local authorities"
+      ],
+      "extraVocab": [
+        "[+] split costs",
+        "[+] recycling bins",
+        "[+] careless visitors"
+      ]
+    }
   }
 ]

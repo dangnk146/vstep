@@ -1,0 +1,275 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "huflis11-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUFLIS 29/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 1: Favorite Colors",
+    "Nội dung chi tiết": "1. What is your favorite color, and why do you like it?\n2. Do colors affect your mood or feelings?\n3. What colors do you usually choose for your clothes or bedroom?",
+    "Mã trường": "HUFLIS",
+    "Đợt thi": "11/2026",
+    "id": "huflis11-speaking-part1-1",
+    "skill": "speaking",
+    "school": "HUFLIS",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HUFLIS 29/11/2026 (Sáng)",
+    "title": "Topic 1: Favorite Colors",
+    "content": "1. What is your favorite color, and why do you like it?\n2. Do colors affect your mood or feelings?\n3. What colors do you usually choose for your clothes or bedroom?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:12+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Colors",
+      "reusedSource": "Trục Mental health + Trục Peace & Privacy + Bộ đề 2 (Weather & Mood)",
+      "questions": [
+        {
+          "q": "What is your favorite color, and why do you like it?",
+          "pillar": "Mental health",
+          "answer": "My favorite color is light blue because it reminds me of the clear sky and the peaceful sea.",
+          "reason": "Looking at soft blue is advantageous to my mental health since it makes me feel refreshed, calm, and peaceful after a day of hard work.",
+          "example": "I even painted the walls of my bedroom light blue and chose a blue cover for my study notebook."
+        },
+        {
+          "q": "Do colors affect your mood or feelings?",
+          "pillar": "Mental health",
+          "answer": "Yes, colors definitely have a big impact on my emotions and daily mood.",
+          "reason": "Bright and warm colors like yellow or green lift up my mood and make me feel more energetic, while dark colors on gloomy days can make me feel down or tired.",
+          "example": "For example, sitting in a bright green park always helps me relieve stress faster than staying in a dark grey room."
+        },
+        {
+          "q": "What colors do you usually choose for your clothes or bedroom?",
+          "pillar": "Peace & Privacy",
+          "answer": "I usually choose simple, light colors like white, beige, and navy blue for both my clothes and my bedroom.",
+          "reason": "Light colors are easy to match every morning and create a quiet, cozy environment where I can relax comfortably without visual distractions.",
+          "example": "Most of my everyday shirts are white or blue because they look neat at school and work."
+        }
+      ],
+      "reusedVocab": [
+        "advantageous to my mental health",
+        "feel refreshed and peaceful",
+        "after a day of hard work",
+        "have a big impact on my emotions and mood",
+        "lift up my mood",
+        "feel more energetic",
+        "feel down",
+        "relieve stress",
+        "quiet, cozy environment"
+      ],
+      "extraVocab": [
+        "[+] light blue",
+        "[+] easy to match",
+        "[+] bright and warm colors"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "huflis11-speaking-part1-2",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUFLIS 29/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 2: Library Habits",
+    "Nội dung chi tiết": "1. Do you often go to the library?\n2. What do you usually do when you visit a library?\n3. Do you think libraries are still important for students today?",
+    "Mã trường": "HUFLIS",
+    "Đợt thi": "11/2026",
+    "id": "huflis11-speaking-part1-2",
+    "skill": "speaking",
+    "school": "HUFLIS",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HUFLIS 29/11/2026 (Sáng)",
+    "title": "Topic 2: Library Habits",
+    "content": "1. Do you often go to the library?\n2. What do you usually do when you visit a library?\n3. Do you think libraries are still important for students today?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:13+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Libraries",
+      "reusedSource": "Bộ đề 4 (Reading Books) + Trục Peace & Privacy + Câu luận điểm #9 (E-book vs Sách giấy)",
+      "questions": [
+        {
+          "q": "Do you often go to the library?",
+          "pillar": "Peace & Privacy",
+          "answer": "Honestly, I only go to my university library about once or twice a month, mostly before final exams.",
+          "reason": "The library offers a quiet, cozy environment without any distractions, so it is much easier for me to concentrate than studying in noisy coffee shops.",
+          "example": "Last semester, I spent three afternoons at the school library revising for my English test."
+        },
+        {
+          "q": "What do you usually do when you visit a library?",
+          "pillar": "Knowledge",
+          "answer": "When I visit the library, I usually review my lecture notes, do group assignments, or borrow printed reference books.",
+          "reason": "Reading printed books in a quiet library protects my eyes from blue-light strain and helps me gain general knowledge for my major.",
+          "example": "I often sit near the window on the second floor with my laptop and borrow two English practice books to take home."
+        },
+        {
+          "q": "Do you think libraries are still important for students today?",
+          "pillar": "Knowledge",
+          "answer": "Yes, I strongly believe libraries still play an essential role in students' learning today.",
+          "reason": "Libraries provide free books, reliable materials, and air-conditioned study areas that fit comfortably within every student's budget.",
+          "example": "Many students who live in small, noisy rented rooms go to the library every day to finish their homework peacefully."
+        }
+      ],
+      "reusedVocab": [
+        "quiet, cozy environment",
+        "without any distractions",
+        "printed books in quiet libraries protect our eyes from blue-light strain",
+        "gain general knowledge",
+        "play an essential role in",
+        "quiet study areas",
+        "fit comfortably within every student's budget"
+      ],
+      "extraVocab": [
+        "[+] final exams",
+        "[+] reference books",
+        "[+] lecture notes"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "huflis11-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUFLIS 29/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Choosing a Retirement Gift for Your Female Teacher",
+    "Nội dung chi tiết": "Situation: Your female teacher is going to retire next month, and your class wants to buy her a meaningful retirement gift. There are three options to choose from:\n- A handbag (một chiếc túi xách)\n- A pair of shoes (một đôi giày)\n- A pair of glasses (một chiếc kính mắt / kính râm)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "HUFLIS",
+    "Đợt thi": "11/2026",
+    "id": "huflis11-speaking-part2-1",
+    "skill": "speaking",
+    "school": "HUFLIS",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HUFLIS 29/11/2026 (Sáng)",
+    "title": "Part 2 - Situation 1: Choosing a Retirement Gift for Your Female Teacher",
+    "content": "Situation: Your female teacher is going to retire next month, and your class wants to buy her a meaningful retirement gift. There are three options to choose from:\n- A handbag (một chiếc túi xách)\n- A pair of shoes (một đôi giày)\n- A pair of glasses (một chiếc kính mắt / kính râm)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:14+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My female teacher is going to retire next month, and my class wants to buy her a meaningful retirement gift.",
+      "chosen": {
+        "option": "A handbag",
+        "khen1Code": "KHEN-2",
+        "khen1Text": "because it is easy to find in local shops, fits our class budget, does not require knowing her exact size, and she can use it every day when going out.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "A neat, classic handbag is very practical and makes my teacher feel happy and appreciated during her retirement.",
+          "reason": "She can carry her wallet, phone, keys, and personal items conveniently whenever she goes shopping, travels, or meets friends after retiring.",
+          "example": "For example, we can pick a medium-sized light brown leather handbag that matches almost any outfit she wears to family gatherings or coffee dates."
+        },
+        "khen3Code": "KHEN-2",
+        "khen3Text": "a warm and meaningful keepsake that reminds our teacher of our respect, care, and gratitude for many years to come."
+      },
+      "rejected": [
+        {
+          "option": "A pair of shoes",
+          "cheCode": "CUSTOM",
+          "reason": "buying shoes requires knowing her exact foot size and comfort preference, so if the shoes are too tight or loose, she will not be able to wear them."
+        },
+        {
+          "option": "A pair of glasses",
+          "cheCode": "CUSTOM",
+          "reason": "prescription glasses require an eye checkup and face measurements, while sunglasses depend heavily on personal style, so it is risky to buy them without her trying them on."
+        }
+      ],
+      "reusedVocab": [
+        "easy to find in local shops, fits our budget",
+        "convenient and suitable",
+        "feel happy and comfortable",
+        "a warm and meaningful keepsake that reminds the person of our care for many years to come"
+      ],
+      "extraVocab": [
+        "[+] exact size",
+        "[+] retirement",
+        "[+] personal items"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "huflis11-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUFLIS 29/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Reasons Why University Students Should Live in Rented Rooms",
+    "Nội dung chi tiết": "Topic: Reasons why university students should live in rented rooms (boarding houses)\nSuggestions:\n- Developing independence and life skills (rèn tính tự lập & kỹ năng sống)\n- Saving commuting time near campus (tiết kiệm thời gian đi lại gần trường)\n- Having personal space and freedom (có không gian riêng tư & tự do)\n- [Your own ideas]\n\nFollow-up questions:\n1. What difficulties do students often face when living in a rented room?\n2. Do you prefer living in a university dormitory or renting a private room? Why?\n3. What should students pay attention to before renting a room?",
+    "Mã trường": "HUFLIS",
+    "Đợt thi": "11/2026",
+    "id": "huflis11-speaking-part3-1",
+    "skill": "speaking",
+    "school": "HUFLIS",
+    "batch": "11/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế HUFLIS 29/11/2026 (Sáng)",
+    "title": "Part 3 - Topic 1: Reasons Why University Students Should Live in Rented Rooms",
+    "content": "Topic: Reasons why university students should live in rented rooms (boarding houses)\nSuggestions:\n- Developing independence and life skills (rèn tính tự lập & kỹ năng sống)\n- Saving commuting time near campus (tiết kiệm thời gian đi lại gần trường)\n- Having personal space and freedom (có không gian riêng tư & tự do)\n- [Your own ideas]\n\nFollow-up questions:\n1. What difficulties do students often face when living in a rented room?\n2. Do you prefer living in a university dormitory or renting a private room? Why?\n3. What should students pay attention to before renting a room?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:15+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "education",
+      "coreTopic": "reasons why university students should live in rented rooms",
+      "mindmapPoints": [
+        {
+          "cue": "Developing independence and life skills",
+          "wordForm": "V / V-ing",
+          "sentence": "Living in a rented room helps university students develop independence and practical life skills.",
+          "expand": "because living in a new environment teaches young people to cook simple meals, manage their own money, and solve daily problems independently.",
+          "impact": "Therefore, it is good for their self-development and future adult life."
+        },
+        {
+          "cue": "Saving commuting time near campus",
+          "wordForm": "V / V-ing",
+          "sentence": "Renting a room near university helps students save a lot of daily commuting time.",
+          "expand": "For example, instead of traveling two hours on congested roads every day, students can walk or ride a bike to class in ten minutes.",
+          "impact": "Clearly, it is beneficial to their health and leaves more energy to study and rest."
+        },
+        {
+          "cue": "Having personal space and freedom",
+          "wordForm": "N",
+          "sentence": "Students can enjoy more personal privacy and flexible daily schedules in a rented room.",
+          "expand": "This is because having a quiet, cozy space of their own allows them to study late, rest comfortably, or invite friends over without strict dormitory curfews.",
+          "impact": "So, it has positive effects on their mental health and study focus."
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What difficulties do students often face when living in a rented room?",
+          "formula": "what",
+          "answer": "There are some common difficulties, such as high living expenses, feeling homesick, and safety concerns.",
+          "reason": "Students have to pay monthly rent, electricity, and food bills on a tight budget, and some cheap rooms are small or noisy.",
+          "example": "For example, many freshmen feel lonely during their first month away from home and struggle to cook healthy meals."
+        },
+        {
+          "q": "Do you prefer living in a university dormitory or renting a private room? Why?",
+          "formula": "do you think",
+          "answer": "Yes, I prefer renting a small private room with one close friend rather than living in a crowded dormitory.",
+          "reason": "Sharing a room with six or eight people in a dorm easily causes noise and distractions, whereas a private rented room gives me more peace and privacy.",
+          "example": "For instance, I can focus quietly on my exam revision at night and cook my own healthy food whenever I want."
+        },
+        {
+          "q": "What should students pay attention to before renting a room?",
+          "formula": "should/how",
+          "answer": "I think students should check safety, total monthly cost, and distance to school carefully before signing a contract.",
+          "reason": "Checking security cameras, electricity prices, and landlord rules beforehand helps students stay on the safe side and avoid unnecessary trouble.",
+          "example": "For example, students should visit the room in the daytime with a friend and read the rent agreement clearly before paying a deposit."
+        }
+      ],
+      "reusedVocab": [
+        "Living or working in a new environment teaches young people to manage their own money and solve daily problems independently",
+        "self-development",
+        "traveling two hours on congested roads every day",
+        "quiet, cozy environment",
+        "personal privacy",
+        "higher living expenses",
+        "stay on the safe side and avoid unnecessary trouble"
+      ],
+      "extraVocab": [
+        "[+] rented room",
+        "[+] deposit",
+        "[+] dormitory curfew"
+      ]
+    }
+  }
+]
+

@@ -1,0 +1,134 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "ufl11-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFL 29/11/2026",
+    "Tiêu đề đề bài": "Task 1.1: Formal Complaint Email to an English Club Manager",
+    "Nội dung chi tiết": "You recently joined a local English club, but you are very unhappy with your experience there. Write a formal email to the manager of the English club:\n\n- Explain the reasons why you decided to join the English club\n- Describe why you are unhappy with the club's activities or management\n- Give practical suggestions on how the club can improve in the future",
+    "Mã trường": "UFL",
+    "Đợt thi": "11/2026",
+    "id": "ufl11-writing-task1-1",
+    "skill": "writing",
+    "school": "UFL",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFL 29/11/2026",
+    "title": "Task 1.1: Formal Complaint Email to an English Club Manager",
+    "content": "You recently joined a local English club, but you are very unhappy with your experience there. Write a formal email to the manager of the English club:\n\n- Explain the reasons why you decided to join the English club\n- Describe why you are unhappy with the club's activities or management\n- Give practical suggestions on how the club can improve in the future",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:21+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Formal",
+      "purpose": "Explain Reason for Joining + Complain About Club + Suggest Improvements",
+      "opening": {
+        "template": "Formal",
+        "fill": "express my dissatisfaction with my recent experience at your English club and share some suggestions for improvement"
+      },
+      "body": [
+        {
+          "requirement": "Explain the reasons why you decided to join the English club",
+          "frame": "D. Provide Information",
+          "answer": "First of all, I would like to let you know that I joined your club last month to practice speaking English fluently and meet like-minded people.",
+          "reason": "Improving English communication plays an essential role in opening better job opportunities and helping me broaden my horizons.",
+          "example": "I hoped to spend two hours every Sunday discussing practical topics with friendly members and experienced hosts."
+        },
+        {
+          "requirement": "Describe why you are unhappy with the club",
+          "frame": "E. Provide Problem + F. Provide Explanation of Problem",
+          "answer": "However, I would like to complain about two main problems I have encountered: the rooms are overcrowded, and many sessions start 25 minutes late.",
+          "reason": "The main reason for my disappointment is that each discussion group has over fifteen people, so shy members barely get two minutes to speak, and the noisy room makes it hard to hear.",
+          "example": "Last Sunday, we paid the membership fee on time, yet we spent half the session waiting for the host to set up the microphone."
+        },
+        {
+          "requirement": "Give practical suggestions on how the club can improve",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make to solve these problems: divide members into smaller groups of five or six and follow a strict time schedule.",
+          "reason": "Smaller groups in a quiet, organized environment give every learner more chances to speak confidently and build a strong sense of belonging.",
+          "example": "I also believe you should send the weekly discussion topic by email two days early so members can prepare useful vocabulary beforehand."
+        }
+      ],
+      "closing": {
+        "template": "Formal",
+        "topic": "improving the English club's activities"
+      },
+      "reusedVocab": [
+        "I would like to let you know that",
+        "meet like-minded people",
+        "play an essential role in",
+        "broaden my horizons",
+        "I would like to complain about",
+        "The main reason for this is",
+        "There are two suggestions that I would like to make",
+        "solve the problem",
+        "build a strong sense of belonging",
+        "I believe you should"
+      ],
+      "extraVocab": [
+        "[+] overcrowded",
+        "[+] membership fee",
+        "[+] discussion group"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "ufl11-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFL 29/11/2026",
+    "Tiêu đề đề bài": "Task 2.1: Advantages and Disadvantages of Working from Home",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Some people believe that working from home is better than working in a traditional office. However, remote work also brings certain drawbacks for employees and companies.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of working from home. Support your arguments with specific reasons and examples.",
+    "Mã trường": "UFL",
+    "Đợt thi": "11/2026",
+    "id": "ufl11-writing-task2-1",
+    "skill": "writing",
+    "school": "UFL",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFL 29/11/2026",
+    "title": "Task 2.1: Advantages and Disadvantages of Working from Home",
+    "content": "Read the following statement:\n\n\"Some people believe that working from home is better than working in a traditional office. However, remote work also brings certain drawbacks for employees and companies.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of working from home. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:22+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Positive or Negative / Adv-Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + Chunks Part 3 (#10, #11, #12) + 24 cụm từ đa năng (#10, #18)",
+      "intro": {
+        "debai": "working from home instead of going to a traditional office",
+        "ld1": "enjoy flexible schedules, reduce commuting stress, and save time and money",
+        "ld2": "feel isolated, struggle with teamwork, and blur work-life balance"
+      },
+      "body1": {
+        "focus": "Ưu điểm: Linh hoạt giờ giấc, giảm áp lực kẹt xe và tiết kiệm chi phí",
+        "frame": "Mở: On the one hand, working from home brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make working from home appealing to many people.",
+        "point": "A very important point to consider is that remote work offers flexibility and reduces daily commuting stress. This means that employees do not have to waste hours in heavy traffic jams or spend extra money on fuel and expensive office lunches. Another point I would like to make is that working in a quiet, cozy environment at home helps workers reach a healthy balance between work and family time. This is because of the fact that they can cook fresh meals, take short breaks to rest, and stay closer to their loved ones.",
+        "example": "For instance, my brother was feeling exhausted from commuting ninety minutes every morning to his downtown office. Therefore, he decided to apply for a remote software job at home. As a result, he finally saved both travel time and money, exercised every afternoon, and improved his daily productivity. If he had not worked from home, he would not have been so energetic."
+      },
+      "body2": {
+        "focus": "Nhược điểm: Cảm giác cô đơn, khó phối hợp nhóm và mờ nhạt ranh giới công việc - nghỉ ngơi",
+        "frame": "Mở: On the other hand, the disadvantages of working from home are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that isolation, communication difficulties, and blurred boundaries can create serious drawbacks if ignored.",
+        "point": "In fact, working alone at home every day can blur work-life balance and lead to feelings of isolation. This happens because when employees have fewer opportunities for face-to-face interaction with colleagues, it easily leads to loneliness and slower teamwork on complex projects. In addition, household noise or weak home internet can interrupt concentration and make workers check work messages late at night.",
+        "example": "For example, I was working on a remote group project from my bedroom for two months last year. For this reason, I got to see how slowly online messages solved misunderstandings compared to talking directly at an office desk. If I had not experienced that myself, I would not have been able to know how important in-person teamwork is."
+      },
+      "conclusion": "In conclusion, working from home brings both pros and cons. While employees can benefit from flexible hours, lower costs, and less commuting stress, they also need to handle isolation and communication challenges. Therefore, both individuals and companies should consider hybrid schedules to make the most of remote work responsibly.",
+      "reusedVocab": [
+        "offers flexibility and reduces commuting stress",
+        "quiet, cozy environment",
+        "reach a healthy balance between work and family time",
+        "improve productivity",
+        "can blur work-life balance and lead to isolation",
+        "create challenges in collaboration and communication",
+        "face-to-face interaction",
+        "companies and employers"
+      ],
+      "extraVocab": [
+        "[+] hybrid schedules",
+        "[+] home internet",
+        "[+] traffic jams"
+      ]
+    }
+  }
+]
+

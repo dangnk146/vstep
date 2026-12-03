@@ -639,5 +639,130 @@
         "solve daily problems independently"
       ]
     }
+  },
+  {
+    "STT": "11",
+    "Mã câu hỏi": "hanu11-writing-task1-6",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 22/11/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 1.6: Formal Email Apologizing to a Guest for Poor Hotel Service",
+    "Nội dung chi tiết": "You are the manager of a hotel. You have received a complaint email from a recent guest who was very unhappy with the poor service during their stay (such as slow check-in, noisy room, or unclean facilities). Write a formal email responding to the guest:\n\n- Sincerely apologize for the unpleasant experience during their stay\n- Explain the main reason why the service problems happened\n- Describe the practical steps you are taking to fix the issues and offer compensation for their next stay",
+    "Mã trường": "HANU",
+    "Đợt thi": "11/2026",
+    "id": "hanu11-writing-task1-6",
+    "skill": "writing",
+    "school": "HANU",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HANU 22/11/2026 (Ca 2)",
+    "title": "Task 1.6: Formal Email Apologizing to a Guest for Poor Hotel Service",
+    "content": "You are the manager of a hotel. You have received a complaint email from a recent guest who was very unhappy with the poor service during their stay (such as slow check-in, noisy room, or unclean facilities). Write a formal email responding to the guest:\n\n- Sincerely apologize for the unpleasant experience during their stay\n- Explain the main reason why the service problems happened\n- Describe the practical steps you are taking to fix the issues and offer compensation for their next stay",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:10+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Formal",
+      "purpose": "Apologize for Poor Service + Explain Cause + Fix Problem & Offer Compensation",
+      "opening": {
+        "template": "Formal",
+        "fill": "sincerely apologize for the poor service you experienced during your recent stay at our hotel"
+      },
+      "body": [
+        {
+          "requirement": "Sincerely apologize for the unpleasant stay",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "First of all, I truly appreciate your feedback and deeply apologize for the slow check-in and noisy, untidy room you encountered last weekend.",
+          "reason": "Guests choose our hotel hoping for a quiet, cozy environment to relieve stress and recharge their batteries, so we take full responsibility for disappointing you.",
+          "example": "Your comfort is always our top priority, and what happened does not reflect our normal service standard."
+        },
+        {
+          "requirement": "Explain the main reason why the problems happened",
+          "frame": "F. Provide Explanation of Problem",
+          "answer": "The main reason for this issue is that two housekeeping staff members fell sick unexpectedly during a fully booked holiday weekend, while our reception system had a technical delay.",
+          "reason": "Because of this sudden staff shortage, room cleaning and check-in took much longer than usual and caused unnecessary inconvenience.",
+          "example": "Our team worked under heavy pressure that evening and failed to inspect your room thoroughly before handing over the key."
+        },
+        {
+          "requirement": "Describe steps to fix the issue and offer compensation",
+          "frame": "D. Provide Information + G. Solution / Compensation",
+          "answer": "To solve this problem immediately, we have hired extra weekend staff, upgraded our front-desk computer system, and retrained our team. In addition, we would like to offer you a 50% refund for your last stay and one free night with breakfast on your next visit.",
+          "reason": "Taking clear action helps us maintain high service quality and rebuild your trust in our hotel.",
+          "example": "Please simply reply with your preferred dates whenever you return, and I will personally arrange a quiet top-floor room for you."
+        }
+      ],
+      "closing": {
+        "template": "Formal",
+        "topic": "resolving your complaint and welcoming you back"
+      },
+      "reusedVocab": [
+        "I appreciate your concern and willingness to address the issue",
+        "quiet, cozy environment",
+        "relieve stress",
+        "recharge their batteries",
+        "The main reason for this is",
+        "Because of this",
+        "solve the problem"
+      ],
+      "extraVocab": [
+        "[+] staff shortage",
+        "[+] 50% refund",
+        "[+] slow check-in"
+      ]
+    }
+  },
+  {
+    "STT": "12",
+    "Mã câu hỏi": "hanu11-writing-task2-6",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 22/11/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 2.6: Advantages of Sharing Household Chores in a Family",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In modern families, both parents often work full-time outside the home. Many people believe that all family members, including husbands and children, should share daily household chores equally.\"\n\nWrite an essay to an educated reader discussing the advantages of sharing household chores among family members. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HANU",
+    "Đợt thi": "11/2026",
+    "id": "hanu11-writing-task2-6",
+    "skill": "writing",
+    "school": "HANU",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HANU 22/11/2026 (Ca 2)",
+    "title": "Task 2.6: Advantages of Sharing Household Chores in a Family",
+    "content": "Read the following statement:\n\n\"In modern families, both parents often work full-time outside the home. Many people believe that all family members, including husbands and children, should share daily household chores equally.\"\n\nWrite an essay to an educated reader discussing the advantages of sharing household chores among family members. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:11+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Agree or Disagree",
+      "reusedSource": "Dạng 2 (Benefits only) + Ruột ĐOẠN 1 & ĐOẠN 2 + Câu #14 (Chia sẻ việc nhà) + Câu #6 (Tự lập) + 24 cụm từ đa năng (#9, #10, #23)",
+      "intro": {
+        "debai": "sharing household chores among family members",
+        "ld1": "reduce daily stress on mothers and strengthen family bonds",
+        "ld2": "teach children practical life skills and independence early"
+      },
+      "body1": {
+        "focus": "Lợi ích 1: Giảm gánh nặng mệt mỏi cho người mẹ và gắn kết tình cảm gia đình",
+        "frame": "Mở: First and foremost, people should recognize that sharing housework reduces exhaustion and strengthens family harmony | Ruột ĐOẠN 1 | Chốt: Clearly, sharing family duties brings undeniable value in modern life.",
+        "point": "A very important point to consider is that dividing daily chores prevents mothers from carrying the entire family burden alone after working eight hours at the office. This means that everyone finishes cleaning and cooking much faster, allowing parents to relieve stress, reduce fatigue, and reach a healthy balance between work and family time. Another point I would like to make is that doing tasks together builds a strong sense of belonging through warm face-to-face interaction. This is because of the fact that family members talk, laugh, and show real respect for each other's hard work.",
+        "example": "For instance, my brother used to play video games while our mom cooked and washed all the dishes alone every evening. Therefore, he decided to take charge of washing dishes and sweeping the floor after dinner. As a result, our mom finally had free time to rest, and our evenings became much happier. If he had not shared the chores, he would not have noticed how tired our mom was."
+      },
+      "body2": {
+        "focus": "Lợi ích 2: Rèn cho con cái kỹ năng sống thiết thực, tính tự lập và tinh thần trách nhiệm",
+        "frame": "Mở: Secondly, there are further arguments in support of the idea that doing housework teaches children practical life skills and independence | Ruột ĐOẠN 2 | Chốt: It is clear that building independence early plays an important role.",
+        "point": "In fact, helping with cooking, laundry, and tidying rooms prepares young people to live and solve daily problems independently when they leave home for university or work. This happens because when children learn simple household tasks step by step, it easily leads to stronger responsibility and better time management. In addition, kids who clean their own space learn to appreciate hard work instead of taking their parents' care for granted.",
+        "example": "For example, I was taught to cook basic rice and soup when I was thirteen years old. For this reason, I got to live comfortably and save money on healthy meals when I moved into a rented room for university. If I had not practiced housework at home, I would not have been able to take care of myself so smoothly."
+      },
+      "conclusion": "In conclusion, I strongly believe that sharing household chores brings clear benefits, mainly because it reduces stress on mothers, strengthens family love, and teaches children vital life skills. Therefore, every family should create a fair weekly chore list so everyone contributes happily together.",
+      "reusedVocab": [
+        "Sharing daily housework teaches children practical life skills and prevents mothers from carrying the entire family burden alone",
+        "relieve stress and reduce fatigue",
+        "reach a healthy balance between work and family time",
+        "build a strong sense of belonging through face-to-face interaction",
+        "solve daily problems independently"
+      ],
+      "extraVocab": [
+        "[+] weekly chore list",
+        "[+] sweeping the floor",
+        "[+] take for granted"
+      ]
+    }
   }
 ]

@@ -1,0 +1,486 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "ueh11-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UEH 28/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 1: Watching Movies",
+    "Nội dung chi tiết": "1. Do you like watching movies?\n2. Who is your favorite film director, and why do you like their work?\n3. Do you often go to the cinema to watch movies?",
+    "Mã trường": "UEH",
+    "Đợt thi": "11/2026",
+    "id": "ueh11-speaking-part1-1",
+    "skill": "speaking",
+    "school": "UEH",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UEH 28/11/2026 (Sáng)",
+    "title": "Topic 1: Watching Movies",
+    "content": "1. Do you like watching movies?\n2. Who is your favorite film director, and why do you like their work?\n3. Do you often go to the cinema to watch movies?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:01+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Watching Movies",
+      "reusedSource": "Bộ đề 4 (Watching Movies) + Trục Mental health + Trục Broaden knowledge",
+      "questions": [
+        {
+          "q": "Do you like watching movies?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Yes, I am a big fan of watching movies in my spare time, especially comedies and documentaries.",
+          "reason": "It is advantageous to my mental health because it helps me relax my mind, recharge my batteries, and reduce stress after a busy week.",
+          "example": "I usually watch a funny movie on my laptop at home on Friday night with my family."
+        },
+        {
+          "q": "Who is your favorite film director, and why do you like their work?",
+          "pillar": "Knowledge",
+          "answer": "My favorite film director is Victor Vu because his Vietnamese movies always tell touching stories.",
+          "reason": "His films are relaxing and interesting, and they give me a deeper understanding of Vietnamese culture, history, and everyday life.",
+          "example": "I watched his movie 'Yellow Flowers on the Green Grass' last year, and the countryside scenes were truly picturesque and memorable."
+        },
+        {
+          "q": "Do you often go to the cinema to watch movies?",
+          "pillar": "Social",
+          "answer": "Yes, I go to the cinema about twice a month at the weekend with my close friends.",
+          "reason": "Watching films on a big screen lets us spend quality time together, share fun moments, and strengthen bonds within our friend group.",
+          "example": "Last Saturday evening, we bought popcorn and watched an action comedy at a shopping mall near my house."
+        }
+      ],
+      "reusedVocab": [
+        "a big fan of watching movies",
+        "in my spare time",
+        "advantageous to my mental health",
+        "relax my mind",
+        "recharge my batteries",
+        "reduce stress",
+        "deeper understanding of culture and history",
+        "go to the cinema at the weekend",
+        "spend quality time together",
+        "strengthen bonds within our friend group"
+      ],
+      "extraVocab": [
+        "[+] film director",
+        "[+] big screen",
+        "[+] touching stories"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "ueh11-speaking-part1-2",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UEH 28/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 2: Keeping Pets",
+    "Nội dung chi tiết": "1. Do you like pets?\n2. Do you prefer small pets or big pets? Why?\n3. If you could keep a pet, what animal would you choose?",
+    "Mã trường": "UEH",
+    "Đợt thi": "11/2026",
+    "id": "ueh11-speaking-part1-2",
+    "skill": "speaking",
+    "school": "UEH",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UEH 28/11/2026 (Sáng)",
+    "title": "Topic 2: Keeping Pets",
+    "content": "1. Do you like pets?\n2. Do you prefer small pets or big pets? Why?\n3. If you could keep a pet, what animal would you choose?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:02+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Keeping Pets",
+      "reusedSource": "Trục Mental health + Câu luận điểm #18 (Nuôi thú cưng) + Cụm đa năng (#9, #21)",
+      "questions": [
+        {
+          "q": "Do you like pets?",
+          "pillar": "Mental health",
+          "answer": "Yes, I really love pets, especially friendly dogs and cats.",
+          "reason": "Keeping a household pet brings warm companionship every day and is advantageous to my mental health because playing with animals helps me relieve stress and elevate my mood.",
+          "example": "Whenever I visit my aunt's house at the weekend, I always play with her little puppy in the yard."
+        },
+        {
+          "q": "Do you prefer small pets or big pets? Why?",
+          "pillar": "Peace & Privacy",
+          "answer": "Certainly, I prefer small pets rather than big ones because they are much easier to take care of in the city.",
+          "reason": "Small pets fit comfortably within my budget and living space, and they do not require a huge yard or too much food every day.",
+          "example": "Since my family lives in a small house in the city, a small dog or cat can live comfortably indoors without bothering our neighbors."
+        },
+        {
+          "q": "If you could keep a pet, what animal would you choose?",
+          "pillar": "Mental health",
+          "answer": "If I could keep a pet, I would choose a small domestic cat.",
+          "reason": "Cats are clean, quiet, and independent, so they suit a quiet, cozy environment and still cheer me up after a long day of hard work.",
+          "example": "I would put a soft bed for the cat in my bedroom and feed it every morning before going to school."
+        }
+      ],
+      "reusedVocab": [
+        "Keeping a household pet brings warm companionship every day",
+        "advantageous to my mental health",
+        "relieve stress",
+        "elevate my mood",
+        "fit comfortably within my budget",
+        "quiet, cozy environment",
+        "after a day of hard work"
+      ],
+      "extraVocab": [
+        "[+] friendly puppy",
+        "[+] living space",
+        "[+] domestic cat"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "ueh11-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UEH 28/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Choosing a Farewell Gift for a Colleague",
+    "Nội dung chi tiết": "Situation: Your male colleague is leaving his job next week, and you want to give him a farewell gift. There are three options to choose from:\n- A handmade gift (một món quà tự làm)\n- A book (một cuốn sách)\n- Movie tickets (vé xem phim)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "UEH",
+    "Đợt thi": "11/2026",
+    "id": "ueh11-speaking-part2-1",
+    "skill": "speaking",
+    "school": "UEH",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UEH 28/11/2026 (Sáng)",
+    "title": "Part 2 - Situation 1: Choosing a Farewell Gift for a Colleague",
+    "content": "Situation: Your male colleague is leaving his job next week, and you want to give him a farewell gift. There are three options to choose from:\n- A handmade gift (một món quà tự làm)\n- A book (một cuốn sách)\n- Movie tickets (vé xem phim)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:03+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My male colleague is leaving his job next week, and I want to give him a farewell gift.",
+      "chosen": {
+        "option": "A book",
+        "khen1Code": "KHEN-2",
+        "khen1Text": "because it is easy to find in local bookstores, fits my budget, and my colleague can read or keep it on his shelf every day in his house.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Giving him a good book brings him both relaxation and useful knowledge for his new job.",
+          "reason": "Reading allows him to dive into the world of a book, broaden his horizons, and relieve stress in his spare time.",
+          "example": "For example, I can buy a practical book about career skills or self-development and write a warm farewell note on the first page."
+        },
+        "khen3Code": "KHEN-2",
+        "khen3Text": "a warm and meaningful keepsake that reminds my colleague of our care and sincere friendship for many years to come."
+      },
+      "rejected": [
+        {
+          "option": "A handmade gift",
+          "cheCode": "CUSTOM",
+          "reason": "making a handmade gift takes a lot of time and skill, and as a busy office worker I might not make something neat enough for a male colleague to use."
+        },
+        {
+          "option": "Movie tickets",
+          "cheCode": "DEFAULT",
+          "reason": "movie tickets are only used once for two hours and leave no lasting memory, plus I do not know his free schedule next week, so this option receives few choices in similar situations."
+        }
+      ],
+      "reusedVocab": [
+        "easy to find in local shops, fits our budget",
+        "dive into the world of a book",
+        "broaden his horizons",
+        "relieve stress",
+        "a warm and meaningful keepsake that reminds the person of our care and sincere friendship"
+      ],
+      "extraVocab": [
+        "[+] farewell note",
+        "[+] lasting memory"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "ueh11-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UEH 28/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Ways to Maintain a Healthy Balance in Life",
+    "Nội dung chi tiết": "Topic: Ways to maintain a healthy balance in life\nSuggestions:\n- Reduce stress (giảm căng thẳng)\n- Do regular exercise (tập thể dục đều đặn)\n- Eat healthy food (ăn uống lành mạnh)\n- [Your own ideas]\n\nFollow-up questions:\n1. Why do many people today find it hard to keep a healthy lifestyle?\n2. Do you think mental health is as important as physical health? Why?\n3. What should schools and companies do to encourage a healthy lifestyle?",
+    "Mã trường": "UEH",
+    "Đợt thi": "11/2026",
+    "id": "ueh11-speaking-part3-1",
+    "skill": "speaking",
+    "school": "UEH",
+    "batch": "11/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế UEH 28/11/2026 (Sáng)",
+    "title": "Part 3 - Topic 1: Ways to Maintain a Healthy Balance in Life",
+    "content": "Topic: Ways to maintain a healthy balance in life\nSuggestions:\n- Reduce stress (giảm căng thẳng)\n- Do regular exercise (tập thể dục đều đặn)\n- Eat healthy food (ăn uống lành mạnh)\n- [Your own ideas]\n\nFollow-up questions:\n1. Why do many people today find it hard to keep a healthy lifestyle?\n2. Do you think mental health is as important as physical health? Why?\n3. What should schools and companies do to encourage a healthy lifestyle?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:04+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "health",
+      "coreTopic": "ways to maintain a healthy balance in life",
+      "mindmapPoints": [
+        {
+          "cue": "Reduce stress",
+          "wordForm": "V",
+          "sentence": "Learning how to reduce stress helps people maintain a healthy balance in life.",
+          "expand": "because in today's hectic world, taking short breaks to listen to music or relax lets us forget our worries and recharge our batteries.",
+          "impact": "Therefore, it is good for our mental health and daily mood."
+        },
+        {
+          "cue": "Do regular exercise",
+          "wordForm": "V",
+          "sentence": "Doing regular exercise enables people to keep fit and stay healthy.",
+          "expand": "For example, jogging or playing badminton for 30 minutes every evening strengthens our immune system and helps us feel more energetic.",
+          "impact": "Clearly, it is beneficial to both physical fitness and sleep quality."
+        },
+        {
+          "cue": "Eat healthy food",
+          "wordForm": "V",
+          "sentence": "Eating healthy food plays an essential role in protecting our body.",
+          "expand": "This is because fresh organic vegetables, fruit, and home-cooked meals give us enough vitamins and prevent common illnesses like obesity.",
+          "impact": "So, it has positive effects on our long-term energy and overall well-being."
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Why do many people today find it hard to keep a healthy lifestyle?",
+          "formula": "what",
+          "answer": "There are some main reasons, such as busy work schedules, tight deadlines, and eating too much fast food.",
+          "reason": "Many workers and students work overtime and feel stressed and exhausted, so they buy instant food and skip exercise to save time.",
+          "example": "For example, office workers often sit at their desks for eight hours and order fried chicken instead of cooking fresh meals."
+        },
+        {
+          "q": "Do you think mental health is as important as physical health? Why?",
+          "formula": "do you think",
+          "answer": "Yes, I think mental health is just as important as physical health.",
+          "reason": "When people feel anxious or burned out, they cannot focus on work, sleep well, or enjoy quality time with family and friends.",
+          "example": "For instance, even a strong person can easily get sick if they face constant workplace stress without taking time to rest."
+        },
+        {
+          "q": "What should schools and companies do to encourage a healthy lifestyle?",
+          "formula": "should/how",
+          "answer": "I think both individuals and schools or companies have a role to play in building a healthy lifestyle.",
+          "reason": "On a personal level, people should choose fresh food and keep regular exercise. At the same time, schools and companies can support them by building affordable sports spaces, offering healthy canteen food, and respecting break time.",
+          "example": "For example, companies can organize a weekly badminton club after work so employees can exercise together and relieve stress."
+        }
+      ],
+      "reusedVocab": [
+        "In today's hectic world, it's important to find ways to unwind and relax",
+        "recharge our batteries",
+        "keep fit and stay healthy",
+        "strengthen our immune system",
+        "feel more energetic",
+        "Fresh organic vegetables play an essential role in maintaining health",
+        "stressed and exhausted",
+        "reach a healthy balance"
+      ],
+      "extraVocab": [
+        "[+] work overtime",
+        "[+] canteen food"
+      ]
+    }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "ueh11-speaking-part1-3",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UEH 28/11/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Topic 3: Walking Habits",
+    "Nội dung chi tiết": "1. Do you like walking? Why or why not?\n2. How often do you go for a walk?\n3. Where do you usually like to go walking?",
+    "Mã trường": "UEH",
+    "Đợt thi": "11/2026",
+    "id": "ueh11-speaking-part1-3",
+    "skill": "speaking",
+    "school": "UEH",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UEH 28/11/2026 (Ca 2)",
+    "title": "Topic 3: Walking Habits",
+    "content": "1. Do you like walking? Why or why not?\n2. How often do you go for a walk?\n3. Where do you usually like to go walking?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:05+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Walking",
+      "reusedSource": "Trục Physical health + Trục Mental health + Trục Peace & Privacy",
+      "questions": [
+        {
+          "q": "Do you like walking? Why or why not?",
+          "pillar": "Physical health",
+          "answer": "Yes, I am really keen on walking in my free time because it is a simple and free activity.",
+          "reason": "Walking is beneficial to my physical health since it helps me keep fit, stay healthy, and strengthen my immune system. It also helps me relieve stress and clear my mind.",
+          "example": "After sitting in front of my computer all day, a short evening walk immediately makes me feel refreshed."
+        },
+        {
+          "q": "How often do you go for a walk?",
+          "pillar": "Physical health",
+          "answer": "I try to go for a walk about four or five times a week, usually for thirty minutes.",
+          "reason": "Keeping a regular walking habit fits comfortably within my daily routine and helps me feel more energetic and sleep better at night.",
+          "example": "On weekdays, I often walk around 6:00 PM right after dinner with my mom."
+        },
+        {
+          "q": "Where do you usually like to go walking?",
+          "pillar": "Peace & Privacy",
+          "answer": "I usually walk in the local park near my house because it is full of green trees and fresh air.",
+          "reason": "Unlike noisy, crowded main roads, a park offers a quiet, peaceful environment where my mind can slow down and enjoy nature.",
+          "example": "Every Sunday morning, I walk two rounds around the park lake while listening to gentle music on Spotify."
+        }
+      ],
+      "reusedVocab": [
+        "keen on",
+        "beneficial to my physical health",
+        "keep fit and stay healthy",
+        "strengthen my immune system",
+        "relieve stress",
+        "fit comfortably within my daily routine",
+        "feel more energetic",
+        "quiet, peaceful environment"
+      ],
+      "extraVocab": [
+        "[+] local park",
+        "[+] evening walk"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "ueh11-speaking-part2-2",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UEH 28/11/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Part 2 - Situation 2: Choosing a Gift for Your Nephew",
+    "Nội dung chi tiết": "Situation: Your nephew's parents want to buy him a special gift and ask for your advice. There are three options to choose from:\n- A trip (một chuyến du lịch)\n- A laptop (một chiếc máy tính xách tay)\n- A motorbike (một chiếc xe máy)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "UEH",
+    "Đợt thi": "11/2026",
+    "id": "ueh11-speaking-part2-2",
+    "skill": "speaking",
+    "school": "UEH",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UEH 28/11/2026 (Ca 2)",
+    "title": "Part 2 - Situation 2: Choosing a Gift for Your Nephew",
+    "content": "Situation: Your nephew's parents want to buy him a special gift and ask for your advice. There are three options to choose from:\n- A trip (một chuyến du lịch)\n- A laptop (một chiếc máy tính xách tay)\n- A motorbike (một chiếc xe máy)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:06+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My nephew's parents want to buy him a special gift and ask for my advice.",
+      "chosen": {
+        "option": "A laptop",
+        "khen1Code": "KHEN-2",
+        "khen1Text": "because it is easy to find in local electronics shops, fits a reasonable family budget, and my nephew can use it every single day at home and at school.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "A laptop gives my nephew the opportunity to increase knowledge and study much more effectively.",
+          "reason": "With a laptop, he can make the most of new technology to search for study materials, practice English online, and learn computer skills for his future career.",
+          "example": "For example, he can attend online courses, type his school essays easily, and prepare group slides without borrowing his parents' computer."
+        },
+        "khen3Code": "KHEN-2",
+        "khen3Text": "a practical and meaningful gift that supports his self-development and reminds him of his parents' care for many years to come."
+      },
+      "rejected": [
+        {
+          "option": "A motorbike",
+          "cheCode": "CHÊ-6",
+          "reason": "riding a motorbike on busy city roads is dangerous for a young nephew, especially when it rains heavily or traffic is crowded, and it also costs extra money for fuel and maintenance."
+        },
+        {
+          "option": "A trip",
+          "cheCode": "CHÊ-2",
+          "reason": "a trip costs a lot of money but only lasts a few days, so once the holiday ends he has no practical tool left to support his daily study."
+        }
+      ],
+      "reusedVocab": [
+        "easy to find in local shops, fits our budget",
+        "increase knowledge",
+        "make the most of new technology",
+        "self-development",
+        "a warm and meaningful keepsake",
+        "riding motorbikes on roads is dangerous, especially when it rains heavily"
+      ],
+      "extraVocab": [
+        "[+] study materials",
+        "[+] electronics shops"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "ueh11-speaking-part3-2",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UEH 28/11/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Part 3 - Topic 2: Benefits of Co-working Spaces",
+    "Nội dung chi tiết": "Topic: Benefits of working in co-working spaces\nSuggestions:\n- Networking and meeting like-minded people (mở rộng mối quan hệ)\n- Cost-effective and modern facilities (tiết kiệm chi phí & tiện nghi hiện đại)\n- Increased motivation and productivity (tăng động lực & hiệu suất làm việc)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the possible disadvantages of working in a co-working space?\n2. Do you think co-working spaces will replace traditional offices in the future?\n3. What should co-working space managers do to attract more workers?",
+    "Mã trường": "UEH",
+    "Đợt thi": "11/2026",
+    "id": "ueh11-speaking-part3-2",
+    "skill": "speaking",
+    "school": "UEH",
+    "batch": "11/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế UEH 28/11/2026 (Ca 2)",
+    "title": "Part 3 - Topic 2: Benefits of Co-working Spaces",
+    "content": "Topic: Benefits of working in co-working spaces\nSuggestions:\n- Networking and meeting like-minded people (mở rộng mối quan hệ)\n- Cost-effective and modern facilities (tiết kiệm chi phí & tiện nghi hiện đại)\n- Increased motivation and productivity (tăng động lực & hiệu suất làm việc)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the possible disadvantages of working in a co-working space?\n2. Do you think co-working spaces will replace traditional offices in the future?\n3. What should co-working space managers do to attract more workers?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:07+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "benefits of working in co-working spaces",
+      "mindmapPoints": [
+        {
+          "cue": "Networking and meeting like-minded people",
+          "wordForm": "V / V-ing",
+          "sentence": "Co-working spaces help people expand their network and meet like-minded people.",
+          "expand": "because freelancers and young workers from different fields can chat, share ideas, and build a strong sense of belonging through face-to-face interaction.",
+          "impact": "Therefore, it is good for enriching our social life and finding new work partners."
+        },
+        {
+          "cue": "Cost-effective and modern facilities",
+          "wordForm": "Adj+N",
+          "sentence": "Shared offices are affordable and equipped with modern facilities.",
+          "expand": "For example, small startups can rent desks with fast Wi-Fi, meeting rooms, and air conditioning that fit comfortably within their budget.",
+          "impact": "Clearly, it is beneficial to small businesses that want to save rent money."
+        },
+        {
+          "cue": "Increased motivation and productivity",
+          "wordForm": "N",
+          "sentence": "Working in a co-working space boosts people's motivation and work productivity.",
+          "expand": "This is because seeing other people focus seriously around you helps you stay disciplined instead of feeling lazy or sleepy at home.",
+          "impact": "So, it has positive effects on daily work performance."
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are the possible disadvantages of working in a co-working space?",
+          "formula": "what",
+          "answer": "There are some drawbacks, such as noise, distractions, and a lack of personal privacy.",
+          "reason": "Being in a crowded public venue easily makes people feel stressed, and sharing public Wi-Fi can create online security risks for private company files.",
+          "example": "For example, it is hard to make a confidential phone call when someone nearby is talking loudly."
+        },
+        {
+          "q": "Do you think co-working spaces will replace traditional offices in the future?",
+          "formula": "do you think",
+          "answer": "No, I don't think co-working spaces will completely replace traditional offices.",
+          "reason": "Large companies still need private buildings to protect sensitive data and build a strong company culture, so both models will exist together.",
+          "example": "For instance, banks and hospitals always need dedicated private offices, while freelancers and small tech teams prefer shared spaces."
+        },
+        {
+          "q": "What should co-working space managers do to attract more workers?",
+          "formula": "should/how",
+          "answer": "I think both users and co-working space managers have a role to play in creating a great workplace.",
+          "reason": "Managers can support workers by offering comfortable seating, stable internet, quiet zones, and fair membership prices.",
+          "example": "For example, having separate phone booths for online meetings and free coffee makes workers want to come back every day."
+        }
+      ],
+      "reusedVocab": [
+        "meet like-minded people",
+        "build a strong sense of belonging through face-to-face interaction",
+        "be equipped with state-of-the-art facilities",
+        "fit comfortably within their budget",
+        "improve productivity",
+        "crowded, noisy public venues",
+        "personal privacy",
+        "offering comfortable seating, stable internet, and clear noise rules"
+      ],
+      "extraVocab": [
+        "[+] co-working space",
+        "[+] quiet zones",
+        "[+] startups"
+      ]
+    }
+  }
+]
+

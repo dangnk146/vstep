@@ -1,0 +1,134 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "dnc11-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DNC 25/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 1.1: Informal Email Sharing About Your Favorite Book",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend asking about your reading habits and your favorite book. Read part of their email:\n\n\"I am looking for a good book to read during my upcoming holiday! Do you have a special favorite book? What is the book about, and why do you love it so much? Also, could you recommend whether I should read it and where I can find a copy?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "DNC",
+    "Đợt thi": "11/2026",
+    "id": "dnc11-writing-task1-1",
+    "skill": "writing",
+    "school": "DNC",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế DNC 25/11/2026 (Sáng)",
+    "title": "Task 1.1: Informal Email Sharing About Your Favorite Book",
+    "content": "You have received an email from your English-speaking friend asking about your reading habits and your favorite book. Read part of their email:\n\n\"I am looking for a good book to read during my upcoming holiday! Do you have a special favorite book? What is the book about, and why do you love it so much? Also, could you recommend whether I should read it and where I can find a copy?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:24+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Favorite Book + Explain Plot & Reasons + Recommend Reading",
+      "opening": {
+        "template": "Informal",
+        "fill": "my favorite book and why I think you will love reading it during your holiday"
+      },
+      "body": [
+        {
+          "requirement": "Introduce your special favorite book and what it is about",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm so happy to hear you are looking for a great book! Yes, my all-time favorite book is 'Harry Potter and the Philosopher's Stone', a famous fantasy novel about a young boy who discovers a magical school.",
+          "reason": "The plot is easy and interesting to read, full of warm friendship, courage, and exciting adventures that became a beloved part of my childhood.",
+          "example": "Every chapter makes you feel like you are stepping right into Hogwarts Castle alongside Harry and his loyal friends."
+        },
+        {
+          "requirement": "Explain why you love it so much",
+          "frame": "H. Provide Opinion + Bộ đề 4 (Reading Books)",
+          "answer": "From my point of view, this book is special because it is advantageous to my mental health and also helps broaden my horizons.",
+          "reason": "Whenever I dive into the world of this book, I can relieve stress, recharge my batteries, and learn richer English vocabulary naturally.",
+          "example": "Even today, whenever I feel tired after exams, rereading a few favorite chapters immediately elevates my mood."
+        },
+        {
+          "requirement": "Recommend whether they should read it and where to get a copy",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "I definitely believe you should read it on your holiday! Why don't you buy the printed paperback edition at any local bookstore or borrow it for free from your city library?",
+          "reason": "Reading a printed book protects your eyes from blue-light strain, and the paperback fits comfortably within a student's budget.",
+          "example": "Let me know once you finish it so we can meet for coffee and chat about your favorite character!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "my favorite book recommendation"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "easy and interesting to read",
+        "a beloved part of my childhood",
+        "From my point of view",
+        "advantageous to my mental health",
+        "broaden my horizons",
+        "dive into the world of a book",
+        "relieve stress",
+        "recharge my batteries",
+        "richer vocabulary",
+        "I believe you should",
+        "Why don't you",
+        "printed books protect our eyes from blue-light strain",
+        "fit comfortably within a student's budget"
+      ],
+      "extraVocab": [
+        "[+] fantasy novel",
+        "[+] paperback edition",
+        "[+] favorite character"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "dnc11-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DNC 25/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 2.1: Advantages and Disadvantages of Technology for Older People",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Modern technology such as smartphones, social media, and health apps has changed the daily lives of older people in many ways. While technology offers great convenience and connection for seniors, it also creates several difficulties and risks for them.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of technology for older people. Support your arguments with specific reasons and examples.",
+    "Mã trường": "DNC",
+    "Đợt thi": "11/2026",
+    "id": "dnc11-writing-task2-1",
+    "skill": "writing",
+    "school": "DNC",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế DNC 25/11/2026 (Sáng)",
+    "title": "Task 2.1: Advantages and Disadvantages of Technology for Older People",
+    "content": "Read the following statement:\n\n\"Modern technology such as smartphones, social media, and health apps has changed the daily lives of older people in many ways. While technology offers great convenience and connection for seniors, it also creates several difficulties and risks for them.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of technology for older people. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:25+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Positive or Negative / Adv-Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + Câu #11 (An ninh mạng) + 24 cụm từ đa năng (#8, #18, #19)",
+      "intro": {
+        "debai": "modern technology for older people",
+        "ld1": "stay connected with family, track health easily, and enjoy convenient daily services",
+        "ld2": "struggle with complex devices and face serious online scam risks"
+      },
+      "body1": {
+        "focus": "Thuận lợi: Giữ liên lạc với con cháu qua video call, theo dõi sức khỏe và giải trí tiện lợi",
+        "frame": "Mở: On the one hand, modern technology brings a lot of advantages to older people in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make smart technology very helpful for seniors.",
+        "point": "A very important point to consider is that smartphones and video calls help older people stay closely connected with children and grandchildren who live far away. This means that seniors feel less lonely, share daily family moments easily, and enjoy stronger mental health. Another point I would like to make is that digital health devices and online services are fast and convenient for older adults. This is because of the fact that seniors can measure their blood pressure, order groceries home, and watch news or music videos without traveling in bad weather.",
+        "example": "For instance, my grandfather used to feel very lonely after moving back to our quiet countryside hometown. Therefore, my brother decided to buy him a simple tablet with large icons and taught him how to use Zalo video calls. As a result, he finally talked with our whole family every evening and listened to traditional folk music happily. If he had not learned to use that tablet, he would not have felt so cheerful."
+      },
+      "body2": {
+        "focus": "Bất lợi: Khó thao tác với giao diện phức tạp, hại mắt/ít vận động và dễ bị lừa đảo qua mạng",
+        "frame": "Mở: On the other hand, the disadvantages of technology for older people are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that technical confusion and cyber scams can create serious drawbacks if ignored.",
+        "point": "In fact, many older adults find tiny screens and fast-changing apps confusing, and clicking strange links allows cyber criminals to steal their bank savings easily. This happens because when seniors lack proper guidance about online safety, they easily trust fake messages, fake medical ads, or scam phone calls. In addition, spending too many hours staring at bright phone screens causes eye strain, neck pain, and reduces healthy outdoor walks.",
+        "example": "For example, I was visiting my aunt last month when she almost clicked a fake bank link sent by a stranger promising a lucky prize. For this reason, I got to sit down and explain how online scammers work and turned on safety warnings on her phone. If I had not checked her messages that day, I would not have been able to prevent her from losing money."
+      },
+      "conclusion": "In conclusion, modern technology brings both great convenience and real risks for older people. While seniors can benefit from warm family video calls and helpful health tools, they also need protection from complex interfaces and online scams. Therefore, both younger family members and tech companies should provide patient guidance and simpler, safer apps for seniors.",
+      "reusedVocab": [
+        "mental health",
+        "fast, convenient for people in modern-day society",
+        "Sharing private details online or clicking strange links allows cyber criminals to steal bank accounts and personal identities easily",
+        "lack proper guidance",
+        "tech companies and platforms"
+      ],
+      "extraVocab": [
+        "[+] video calls",
+        "[+] online scams",
+        "[+] blood pressure"
+      ]
+    }
+  }
+]

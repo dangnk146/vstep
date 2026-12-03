@@ -1,0 +1,212 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "dnc11-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DNC 25/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 1: Weekend Planning",
+    "Nội dung chi tiết": "1. Do you often make plans for your weekends?\n2. What do you usually like to do on weekends?\n3. Do you prefer spending weekends alone or with family and friends?",
+    "Mã trường": "DNC",
+    "Đợt thi": "11/2026",
+    "id": "dnc11-speaking-part1-1",
+    "skill": "speaking",
+    "school": "DNC",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế DNC 25/11/2026 (Sáng)",
+    "title": "Topic 1: Weekend Planning",
+    "content": "1. Do you often make plans for your weekends?\n2. What do you usually like to do on weekends?\n3. Do you prefer spending weekends alone or with family and friends?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:21+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Weekend Planning",
+      "reusedSource": "Bộ đề 1 (Leisure Activities & Family) + Trục Mental health + Cụm đa năng (#3, #9)",
+      "questions": [
+        {
+          "q": "Do you often make plans for your weekends?",
+          "pillar": "Mental health",
+          "answer": "Yes, I usually make a simple plan on Friday evening so I do not waste my weekend sleeping all day.",
+          "reason": "Having a flexible timetable helps me reach a healthy balance between catching up on study and enjoying real rest to recharge my batteries.",
+          "example": "I normally write down two main tasks for Saturday morning and keep Sunday completely free for relaxing."
+        },
+        {
+          "q": "What do you usually like to do on weekends?",
+          "pillar": "Bộ đề gốc",
+          "answer": "On weekends, I love cooking a warm meal with my family, playing badminton, or going to the cinema with close friends.",
+          "reason": "These activities are advantageous to both my physical and mental health because they help me relieve stress, keep fit, and elevate my mood after a busy week.",
+          "example": "Last Sunday, I cooked lunch with my mom and went for coffee with my best friend in the afternoon."
+        },
+        {
+          "q": "Do you prefer spending weekends alone or with family and friends?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I like both, so I usually spend Saturday with my friends and family, and keep Sunday evening quiet for myself.",
+          "reason": "Meeting loved ones strengthens family and friend bonds, while having quiet personal time lets me read books and put my feet up without distractions.",
+          "example": "After a lively family lunch on Sunday, I enjoy reading a novel alone in my room with soft Lofi music."
+        }
+      ],
+      "reusedVocab": [
+        "reach a healthy balance",
+        "recharge my batteries",
+        "advantageous to my physical and mental health",
+        "relieve stress",
+        "keep fit",
+        "elevate my mood",
+        "strengthen bonds within a family",
+        "put my feet up"
+      ],
+      "extraVocab": [
+        "[+] Friday evening",
+        "[+] flexible timetable"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "dnc11-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DNC 25/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Finding Travel Information for Your Sister's Trip to Singapore",
+    "Nội dung chi tiết": "Situation: Your younger sister and her friend are planning a trip to Singapore and want to find reliable travel information. There are three options to choose from:\n- Reading travel guidebooks (tìm đọc sách hướng dẫn du lịch)\n- Searching on the Internet (tìm kiếm trên Internet)\n- Asking an acquaintance who lives in Singapore (nhờ người quen đang sống ở Singapore tư vấn)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "DNC",
+    "Đợt thi": "11/2026",
+    "id": "dnc11-speaking-part2-1",
+    "skill": "speaking",
+    "school": "DNC",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế DNC 25/11/2026 (Sáng)",
+    "title": "Part 2 - Situation 1: Finding Travel Information for Your Sister's Trip to Singapore",
+    "content": "Situation: Your younger sister and her friend are planning a trip to Singapore and want to find reliable travel information. There are three options to choose from:\n- Reading travel guidebooks (tìm đọc sách hướng dẫn du lịch)\n- Searching on the Internet (tìm kiếm trên Internet)\n- Asking an acquaintance who lives in Singapore (nhờ người quen đang sống ở Singapore tư vấn)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:22+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My younger sister and her friend are planning a trip to Singapore and want to find reliable travel information.",
+      "chosen": {
+        "option": "Asking an acquaintance who lives in Singapore",
+        "khen1Code": "KHEN-0",
+        "khen1Text": "because it is super easy to start right away with a quick video call, completely free, and gives real local answers without reading hundreds of pages.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Asking someone living in Singapore gives my sister accurate, up-to-date local knowledge and keeps two young travelers safe.",
+          "reason": "A local resident knows honest restaurant prices, strict Singapore rules, and safe budget hotels, helping my sister stay on the safe side and avoid unnecessary trouble abroad.",
+          "example": "For example, our cousin's friend living in Singapore can recommend cheap hawker centers and show my sister how to buy an MRT train card right at Changi Airport."
+        },
+        "khen3Code": "KHEN-0",
+        "khen3Text": "great for reducing mental pressure for both my sister and our parents because her travel plan stays clear, safe, and under control."
+      },
+      "rejected": [
+        {
+          "option": "Reading travel guidebooks",
+          "cheCode": "CUSTOM",
+          "reason": "printed travel guidebooks cost extra money to buy and often have outdated ticket prices, old bus routes, or closed restaurants."
+        },
+        {
+          "option": "Searching on the Internet",
+          "cheCode": "DEFAULT",
+          "reason": "searching online shows too many paid advertisements and conflicting reviews, which wastes hours checking what is truly trustworthy, so this option is less reliable than asking a local acquaintance."
+        }
+      ],
+      "reusedVocab": [
+        "super easy to start right away",
+        "increase knowledge",
+        "stay on the safe side and avoid unnecessary trouble",
+        "fit comfortably within my budget",
+        "reducing mental pressure"
+      ],
+      "extraVocab": [
+        "[+] local resident",
+        "[+] up-to-date info",
+        "[+] hawker centers"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "dnc11-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DNC 25/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Advantages of Older Leaders",
+    "Nội dung chi tiết": "Topic: Advantages of having older leaders in organizations\nSuggestions:\n- Having richer work and life experience (có nhiều kinh nghiệm hơn)\n- Having deeper professional knowledge (có kiến thức chuyên sâu hơn)\n- Calm decision-making and high responsibility (xử lý bình tĩnh & tinh thần trách nhiệm cao)\n- [Your own ideas]\n\nFollow-up questions:\n1. Do you prefer working with an older manager or a younger manager? Why?\n2. What challenges might older leaders face in today's fast-changing digital workplace?\n3. How can older and younger generations cooperate well at work?",
+    "Mã trường": "DNC",
+    "Đợt thi": "11/2026",
+    "id": "dnc11-speaking-part3-1",
+    "skill": "speaking",
+    "school": "DNC",
+    "batch": "11/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế DNC 25/11/2026 (Sáng)",
+    "title": "Part 3 - Topic 1: Advantages of Older Leaders",
+    "content": "Topic: Advantages of having older leaders in organizations\nSuggestions:\n- Having richer work and life experience (có nhiều kinh nghiệm hơn)\n- Having deeper professional knowledge (có kiến thức chuyên sâu hơn)\n- Calm decision-making and high responsibility (xử lý bình tĩnh & tinh thần trách nhiệm cao)\n- [Your own ideas]\n\nFollow-up questions:\n1. Do you prefer working with an older manager or a younger manager? Why?\n2. What challenges might older leaders face in today's fast-changing digital workplace?\n3. How can older and younger generations cooperate well at work?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:23+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "advantages of having older leaders in organizations",
+      "mindmapPoints": [
+        {
+          "cue": "Having richer work and life experience",
+          "wordForm": "V / V-ing",
+          "sentence": "Older leaders have rich work and life experience gained over many years.",
+          "expand": "because they have already faced different market crises and know how to solve problems and adjust and adapt to difficult workplace situations.",
+          "impact": "Therefore, it is good for guiding young employees and keeping the company stable."
+        },
+        {
+          "cue": "Having deeper professional knowledge",
+          "wordForm": "V / V-ing",
+          "sentence": "Senior managers bring deep professional knowledge and wide business connections.",
+          "expand": "For example, an older director who has worked twenty years in banking can mentor fresh graduates and share practical advice that textbooks do not cover.",
+          "impact": "Clearly, it is beneficial to staff learning and company performance."
+        },
+        {
+          "cue": "Calm decision-making and high responsibility",
+          "wordForm": "N",
+          "sentence": "Older bosses stay calm under pressure and show a strong sense of responsibility.",
+          "expand": "This is because mature leaders think things through calmly to avoid unnecessary trouble instead of making rushed, emotional choices.",
+          "impact": "So, it has positive effects on workplace trust and team confidence."
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Do you prefer working with an older manager or a younger manager? Why?",
+          "formula": "do you think",
+          "answer": "Yes, I prefer working with an older manager, especially at the start of my career.",
+          "reason": "Many fresh graduates lack real experience, so a patient senior boss can provide proper guidance and teach practical problem-solving skills step by step.",
+          "example": "For example, my internship supervisor was nearly fifty, and she calmly taught me how to write clear reports and deal with upset clients."
+        },
+        {
+          "q": "What challenges might older leaders face in today's fast-changing digital workplace?",
+          "formula": "what",
+          "answer": "There are some challenges, such as keeping pace with new technology and bridging the generation gap with young staff.",
+          "reason": "Modern AI tools and social media change very quickly, and strict traditional management styles can sometimes feel too rigid to Gen Z employees.",
+          "example": "For instance, an older manager may prefer printed paper files while younger coworkers prefer cloud software and quick chat apps."
+        },
+        {
+          "q": "How can older and younger generations cooperate well at work?",
+          "formula": "should/how",
+          "answer": "I think both older and younger workers should listen respectfully and learn from each other's strengths.",
+          "reason": "Senior staff can share industry experience and calm judgment, while young workers can help older colleagues make the most of new technology.",
+          "example": "For example, companies can pair older managers with young tech-savvy assistants on team projects to build a strong sense of belonging."
+        }
+      ],
+      "reusedVocab": [
+        "solve the problem",
+        "adjust and adapt to",
+        "think things through calmly to avoid unnecessary trouble",
+        "proper guidance",
+        "keep pace with the fast-paced development of modern science",
+        "generation gap",
+        "make the most of new technology",
+        "build a strong sense of belonging"
+      ],
+      "extraVocab": [
+        "[+] senior managers",
+        "[+] mentor",
+        "[+] tech-savvy"
+      ]
+    }
+  }
+]

@@ -1,0 +1,273 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "sgu11-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế SGU 28/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 1: Personal Success",
+    "Nội dung chi tiết": "1. Have you ever felt really successful in your life?\n2. What is an achievement that you are most proud of?\n3. What qualities or habits do you think help people become successful?",
+    "Mã trường": "SGU",
+    "Đợt thi": "11/2026",
+    "id": "sgu11-speaking-part1-1",
+    "skill": "speaking",
+    "school": "SGU",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế SGU 28/11/2026 (Sáng)",
+    "title": "Topic 1: Personal Success",
+    "content": "1. Have you ever felt really successful in your life?\n2. What is an achievement that you are most proud of?\n3. What qualities or habits do you think help people become successful?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:23+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Success",
+      "reusedSource": "Trục Knowledge + Trục Mental health + Chunk Part 3 #7 (Hard work) + Cụm đa năng (#3)",
+      "questions": [
+        {
+          "q": "Have you ever felt really successful in your life?",
+          "pillar": "Mental health",
+          "answer": "Yes, I felt very proud and successful when I passed the entrance exam to my dream university.",
+          "reason": "Reaching that goal after months of hard study was advantageous to my mental health because it boosted my confidence and made my parents very happy.",
+          "example": "I still remember celebrating with a warm family dinner the evening I saw my exam result online."
+        },
+        {
+          "q": "What is an achievement that you are most proud of?",
+          "pillar": "Knowledge",
+          "answer": "The achievement I am most proud of is improving my English skills enough to speak confidently in class.",
+          "reason": "Learning a foreign language helps me broaden my horizons, gain general knowledge, and prepare for better job opportunities in the future.",
+          "example": "Last semester, I gave a five-minute English presentation in front of forty classmates without reading my notes."
+        },
+        {
+          "q": "What qualities or habits do you think help people become successful?",
+          "pillar": "Knowledge",
+          "answer": "I think hard work, good time management, and never giving up are the most important habits for success.",
+          "reason": "People who train diligently are more likely to do well in their field, and creating a daily timetable helps break large tasks into small daily steps.",
+          "example": "For example, students who review lessons for thirty minutes every evening always get much higher grades than those who study at the last minute."
+        }
+      ],
+      "reusedVocab": [
+        "advantageous to my mental health",
+        "broaden my horizons",
+        "gain general knowledge",
+        "People who train diligently are more likely to do well in their field",
+        "daily study timetable",
+        "break large tasks into small daily steps"
+      ],
+      "extraVocab": [
+        "[+] entrance exam",
+        "[+] time management",
+        "[+] boost confidence"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "sgu11-speaking-part1-2",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế SGU 28/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 2: Advertisements",
+    "Nội dung chi tiết": "1. Do you like watching advertisements? Why or why not?\n2. Where do you usually see advertisements in your daily life?\n3. Have you ever bought something because of an advertisement?",
+    "Mã trường": "SGU",
+    "Đợt thi": "11/2026",
+    "id": "sgu11-speaking-part1-2",
+    "skill": "speaking",
+    "school": "SGU",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế SGU 28/11/2026 (Sáng)",
+    "title": "Topic 2: Advertisements",
+    "content": "1. Do you like watching advertisements? Why or why not?\n2. Where do you usually see advertisements in your daily life?\n3. Have you ever bought something because of an advertisement?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:24+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Advertisements",
+      "reusedSource": "Câu luận điểm #10 (Mua sắm online) + Trục Peace & Privacy + Cụm đa năng (#21, #24)",
+      "questions": [
+        {
+          "q": "Do you like watching advertisements? Why or why not?",
+          "pillar": "Peace & Privacy",
+          "answer": "Honestly, I do not really like watching advertisements, especially long ads that pop up while I am watching videos.",
+          "reason": "Too many loud commercials easily interrupt my relaxation and make me feel annoyed, although a few creative or funny ads can be interesting.",
+          "example": "Whenever I listen to music or watch a movie clip on YouTube, I always click the skip button as soon as possible."
+        },
+        {
+          "q": "Where do you usually see advertisements in your daily life?",
+          "pillar": "Knowledge",
+          "answer": "I see advertisements almost everywhere, especially on social media apps like Facebook and TikTok, as well as on big street billboards.",
+          "reason": "Companies make the most of modern technology to reach busy people on their smartphones every day.",
+          "example": "Every morning on my way to school by motorbike, I pass huge colorful billboards advertising milk tea and smartphones."
+        },
+        {
+          "q": "Have you ever bought something because of an advertisement?",
+          "pillar": "Peace & Privacy",
+          "answer": "Yes, I once bought a cheap desk lamp after seeing a short video ad on TikTok.",
+          "reason": "Online ads often tempt buyers to spend money quickly, so now I always read real customer reviews carefully to stay on the safe side and avoid wasting money.",
+          "example": "Last month, I checked dozens of buyer photos before ordering a backpack that fit comfortably within my budget."
+        }
+      ],
+      "reusedVocab": [
+        "make the most of new technology",
+        "fast, convenient for busy people",
+        "tempts buyers to waste money on cheap items that look nothing like the advertised photos",
+        "stay on the safe side",
+        "fit comfortably within my budget"
+      ],
+      "extraVocab": [
+        "[+] pop up",
+        "[+] billboards",
+        "[+] customer reviews"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "sgu11-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế SGU 28/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Helping Your Younger Brother Improve His English",
+    "Nội dung chi tiết": "Situation: Your younger brother wants to improve his English skills and asks for your advice. There are three options to choose from:\n- Joining an English club (tham gia một câu lạc bộ tiếng Anh)\n- Making friends with a native speaker (kết bạn với một người bản ngữ)\n- Traveling abroad (đi du lịch nước ngoài)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "SGU",
+    "Đợt thi": "11/2026",
+    "id": "sgu11-speaking-part2-1",
+    "skill": "speaking",
+    "school": "SGU",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế SGU 28/11/2026 (Sáng)",
+    "title": "Part 2 - Situation 1: Helping Your Younger Brother Improve His English",
+    "content": "Situation: Your younger brother wants to improve his English skills and asks for your advice. There are three options to choose from:\n- Joining an English club (tham gia một câu lạc bộ tiếng Anh)\n- Making friends with a native speaker (kết bạn với một người bản ngữ)\n- Traveling abroad (đi du lịch nước ngoài)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:25+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My younger brother wants to improve his English skills and asks for my advice.",
+      "chosen": {
+        "option": "Joining an English club",
+        "khen1Code": "KHEN-3",
+        "khen1Text": "because a local English club is close to home, saves daily travel time, and the membership fee is very low and easy for our family to afford.",
+        "khen2Pillar": "Social",
+        "khen2ARE": {
+          "answer": "Joining an English club is great for both his language knowledge and his social network.",
+          "reason": "In a friendly club, he can meet like-minded people who share the same learning goal, practice speaking through regular face-to-face interaction, and improve his communication skills without feeling shy.",
+          "example": "For example, he can attend a Sunday morning English club at his school to play speaking games, discuss fun daily topics, and make supportive study friends."
+        },
+        "khen3Code": "KHEN-4",
+        "khen3Text": "an inspiring learning environment where my younger brother can build real confidence step by step and enjoy learning English every week."
+      },
+      "rejected": [
+        {
+          "option": "Traveling abroad",
+          "cheCode": "CHÊ-3",
+          "reason": "traveling abroad costs a huge amount of money for flights and hotels that will burden our parents, and a short trip of a few days is not enough to improve English steadily."
+        },
+        {
+          "option": "Making friends with a native speaker",
+          "cheCode": "CUSTOM",
+          "reason": "it is not easy for a young student to find a trustworthy native speaker who has free time to practice regularly, and talking to strangers can be unsafe or awkward at first."
+        }
+      ],
+      "reusedVocab": [
+        "close to home, which saves daily travel time, and costs are easy for the family to afford",
+        "meet like-minded people",
+        "face-to-face interaction",
+        "an inspiring learning environment",
+        "build confidence",
+        "costs too much money / burden our parents"
+      ],
+      "extraVocab": [
+        "[+] membership fee",
+        "[+] speaking games",
+        "[+] trustworthy"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "sgu11-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế SGU 28/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Ways to Improve Our World",
+    "Nội dung chi tiết": "Topic: Ways to improve our world\nSuggestions:\n- Reduce pollution (giảm ô nhiễm môi trường)\n- Doing voluntary work (làm công việc tình nguyện)\n- Following the law (tuân thủ pháp luật)\n- [Your own ideas]\n\nFollow-up questions:\n1. What do you do every day to improve our world?\n2. At what age do you think people should take responsibility for protecting our world?\n3. Should schools teach students more about environmental protection and community service?",
+    "Mã trường": "SGU",
+    "Đợt thi": "11/2026",
+    "id": "sgu11-speaking-part3-1",
+    "skill": "speaking",
+    "school": "SGU",
+    "batch": "11/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế SGU 28/11/2026 (Sáng)",
+    "title": "Part 3 - Topic 1: Ways to Improve Our World",
+    "content": "Topic: Ways to improve our world\nSuggestions:\n- Reduce pollution (giảm ô nhiễm môi trường)\n- Doing voluntary work (làm công việc tình nguyện)\n- Following the law (tuân thủ pháp luật)\n- [Your own ideas]\n\nFollow-up questions:\n1. What do you do every day to improve our world?\n2. At what age do you think people should take responsibility for protecting our world?\n3. Should schools teach students more about environmental protection and community service?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:26+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "environment",
+      "coreTopic": "ways to improve our world",
+      "mindmapPoints": [
+        {
+          "cue": "Reduce pollution",
+          "wordForm": "V",
+          "sentence": "Reducing pollution helps protect our green planet and keep the air and water clean.",
+          "expand": "because simple daily habits like reducing plastic use, recycling waste, and taking public buses lower harmful exhaust fumes and combat pollution.",
+          "impact": "Therefore, it is good for our physical health and natural habitats."
+        },
+        {
+          "cue": "Doing voluntary work",
+          "wordForm": "V / V-ing",
+          "sentence": "Doing voluntary work brings people together and strengthens our local community.",
+          "expand": "For example, students can join weekend clean-up campaigns or donate old clothes and books to poor children in remote areas.",
+          "impact": "Clearly, it is beneficial to people in need and builds a strong sense of belonging."
+        },
+        {
+          "cue": "Following the law",
+          "wordForm": "V / V-ing",
+          "sentence": "Following the law plays an essential role in keeping society safe, fair, and peaceful.",
+          "expand": "This is because when every citizen respects traffic rules, throws trash in bins, and avoids dishonest acts, there are fewer accidents and crimes.",
+          "impact": "So, it has positive effects on public safety and everyone's living standard."
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What do you do every day to improve our world?",
+          "formula": "what",
+          "answer": "There are some simple daily actions I take, such as carrying a reusable water bottle, turning off lights, and sorting trash.",
+          "reason": "While governments play a crucial role, every individual can make a contribution to environmental protection through small, steady habits.",
+          "example": "For example, I always bring a cloth bag to the supermarket instead of taking single-use plastic bags."
+        },
+        {
+          "q": "At what age do you think people should take responsibility for protecting our world?",
+          "formula": "do you think",
+          "answer": "I think people should start learning this responsibility very early, from around six or seven years old in primary school.",
+          "reason": "Young children copy daily habits quickly from parents and teachers, so learning to save water and keep streets clean early helps them grow into responsible adults.",
+          "example": "For instance, even a seven-year-old child can easily put candy wrappers in the bin and turn off the water tap after washing hands."
+        },
+        {
+          "q": "Should schools teach students more about environmental protection and community service?",
+          "formula": "should/how",
+          "answer": "Yes, I think both schools and families need to work together to teach students these values.",
+          "reason": "Schools can support students by organizing tree-planting days, recycling corners, and charity visits so children learn through real experience rather than only theory.",
+          "example": "For example, my high school held a monthly green Saturday where students cleaned the school yard and planted flowers together."
+        }
+      ],
+      "reusedVocab": [
+        "reducing plastic use and recycling can help combat pollution",
+        "make a contribution to environmental protection",
+        "brings people together and strengthens relationships",
+        "build a strong sense of belonging",
+        "plays an essential role in",
+        "While governments play a crucial role, individuals can also make a difference",
+        "raise the public's awareness of conserving water",
+        "schools and families"
+      ],
+      "extraVocab": [
+        "[+] reusable bottle",
+        "[+] clean-up campaigns",
+        "[+] traffic rules"
+      ]
+    }
+  }
+]
+

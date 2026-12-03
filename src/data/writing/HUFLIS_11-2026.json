@@ -1,0 +1,132 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "huflis11-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUFLIS 29/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 1.1: Formal Email as a Teacher Advising a Student Visiting Hanoi",
+    "Nội dung chi tiết": "You are a teacher in Hanoi. You have received an email from one of your students who is planning to visit Hanoi next month and is asking for your advice. Write a formal email replying to your student:\n\n- Recommend suitable accommodation options in Hanoi\n- Inform them about the weather in Hanoi and what clothes to prepare\n- Suggest famous places to visit and fun things to do in Hanoi",
+    "Mã trường": "HUFLIS",
+    "Đợt thi": "11/2026",
+    "id": "huflis11-writing-task1-1",
+    "skill": "writing",
+    "school": "HUFLIS",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HUFLIS 29/11/2026 (Sáng)",
+    "title": "Task 1.1: Formal Email as a Teacher Advising a Student Visiting Hanoi",
+    "content": "You are a teacher in Hanoi. You have received an email from one of your students who is planning to visit Hanoi next month and is asking for your advice. Write a formal email replying to your student:\n\n- Recommend suitable accommodation options in Hanoi\n- Inform them about the weather in Hanoi and what clothes to prepare\n- Suggest famous places to visit and fun things to do in Hanoi",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:16+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Formal",
+      "purpose": "Reply to Inquiry (Accommodation + Weather + Sightseeing Advice)",
+      "opening": {
+        "template": "Formal",
+        "fill": "provide you with helpful advice on accommodation, weather, and places to visit for your upcoming trip to Hanoi"
+      },
+      "body": [
+        {
+          "requirement": "Recommend suitable accommodation options in Hanoi",
+          "frame": "I. [Formal] Thư Trả lời Thông tin + G. Suggestion",
+          "answer": "First of all, I would like to inform you that staying at a clean homestay or budget hotel near Hoan Kiem District is the most convenient option for students.",
+          "reason": "The room rates fit comfortably within a student's budget, and staying in the city center saves daily travel time so you can walk easily to major attractions.",
+          "example": "Many cozy homestays near the Old Quarter cost around 400,000 VND per night and offer safe, quiet rooms."
+        },
+        {
+          "requirement": "Inform them about the weather in Hanoi and what clothes to prepare",
+          "frame": "I. [Formal] Thư Trả lời Thông tin",
+          "answer": "Regarding the weather, Hanoi is quite cool and sometimes chilly in late November and December, especially in the early morning and evening.",
+          "reason": "Preparing suitable layers helps you keep warm, protect your physical health, and stay comfortable while walking outdoors.",
+          "example": "You should pack a warm jacket, a light scarf, and comfortable walking shoes because we will likely do a lot of walking around the city."
+        },
+        {
+          "requirement": "Suggest famous places to visit and fun things to do in Hanoi",
+          "frame": "I. [Formal] Reply + K. Chunks (Food & Travel)",
+          "answer": "As to your next concern, I believe you should visit Hoan Kiem Lake, the Temple of Literature, and the Old Quarter to explore the capital's rich history.",
+          "reason": "Visiting these picturesque landmarks gives you a deeper understanding of Vietnamese culture and tradition while helping you relax.",
+          "example": "When it comes to food, you certainly shouldn't miss trying authentic Hanoi Pho and egg coffee at a small local cafe."
+        }
+      ],
+      "closing": {
+        "template": "Formal",
+        "topic": "your upcoming visit to Hanoi"
+      },
+      "reusedVocab": [
+        "First of all, I would like to inform you that",
+        "Regarding",
+        "As to your next concern",
+        "I believe you should",
+        "fit comfortably within a student's budget",
+        "physical health",
+        "comfortable walking shoes",
+        "picturesque landmarks",
+        "deeper understanding of culture and tradition",
+        "When it comes to food, you certainly shouldn't miss Pho. The flavors are absolutely authentic"
+      ],
+      "extraVocab": [
+        "[+] homestay",
+        "[+] warm jacket",
+        "[+] egg coffee"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "huflis11-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUFLIS 29/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 2.1: Discussion on Sharing Personal Life Freely on Social Media",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Social media platforms allow people to freely share their daily life, opinions, and personal experiences with others around the world. While some people believe this brings great benefits for connection and self-expression, others criticize that sharing too much online causes serious risks and negative effects.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HUFLIS",
+    "Đợt thi": "11/2026",
+    "id": "huflis11-writing-task2-1",
+    "skill": "writing",
+    "school": "HUFLIS",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HUFLIS 29/11/2026 (Sáng)",
+    "title": "Task 2.1: Discussion on Sharing Personal Life Freely on Social Media",
+    "content": "Read the following statement:\n\n\"Social media platforms allow people to freely share their daily life, opinions, and personal experiences with others around the world. While some people believe this brings great benefits for connection and self-expression, others criticize that sharing too much online causes serious risks and negative effects.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:17+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Discuss both views",
+      "reusedSource": "Dạng 1 (Discuss both views) + Ruột ĐOẠN 1 & ĐOẠN 2 + Mini-essay #3 (Peer Pressure) + Câu #11 (An ninh mạng) + Khung A Balance",
+      "intro": {
+        "debai": "sharing personal life and information freely on social media",
+        "ld1": "protect personal privacy and prevent online security risks",
+        "ld2": "avoid peer pressure and protect mental health"
+      },
+      "body1": {
+        "focus": "Quan điểm 1: Ủng hộ việc chia sẻ trên mạng xã hội để kết nối, học hỏi và thể hiện bản thân",
+        "frame": "Mở: First and foremost, people should recognize why some support sharing daily life and ideas on social media | Ruột ĐOẠN 1 | Chốt: Clearly, this perspective has reasonable points.",
+        "point": "A very important point to consider is that sharing posts and photos online helps people stay connected with distant family members and meet like-minded people easily. This means that users can strengthen friendships, share useful knowledge, and receive warm encouragement in just a few seconds. Another point I would like to make is that social media allows creative people to express their ideas and even build personal careers. This is because of the fact that sharing helpful tips about cooking, study, or travel can inspire thousands of viewers.",
+        "example": "For instance, my brother was feeling lonely when he first moved to another city for university. Therefore, he decided to share his study notes and weekend running photos in an online student group. As a result, he finally met friendly classmates and received great study advice. If he had not shared his interests online, he would not have adapted so quickly."
+      },
+      "body2": {
+        "focus": "Quan điểm 2 (Ủng hộ): Phê phán việc chia sẻ quá đà vì mất quyền riêng tư, lừa đảo mạng và áp lực tâm lý",
+        "frame": "Mở: On the other hand, there are stronger arguments criticizing the habit of sharing too much personal information on social media | Ruột ĐOẠN 2 | Chốt: It is clear that being careful and limiting what we share online is a more practical choice.",
+        "point": "In fact, sharing private details online allows cyber criminals to steal personal identities, track home addresses, or scam innocent users easily. This happens because when people post photos of their ID cards, daily locations, or bank receipts publicly, it easily leads to serious online risks and financial loss. In addition, constantly posting to seek likes creates terrible peer pressure and invites rude comments from strangers, making young people feel stressed and unhappy with their real life.",
+        "example": "For example, I was posting almost every daily activity on Facebook when I was in high school. For this reason, I got to feel anxious whenever my posts received few likes or unkind remarks from classmates. If I had not set my account to private and shared less, I would not have been able to know how peaceful real life feels."
+      },
+      "conclusion": "In conclusion, although both views have reasonable points, I agree with the warning against oversharing on social media because limiting personal posts helps people protect their privacy and avoid mental pressure. Therefore, both individual users and tech platforms should set clear privacy rules to use social media safely.",
+      "reusedVocab": [
+        "meet like-minded people",
+        "Sharing private details online allows cyber criminals to steal bank accounts and personal identities easily",
+        "This creates terrible peer pressure, making many young people feel stressed, lonely, and unhappy with their own reality",
+        "personal privacy",
+        "online risks",
+        "tech companies and platforms"
+      ],
+      "extraVocab": [
+        "[+] oversharing",
+        "[+] privacy settings",
+        "[+] unkind remarks"
+      ]
+    }
+  }
+]
+

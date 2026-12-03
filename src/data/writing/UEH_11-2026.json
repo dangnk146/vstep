@@ -1,0 +1,264 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "ueh11-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UEH 28/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 1.1: Formal Email as a Bali Hotel Owner Replying to a Customer Inquiry",
+    "Nội dung chi tiết": "You are the owner of a hotel in Bali, Indonesia. You have received an email from a foreign customer who plans to stay at your hotel next month and wants to know more details. Write a formal email replying to the customer:\n\n- Provide clear information about room prices and seasonal discounts\n- Describe the hotel's facilities and services\n- Recommend interesting places to visit and fun activities to do in Bali",
+    "Mã trường": "UEH",
+    "Đợt thi": "11/2026",
+    "id": "ueh11-writing-task1-1",
+    "skill": "writing",
+    "school": "UEH",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UEH 28/11/2026 (Sáng)",
+    "title": "Task 1.1: Formal Email as a Bali Hotel Owner Replying to a Customer Inquiry",
+    "content": "You are the owner of a hotel in Bali, Indonesia. You have received an email from a foreign customer who plans to stay at your hotel next month and wants to know more details. Write a formal email replying to the customer:\n\n- Provide clear information about room prices and seasonal discounts\n- Describe the hotel's facilities and services\n- Recommend interesting places to visit and fun activities to do in Bali",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:08+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Formal",
+      "purpose": "Reply to Inquiry (Prices + Facilities + Travel Recommendations)",
+      "opening": {
+        "template": "Formal",
+        "fill": "provide you with detailed information about room rates, hotel facilities, and recommended activities in Bali"
+      },
+      "body": [
+        {
+          "requirement": "Provide clear information about room prices and discounts",
+          "frame": "I. [Formal] Thư Trả lời Thông tin (Reply to Inquiry)",
+          "answer": "First of all, I would like to inform you that our standard sea-view rooms cost $60 per night, and family suites are $95 per night, including free breakfast.",
+          "reason": "Our rates fit comfortably within a traveler's budget without sacrificing quality, and guests who book for three nights or more receive a 15% discount.",
+          "example": "You can reserve directly by email with no extra booking fee and pay upon arrival at our front desk."
+        },
+        {
+          "requirement": "Describe the hotel's facilities and services",
+          "frame": "I. [Formal] Thư Trả lời Thông tin (Reply to Inquiry)",
+          "answer": "Regarding our facilities, our hotel is equipped with modern air-conditioned rooms, a clean outdoor swimming pool, a small gym, and high-speed Wi-Fi.",
+          "reason": "These comfortable amenities allow guests to relieve stress, reduce fatigue, and recharge their batteries after a busy day of sightseeing.",
+          "example": "We also provide airport shuttle service and serve fresh local food at our garden restaurant every morning."
+        },
+        {
+          "requirement": "Recommend interesting places to visit and activities in Bali",
+          "frame": "I. [Formal] Reply + G. Provide Instruction / Suggestion",
+          "answer": "As to your next concern, I believe you should visit Ubud's green rice terraces, watch the sunset at Uluwatu Temple, and try snorkeling at Nusa Dua Beach.",
+          "reason": "Exploring these picturesque landmarks gives visitors a deeper understanding of Balinese culture and nature while enjoying fresh sea air.",
+          "example": "When it comes to food, you shouldn't miss trying authentic Indonesian fried rice at the local night market near our hotel."
+        }
+      ],
+      "closing": {
+        "template": "Formal",
+        "topic": "your upcoming stay at our hotel in Bali"
+      },
+      "reusedVocab": [
+        "First of all, I would like to inform you that",
+        "Regarding",
+        "As to your next concern",
+        "I believe you should",
+        "fit comfortably within a traveler's budget without sacrificing quality",
+        "be equipped with modern facilities",
+        "relieve stress and reduce fatigue",
+        "recharge their batteries",
+        "deeper understanding of culture",
+        "When it comes to food, you shouldn't miss"
+      ],
+      "extraVocab": [
+        "[+] sea-view rooms",
+        "[+] airport shuttle",
+        "[+] rice terraces"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "ueh11-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UEH 28/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 2.1: Advantages and Disadvantages of Working from Home for Parents and Children",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Nowadays, more parents are choosing to work from home instead of commuting to an office every day. While this trend can bring families closer together, it can also create new challenges for both parents and their children.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of working from home on the relationship between parents and children. Support your arguments with specific reasons and examples.",
+    "Mã trường": "UEH",
+    "Đợt thi": "11/2026",
+    "id": "ueh11-writing-task2-1",
+    "skill": "writing",
+    "school": "UEH",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UEH 28/11/2026 (Sáng)",
+    "title": "Task 2.1: Advantages and Disadvantages of Working from Home for Parents and Children",
+    "content": "Read the following statement:\n\n\"Nowadays, more parents are choosing to work from home instead of commuting to an office every day. While this trend can bring families closer together, it can also create new challenges for both parents and their children.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of working from home on the relationship between parents and children. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:09+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Positive or Negative / Adv-Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + Chunks Part 3 (#10, #12) + 24 cụm từ đa năng (#10, #23)",
+      "intro": {
+        "debai": "parents working from home",
+        "ld1": "spend more quality time with children and reach a better work-family balance",
+        "ld2": "blurred work-life boundaries, noise distractions, and family stress"
+      },
+      "body1": {
+        "focus": "Ưu điểm: Tiết kiệm thời gian đi lại, gần gũi chăm sóc con và gắn kết gia đình",
+        "frame": "Mở: On the one hand, parents working from home brings a lot of advantages for family life in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make remote work appealing to many working parents.",
+        "point": "A very important point to consider is that remote work saves daily commuting time and helps parents reach a healthy balance between work and family time. This means that mothers and fathers can eat lunch with their kids, pick them up from school, and help with homework more easily. Another point I would like to make is that staying at home builds a strong sense of belonging through regular face-to-face interaction. This is because of the fact that parents can guide children early and listen to their daily stories instead of coming home exhausted at night.",
+        "example": "For instance, my brother was spending two hours in traffic jams every day and rarely saw his young son on weekdays. Therefore, he decided to switch to working from home three days a week. As a result, he finally had dinner together with his family and read bedtime stories to his son every night. If he had not worked from home, he would not have been so close to his child."
+      },
+      "body2": {
+        "focus": "Nhược điểm: Mất ranh giới công việc - gia đình, dễ mất tập trung và nảy sinh căng thẳng",
+        "frame": "Mở: On the other hand, the disadvantages of parents working from home are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that blurred work-life limits and daily distractions can create serious drawbacks if ignored.",
+        "point": "In fact, working from home can blur work-life balance and make parents feel stressed when young children constantly interrupt online meetings. This happens because when parents try to meet tight deadlines while caring for noisy kids in the same room, it easily leads to frustration and family conflicts. In addition, children may feel confused or ignored when their parents are physically at home but still stare at laptop screens late into the evening.",
+        "example": "For example, I was staying at my cousin's house last month while she worked from her living room table. For this reason, I got to see her lose patience when her kids kept asking to play during an urgent work call. If I had not seen that moment myself, I would not have been able to know that being at home all day can sometimes hurt family harmony."
+      },
+      "conclusion": "In conclusion, parents working from home brings both pros and cons for parent-child relationships. While families can benefit from saved travel time and stronger daily bonds, they also need to handle blurred boundaries and workplace stress at home. Therefore, both parents and companies should set clear working hours to make the most of remote work responsibly.",
+      "reusedVocab": [
+        "reach a healthy balance between work and family time",
+        "build a strong sense of belonging through face-to-face interaction",
+        "offers flexibility and reduces commuting stress",
+        "can blur work-life balance",
+        "meet tight deadlines",
+        "family conflicts"
+      ],
+      "extraVocab": [
+        "[+] online meetings",
+        "[+] bedtime stories",
+        "[+] clear working hours"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "ueh11-writing-task1-2",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UEH 28/11/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 1.2: Informal Email Advising a Close Friend on Learning Guitar or Piano",
+    "Nội dung chi tiết": "You have received an email from your close friend asking for your advice on whether they should take a guitar course or a piano course in their free time. Write an informal email responding to your friend:\n\n- Express your excitement about their plan to learn a musical instrument\n- Advise whether they should choose guitar or piano and explain why\n- Suggest practical tips on how to practice effectively while staying busy with study or work",
+    "Mã trường": "UEH",
+    "Đợt thi": "11/2026",
+    "id": "ueh11-writing-task1-2",
+    "skill": "writing",
+    "school": "UEH",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UEH 28/11/2026 (Ca 2)",
+    "title": "Task 1.2: Informal Email Advising a Close Friend on Learning Guitar or Piano",
+    "content": "You have received an email from your close friend asking for your advice on whether they should take a guitar course or a piano course in their free time. Write an informal email responding to your friend:\n\n- Express your excitement about their plan to learn a musical instrument\n- Advise whether they should choose guitar or piano and explain why\n- Suggest practical tips on how to practice effectively while staying busy with study or work",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:10+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Encourage + Give Advice (Guitar vs Piano) + Practice Tips",
+      "opening": {
+        "template": "Informal",
+        "fill": "your plan to learn a musical instrument and whether you should choose guitar or piano"
+      },
+      "body": [
+        {
+          "requirement": "Express excitement about their plan to learn a musical instrument",
+          "frame": "A. Câu dẫn cảm xúc + K. Informal Chunks",
+          "answer": "I'm happy to hear that you want to take a music course! It sounds like a fantastic opportunity that will bring you a lot of valuable experience.",
+          "reason": "Learning music allows your brain to exercise creatively and helps you relieve stress and reduce fatigue after busy days.",
+          "example": "You will feel much more relaxed when you can play your favorite pop songs in the evening."
+        },
+        {
+          "requirement": "Advise whether to choose guitar or piano and explain why",
+          "frame": "G. Provide Instruction / Suggestion + H. Provide Opinion",
+          "answer": "From my point of view, I believe you should choose the guitar course instead of the piano.",
+          "reason": "An acoustic guitar fits comfortably within a student's budget, is light to carry anywhere, and helps you meet like-minded people at picnics or parties, whereas a piano is very expensive and takes up a lot of space.",
+          "example": "My friend started learning guitar two months ago, and he can already play simple chords for our weekend campfires."
+        },
+        {
+          "requirement": "Suggest practical tips to practice effectively while busy",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make: practice 20 to 30 minutes every day and watch short beginner tutorial videos online.",
+          "reason": "Breaking practice into small daily steps is fast and convenient for busy people and helps improve focus and memory steadily.",
+          "example": "Why don't you practice right after dinner from 8:00 to 8:30 PM before scrolling on your phone?"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "choosing your music course"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "It sounds like a fantastic opportunity that will bring you a lot of valuable experience",
+        "allow your brain to exercise creatively",
+        "relieve stress and reduce fatigue",
+        "From my point of view",
+        "I believe you should",
+        "fit comfortably within a student's budget",
+        "meet like-minded people",
+        "There are two suggestions that I would like to make",
+        "Why don't you",
+        "fast and convenient for busy people"
+      ],
+      "extraVocab": [
+        "[+] acoustic guitar",
+        "[+] simple chords",
+        "[+] tutorial videos"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "ueh11-writing-task2-2",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UEH 28/11/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 2.2: Benefits and Difficulties of Continuing to Learn After School or University",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In today's fast-changing world, many adults choose to continue learning new knowledge and skills after finishing school or university. However, lifelong learning also comes with several challenges for working adults.\"\n\nWrite an essay to an educated reader discussing the benefits and difficulties of continuing to learn after finishing school or university. Support your arguments with specific reasons and examples.",
+    "Mã trường": "UEH",
+    "Đợt thi": "11/2026",
+    "id": "ueh11-writing-task2-2",
+    "skill": "writing",
+    "school": "UEH",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UEH 28/11/2026 (Ca 2)",
+    "title": "Task 2.2: Benefits and Difficulties of Continuing to Learn After School or University",
+    "content": "Read the following statement:\n\n\"In today's fast-changing world, many adults choose to continue learning new knowledge and skills after finishing school or university. However, lifelong learning also comes with several challenges for working adults.\"\n\nWrite an essay to an educated reader discussing the benefits and difficulties of continuing to learn after finishing school or university. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:11+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Positive or Negative / Benefits-Difficulties) + Ruột ĐOẠN 1 & ĐOẠN 2 + 24 cụm từ đa năng (#4, #6, #8, #14) + Câu #4 (Thái độ học tập)",
+      "intro": {
+        "debai": "continuing to learn after finishing school or university",
+        "ld1": "keep pace with modern science and open better career opportunities",
+        "ld2": "lack of free time, high course costs, and heavy tiredness after work"
+      },
+      "body1": {
+        "focus": "Lợi ích: Bắt kịp công nghệ hiện đại, nâng cao cơ hội nghề nghiệp và mở mang tư duy",
+        "frame": "Mở: On the one hand, continuing to learn after school or university brings a lot of benefits in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make lifelong learning appealing to many adults.",
+        "point": "A very important point to consider is that lifelong learning helps adults keep pace with the fast-paced development of modern science and make the most of new technology to improve productivity. This means that workers who keep upgrading their skills avoid being replaced during company layoffs and earn higher income to improve their living standard. Another point I would like to make is that studying new subjects allows adults' brains to exercise and broaden their minds. This is because of the fact that joining evening classes or workshops also helps people meet like-minded people and gain real confidence.",
+        "example": "For instance, my brother was feeling stuck in a low-paid office job two years after graduating from university. Therefore, he decided to enroll in an evening English and data analysis course. As a result, he finally achieved a higher certificate and got promoted at an international company. If he had not continued learning after graduation, he would not have been able to grow his career so quickly."
+      },
+      "body2": {
+        "focus": "Khó khăn: Hạn chế thời gian vì công việc và gia đình, chi phí khóa học và sự mệt mỏi",
+        "frame": "Mở: On the other hand, the difficulties of continuing to learn as a working adult are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that tight schedules, financial costs, and tiredness can create serious obstacles if ignored.",
+        "point": "In fact, balancing a full-time job, family duties, and extra classes costs a great deal of time, money, and effort. This happens because when tired employees try to study late at night after eight hours at work, it easily leads to low concentration, mental stress, and poor sleep. In addition, quality professional courses often charge high tuition fees that do not fit comfortably within every family's budget.",
+        "example": "For example, I was taking an extra evening coding class while working part-time last semester. For this reason, I got to feel completely exhausted by Friday and had very little time left to rest with my family. If I had not created a clear weekly timetable, I would not have been able to finish the course on time."
+      },
+      "conclusion": "In conclusion, continuing to learn after school or university brings both great benefits and real difficulties. While adults can benefit from stronger career skills and personal growth, they also need to handle tight schedules, course costs, and tiredness. Therefore, both individuals and companies should support flexible online courses to make lifelong learning easier.",
+      "reusedVocab": [
+        "keep pace with the fast-paced development of modern science",
+        "make the most of new technology to improve productivity",
+        "improve people's living standard",
+        "allow their brain to exercise",
+        "broaden their mind",
+        "meet like-minded people",
+        "costs a great deal of money, time, and effort",
+        "fit comfortably within every family's budget"
+      ],
+      "extraVocab": [
+        "[+] lifelong learning",
+        "[+] full-time job",
+        "[+] evening classes"
+      ]
+    }
+  }
+]
+

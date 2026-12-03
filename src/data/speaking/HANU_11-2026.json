@@ -929,5 +929,218 @@
         "while governments play a crucial role, individuals can also make a difference"
       ]
     }
+  },
+  {
+    "STT": "14",
+    "Mã câu hỏi": "hanu11-speaking-part1-7",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 22/11/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Topic 7: Sports",
+    "Nội dung chi tiết": "1. Do you like playing or watching sports?\n2. What is your favorite sport, and how often do you play it?\n3. What are the benefits of playing sports regularly?",
+    "Mã trường": "HANU",
+    "Đợt thi": "11/2026",
+    "id": "hanu11-speaking-part1-7",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HANU 22/11/2026 (Ca 2)",
+    "title": "Topic 7: Sports",
+    "content": "1. Do you like playing or watching sports?\n2. What is your favorite sport, and how often do you play it?\n3. What are the benefits of playing sports regularly?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:07+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Sports",
+      "reusedSource": "Bộ đề 1 (Leisure Activities) + Trục Physical health + Trục Mental health (Social)",
+      "questions": [
+        {
+          "q": "Do you like playing or watching sports?",
+          "pillar": "Physical health",
+          "answer": "Yes, I am really keen on playing sports in my spare time, and I also enjoy watching big football matches with my family.",
+          "reason": "Playing sports is beneficial to my physical health because it helps me keep fit, get into good shape, and strengthen my immune system.",
+          "example": "I usually play badminton at a local park near my house three evenings a week."
+        },
+        {
+          "q": "What is your favorite sport, and how often do you play it?",
+          "pillar": "Social",
+          "answer": "My favorite sport is badminton, and I play it about three times a week with my classmates.",
+          "reason": "Badminton is easy to start, fits comfortably within a student's budget, and lets me meet like-minded people to enrich my social life.",
+          "example": "Every Tuesday, Thursday, and Saturday at 5:30 PM, my friends and I play doubles for one hour and laugh a lot."
+        },
+        {
+          "q": "What are the benefits of playing sports regularly?",
+          "pillar": "Mental health",
+          "answer": "Playing sports regularly brings great benefits to both physical health and mental well-being.",
+          "reason": "Besides keeping us energetic and healthy, exercising helps us relieve stress, recharge our batteries, and forget worries after a day of hard work.",
+          "example": "After a stressful exam week, sweating on the badminton court always elevates my mood and helps me sleep deeply."
+        }
+      ],
+      "reusedVocab": [
+        "keen on playing sports",
+        "in my spare time",
+        "beneficial to my physical health",
+        "keep fit and get into good shape",
+        "strengthen my immune system",
+        "fit comfortably within a student's budget",
+        "meet like-minded people",
+        "enrich my social life",
+        "relieve stress",
+        "recharge my batteries",
+        "elevate my mood"
+      ],
+      "extraVocab": [
+        "[+] football matches",
+        "[+] badminton court"
+      ]
+    }
+  },
+  {
+    "STT": "15",
+    "Mã câu hỏi": "hanu11-speaking-part2-4",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 22/11/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Part 2 - Situation 4: Choosing a Location to Work After Graduation",
+    "Nội dung chi tiết": "Situation: You have just graduated and received three job offers in different locations. You have to choose one place to work:\n- In a big city (ở một thành phố lớn)\n- In your hometown (ở quê hương của bạn)\n- In a foreign country (ở nước ngoài)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "HANU",
+    "Đợt thi": "11/2026",
+    "id": "hanu11-speaking-part2-4",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HANU 22/11/2026 (Ca 2)",
+    "title": "Part 2 - Situation 4: Choosing a Location to Work After Graduation",
+    "content": "Situation: You have just graduated and received three job offers in different locations. You have to choose one place to work:\n- In a big city (ở một thành phố lớn)\n- In your hometown (ở quê hương của bạn)\n- In a foreign country (ở nước ngoài)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:08+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I have just graduated and received three job offers in different locations: a big city, my hometown, or a foreign country.",
+      "chosen": {
+        "option": "In a big city",
+        "khen1Code": "KHEN-3",
+        "khen1Text": "because a big city in Vietnam is still close enough to visit my family at weekends, without language barriers or complicated visas, while offering modern facilities.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Working in a big city brings me much better career opportunities, higher income, and faster self-development.",
+          "reason": "Large cities have many international companies where fresh graduates can gain real working experience, meet like-minded professionals, and learn modern skills to improve their living standard.",
+          "example": "For example, working in Ho Chi Minh City or Hanoi allows me to join professional workshops after work and still take a short bus ride home to visit my parents on holidays."
+        },
+        "khen3Code": "KHEN-3",
+        "khen3Text": "a dynamic and practical environment to gain real working experience, build confidence, and get ready for a stable long-term career."
+      },
+      "rejected": [
+        {
+          "option": "In a foreign country",
+          "cheCode": "CHÊ-8",
+          "reason": "living and working far from home in another country can cause severe culture shock, heavy homesickness, and very high living expenses, making it hard to visit my parents when they need me."
+        },
+        {
+          "option": "In my hometown",
+          "cheCode": "CUSTOM",
+          "reason": "although my hometown is peaceful, rural areas often have limited job opportunities, lower salaries, and fewer big companies for young graduates to grow professionally."
+        }
+      ],
+      "reusedVocab": [
+        "improve my living standard",
+        "meet like-minded people",
+        "a safe and practical environment to gain real working experience, build confidence, and get ready for a stable career",
+        "living far from home can cause severe culture shock",
+        "higher living expenses",
+        "limited job opportunities"
+      ],
+      "extraVocab": [
+        "[+] language barriers",
+        "[+] professional workshops",
+        "[+] homesickness"
+      ]
+    }
+  },
+  {
+    "STT": "16",
+    "Mã câu hỏi": "hanu11-speaking-part3-5",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 22/11/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Part 3 - Topic 5: Advantages of Learning a Foreign Language",
+    "Nội dung chi tiết": "Topic: Advantages of learning a foreign language\nSuggestions:\n- Better job and career opportunities (cơ hội việc làm tốt hơn)\n- Broadening cultural understanding and traveling easily (mở mang kiến thức văn hóa & du lịch dễ dàng)\n- Exercising the brain and making international friends (rèn luyện trí não & kết bạn quốc tế)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the biggest difficulties people face when learning a new language?\n2. Do you think children should start learning a foreign language at primary school? Why?\n3. How has modern technology helped people learn foreign languages more easily?",
+    "Mã trường": "HANU",
+    "Đợt thi": "11/2026",
+    "id": "hanu11-speaking-part3-5",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "11/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế HANU 22/11/2026 (Ca 2)",
+    "title": "Part 3 - Topic 5: Advantages of Learning a Foreign Language",
+    "content": "Topic: Advantages of learning a foreign language\nSuggestions:\n- Better job and career opportunities (cơ hội việc làm tốt hơn)\n- Broadening cultural understanding and traveling easily (mở mang kiến thức văn hóa & du lịch dễ dàng)\n- Exercising the brain and making international friends (rèn luyện trí não & kết bạn quốc tế)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the biggest difficulties people face when learning a new language?\n2. Do you think children should start learning a foreign language at primary school? Why?\n3. How has modern technology helped people learn foreign languages more easily?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:09+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "education",
+      "coreTopic": "advantages of learning a foreign language",
+      "mindmapPoints": [
+        {
+          "cue": "Better job and career opportunities",
+          "wordForm": "Adj+N",
+          "sentence": "Knowing a foreign language opens up much better job and career opportunities.",
+          "expand": "because international companies prefer staff who can communicate fluently with foreign clients, read global documents, and earn higher salaries to improve their living standard.",
+          "impact": "Therefore, it is good for career growth and financial stability."
+        },
+        {
+          "cue": "Broadening cultural understanding and traveling easily",
+          "wordForm": "V / V-ing",
+          "sentence": "Learning another language helps people broaden their horizons and travel comfortably.",
+          "expand": "For example, when visiting another country, speaking English lets you read street signs, talk with local people, and gain a deeper understanding of their culture and tradition.",
+          "impact": "Clearly, it is beneficial to both personal knowledge and safe travel."
+        },
+        {
+          "cue": "Exercising the brain and making international friends",
+          "wordForm": "V / V-ing",
+          "sentence": "Studying a foreign language allows our brain to exercise and expands our social network.",
+          "expand": "This is because memorizing new words improves memory and focus, while speaking another language helps us meet like-minded friends from all over the world.",
+          "impact": "So, it has positive effects on our mental sharpness and social life."
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are the biggest difficulties people face when learning a new language?",
+          "formula": "what",
+          "answer": "There are some common difficulties, such as feeling shy when speaking, confusing grammar rules, and lack of a daily practice environment.",
+          "reason": "Many learners memorize vocabulary from books but rarely have real conversations, so they forget new words quickly.",
+          "example": "For example, many Vietnamese students study English grammar for ten years at school yet still feel nervous talking to a foreign tourist."
+        },
+        {
+          "q": "Do you think children should start learning a foreign language at primary school? Why?",
+          "formula": "do you think",
+          "answer": "Yes, I think starting a foreign language in primary school is very beneficial for children.",
+          "reason": "Young children absorb new sounds and natural pronunciation much faster than adults, and learning through fun songs and games avoids heavy exam stress.",
+          "example": "For instance, kids who watch simple English cartoons at age seven can pronounce everyday words very clearly and confidently."
+        },
+        {
+          "q": "How has modern technology helped people learn foreign languages more easily?",
+          "formula": "should/how",
+          "answer": "Modern technology and AI tools have made language self-study much faster, more convenient, and more affordable for everyone.",
+          "reason": "Students can make the most of learning apps, podcasts, and AI chat partners to practice speaking daily and receive instant feedback on grammar errors anytime at home.",
+          "example": "For example, learners do not need expensive private tutors anymore because they can practice English listening on YouTube or mobile apps for free."
+        }
+      ],
+      "reusedVocab": [
+        "improve people's living standard",
+        "broaden my horizons",
+        "gain a deeper understanding of people, culture, and tradition",
+        "allow their brain to exercise",
+        "meet like-minded people",
+        "with advanced AI tools, students can practice English speaking daily and receive instant feedback on their grammar errors",
+        "make the most of new technology"
+      ],
+      "extraVocab": [
+        "[+] foreign clients",
+        "[+] natural pronunciation",
+        "[+] learning apps"
+      ]
+    }
   }
 ]

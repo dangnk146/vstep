@@ -1,0 +1,131 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "tmu11-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TMU 11/2026",
+    "Tiêu đề đề bài": "Task 1.1: Informal Email Advising a Friend on Growing Vegetables to Reduce Stress",
+    "Nội dung chi tiết": "You have received an email from your close friend who has been feeling very stressed with work lately and wants to start growing vegetables at home to relax. Write an informal email responding to your friend:\n\n- Support their idea and explain why growing vegetables helps reduce stress\n- Suggest easy-to-grow vegetables and simple tools or space needed for beginners\n- Give practical tips on how to take care of the garden on a busy schedule",
+    "Mã trường": "TMU",
+    "Đợt thi": "11/2026",
+    "id": "tmu11-writing-task1-1",
+    "skill": "writing",
+    "school": "TMU",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế TMU 11/2026",
+    "title": "Task 1.1: Informal Email Advising a Friend on Growing Vegetables to Reduce Stress",
+    "content": "You have received an email from your close friend who has been feeling very stressed with work lately and wants to start growing vegetables at home to relax. Write an informal email responding to your friend:\n\n- Support their idea and explain why growing vegetables helps reduce stress\n- Suggest easy-to-grow vegetables and simple tools or space needed for beginners\n- Give practical tips on how to take care of the garden on a busy schedule",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:29+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Encourage Gardening + Recommend Easy Vegetables + Give Care Tips",
+      "opening": {
+        "template": "Informal",
+        "fill": "some easy advice to help you start growing vegetables at home to relieve stress"
+      },
+      "body": [
+        {
+          "requirement": "Support the idea and explain why growing vegetables reduces stress",
+          "frame": "A. Câu dẫn cảm xúc + Mẫu A-R-E Vườn rau (#1 & #2)",
+          "answer": "I'm so happy to hear that you want to start a little vegetable garden! Growing your own plants is super advantageous to both your mental and physical health.",
+          "reason": "Spending quiet time watering green plants helps you relieve stress, reduce fatigue, and forget office worries, while eating fresh organic vegetables plays an essential role in maintaining health.",
+          "example": "Even a small balcony garden makes your house cooler and brings a genuine sense of joy when you harvest clean greens for dinner."
+        },
+        {
+          "requirement": "Suggest easy vegetables and simple tools for beginners",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make for beginners: start with easy plants like green lettuce, cherry tomatoes, or mint in simple foam boxes or plastic pots.",
+          "reason": "These plants grow fast, require very little balcony space, and fit comfortably within your budget without needing expensive gardening tools.",
+          "example": "You can buy basic soil, seeds, and a small watering can at any local plant shop for less than 200,000 VND."
+        },
+        {
+          "requirement": "Give practical tips to care for the garden while busy",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "Why don't you place your pots in a sunny corner and spend just ten minutes watering them every morning before work and every evening after dinner?",
+          "reason": "Keeping a short, simple routine is fast and convenient for busy people and turns gardening into a relaxing daily break away from screens.",
+          "example": "You can also reuse clean water from washing rice or vegetables to save water and give your plants extra nutrients."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "starting your home vegetable garden"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "advantageous to my mental and physical health",
+        "relieve stress and reduce fatigue",
+        "Fresh organic vegetables play an essential role in maintaining health",
+        "green lettuce and fresh tomatoes",
+        "There are two suggestions that I would like to make",
+        "fit comfortably within your budget",
+        "Why don't you",
+        "fast, convenient for busy people"
+      ],
+      "extraVocab": [
+        "[+] balcony garden",
+        "[+] watering can",
+        "[+] cherry tomatoes"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "tmu11-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TMU 11/2026",
+    "Tiêu đề đề bài": "Task 2.1: Advantages and Disadvantages of Working in Modern Office Buildings",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In large cities today, more companies are moving into modern high-rise office buildings with open workspaces, glass walls, and advanced facilities. While these modern offices offer many conveniences, they also come with certain drawbacks for employees and the environment.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of modern office buildings. Support your arguments with specific reasons and examples.",
+    "Mã trường": "TMU",
+    "Đợt thi": "11/2026",
+    "id": "tmu11-writing-task2-1",
+    "skill": "writing",
+    "school": "TMU",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế TMU 11/2026",
+    "title": "Task 2.1: Advantages and Disadvantages of Working in Modern Office Buildings",
+    "content": "Read the following statement:\n\n\"In large cities today, more companies are moving into modern high-rise office buildings with open workspaces, glass walls, and advanced facilities. While these modern offices offer many conveniences, they also come with certain drawbacks for employees and the environment.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of modern office buildings. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:30+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Positive or Negative / Adv-Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + 24 cụm từ đa năng (#8, #20, #23) + Trục Peace & Privacy",
+      "intro": {
+        "debai": "working in modern office buildings",
+        "ld1": "enjoy modern facilities, strong teamwork, and higher daily productivity",
+        "ld2": "lack personal privacy, face noise distractions, and consume huge electricity"
+      },
+      "body1": {
+        "focus": "Ưu điểm: Trang thiết bị hiện đại, không gian chuyên nghiệp nâng cao năng suất và dễ giao tiếp phối hợp nhóm",
+        "frame": "Mở: On the one hand, modern office buildings bring a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make modern office buildings appealing to many companies and workers.",
+        "point": "A very important point to consider is that modern office towers are equipped with state-of-the-art facilities, high-speed internet, clean air conditioning, and smart meeting rooms. This means that employees can make the most of new technology to improve productivity and work comfortably even in boiling-hot weather. Another point I would like to make is that open-plan offices encourage quick face-to-face interaction and teamwork. This is because of the fact that colleagues can walk over to share ideas, solve urgent problems fast, and build a strong sense of belonging.",
+        "example": "For instance, my brother used to work in an old, cramped house with broken air conditioners and slow Wi-Fi. Therefore, his company decided to move to a modern downtown office building. As a result, he finally felt much more energetic, collaborated smoothly with teammates, and finished projects ahead of deadlines. If his company had not upgraded its office, his team would not have worked so effectively."
+      },
+      "body2": {
+        "focus": "Nhược điểm: Không gian mở ồn ào thiếu riêng tư, chi phí thuê và điện năng khổng lồ, kẹt xe khu trung tâm",
+        "frame": "Mở: On the other hand, the disadvantages of modern office buildings are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that noise distractions, high costs, and energy waste can create serious drawbacks if ignored.",
+        "point": "In fact, noisy open-plan floors reduce personal privacy and easily distract workers who need deep quiet to focus on complex tasks. This happens because when dozens of people make phone calls and hold meetings in one big glass room, it easily leads to mental fatigue and stress. In addition, glass high-rise buildings cost a great deal of money to rent and consume enormous amounts of electricity for air conditioning and bright lights all day, harming the environment.",
+        "example": "For example, I was doing an internship in a busy 20-floor glass office building last summer. For this reason, I got to see how loud conversations made it hard to focus and how crowded the elevators became at 5:00 PM. If I had not worked there myself, I would not have been able to know that shiny modern offices also bring daily discomfort."
+      },
+      "conclusion": "In conclusion, modern office buildings bring both pros and cons. While workers can benefit from advanced facilities and easier teamwork, they also need to handle noise, lack of privacy, and high energy use. Therefore, companies and building designers should add quiet focus rooms and energy-saving systems to create healthier workplaces.",
+      "reusedVocab": [
+        "be equipped with state-of-the-art facilities",
+        "make the most of new technology to improve productivity",
+        "face-to-face interaction",
+        "build a strong sense of belonging",
+        "personal privacy",
+        "costs a great deal of money",
+        "companies and employers"
+      ],
+      "extraVocab": [
+        "[+] open-plan office",
+        "[+] glass high-rise",
+        "[+] energy-saving systems"
+      ]
+    }
+  }
+]

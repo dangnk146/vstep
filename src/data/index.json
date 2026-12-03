@@ -14,9 +14,16 @@
     "ULIS",
     "CTU",
     "UEF",
-    "HANU"
+    "HANU",
+    "HUFLIS",
+    "UFL",
+    "SGU",
+    "HNUE",
+    "DNC",
+    "TMU"
   ],
   "batches": [
+    "02/2026",
     "09/2026",
     "10/2026",
     "11/2026"
@@ -80,7 +87,7 @@
       "school": "AJC",
       "batch": "11/2026",
       "file": "speaking/AJC_11-2026.json",
-      "count": 14
+      "count": 16
     },
     {
       "school": "HUST",
@@ -134,12 +141,54 @@
       "school": "HANU",
       "batch": "11/2026",
       "file": "speaking/HANU_11-2026.json",
-      "count": 13
+      "count": 16
     },
     {
       "school": "DTHU",
       "batch": "11/2026",
       "file": "speaking/DTHU_11-2026.json",
+      "count": 13
+    },
+    {
+      "school": "UEH",
+      "batch": "11/2026",
+      "file": "speaking/UEH_11-2026.json",
+      "count": 7
+    },
+    {
+      "school": "HUFLIS",
+      "batch": "11/2026",
+      "file": "speaking/HUFLIS_11-2026.json",
+      "count": 4
+    },
+    {
+      "school": "UFL",
+      "batch": "11/2026",
+      "file": "speaking/UFL_11-2026.json",
+      "count": 3
+    },
+    {
+      "school": "SGU",
+      "batch": "11/2026",
+      "file": "speaking/SGU_11-2026.json",
+      "count": 4
+    },
+    {
+      "school": "HNUE",
+      "batch": "02/2026",
+      "file": "speaking/HNUE_02-2026.json",
+      "count": 3
+    },
+    {
+      "school": "DNC",
+      "batch": "11/2026",
+      "file": "speaking/DNC_11-2026.json",
+      "count": 3
+    },
+    {
+      "school": "TMU",
+      "batch": "11/2026",
+      "file": "speaking/TMU_11-2026.json",
       "count": 3
     }
   ],
@@ -202,7 +251,7 @@
       "school": "AJC",
       "batch": "11/2026",
       "file": "writing/AJC_11-2026.json",
-      "count": 8
+      "count": 10
     },
     {
       "school": "HUST",
@@ -256,12 +305,54 @@
       "school": "HANU",
       "batch": "11/2026",
       "file": "writing/HANU_11-2026.json",
-      "count": 10
+      "count": 12
     },
     {
       "school": "DTHU",
       "batch": "11/2026",
       "file": "writing/DTHU_11-2026.json",
+      "count": 8
+    },
+    {
+      "school": "UEH",
+      "batch": "11/2026",
+      "file": "writing/UEH_11-2026.json",
+      "count": 4
+    },
+    {
+      "school": "HUFLIS",
+      "batch": "11/2026",
+      "file": "writing/HUFLIS_11-2026.json",
+      "count": 2
+    },
+    {
+      "school": "UFL",
+      "batch": "11/2026",
+      "file": "writing/UFL_11-2026.json",
+      "count": 2
+    },
+    {
+      "school": "SGU",
+      "batch": "11/2026",
+      "file": "writing/SGU_11-2026.json",
+      "count": 2
+    },
+    {
+      "school": "HNUE",
+      "batch": "02/2026",
+      "file": "writing/HNUE_02-2026.json",
+      "count": 2
+    },
+    {
+      "school": "DNC",
+      "batch": "11/2026",
+      "file": "writing/DNC_11-2026.json",
+      "count": 2
+    },
+    {
+      "school": "TMU",
+      "batch": "11/2026",
+      "file": "writing/TMU_11-2026.json",
       "count": 2
     }
   ],

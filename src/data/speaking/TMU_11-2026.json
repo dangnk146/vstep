@@ -1,0 +1,214 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "tmu11-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TMU 11/2026",
+    "Tiêu đề đề bài": "Topic 1: Sports",
+    "Nội dung chi tiết": "1. Do you like playing sports? Why or why not?\n2. What sport is the most popular in your country?\n3. Do you prefer playing team sports or individual sports?",
+    "Mã trường": "TMU",
+    "Đợt thi": "11/2026",
+    "id": "tmu11-speaking-part1-1",
+    "skill": "speaking",
+    "school": "TMU",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế TMU 11/2026",
+    "title": "Topic 1: Sports",
+    "content": "1. Do you like playing sports? Why or why not?\n2. What sport is the most popular in your country?\n3. Do you prefer playing team sports or individual sports?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:26+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Sports",
+      "reusedSource": "Bộ đề 1 (Leisure Activities) + Trục Physical health + Trục Mental health (Social)",
+      "questions": [
+        {
+          "q": "Do you like playing sports? Why or why not?",
+          "pillar": "Physical health",
+          "answer": "Yes, I am a big fan of playing sports in my free time, especially badminton and jogging.",
+          "reason": "Playing sports is beneficial to my physical health because it helps me keep fit, strengthen my immune system, and feel more energetic every day.",
+          "example": "I usually jog around the local park near my house for thirty minutes every Sunday morning."
+        },
+        {
+          "q": "What sport is the most popular in your country?",
+          "pillar": "Social",
+          "answer": "Without a doubt, football is the most popular sport in Vietnam.",
+          "reason": "Football brings people together, creates huge excitement, and builds a strong sense of belonging whenever the national team plays.",
+          "example": "Whenever Vietnam wins an important match, families and friends gather at cafes to cheer loudly and celebrate together."
+        },
+        {
+          "q": "Do you prefer playing team sports or individual sports?",
+          "pillar": "Social",
+          "answer": "Certainly, I prefer team sports like badminton doubles or volleyball over exercising alone.",
+          "reason": "Joining a team sport is great for my social network because I can meet like-minded people, laugh together, and relieve stress much faster.",
+          "example": "Every Thursday afternoon, I play badminton with three classmates at my university yard."
+        }
+      ],
+      "reusedVocab": [
+        "a big fan of playing sports",
+        "beneficial to my physical health",
+        "keep fit",
+        "strengthen my immune system",
+        "feel more energetic",
+        "brings people together",
+        "build a strong sense of belonging",
+        "meet like-minded people",
+        "relieve stress"
+      ],
+      "extraVocab": [
+        "[+] national team",
+        "[+] university yard"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "tmu11-speaking-part1-2",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TMU 11/2026",
+    "Tiêu đề đề bài": "Topic 2: Hometown",
+    "Nội dung chi tiết": "1. Where is your hometown?\n2. What do you like most about your hometown?\n3. Is there anything you dislike about your hometown?",
+    "Mã trường": "TMU",
+    "Đợt thi": "11/2026",
+    "id": "tmu11-speaking-part1-2",
+    "skill": "speaking",
+    "school": "TMU",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế TMU 11/2026",
+    "title": "Topic 2: Hometown",
+    "content": "1. Where is your hometown?\n2. What do you like most about your hometown?\n3. Is there anything you dislike about your hometown?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:27+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Hometown",
+      "reusedSource": "Bộ đề 2 (Hometown) + Trục Mental health",
+      "questions": [
+        {
+          "q": "Where is your hometown?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I was born and grew up in Ho Chi Minh City, which is located in the South of Vietnam.",
+          "reason": "It is a huge, bustling city with modern services, good universities, and plenty of exciting job opportunities for young people.",
+          "example": "I have lived there with my family my whole life in a friendly residential area."
+        },
+        {
+          "q": "What do you like most about your hometown?",
+          "pillar": "Bộ đề gốc",
+          "answer": "What I like most about my hometown is its diverse, flavorful cuisine and friendly, hospitable people.",
+          "reason": "You can easily find delicious, authentic dishes on almost every street at affordable prices, and local people are always kind and helpful to visitors.",
+          "example": "At weekends, my friends and I love eating Pho and iced milk coffee at a cozy street cafe."
+        },
+        {
+          "q": "Is there anything you dislike about your hometown?",
+          "pillar": "Bộ đề gốc",
+          "answer": "If I had to name one thing I dislike, it would be the heavy traffic jams and air pollution during rush hour.",
+          "reason": "Traveling on crowded, noisy roads every day makes commuters feel stressed and exhausted, and living expenses in the city are also getting higher.",
+          "example": "Sometimes a short five-kilometer ride home in the rain takes me nearly forty-five minutes."
+        }
+      ],
+      "reusedVocab": [
+        "I was born and grew up in ..., which is located in the South of Vietnam",
+        "a huge bustling city",
+        "diverse, flavorful cuisine",
+        "kind, helpful, friendly, hospitable",
+        "higher living expenses",
+        "stressed and exhausted",
+        "environmental pollution"
+      ],
+      "extraVocab": [
+        "[+] traffic jams",
+        "[+] rush hour"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "tmu11-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TMU 11/2026",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Importance and Future of Learning Foreign Languages",
+    "Nội dung chi tiết": "Topic: What learning foreign languages helps people achieve\nSuggestions:\n- Better career opportunities and higher income (mở rộng cơ hội nghề nghiệp)\n- Developing communication and global cultural skills (phát triển kỹ năng giao tiếp & hiểu biết văn hóa)\n- Improving memory and brain flexibility (rèn luyện trí não & tư duy)\n- [Your own ideas]\n\nFollow-up questions:\n1. What skills do you think are most important when learning a foreign language?\n2. Which foreign language do you think will become the most popular in the future? Why?\n3. How can learners improve their foreign language skills effectively in daily life?",
+    "Mã trường": "TMU",
+    "Đợt thi": "11/2026",
+    "id": "tmu11-speaking-part3-1",
+    "skill": "speaking",
+    "school": "TMU",
+    "batch": "11/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế TMU 11/2026",
+    "title": "Part 3 - Topic 1: Importance and Future of Learning Foreign Languages",
+    "content": "Topic: What learning foreign languages helps people achieve\nSuggestions:\n- Better career opportunities and higher income (mở rộng cơ hội nghề nghiệp)\n- Developing communication and global cultural skills (phát triển kỹ năng giao tiếp & hiểu biết văn hóa)\n- Improving memory and brain flexibility (rèn luyện trí não & tư duy)\n- [Your own ideas]\n\nFollow-up questions:\n1. What skills do you think are most important when learning a foreign language?\n2. Which foreign language do you think will become the most popular in the future? Why?\n3. How can learners improve their foreign language skills effectively in daily life?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:28+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "education",
+      "coreTopic": "what learning foreign languages helps people achieve",
+      "mindmapPoints": [
+        {
+          "cue": "Better career opportunities and higher income",
+          "wordForm": "Adj+N",
+          "sentence": "Learning foreign languages brings much better career opportunities and higher salaries.",
+          "expand": "because fluent communication lets workers join international companies, work with global partners, and improve their living standard.",
+          "impact": "Therefore, it is good for long-term career advancement."
+        },
+        {
+          "cue": "Developing communication and global cultural skills",
+          "wordForm": "V / V-ing",
+          "sentence": "Speaking another language helps people build strong communication skills and cultural understanding.",
+          "expand": "For example, when studying abroad or traveling, knowing English allows you to meet like-minded people and gain a deeper understanding of local culture and tradition.",
+          "impact": "Clearly, it is beneficial to both our social life and general knowledge."
+        },
+        {
+          "cue": "Improving memory and brain flexibility",
+          "wordForm": "V / V-ing",
+          "sentence": "Studying a new language allows our brain to exercise and strengthens memory.",
+          "expand": "This is because switching between two languages regularly trains our focus, problem-solving skills, and mental agility.",
+          "impact": "So, it has positive effects on our overall self-development."
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What skills do you think are most important when learning a foreign language?",
+          "formula": "what",
+          "answer": "There are two most important skills in my opinion: listening and speaking.",
+          "reason": "The main goal of any language is real face-to-face interaction, so being able to understand others and express your ideas clearly matters more than memorizing rare grammar rules.",
+          "example": "For example, at work or when traveling abroad, speaking clearly and listening carefully helps you solve daily situations immediately."
+        },
+        {
+          "q": "Which foreign language do you think will become the most popular in the future? Why?",
+          "formula": "do you think",
+          "answer": "I think English will remain the most popular global language, while Chinese will also grow very fast.",
+          "reason": "English is already the main language of modern science, technology, and the Internet, while China's strong economy boosts economic development and trade across Asia.",
+          "example": "For instance, almost every tech textbook and international business contract today is written in English."
+        },
+        {
+          "q": "How can learners improve their foreign language skills effectively in daily life?",
+          "formula": "should/how",
+          "answer": "I think learners should practice a little every day and make the most of modern technology and speaking clubs.",
+          "reason": "Listening to short podcasts, watching movies with subtitles, and using AI tools for instant feedback turns language study into a fun daily habit.",
+          "example": "For example, spending twenty minutes each evening shadowing an English YouTube video and joining a weekend English club builds confidence fast."
+        }
+      ],
+      "reusedVocab": [
+        "improve people's living standard",
+        "meet like-minded people",
+        "gain a deeper understanding of people, culture, and tradition",
+        "allow their brain to exercise",
+        "self-development",
+        "face-to-face interaction",
+        "boost economic development",
+        "make the most of new technology",
+        "receive instant feedback"
+      ],
+      "extraVocab": [
+        "[+] global language",
+        "[+] subtitles",
+        "[+] shadowing"
+      ]
+    }
+  }
+]

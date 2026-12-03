@@ -127,6 +127,393 @@
         "[+] smoking zones"
       ]
     }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "dthu11-writing-task1-2",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 29/11/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 1.2: Informal Email About Joining a New Sports Center (Yoga vs Team Sports)",
+    "Nội dung chi tiết": "You have received an email from your friend telling you that a brand-new sports center has just opened near your neighborhood. Read part of the email:\n\n\"A huge new sports center just opened near our area, and they offer so many activities! Would you like to go there with me? Between yoga and team sports, which one do you prefer? If we have to choose a team sport to play together, which sport would you pick? Also, are you free next week to join?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-writing-task1-2",
+    "skill": "writing",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế DTHU 29/11/2026 (Ca 2)",
+    "title": "Task 1.2: Informal Email About Joining a New Sports Center (Yoga vs Team Sports)",
+    "content": "You have received an email from your friend telling you that a brand-new sports center has just opened near your neighborhood. Read part of the email:\n\n\"A huge new sports center just opened near our area, and they offer so many activities! Would you like to go there with me? Between yoga and team sports, which one do you prefer? If we have to choose a team sport to play together, which sport would you pick? Also, are you free next week to join?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:35+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Accept Invitation + Choose Yoga vs Team Sports + Pick Specific Team Sport + Confirm Availability",
+      "opening": {
+        "template": "Informal",
+        "fill": "your exciting invitation to check out the new sports center together"
+      },
+      "body": [
+        {
+          "requirement": "Answer whether you want to go to the new sports center",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm so happy to hear about the new sports center near our area! I would definitely love to go there with you.",
+          "reason": "Exercising regularly is beneficial to my physical health because it helps me keep fit, strengthen my immune system, and relieve stress after a busy week.",
+          "example": "It is close to home, so we can save travel time and visit easily after classes or work."
+        },
+        {
+          "requirement": "Compare yoga vs team sports and choose a specific team sport",
+          "frame": "H. Provide Opinion + G. Suggestion",
+          "answer": "From my point of view, I prefer team sports over yoga because they are livelier and more fun. If we play a team sport, I would choose badminton doubles or volleyball.",
+          "reason": "Playing team sports is great for our social network since we can meet like-minded people, laugh together, and build a strong sense of belonging, whereas quiet yoga feels a bit slow for me.",
+          "example": "Badminton is super easy to start right away, fits comfortably within our student budget, and gives us a full-body workout in just one hour."
+        },
+        {
+          "requirement": "Confirm whether you are free to join next week",
+          "frame": "D. Provide Information + G. Suggestion",
+          "answer": "I would like to let you know that I am free on Tuesday and Thursday evenings after 5:30 PM, as well as Sunday morning next week.",
+          "reason": "Those times fit comfortably within my daily routine without affecting my study deadlines.",
+          "example": "Why don't we meet at the main entrance at 6:00 PM next Tuesday to try the badminton court first?"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "visiting the new sports center"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "beneficial to my physical health",
+        "keep fit and stay healthy",
+        "strengthen my immune system",
+        "relieve stress",
+        "From my point of view",
+        "meet like-minded people",
+        "build a strong sense of belonging",
+        "super easy to start right away",
+        "fit comfortably within my budget and daily routine",
+        "I would like to let you know that",
+        "Why don't you / we"
+      ],
+      "extraVocab": [
+        "[+] badminton doubles",
+        "[+] main entrance",
+        "[+] full-body workout"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "dthu11-writing-task2-2",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 29/11/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 2.2: Benefits of Keeping a Diary",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Nowadays, many people still enjoy the habit of keeping a personal diary, either in a paper notebook or on a digital app, to record their daily thoughts, feelings, and experiences.\"\n\nWrite an essay to an educated reader discussing the benefits of keeping a diary. Support your arguments with specific reasons and examples.",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-writing-task2-2",
+    "skill": "writing",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế DTHU 29/11/2026 (Ca 2)",
+    "title": "Task 2.2: Benefits of Keeping a Diary",
+    "content": "Read the following statement:\n\n\"Nowadays, many people still enjoy the habit of keeping a personal diary, either in a paper notebook or on a digital app, to record their daily thoughts, feelings, and experiences.\"\n\nWrite an essay to an educated reader discussing the benefits of keeping a diary. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:36+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Agree or Disagree",
+      "reusedSource": "Dạng 2 (Benefits only) + Ruột ĐOẠN 1 & ĐOẠN 2 + Trục Mental health & Peace & Privacy + Chunk Part 3 #1 (self-discovery) + Cụm đa năng (#9, #17)",
+      "intro": {
+        "debai": "keeping a personal diary",
+        "ld1": "relieve daily stress and protect mental health in complete privacy",
+        "ld2": "improve writing skills, organize goals, and preserve meaningful memories"
+      },
+      "body1": {
+        "focus": "Lợi ích 1: Giải tỏa căng thẳng, chăm sóc sức khỏe tinh thần và có không gian riêng tư",
+        "frame": "Mở: First and foremost, people should recognize that keeping a personal diary is extremely advantageous to mental health | Ruột ĐOẠN 1 | Chốt: Clearly, emotional stress relief brings undeniable value in modern life.",
+        "point": "A very important point to consider is that writing down honest thoughts in a private notebook helps people relieve stress and reduce fatigue after a day of hard work. This means that instead of hiding worries inside or arguing impulsively, people can express their emotions freely without fearing judgment from others. Another point I would like to make is that journaling offers a quiet, cozy routine where our mind can slow down and think things through calmly. This is because of the fact that looking at our problems on paper makes it much easier to solve them peacefully.",
+        "example": "For instance, my brother was feeling stressed and exhausted during his final university year because of heavy exam pressure. Therefore, he decided to spend ten minutes every evening writing his worries and small wins in a notebook. As a result, he finally felt calmer, slept much better, and stayed positive before every test. If he had not started keeping a diary, he would not have managed his stress so well."
+      },
+      "body2": {
+        "focus": "Lợi ích 2: Rèn kỹ năng viết, phát triển bản thân và lưu giữ kỷ niệm đáng quý",
+        "frame": "Mở: Secondly, there are further arguments in support of the idea that keeping a diary promotes self-development and preserves precious memories | Ruột ĐOẠN 2 | Chốt: It is clear that personal growth and lasting memories play an important role.",
+        "point": "In fact, writing a few paragraphs every day allows our brain to exercise, improves vocabulary, and helps us track daily study or work goals clearly. This happens because when people write regularly about their mistakes and achievements, it easily leads to stronger self-discipline and clearer thinking. In addition, a diary becomes a warm keepsake that lets us look back on our youth, family moments, and personal growth years later.",
+        "example": "For example, I was struggling to express my ideas clearly in English writing two years ago. For this reason, I got to write a short five-sentence English diary entry every night before bed. If I had not kept that simple habit, I would not have been able to know how quickly my writing fluency and confidence could grow."
+      },
+      "conclusion": "In conclusion, I strongly believe that keeping a diary brings clear benefits, mainly because it helps relieve mental stress and supports personal growth and cherished memories. Therefore, both young students and busy adults should try spending a few quiet minutes writing each day.",
+      "reusedVocab": [
+        "advantageous to mental health",
+        "relieve stress and reduce fatigue",
+        "after a day of hard work",
+        "quiet, cozy environment",
+        "think things through calmly",
+        "stressed and exhausted",
+        "is a gateway to self-discovery and self-development",
+        "allow our brain to exercise",
+        "warm keepsake"
+      ],
+      "extraVocab": [
+        "[+] diary entry",
+        "[+] journaling",
+        "[+] writing fluency"
+      ]
+    }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "dthu11-writing-task1-3",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 29/11/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Task 1.3: Informal Email Inviting a Friend to Visit Your New House",
+    "Nội dung chi tiết": "You have recently moved into a new house, and your close friend sent you an email saying they want to come visit you soon. Write an informal email responding to your friend:\n\n- Tell your friend where your new house is located\n- Suggest the best means of transport and directions to get there\n- Share your plans for what you intend to do with the empty front yard of your new house",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-writing-task1-3",
+    "skill": "writing",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế DTHU 29/11/2026 (Ca 4)",
+    "title": "Task 1.3: Informal Email Inviting a Friend to Visit Your New House",
+    "content": "You have recently moved into a new house, and your close friend sent you an email saying they want to come visit you soon. Write an informal email responding to your friend:\n\n- Tell your friend where your new house is located\n- Suggest the best means of transport and directions to get there\n- Share your plans for what you intend to do with the empty front yard of your new house",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:37+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Give Location + Suggest Transport + Share Front Yard Plans",
+      "opening": {
+        "template": "Informal",
+        "fill": "my new house, how to get here easily, and my exciting plans for the front yard"
+      },
+      "body": [
+        {
+          "requirement": "Tell your friend where your new house is located",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I am genuinely thrilled to hear that you want to visit my new house! I would like to let you know that it is located in a peaceful neighborhood in District 7, about 20 minutes from the city center.",
+          "reason": "Moving here offers a quiet, cozy environment with lots of green trees, clean air, and friendly neighbors away from noisy main streets.",
+          "example": "My house is right next to a small local park and only five minutes on foot from a convenience store."
+        },
+        {
+          "requirement": "Suggest the best means of transport to get there",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "I believe you should take Bus number 20 from the central station or ride your motorbike here.",
+          "reason": "Taking the bus is cheap, environmentally friendly, and stress-free, while a motorbike is fast and flexible if you want to arrive anytime.",
+          "example": "If you take the bus, just get off at Sunrise Park stop and call me—I will walk out in two minutes to pick you up."
+        },
+        {
+          "requirement": "Share your plans for the empty front yard",
+          "frame": "D. Provide Information + Mẫu A-R-E Vườn rau",
+          "answer": "Regarding the empty yard in front of my house, I plan to turn it into a small organic vegetable garden with colorful flowers and a wooden tea table.",
+          "reason": "Growing fresh organic vegetables plays an essential role in maintaining our family's physical health, while green plants keep the house cool and give us a lovely space to relax and chat.",
+          "example": "I will plant green lettuce, fresh tomatoes, and roses so we can sit outside drinking iced tea when you visit next weekend."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "visiting my new house"
+      },
+      "reusedVocab": [
+        "I am genuinely thrilled to hear that you are planning to visit",
+        "I would like to let you know that",
+        "quiet, cozy environment",
+        "I believe you should",
+        "cheap, environmentally friendly, and stress-free",
+        "fast and flexible",
+        "Fresh organic vegetables play an essential role in maintaining our family's health",
+        "green lettuce and fresh tomatoes"
+      ],
+      "extraVocab": [
+        "[+] front yard",
+        "[+] wooden tea table",
+        "[+] bus stop"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "dthu11-writing-task2-3",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 29/11/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Task 2.3: Advantages and Disadvantages of Having Many Online Friends",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Thanks to social media and messaging apps, it is easier than ever to make hundreds of online friends from different places. While having a large online network can be exciting and helpful, it also carries certain drawbacks.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of having many online friends. Support your arguments with specific reasons and examples.",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-writing-task2-3",
+    "skill": "writing",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế DTHU 29/11/2026 (Ca 4)",
+    "title": "Task 2.3: Advantages and Disadvantages of Having Many Online Friends",
+    "content": "Read the following statement:\n\n\"Thanks to social media and messaging apps, it is easier than ever to make hundreds of online friends from different places. While having a large online network can be exciting and helpful, it also carries certain drawbacks.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of having many online friends. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:38+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Positive or Negative / Adv-Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + Trục Knowledge & Social + Câu #11 (An ninh mạng) + 24 cụm từ đa năng (#14, #23)",
+      "intro": {
+        "debai": "having many online friends",
+        "ld1": "meet like-minded people worldwide and broaden cultural knowledge",
+        "ld2": "shallow relationships, less face-to-face interaction, and online safety risks"
+      },
+      "body1": {
+        "focus": "Ưu điểm: Dễ kết bạn cùng sở thích khắp nơi, học hỏi văn hóa & ngoại ngữ và nhận hỗ trợ nhanh",
+        "frame": "Mở: On the one hand, having many online friends brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make online friendships appealing to many people.",
+        "point": "A very important point to consider is that social media lets people easily meet like-minded people from different cities and countries without travel costs. This means that users can broaden their horizons, practice foreign languages, and gain a deeper understanding of different cultures right from home. Another point I would like to make is that a large online network can provide useful advice and encouragement quickly. This is because of the fact that online study or hobby groups allow members to share free learning materials and help solve daily problems fast.",
+        "example": "For instance, my brother was quite shy at school and had nobody nearby to practice speaking English with. Therefore, he decided to join an international language exchange group online. As a result, he finally made supportive online friends from Japan and Canada and improved his English fluency rapidly. If he had not made friends online, he would not have gained so much confidence."
+      },
+      "body2": {
+        "focus": "Nhược điểm: Mối quan hệ hời hợt, giảm giao tiếp thực tế và nguy cơ lừa đảo/mất an toàn mạng",
+        "frame": "Mở: On the other hand, the disadvantages of having too many online friends are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that online security risks and reduced real-life connection can create serious drawbacks if ignored.",
+        "point": "In fact, online friendships are often shallow and reduce face-to-face interaction with real family and close friends around us. This happens because when people spend hours chatting with hundreds of internet acquaintances, it easily leads to loneliness when they face real-life troubles and need genuine help. In addition, adding strangers online creates serious cyber safety risks because bad people can fake profiles, steal personal information, or trick users into losing money.",
+        "example": "For example, I was accepting almost every friend request on Facebook two years ago just to have a big friend list. For this reason, I got to receive spam links and even a fake message asking to borrow money from a hacked account. If I had not cleaned up my friend list and stayed careful, I would not have been able to know how risky trusting online strangers can be."
+      },
+      "conclusion": "In conclusion, having many online friends brings both pros and cons. While people can benefit from wider cultural knowledge and helpful study networks, they also need to handle online risks and weaker real-life bonds. Therefore, users should stay careful with personal details and balance online chatting with warm face-to-face friendships.",
+      "reusedVocab": [
+        "meet like-minded people",
+        "broaden their horizons",
+        "deeper understanding of people, culture, and tradition",
+        "face-to-face interaction",
+        "Sharing private details online or clicking strange links allows cyber criminals to steal bank accounts and personal identities easily",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] fake profiles",
+        "[+] friend request",
+        "[+] language exchange"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "dthu11-writing-task1-4",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 11/2026 (Ca bổ sung)",
+    "Tiêu đề đề bài": "Task 1.4: Informal Email Recommending Interesting Places in Your City",
+    "Nội dung chi tiết": "You have received an email from your close friend who is planning to visit your city next month and wants to know about the most interesting places to explore there. Write an informal email responding to your friend:\n\n- Express your excitement about their upcoming visit to your city\n- Recommend two or three interesting places to visit and explain why they are special\n- Suggest local dishes to try and practical tips for getting around the city",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-writing-task1-4",
+    "skill": "writing",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế DTHU 11/2026 (Ca bổ sung)",
+    "title": "Task 1.4: Informal Email Recommending Interesting Places in Your City",
+    "content": "You have received an email from your close friend who is planning to visit your city next month and wants to know about the most interesting places to explore there. Write an informal email responding to your friend:\n\n- Express your excitement about their upcoming visit to your city\n- Recommend two or three interesting places to visit and explain why they are special\n- Suggest local dishes to try and practical tips for getting around the city",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:05+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Welcome Friend + Recommend City Attractions + Food & Transport Tips",
+      "opening": {
+        "template": "Informal",
+        "fill": "interesting places to visit and fun things to do during your trip to my city"
+      },
+      "body": [
+        {
+          "requirement": "Express excitement about their upcoming visit",
+          "frame": "K. Informal Chunks (Bạn sắp ghé thăm quê hương)",
+          "answer": "I am genuinely thrilled to hear that you are planning to visit my hometown next month! I cannot wait to show you around.",
+          "reason": "Meeting up again through face-to-face interaction will help us catch up happily and make unforgettable memories together.",
+          "example": "Let me know your exact arrival time so I can pick you up from the bus station."
+        },
+        {
+          "requirement": "Recommend interesting places to visit in your city",
+          "frame": "G. Provide Instruction / Suggestion + D. Provide Information",
+          "answer": "There are two famous places that I believe you should visit first: our picturesque riverside park and the local history museum in the city center.",
+          "reason": "The riverside park offers fresh air and relaxing sunset views, while the museum gives you a deeper understanding of our local culture and tradition.",
+          "example": "We can visit the museum in the cool morning and walk along the river at 5:00 PM to take meaningful photos together."
+        },
+        {
+          "requirement": "Suggest local dishes and practical tips for getting around",
+          "frame": "K. Informal Chunks (Ẩm thực & Trang phục) + G. Suggestion",
+          "answer": "When it comes to food, you certainly shouldn't miss Pho and our local noodle soup—the flavors are absolutely authentic. Also, don't forget to pack light clothes and comfortable shoes.",
+          "reason": "Our weather is warm, and renting a motorbike or taking city buses fits comfortably within a student's budget without wasting money on expensive taxis.",
+          "example": "On Saturday night, I will take you to my favorite street food market where everything is delicious and super affordable."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your upcoming visit to my city"
+      },
+      "reusedVocab": [
+        "I am genuinely thrilled to hear that you are planning to visit my hometown!",
+        "face-to-face interaction",
+        "I believe you should",
+        "picturesque",
+        "deeper understanding of local culture and tradition",
+        "When it comes to food, you certainly shouldn't miss Pho. The flavors are absolutely authentic",
+        "don't forget to pack light clothes",
+        "fit comfortably within a student's budget"
+      ],
+      "extraVocab": [
+        "[+] riverside park",
+        "[+] street food market",
+        "[+] arrival time"
+      ]
+    }
+  },
+  {
+    "STT": "8",
+    "Mã câu hỏi": "dthu11-writing-task2-4",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 11/2026 (Ca bổ sung)",
+    "Tiêu đề đề bài": "Task 2.4: Discussion on Saving Water in Daily Life",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Clean fresh water is becoming scarcer in many parts of the world. While many people believe that individual water-saving habits make a big difference in protecting water resources, others argue that small household efforts are not very effective compared to strict action by factories and governments.\"\n\nWrite an essay to an educated reader discussing the effectiveness, benefits, and challenges of saving water, and give your own opinion. Support your arguments with specific reasons and examples.",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-writing-task2-4",
+    "skill": "writing",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế DTHU 11/2026 (Ca bổ sung)",
+    "title": "Task 2.4: Discussion on Saving Water in Daily Life",
+    "content": "Read the following statement:\n\n\"Clean fresh water is becoming scarcer in many parts of the world. While many people believe that individual water-saving habits make a big difference in protecting water resources, others argue that small household efforts are not very effective compared to strict action by factories and governments.\"\n\nWrite an essay to an educated reader discussing the effectiveness, benefits, and challenges of saving water, and give your own opinion. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:06+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Discuss both views",
+      "reusedSource": "Dạng 1 (Discuss both views) + Ruột ĐOẠN 1 & ĐOẠN 2 + 24 cụm từ đa năng (#11, #13) + Khung B (Practical Solution)",
+      "intro": {
+        "debai": "saving water in daily life",
+        "ld1": "protect limited clean water resources and cut monthly household utility bills",
+        "ld2": "require both everyday citizen habits and strict government rules on big industries"
+      },
+      "body1": {
+        "focus": "Lợi ích & hiệu quả của tiết kiệm nước cá nhân: Bảo vệ nguồn nước sạch, giảm hóa đơn và nâng cao ý thức cộng đồng",
+        "frame": "Mở: First and foremost, people should recognize why everyday water-saving habits are effective and beneficial | Ruột ĐOẠN 1 | Chốt: Clearly, daily household water conservation brings practical value.",
+        "point": "A very important point to consider is that simple daily actions like turning off taps while brushing teeth and fixing leaking pipes save millions of liters of clean water when millions of families do them together. This means that raising the public's awareness of conserving water directly protects natural rivers and helps cities avoid shortages during hot dry seasons. Another point I would like to make is that saving water lowers monthly water and electricity bills. This is because of the fact that less water use also reduces the energy needed to pump and clean household water.",
+        "example": "For instance, my brother used to leave the shower running for twenty minutes every evening and paid high utility bills. Therefore, he decided to take shorter showers and reuse clean vegetable-washing water for his balcony plants. As a result, he finally cut his monthly water bill by 30% and kept his home garden green. If he had not changed his daily habit, he would not have seen how easy saving water is."
+      },
+      "body2": {
+        "focus": "Hạn chế & thách thức: Hành động cá nhân đơn lẻ chưa đủ vì nhà máy, nông nghiệp và cơ sở hạ tầng mới tiêu thụ lượng nước khổng lồ",
+        "frame": "Mở: On the other hand, there are strong arguments showing why personal efforts alone face clear limits without larger action | Ruột ĐOẠN 2 | Chốt: It is clear that saving water works best when individuals and local authorities act together.",
+        "point": "In fact, factories, big farms, and broken public water pipes waste far more water than ordinary families ever use at home. This happens because when industrial companies dump dirty waste into rivers or ignore water recycling systems, it easily leads to severe water pollution and scarcity across whole regions. In addition, weak public awareness and busy modern lifestyles make some people forget to turn off faucets or ignore minor leaks.",
+        "example": "For example, in many big cities today, old underground pipes leak clean water every day while nearby rivers suffer from factory pollution. If this issue is ignored by local authorities and large businesses, household water saving alone will not be enough to solve future shortages."
+      },
+      "conclusion": "In conclusion, although household water saving has limits on its own, I believe it is truly effective when combined with strong industrial rules because it protects clean water and lowers living costs. Therefore, both citizens and local authorities need to take steady, practical actions to conserve water in the long run.",
+      "reusedVocab": [
+        "raise the public's awareness of conserving water",
+        "should be involved in environmental protection",
+        "local authorities and communities",
+        "take steady, practical actions in the long run",
+        "weak public awareness"
+      ],
+      "extraVocab": [
+        "[+] leaking pipes",
+        "[+] water bills",
+        "[+] dry seasons"
+      ]
+    }
   }
 ]
 

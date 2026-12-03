@@ -1,0 +1,209 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "hnue02-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HNUE 08/02/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 1: Colors & Personal Preferences",
+    "Nội dung chi tiết": "1. Do you prefer the color black or white? Why?\n2. What does your choice of color usually depend on?\n3. Do you think colors can reflect a person's mood or feelings?",
+    "Mã trường": "HNUE",
+    "Đợt thi": "02/2026",
+    "id": "hnue02-speaking-part1-1",
+    "skill": "speaking",
+    "school": "HNUE",
+    "batch": "02/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HNUE 08/02/2026 (Sáng)",
+    "title": "Topic 1: Colors & Personal Preferences",
+    "content": "1. Do you prefer the color black or white? Why?\n2. What does your choice of color usually depend on?\n3. Do you think colors can reflect a person's mood or feelings?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:16+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Colors",
+      "reusedSource": "Trục Mental health + Trục Peace & Privacy + Bộ đề 2 (Weather & Mood)",
+      "questions": [
+        {
+          "q": "Do you prefer the color black or white? Why?",
+          "pillar": "Peace & Privacy",
+          "answer": "Personally, I prefer white over black because it looks clean, bright, and peaceful.",
+          "reason": "Wearing or seeing white is advantageous to my mental health since it makes me feel fresh and calm, and white shirts are very cool to wear in hot Vietnamese weather.",
+          "example": "Most of my school shirts and the walls of my bedroom are white because they make small spaces feel wider and brighter."
+        },
+        {
+          "q": "What does your choice of color usually depend on?",
+          "pillar": "Mental health",
+          "answer": "My choice of color usually depends on the occasion, the weather, and my mood on that day.",
+          "reason": "For formal events or hot sunny days I pick neat, light shades to stay comfortable, while on cold winter days I prefer warm dark jackets.",
+          "example": "For instance, I always wear a bright red or yellow shirt during the Tet holiday for good luck, but I choose simple white or navy blue for exams."
+        },
+        {
+          "q": "Do you think colors can reflect a person's mood or feelings?",
+          "pillar": "Mental health",
+          "answer": "Yes, I think colors strongly reflect and also affect people's emotions and moods.",
+          "reason": "When people feel happy and energetic, they often pick bright, lively colors, whereas when they feel down or tired, they tend to wear dark grey or black.",
+          "example": "For example, whenever I feel stressed after a busy week, putting on a soft light-blue T-shirt helps lift up my mood."
+        }
+      ],
+      "reusedVocab": [
+        "advantageous to my mental health",
+        "feel refreshed and peaceful",
+        "boiling-hot weather",
+        "Tet holiday",
+        "feel happy and energetic",
+        "feel down",
+        "lift up my mood"
+      ],
+      "extraVocab": [
+        "[+] formal events",
+        "[+] light shades",
+        "[+] neat look"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "hnue02-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HNUE 08/02/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Advising a Friend on Choosing a New Company",
+    "Nội dung chi tiết": "Situation: Your friend is applying for a new job and asks for your advice on the most important factor when choosing a new company. There are three factors to consider:\n- Safety at the workplace (an toàn nơi làm việc)\n- High salary (mức lương cao)\n- Promotion opportunity (cơ hội thăng tiến)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "HNUE",
+    "Đợt thi": "02/2026",
+    "id": "hnue02-speaking-part2-1",
+    "skill": "speaking",
+    "school": "HNUE",
+    "batch": "02/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HNUE 08/02/2026 (Sáng)",
+    "title": "Part 2 - Situation 1: Advising a Friend on Choosing a New Company",
+    "content": "Situation: Your friend is applying for a new job and asks for your advice on the most important factor when choosing a new company. There are three factors to consider:\n- Safety at the workplace (an toàn nơi làm việc)\n- High salary (mức lương cao)\n- Promotion opportunity (cơ hội thăng tiến)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:17+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My friend is applying for a new job and asks for my advice on the most important factor when choosing a new company.",
+      "chosen": {
+        "option": "Promotion opportunity",
+        "khen1Code": "KHEN-3",
+        "khen1Text": "because joining a company with clear career growth gives my friend real motivation to work hard every day and build a bright long-term future.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Having strong promotion opportunities brings both fast skill growth and much higher income in the long run.",
+          "reason": "When a company offers training and clear paths to higher positions, my friend can learn leadership skills, broaden professional knowledge, and naturally earn a better salary to improve their living standard.",
+          "example": "For example, starting as a junior employee in a growing tech company where hard workers can become team leaders within two years is far better than staying in a dead-end job."
+        },
+        "khen3Code": "KHEN-3",
+        "khen3Text": "a safe and practical environment to gain real working experience, build confidence, and get ready for a stable, rewarding career."
+      },
+      "rejected": [
+        {
+          "option": "High salary",
+          "cheCode": "CUSTOM",
+          "reason": "choosing a job only for a high starting salary often means extreme overtime, heavy pressure, and no room to learn new skills, so my friend could easily burn out or get replaced later."
+        },
+        {
+          "option": "Safety at the workplace",
+          "cheCode": "DEFAULT",
+          "reason": "basic workplace safety is already a legal requirement that almost every normal office company provides, so it should not be the only deciding factor when comparing good job offers."
+        }
+      ],
+      "reusedVocab": [
+        "improve people's living standard",
+        "a safe and practical environment to gain real working experience, build confidence, and get ready for a stable career",
+        "People who train diligently are more likely to do well in their field",
+        "work overtime"
+      ],
+      "extraVocab": [
+        "[+] career growth",
+        "[+] dead-end job",
+        "[+] legal requirement"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "hnue02-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HNUE 08/02/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Benefits of Recycling",
+    "Nội dung chi tiết": "Topic: Benefits of recycling\nSuggestions:\n- Protecting the environment and reducing waste (bảo vệ môi trường & giảm rác thải)\n- Saving natural resources and energy (tiết kiệm tài nguyên & năng lượng)\n- Raising public awareness and saving money (nâng cao ý thức cộng đồng & tiết kiệm chi phí)\n- [Your own ideas]\n\nFollow-up questions:\n1. How have you practiced recycling in your daily life?\n2. What should the government do to promote recycling?\n3. Why are some people still indifferent to recycling?",
+    "Mã trường": "HNUE",
+    "Đợt thi": "02/2026",
+    "id": "hnue02-speaking-part3-1",
+    "skill": "speaking",
+    "school": "HNUE",
+    "batch": "02/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế HNUE 08/02/2026 (Sáng)",
+    "title": "Part 3 - Topic 1: Benefits of Recycling",
+    "content": "Topic: Benefits of recycling\nSuggestions:\n- Protecting the environment and reducing waste (bảo vệ môi trường & giảm rác thải)\n- Saving natural resources and energy (tiết kiệm tài nguyên & năng lượng)\n- Raising public awareness and saving money (nâng cao ý thức cộng đồng & tiết kiệm chi phí)\n- [Your own ideas]\n\nFollow-up questions:\n1. How have you practiced recycling in your daily life?\n2. What should the government do to promote recycling?\n3. Why are some people still indifferent to recycling?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:18+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "environment",
+      "coreTopic": "benefits of recycling",
+      "mindmapPoints": [
+        {
+          "cue": "Protecting the environment and reducing waste",
+          "wordForm": "V / V-ing",
+          "sentence": "Recycling plays an essential role in protecting our environment and reducing landfill waste.",
+          "expand": "because turning old plastic, paper, and electronics into useful items combats pollution and prevents toxic trash from damaging natural habitats.",
+          "impact": "Therefore, it is good for keeping our cities cleaner and our planet greener."
+        },
+        {
+          "cue": "Saving natural resources and energy",
+          "wordForm": "V / V-ing",
+          "sentence": "Recycling helps save valuable natural resources and reduces energy use.",
+          "expand": "For example, recycling used paper saves thousands of forest trees, and recycling aluminum cans uses far less electricity than mining new metal.",
+          "impact": "Clearly, it is beneficial to long-term sustainable development."
+        },
+        {
+          "cue": "Raising public awareness and saving money",
+          "wordForm": "V / V-ing",
+          "sentence": "Building a recycling habit raises public awareness and saves money for families and factories.",
+          "expand": "This is because reusing glass jars, tote bags, and recycled raw materials cuts production costs and encourages citizens to care more about nature.",
+          "impact": "So, it has positive effects on both economic efficiency and community responsibility."
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "How have you practiced recycling in your daily life?",
+          "formula": "what",
+          "answer": "There are some simple recycling habits I follow every day, such as sorting plastic bottles, reusing paper, and bringing cloth bags to the market.",
+          "reason": "While governments play a crucial role, individuals can also make a difference through small daily actions.",
+          "example": "For example, at home I separate cardboard boxes and plastic bottles into a neat bag and give them to local recyclers every weekend."
+        },
+        {
+          "q": "What should the government do to promote recycling?",
+          "formula": "should/how",
+          "answer": "I think citizens and local authorities need to work together to promote recycling effectively.",
+          "reason": "Local authorities should place clear color-coded recycling bins on every street, run practical awareness campaigns in schools, and enforce fair waste-sorting policies.",
+          "example": "For instance, offering small supermarket vouchers when citizens drop off old bottles or e-waste motivates everyone to participate."
+        },
+        {
+          "q": "Why are some people still indifferent to recycling?",
+          "formula": "what",
+          "answer": "There are some clear reasons, such as busy daily lifestyles, lack of convenient bins, and weak environmental awareness.",
+          "reason": "Many busy people feel sorting trash takes extra time, and when they see garbage trucks mixing sorted bins together, they lose trust and stop trying.",
+          "example": "For example, if an apartment building only provides one big trash chute without separate recycling bins, most residents simply throw everything together."
+        }
+      ],
+      "reusedVocab": [
+        "plays an essential role in",
+        "reducing plastic use and recycling can help combat pollution",
+        "damage natural habitats",
+        "While governments play a crucial role, individuals can also make a difference",
+        "local authorities and communities should improve public facilities, run clear awareness campaigns, and apply fair rules",
+        "weak public awareness"
+      ],
+      "extraVocab": [
+        "[+] landfill waste",
+        "[+] color-coded bins",
+        "[+] waste sorting"
+      ]
+    }
+  }
+]

@@ -480,5 +480,133 @@
         "face-to-face interaction"
       ]
     }
+  },
+  {
+    "STT": "9",
+    "Mã câu hỏi": "ajc11-writing-task1-5",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 07/11/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Task 1.5: Informal Email Replying to Josh About Moving to a New House",
+    "Nội dung chi tiết": "You have received an email from your close friend, Josh, telling you that he has just moved into a new house in a different neighborhood. Read part of his email:\n\n\"I finally moved into my new house last week! It feels quite busy unpacking everything and getting used to a new area. Could you share some advice on how to settle into a new neighborhood quickly? Also, what simple ways would you suggest to decorate my new living room? Would you like to come over for dinner next weekend?\"\n\nWrite an informal email responding to Josh.",
+    "Mã trường": "AJC",
+    "Đợt thi": "11/2026",
+    "id": "ajc11-writing-task1-5",
+    "skill": "writing",
+    "school": "AJC",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế AJC 07/11/2026 (Chiều - Ca 2)",
+    "title": "Task 1.5: Informal Email Replying to Josh About Moving to a New House",
+    "content": "You have received an email from your close friend, Josh, telling you that he has just moved into a new house in a different neighborhood. Read part of his email:\n\n\"I finally moved into my new house last week! It feels quite busy unpacking everything and getting used to a new area. Could you share some advice on how to settle into a new neighborhood quickly? Also, what simple ways would you suggest to decorate my new living room? Would you like to come over for dinner next weekend?\"\n\nWrite an informal email responding to Josh.",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:14+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Congratulate Josh + Advise on Settling In & Decorating + Accept Dinner Invitation",
+      "opening": {
+        "template": "Informal",
+        "fill": "congratulating you on your new house and sharing a few tips to help you settle in"
+      },
+      "body": [
+        {
+          "requirement": "Congratulate Josh and advise on settling into the new neighborhood",
+          "frame": "K. Informal Chunks (Động viên chuyển nơi ở mới) + G. Suggestion",
+          "answer": "I'm so happy to hear about your new house! Life can be quite hectic at first, but things always get smoother with time. Why don't you walk around the block in the evening and say hello to your next-door neighbors?",
+          "reason": "Friendly face-to-face interaction helps you adjust and adapt to the new environment quickly and build a strong sense of belonging.",
+          "example": "You can also visit the local market or nearby coffee shop on Sunday morning to find convenient places for daily shopping."
+        },
+        {
+          "requirement": "Suggest simple ways to decorate his new living room",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two simple decorating suggestions that I would like to make: add a few green indoor plants and hang warm light curtains or family photos on the wall.",
+          "reason": "Plants and soft warm lights fit comfortably within your budget and immediately create a quiet, cozy environment where you can relieve stress after work.",
+          "example": "A small potted tree next to the sofa and two colorful cushions will make your living room look bright and welcoming."
+        },
+        {
+          "requirement": "Respond to his dinner invitation next weekend",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I would definitely love to come over for dinner next Saturday evening at 6:30 PM! Let me bring a fresh fruit cake and some drinks as a small housewarming gift.",
+          "reason": "Sharing a home-cooked meal together is the best way to celebrate your new home and catch up comfortably.",
+          "example": "Just text me your new address and let me know if I should arrive early to help you cook."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your new house and our dinner next weekend"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "Life can be quite hectic at first, but things always get smoother with time",
+        "Why don't you",
+        "adjust and adapt to the social environment",
+        "build a strong sense of belonging through face-to-face interaction",
+        "There are two suggestions that I would like to make",
+        "fit comfortably within my budget",
+        "quiet, cozy environment",
+        "relieve stress"
+      ],
+      "extraVocab": [
+        "[+] housewarming gift",
+        "[+] indoor plants",
+        "[+] unpack"
+      ]
+    }
+  },
+  {
+    "STT": "10",
+    "Mã câu hỏi": "ajc11-writing-task2-5",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 07/11/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Task 2.5: Advantages and Disadvantages of Using Motorbikes",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Motorbikes remain one of the most popular means of personal transport in many developing cities. While riders praise their convenience and affordability, others worry about their negative impacts on traffic safety and the environment.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of using motorbikes in daily life. Support your arguments with specific reasons and examples.",
+    "Mã trường": "AJC",
+    "Đợt thi": "11/2026",
+    "id": "ajc11-writing-task2-5",
+    "skill": "writing",
+    "school": "AJC",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế AJC 07/11/2026 (Chiều - Ca 2)",
+    "title": "Task 2.5: Advantages and Disadvantages of Using Motorbikes",
+    "content": "Read the following statement:\n\n\"Motorbikes remain one of the most popular means of personal transport in many developing cities. While riders praise their convenience and affordability, others worry about their negative impacts on traffic safety and the environment.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of using motorbikes in daily life. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:15+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Positive or Negative / Adv-Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + Mini-essay #6 (Electric Vehicles) + 24 cụm từ đa năng (#18, #21)",
+      "intro": {
+        "debai": "using motorbikes for daily travel",
+        "ld1": "travel quickly, flexibly, and affordably through busy streets",
+        "ld2": "air pollution, traffic noise, and higher risk of road accidents"
+      },
+      "body1": {
+        "focus": "Ưu điểm: Tiện lợi, linh hoạt qua đường nhỏ và chi phí mua, đổ xăng, gửi xe vừa túi tiền",
+        "frame": "Mở: On the one hand, using motorbikes brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make motorbikes appealing to many people.",
+        "point": "A very important point to consider is that motorbikes are fast, flexible, and convenient for busy people in modern-day society. This means that commuters can easily move through narrow alleys, choose their own routes, and park almost anywhere without circling blocks like car drivers. Another point I would like to make is that motorbikes fit comfortably within an average family's budget. This is because of the fact that their purchase price, fuel costs, and parking fees are much cheaper than owning a private car.",
+        "example": "For instance, my brother was spending too much money on ride-hailing cars to commute to university every morning. Therefore, he decided to buy a small secondhand motorbike. As a result, he finally cut his monthly travel expenses in half and never arrived late for morning classes. If he had not switched to a motorbike, he would not have saved so much time and money."
+      },
+      "body2": {
+        "focus": "Nhược điểm: Khí thải gây ô nhiễm không khí, tiếng ồn đô thị và nguy cơ tai nạn giao thông cao",
+        "frame": "Mở: On the other hand, the disadvantages of using motorbikes are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that air pollution and road safety risks can create serious drawbacks if ignored.",
+        "point": "In fact, millions of traditional gasoline motorbikes release a huge amount of harmful exhaust fumes and loud engine noise every day. This happens because when streets are packed with motorbikes during rush hour, it easily leads to severe air pollution and breathing problems for city residents. In addition, riding a motorbike offers very little physical protection in heavy rain or collisions, leading to a high rate of road injuries.",
+        "example": "For example, many residents in big cities often suffer from thick exhaust smoke and dangerous traffic jams every evening at 5:30 PM. If this issue is ignored, urban air quality and road safety will continue to get worse."
+      },
+      "conclusion": "In conclusion, using motorbikes brings both pros and cons. While people can benefit from low costs, easy parking, and flexible travel, they also need to handle air pollution and traffic safety risks. Therefore, both citizens and local authorities should encourage electric motorbikes and better public transport in the long run.",
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "fit comfortably within an average family's budget",
+        "traditional gasoline vehicles have released a huge amount of harmful exhaust fumes",
+        "air pollution",
+        "switch to electric vehicles",
+        "local authorities"
+      ],
+      "extraVocab": [
+        "[+] narrow alleys",
+        "[+] rush hour",
+        "[+] road injuries"
+      ]
+    }
   }
 ]

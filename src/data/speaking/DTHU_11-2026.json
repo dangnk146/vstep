@@ -215,6 +215,726 @@
         "[+] workplace trust"
       ]
     }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "dthu11-speaking-part1-2",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 29/11/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Topic 2: Books & Reading Habits",
+    "Nội dung chi tiết": "1. Do you like reading books in your free time?\n2. What kind of books do you enjoy reading the most?\n3. Do you think it is important for children to read books?",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-speaking-part1-2",
+    "skill": "speaking",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế DTHU 29/11/2026 (Ca 2)",
+    "title": "Topic 2: Books & Reading Habits",
+    "content": "1. Do you like reading books in your free time?\n2. What kind of books do you enjoy reading the most?\n3. Do you think it is important for children to read books?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:29+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Books & Reading",
+      "reusedSource": "Bộ đề 4 (Reading Books) + Trục Mental health + Trục Broaden knowledge",
+      "questions": [
+        {
+          "q": "Do you like reading books in your free time?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Yes, I am a big fan of reading books in my spare time, especially before going to sleep.",
+          "reason": "Reading is advantageous to my mental health because it helps me relax my mind, recharge my batteries, and reduce stress after a busy day.",
+          "example": "I usually dive into the world of a book for thirty minutes every night in my quiet bedroom."
+        },
+        {
+          "q": "What kind of books do you enjoy reading the most?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I enjoy reading short novels, comic books, and practical self-help books the most.",
+          "reason": "They are easy and interesting to read, help me build a richer vocabulary, and give me a deeper understanding of people, culture, and life.",
+          "example": "Harry Potter was a beloved part of my childhood, and nowadays I often buy short English novels at the local bookstore."
+        },
+        {
+          "q": "Do you think it is important for children to read books?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Certainly, reading books plays an essential role in children's growth and education.",
+          "reason": "It allows children's brains to exercise, broadens their horizons early, and keeps them away from too much smartphone screen time.",
+          "example": "Parents can encourage this habit by reading bedtime stories with their kids and taking them to bookstores at the weekend."
+        }
+      ],
+      "reusedVocab": [
+        "a big fan of reading",
+        "in my spare time",
+        "advantageous to my mental health",
+        "relax my mind",
+        "recharge my batteries",
+        "reduce stress",
+        "dive into the world of a book",
+        "richer vocabulary",
+        "deeper understanding of people and culture",
+        "allow their brain to exercise",
+        "broaden their horizons"
+      ],
+      "extraVocab": [
+        "[+] bedtime stories",
+        "[+] self-help books"
+      ]
+    }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "dthu11-speaking-part1-3",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 29/11/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Topic 3: Living in the Countryside",
+    "Nội dung chi tiết": "1. Have you ever lived in or visited the countryside?\n2. What do you like most about the countryside?\n3. Would you like to live in the countryside in the future? Why or why not?",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-speaking-part1-3",
+    "skill": "speaking",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế DTHU 29/11/2026 (Ca 2)",
+    "title": "Topic 3: Living in the Countryside",
+    "content": "1. Have you ever lived in or visited the countryside?\n2. What do you like most about the countryside?\n3. Would you like to live in the countryside in the future? Why or why not?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:30+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Countryside",
+      "reusedSource": "Bộ đề 2 (Hometown: City vs Countryside) + Trục Peace & Privacy + Trục Physical health",
+      "questions": [
+        {
+          "q": "Have you ever lived in or visited the countryside?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Yes, I grew up in a peaceful rural area, and I still visit my grandparents' countryside hometown every Tet holiday.",
+          "reason": "Returning there is always refreshing because I can enjoy green rice fields, fresh air, and warm family reunions.",
+          "example": "Last summer, I stayed at my grandparents' house for a week and went fishing with my cousins."
+        },
+        {
+          "q": "What do you like most about the countryside?",
+          "pillar": "Peace & Privacy",
+          "answer": "What I like most about the countryside is its peaceful atmosphere, friendly people, and fresh local food.",
+          "reason": "Unlike noisy, polluted big cities, the countryside offers a quiet, cozy environment where people can relieve stress, breathe clean air, and enjoy kind, hospitable neighbors.",
+          "example": "In the morning, I love walking along quiet village roads and eating fresh fruit picked directly from the garden."
+        },
+        {
+          "q": "Would you like to live in the countryside in the future? Why or why not?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Right now I prefer working in the city, but I would love to live in the countryside when I retire.",
+          "reason": "At a young age, the countryside has limited job opportunities and fewer modern services, whereas in old age its lower living expenses and clean air are ideal for physical and mental health.",
+          "example": "I dream of having a small house with a vegetable garden in my hometown once I finish my career."
+        }
+      ],
+      "reusedVocab": [
+        "peaceful rural area",
+        "Tet holiday / family reunion",
+        "kind, helpful, friendly, hospitable",
+        "fresh local food",
+        "quiet, cozy environment",
+        "relieve stress",
+        "limited job opportunities",
+        "lack of services",
+        "physical and mental health"
+      ],
+      "extraVocab": [
+        "[+] rice fields",
+        "[+] village roads"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "dthu11-speaking-part3-2",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 29/11/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Part 3 - Topic 2: Causes of Employees Losing Their Jobs",
+    "Nội dung chi tiết": "Topic: Causes of employees losing their jobs\nSuggestions:\n- Poor work attitude and lack of responsibility (thái độ làm việc kém)\n- Refusing to learn new skills or adapt to technology (không cập nhật kỹ năng mới)\n- Economic difficulties and company downsizing (khó khăn kinh tế & cắt giảm nhân sự)\n- [Your own ideas]\n\nFollow-up questions:\n1. How does losing a job affect a person and their family?\n2. What should employees do to avoid being replaced at work?\n3. Should companies support workers with training before deciding to lay them off?",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-speaking-part3-2",
+    "skill": "speaking",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế DTHU 29/11/2026 (Ca 2)",
+    "title": "Part 3 - Topic 2: Causes of Employees Losing Their Jobs",
+    "content": "Topic: Causes of employees losing their jobs\nSuggestions:\n- Poor work attitude and lack of responsibility (thái độ làm việc kém)\n- Refusing to learn new skills or adapt to technology (không cập nhật kỹ năng mới)\n- Economic difficulties and company downsizing (khó khăn kinh tế & cắt giảm nhân sự)\n- [Your own ideas]\n\nFollow-up questions:\n1. How does losing a job affect a person and their family?\n2. What should employees do to avoid being replaced at work?\n3. Should companies support workers with training before deciding to lay them off?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:31+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "causes of employees losing their jobs",
+      "mindmapPoints": [
+        {
+          "cue": "Poor work attitude and lack of responsibility",
+          "wordForm": "Adj+N",
+          "sentence": "Showing a poor work attitude and missing deadlines easily causes employees to lose their jobs.",
+          "expand": "because workers who come late, ignore rules, or refuse to cooperate with teammates reduce overall team productivity and make employers lose trust.",
+          "impact": "Therefore, it has negative effects on their career stability."
+        },
+        {
+          "cue": "Refusing to learn new skills or adapt to technology",
+          "wordForm": "V / V-ing",
+          "sentence": "Refusing to learn new skills makes workers very easy to replace during company layoffs.",
+          "expand": "For example, in modern offices, employees who cannot keep pace with new software or AI tools fall behind younger colleagues who work faster.",
+          "impact": "Clearly, it is harmful to their long-term job security."
+        },
+        {
+          "cue": "Economic difficulties and company downsizing",
+          "wordForm": "N",
+          "sentence": "Economic slowdowns force many businesses to cut costs and reduce their staff.",
+          "expand": "This is because when a company has fewer customers and lower profits, managers have to close departments even if employees work hard.",
+          "impact": "So, it creates unexpected financial problems for many families."
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "How does losing a job affect a person and their family?",
+          "formula": "what",
+          "answer": "There are some serious effects, such as sudden financial worry, mental stress, and lower living standards.",
+          "reason": "Without a monthly paycheck, parents struggle to pay rent, school fees, and food bills, which can easily cause anxiety and family conflicts.",
+          "example": "For example, when my uncle lost his factory job last year, his whole family had to cut daily spending for three months until he found new work."
+        },
+        {
+          "q": "What should employees do to avoid being replaced at work?",
+          "formula": "should/how",
+          "answer": "I think employees should train diligently, keep a positive attitude, and keep upgrading their skills.",
+          "reason": "People who learn new technology, communicate well, and solve problems independently are much more valuable to any company.",
+          "example": "For instance, taking a short evening course in English or data tools helps office workers stay competitive and confident."
+        },
+        {
+          "q": "Should companies support workers with training before deciding to lay them off?",
+          "formula": "do you think",
+          "answer": "Yes, I think companies and employers should offer skill training and fair support whenever possible.",
+          "reason": "Helping loyal staff adapt to new roles saves recruitment costs and builds a strong sense of belonging across the whole workplace.",
+          "example": "For example, instead of firing older clerks when new software arrives, a company can hold a two-week training workshop for them."
+        }
+      ],
+      "reusedVocab": [
+        "Refusing to learn new skills or showing a poor work attitude makes young workers easy to replace during company layoffs",
+        "keep pace with the fast-paced development of modern science",
+        "improve productivity",
+        "People who train diligently are more likely to do well in their field",
+        "solve daily problems independently",
+        "build a strong sense of belonging",
+        "companies and employers"
+      ],
+      "extraVocab": [
+        "[+] company downsizing",
+        "[+] job security",
+        "[+] training workshop"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "dthu11-speaking-part1-4",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 29/11/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Topic 4: Family",
+    "Nội dung chi tiết": "1. Do you live in a big family or a small family?\n2. What activities do you usually enjoy doing with your family?\n3. Who are you closest to in your family, and why?",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-speaking-part1-4",
+    "skill": "speaking",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế DTHU 29/11/2026 (Ca 4)",
+    "title": "Topic 4: Family",
+    "content": "1. Do you live in a big family or a small family?\n2. What activities do you usually enjoy doing with your family?\n3. Who are you closest to in your family, and why?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:32+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Family",
+      "reusedSource": "Bộ đề 1 (Leisure Activities & Family) + Trục Mental health + Cụm đa năng (#23)",
+      "questions": [
+        {
+          "q": "Do you live in a big family or a small family?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I live in a small, warm family of four people: my parents, my younger sibling, and me.",
+          "reason": "Living in a close-knit nuclear family makes it easy for us to get on well with each other and share daily housework fairly.",
+          "example": "Every evening, we eat dinner together at home and talk about our school and work day."
+        },
+        {
+          "q": "What activities do you usually enjoy doing with your family?",
+          "pillar": "Bộ đề gốc",
+          "answer": "At the weekend, we love cooking tasty meals together, watching funny movies, or going on a short picnic.",
+          "reason": "Spending quality time together brings a lot of merits to our mental health because it strengthens family bonds and helps everyone relieve stress.",
+          "example": "Last Sunday, we went to a nearby park, ate home-cooked sandwiches, and took lots of photos together."
+        },
+        {
+          "q": "Who are you closest to in your family, and why?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I am closest to my mom because she means the world to me.",
+          "reason": "She is very understanding and supportive; she loves me unconditionally, teaches me important values, and is always beside me when I face difficulties.",
+          "example": "Whenever I have a tough decision to make, I share everything with her and follow her calm advice."
+        }
+      ],
+      "reusedVocab": [
+        "get on well with each other",
+        "spend quality time with family",
+        "strengthen bonds within a family",
+        "relieve stress",
+        "means the world to me",
+        "understanding and supportive",
+        "love me unconditionally",
+        "always beside me when I face difficulties",
+        "share everything with her"
+      ],
+      "extraVocab": [
+        "[+] close-knit family",
+        "[+] home-cooked sandwiches"
+      ]
+    }
+  },
+  {
+    "STT": "8",
+    "Mã câu hỏi": "dthu11-speaking-part2-2",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 29/11/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Part 2 - Situation 2: Choosing a Path for Your Older Brother After Graduation",
+    "Nội dung chi tiết": "Situation: Your older brother is about to graduate from university and needs to decide what to do next. There are three options to choose from:\n- Doing volunteer work (làm công việc tình nguyện)\n- Studying for a master's degree (học lên thạc sĩ)\n- Getting a paid job to earn money (đi làm kiếm tiền)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-speaking-part2-2",
+    "skill": "speaking",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế DTHU 29/11/2026 (Ca 4)",
+    "title": "Part 2 - Situation 2: Choosing a Path for Your Older Brother After Graduation",
+    "content": "Situation: Your older brother is about to graduate from university and needs to decide what to do next. There are three options to choose from:\n- Doing volunteer work (làm công việc tình nguyện)\n- Studying for a master's degree (học lên thạc sĩ)\n- Getting a paid job to earn money (đi làm kiếm tiền)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:33+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My older brother is about to graduate from university and needs to decide what to do next.",
+      "chosen": {
+        "option": "Getting a paid job to earn money",
+        "khen1Code": "KHEN-3",
+        "khen1Text": "because starting a job right after graduation helps him become financially independent and eases the living cost burden on our parents.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Working at a real company gives my older brother practical skills and valuable working experience that university books cannot teach.",
+          "reason": "Many fresh graduates struggle because university lessons focus too much on theory, so getting a paid job helps him solve real problems independently, meet like-minded colleagues, and improve his living standard.",
+          "example": "For example, if he works as a junior specialist for two years, he can save money, discover what field he truly enjoys, and even fund a master's degree himself later."
+        },
+        "khen3Code": "KHEN-3",
+        "khen3Text": "a safe and practical environment to gain real working experience, build confidence, and get ready for a stable long-term career."
+      },
+      "rejected": [
+        {
+          "option": "Studying for a master's degree",
+          "cheCode": "CHÊ-3",
+          "reason": "the high tuition fees for a master's program will force our parents to keep supporting him financially for two more years, and graduating with a high degree but zero work experience still makes it hard to find a good job."
+        },
+        {
+          "option": "Doing volunteer work",
+          "cheCode": "DEFAULT",
+          "reason": "full-time volunteer work brings no regular income to pay daily rent and food bills after graduation, and he can always do charity work at the weekend while holding a paid job, so this option receives few choices in similar situations."
+        }
+      ],
+      "reusedVocab": [
+        "Many fresh graduates struggle to find jobs because university lessons focus too much on theory",
+        "solve daily problems independently",
+        "improve people's living standard",
+        "a safe and practical environment to gain real working experience, build confidence, and get ready for a stable career",
+        "the high tuition fees will force parents to borrow money, creating constant financial worry"
+      ],
+      "extraVocab": [
+        "[+] financially independent",
+        "[+] master's degree",
+        "[+] full-time job"
+      ]
+    }
+  },
+  {
+    "STT": "9",
+    "Mã câu hỏi": "dthu11-speaking-part3-3",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 29/11/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Part 3 - Topic 3: Important Qualities a Good Teacher Should Have",
+    "Nội dung chi tiết": "Topic: Important qualities a good teacher should have\nSuggestions:\n- Deep subject knowledge and clear teaching skills (kiến thức vững & truyền đạt dễ hiểu)\n- Patience and understanding toward students (kiên nhẫn & thấu hiểu học sinh)\n- Passion and fairness in the classroom (nhiệt huyết & công bằng)\n- [Your own ideas]\n\nFollow-up questions:\n1. Tell me about a teacher who inspired you the most. Why did you admire them?\n2. Do you think technology or AI can replace human teachers in the future?\n3. What challenges do teachers often face in modern classrooms?",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-speaking-part3-3",
+    "skill": "speaking",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế DTHU 29/11/2026 (Ca 4)",
+    "title": "Part 3 - Topic 3: Important Qualities a Good Teacher Should Have",
+    "content": "Topic: Important qualities a good teacher should have\nSuggestions:\n- Deep subject knowledge and clear teaching skills (kiến thức vững & truyền đạt dễ hiểu)\n- Patience and understanding toward students (kiên nhẫn & thấu hiểu học sinh)\n- Passion and fairness in the classroom (nhiệt huyết & công bằng)\n- [Your own ideas]\n\nFollow-up questions:\n1. Tell me about a teacher who inspired you the most. Why did you admire them?\n2. Do you think technology or AI can replace human teachers in the future?\n3. What challenges do teachers often face in modern classrooms?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:34+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "education",
+      "coreTopic": "important qualities a good teacher should have",
+      "mindmapPoints": [
+        {
+          "cue": "Deep subject knowledge and clear teaching skills",
+          "wordForm": "Adj+N",
+          "sentence": "A good teacher needs strong subject knowledge and clear explanations.",
+          "expand": "because explaining difficult ideas in simple, practical ways helps students understand lessons quickly and broaden their horizons.",
+          "impact": "Therefore, it is good for students' academic confidence and learning results."
+        },
+        {
+          "cue": "Patience and understanding toward students",
+          "wordForm": "N",
+          "sentence": "Students benefit greatly when teachers show patience and genuine understanding.",
+          "expand": "For example, when a shy student makes a grammar mistake, a patient teacher encourages them kindly instead of shouting or embarrassing them.",
+          "impact": "Clearly, it is beneficial to students' mental health and builds a strong sense of belonging in class."
+        },
+        {
+          "cue": "Passion and fairness in the classroom",
+          "wordForm": "N",
+          "sentence": "A great teacher brings warm passion and treats every student fairly.",
+          "expand": "This is because enthusiastic teachers inspire students to love learning, and fair grading helps every child feel respected regardless of their background.",
+          "impact": "So, it has positive effects on classroom motivation and trust."
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Tell me about a teacher who inspired you the most. Why did you admire them?",
+          "formula": "what",
+          "answer": "The teacher who inspired me the most was my high school English teacher, Ms. Lan.",
+          "reason": "She was understanding, supportive, and always patient when I felt shy speaking English, making every class fun and lively.",
+          "example": "For example, she stayed fifteen minutes after class every Friday to help weak students practice pronunciation for free."
+        },
+        {
+          "q": "Do you think technology or AI can replace human teachers in the future?",
+          "formula": "do you think",
+          "answer": "No, I don't think AI can ever completely replace a devoted human teacher.",
+          "reason": "Although AI tools can give instant feedback on grammar exercises, they cannot offer warm emotional care, real moral guidance, or face-to-face inspiration.",
+          "example": "For instance, a caring teacher immediately notices when a teenager feels sad or stressed and talks privately to help them."
+        },
+        {
+          "q": "What challenges do teachers often face in modern classrooms?",
+          "formula": "what",
+          "answer": "There are some big challenges teachers face today, such as overcrowded classrooms, smartphone distractions, and heavy paperwork.",
+          "reason": "Many students get easily distracted by social media and lack self-control, while teachers also have to keep updating new teaching tools on tight schedules.",
+          "example": "For example, a teacher with 45 students in one room has very little time to give personal attention to each learner."
+        }
+      ],
+      "reusedVocab": [
+        "broaden their horizons",
+        "understanding and supportive",
+        "build a strong sense of belonging",
+        "Technology can never completely replace a devoted teacher",
+        "receive instant feedback on their grammar errors",
+        "face-to-face interaction",
+        "lack self-control"
+      ],
+      "extraVocab": [
+        "[+] fair grading",
+        "[+] overcrowded classrooms",
+        "[+] pronunciation"
+      ]
+    }
+  },
+  {
+    "STT": "10",
+    "Mã câu hỏi": "dthu11-speaking-part3-4",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 29/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 3 - Topic 4: Benefits of Experiencing Failures",
+    "Nội dung chi tiết": "Topic: Benefits of experiencing failures in life\nSuggestions:\n- Building personal resilience and patience\n- Gaining practical experience and valuable lessons\n- Identifying personal weaknesses and areas for improvement\n- [Your own ideas]\n\nFollow-up questions:\n1. In your opinion, what are some of the main disadvantages of failure in a person's life?\n2. What do you think are the primary causes of failure when people pursue their goals?\n3. There is a common view that \"if you love what you do, you will definitely be successful.\" Do you agree with this statement?",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-speaking-part3-4",
+    "skill": "speaking",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế DTHU 29/11/2026 (Sáng)",
+    "title": "Part 3 - Topic 4: Benefits of Experiencing Failures",
+    "content": "Topic: Benefits of experiencing failures in life\nSuggestions:\n- Building personal resilience and patience\n- Gaining practical experience and valuable lessons\n- Identifying personal weaknesses and areas for improvement\n- [Your own ideas]\n\nFollow-up questions:\n1. In your opinion, what are some of the main disadvantages of failure in a person's life?\n2. What do you think are the primary causes of failure when people pursue their goals?\n3. There is a common view that \"if you love what you do, you will definitely be successful.\" Do you agree with this statement?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:01+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "education",
+      "coreTopic": "benefits of experiencing failures in life",
+      "mindmapPoints": [
+        {
+          "cue": "Building personal resilience and patience",
+          "wordForm": "V / V-ing",
+          "sentence": "Experiencing failure helps people become stronger, calmer, and more patient in life.",
+          "expand": "because when we face difficulties and keep trying instead of giving up, we learn how to handle stress and solve future problems independently.",
+          "impact": "Therefore, it is good for our mental strength and self-development."
+        },
+        {
+          "cue": "Gaining practical experience and valuable lessons",
+          "wordForm": "V / V-ing",
+          "sentence": "Making mistakes gives people practical experience and real-life lessons.",
+          "expand": "For example, a student who fails an English mock test learns how to manage exam time better and practice speaking more regularly before the real exam.",
+          "impact": "Clearly, it is beneficial to our knowledge and future success."
+        },
+        {
+          "cue": "Identifying personal weaknesses and areas for improvement",
+          "wordForm": "V / V-ing",
+          "sentence": "Failure helps us see our personal weaknesses clearly so we know what to improve.",
+          "expand": "This is because honest feedback from a mistake stops us from being overconfident and encourages us to train diligently in weak skills.",
+          "impact": "So, it has positive effects on our long-term personal growth."
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "In your opinion, what are some of the main disadvantages of failure in a person's life?",
+          "formula": "what",
+          "answer": "There are some main drawbacks of failure, such as losing confidence, feeling stressed, and wasting time or money.",
+          "reason": "When someone fails repeatedly, they may feel down, afraid to try again, or lose savings if they started a risky business.",
+          "example": "For example, a young shop owner who loses money on their first cafe may feel too anxious to open another business later."
+        },
+        {
+          "q": "What do you think are the primary causes of failure when people pursue their goals?",
+          "formula": "what",
+          "answer": "There are some common causes, such as poor planning, lack of effort, and giving up too early.",
+          "reason": "Many people want quick results without building a clear daily timetable or learning the needed skills patiently.",
+          "example": "For instance, students often fail language exams simply because they only study at the last minute instead of practicing a little every day."
+        },
+        {
+          "q": "There is a common view that \"if you love what you do, you will definitely be successful.\" Do you agree with this statement?",
+          "formula": "do you think",
+          "answer": "No, I do not completely agree, because passion alone is not enough for success.",
+          "reason": "Hard work is equally important; people who train diligently, learn practical skills, and adapt to real market needs are much more likely to do well in their field.",
+          "example": "For example, someone may love singing or cooking, but without daily practice and good money management, it is hard to build a stable career."
+        }
+      ],
+      "reusedVocab": [
+        "face difficulties",
+        "solve daily problems independently",
+        "is a gateway to self-discovery and self-development",
+        "Hard work is equally important. People who train diligently are more likely to do well in their field",
+        "feel down",
+        "daily study timetable",
+        "adjust and adapt to"
+      ],
+      "extraVocab": [
+        "[+] mock test",
+        "[+] overconfident",
+        "[+] personal weaknesses"
+      ]
+    }
+  },
+  {
+    "STT": "11",
+    "Mã câu hỏi": "dthu11-speaking-part1-5",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 11/2026 (Ca bổ sung)",
+    "Tiêu đề đề bài": "Topic 5: Morning Routines",
+    "Nội dung chi tiết": "1. What time do you usually wake up in the morning?\n2. What do you normally do right after waking up?\n3. Do you think having a good morning routine is important? Why?",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-speaking-part1-5",
+    "skill": "speaking",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế DTHU 11/2026 (Ca bổ sung)",
+    "title": "Topic 5: Morning Routines",
+    "content": "1. What time do you usually wake up in the morning?\n2. What do you normally do right after waking up?\n3. Do you think having a good morning routine is important? Why?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:02+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Morning Routines",
+      "reusedSource": "Trục Physical health + Trục Mental health + Trục Peace & Privacy",
+      "questions": [
+        {
+          "q": "What time do you usually wake up in the morning?",
+          "pillar": "Physical health",
+          "answer": "On weekdays, I usually wake up at 6:30 AM, and at the weekend I sleep a little later until 7:30 AM.",
+          "reason": "Waking up early fits comfortably within my daily routine and gives me plenty of time to prepare calmly without rushing to school or work.",
+          "example": "I always set an alarm on my phone so I never miss my morning classes."
+        },
+        {
+          "q": "What do you normally do right after waking up?",
+          "pillar": "Physical health",
+          "answer": "Right after waking up, I drink a warm glass of water, stretch for ten minutes, and eat a simple breakfast at home.",
+          "reason": "Starting the morning with light exercise and healthy food is beneficial to my physical health because it helps me feel more energetic and focused.",
+          "example": "I usually eat eggs and bread with my family while listening to gentle music before leaving the house at 7:15 AM."
+        },
+        {
+          "q": "Do you think having a good morning routine is important? Why?",
+          "pillar": "Mental health",
+          "answer": "Yes, a steady morning routine plays an essential role in keeping both physical and mental health strong.",
+          "reason": "A calm morning helps me relieve stress, organize my daily timetable clearly, and stay productive all day long.",
+          "example": "Whenever I wake up late and skip breakfast, I feel tired and cannot concentrate well during morning lessons."
+        }
+      ],
+      "reusedVocab": [
+        "fit comfortably within my daily routine",
+        "beneficial to my physical health",
+        "feel more energetic",
+        "plays an essential role in",
+        "relieve stress",
+        "daily study timetable"
+      ],
+      "extraVocab": [
+        "[+] set an alarm",
+        "[+] skip breakfast",
+        "[+] light stretching"
+      ]
+    }
+  },
+  {
+    "STT": "12",
+    "Mã câu hỏi": "dthu11-speaking-part2-3",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 11/2026 (Ca bổ sung)",
+    "Tiêu đề đề bài": "Part 2 - Situation 3: Suggesting a Movie Genre to Watch with a Friend",
+    "Nội dung chi tiết": "Situation: You and your close friend plan to go to the cinema this weekend and need to choose a movie to watch together. There are three options to choose from:\n- A comedy movie (một bộ phim hài)\n- A horror movie (một bộ phim kinh dị)\n- A documentary film (một bộ phim tài liệu)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-speaking-part2-3",
+    "skill": "speaking",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế DTHU 11/2026 (Ca bổ sung)",
+    "title": "Part 2 - Situation 3: Suggesting a Movie Genre to Watch with a Friend",
+    "content": "Situation: You and your close friend plan to go to the cinema this weekend and need to choose a movie to watch together. There are three options to choose from:\n- A comedy movie (một bộ phim hài)\n- A horror movie (một bộ phim kinh dị)\n- A documentary film (một bộ phim tài liệu)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:03+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My close friend and I plan to go to the cinema this weekend and need to choose a movie to watch together.",
+      "chosen": {
+        "option": "A comedy movie",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "because a comedy is light, fun, and easy to enjoy for everyone, so my friend and I can sit back, share popcorn, and laugh comfortably at the weekend.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "Watching a comedy together is extremely advantageous to our mental health and friendship.",
+          "reason": "Funny stories make us laugh out loud, elevate our mood, relieve stress, and recharge our batteries after a long week of hard study or work.",
+          "example": "For example, we can watch a popular Vietnamese family comedy on Saturday night and then grab milk tea afterwards to chat about our favorite funny scenes."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "the best way to help both of us forget about daily pressure, refresh our minds, and spend quality time strengthening our friendship."
+      },
+      "rejected": [
+        {
+          "option": "A horror movie",
+          "cheCode": "CUSTOM",
+          "reason": "horror films are full of scary scenes and loud screams that can make us feel tense, anxious, and even cause bad dreams at night instead of relaxing."
+        },
+        {
+          "option": "A documentary film",
+          "cheCode": "DEFAULT",
+          "reason": "although documentaries are educational, they are often slow and serious, so they feel more like a school lesson than a fun weekend cinema outing, and this option receives few choices among young friends."
+        }
+      ],
+      "reusedVocab": [
+        "advantageous to my mental health",
+        "make me laugh",
+        "elevate my mood",
+        "relieve stress",
+        "recharge my batteries",
+        "spend quality time with friends",
+        "forget about work pressure, refresh our minds"
+      ],
+      "extraVocab": [
+        "[+] share popcorn",
+        "[+] scary scenes",
+        "[+] weekend outing"
+      ]
+    }
+  },
+  {
+    "STT": "13",
+    "Mã câu hỏi": "dthu11-speaking-part3-5",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 11/2026 (Ca bổ sung)",
+    "Tiêu đề đề bài": "Part 3 - Topic 5: Workplace Stress and Lack of Motivation in Companies",
+    "Nội dung chi tiết": "Topic: Causes and impacts of workplace stress and laziness/lack of motivation in companies\nSuggestions:\n- Heavy workloads and tight deadlines (khối lượng công việc lớn & deadline gấp)\n- Poor management and unfair rewards (quản lý kém & thưởng phạt thiếu công bằng)\n- Lack of work-life balance and proper rest (thiếu cân bằng công việc - nghỉ ngơi)\n- [Your own ideas]\n\nFollow-up questions:\n1. How does workplace stress affect employees' health and productivity?\n2. Why do some workers become lazy or lose motivation after working at a company for a long time?\n3. What should companies and employees do to reduce stress and boost motivation at work?",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-speaking-part3-5",
+    "skill": "speaking",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế DTHU 11/2026 (Ca bổ sung)",
+    "title": "Part 3 - Topic 5: Workplace Stress and Lack of Motivation in Companies",
+    "content": "Topic: Causes and impacts of workplace stress and laziness/lack of motivation in companies\nSuggestions:\n- Heavy workloads and tight deadlines (khối lượng công việc lớn & deadline gấp)\n- Poor management and unfair rewards (quản lý kém & thưởng phạt thiếu công bằng)\n- Lack of work-life balance and proper rest (thiếu cân bằng công việc - nghỉ ngơi)\n- [Your own ideas]\n\nFollow-up questions:\n1. How does workplace stress affect employees' health and productivity?\n2. Why do some workers become lazy or lose motivation after working at a company for a long time?\n3. What should companies and employees do to reduce stress and boost motivation at work?",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:40:04+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "causes and impacts of workplace stress and lack of motivation in companies",
+      "mindmapPoints": [
+        {
+          "cue": "Heavy workloads and tight deadlines",
+          "wordForm": "Adj+N",
+          "sentence": "Heavy workloads and tight deadlines put huge pressure on modern employees.",
+          "expand": "because when bosses give too many tasks, workers have to skip lunch, work overtime, and check emails late at night.",
+          "impact": "Therefore, it is harmful to their physical and mental health."
+        },
+        {
+          "cue": "Poor management and unfair rewards",
+          "wordForm": "Adj+N",
+          "sentence": "Poor management and unfair salaries quickly make staff lose motivation and become lazy.",
+          "expand": "For example, if hardworking workers receive no praise or bonus while lazy coworkers get the same pay, good staff stop trying their best.",
+          "impact": "Clearly, it is harmful to team spirit and company productivity."
+        },
+        {
+          "cue": "Lack of work-life balance and proper rest",
+          "wordForm": "N",
+          "sentence": "A lack of proper rest and work-life balance causes serious burnout at work.",
+          "expand": "This is because employees who have no free time to relax, exercise, or stay with family feel stressed and exhausted every morning.",
+          "impact": "So, it has negative effects on both personal happiness and work quality."
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "How does workplace stress affect employees' health and productivity?",
+          "formula": "what",
+          "answer": "There are some serious effects, such as poor sleep, frequent headaches, and lower concentration at work.",
+          "reason": "When workers feel burned out, they make more mistakes, finish tasks slower, and even spend their hard-earned money on hospital bills later.",
+          "example": "For example, an overworked accountant may easily enter wrong numbers after working late for two weeks straight."
+        },
+        {
+          "q": "Why do some workers become lazy or lose motivation after working at a company for a long time?",
+          "formula": "what",
+          "answer": "There are some common reasons, such as boring daily routines, few chances for promotion, and low salary growth.",
+          "reason": "Without new skills to learn or clear rewards for hard work, employees feel stuck and only do the bare minimum to keep their jobs.",
+          "example": "For instance, an office clerk doing the exact same paperwork for five years with no raise easily loses enthusiasm."
+        },
+        {
+          "q": "What should companies and employees do to reduce stress and boost motivation at work?",
+          "formula": "should/how",
+          "answer": "I think both employees and companies have a role to play in building a healthy workplace.",
+          "reason": "On a personal level, workers should manage their schedule and take regular breaks. At the same time, companies and employers can support them by setting fair workloads, offering flexible policies, and rewarding good performance.",
+          "example": "For example, allowing short afternoon breaks and organizing monthly team outings helps staff recharge and work much better."
+        }
+      ],
+      "reusedVocab": [
+        "give too many tasks and demand employees to meet tight deadlines",
+        "skip lunch, work overtime, and still check work emails late at night",
+        "stressed and exhausted",
+        "reach a healthy balance between work and family time",
+        "improve productivity",
+        "companies and employers",
+        "providing flexible policies and comfortable workspaces"
+      ],
+      "extraVocab": [
+        "[+] burnout",
+        "[+] unfair salaries",
+        "[+] bare minimum"
+      ]
+    }
   }
 ]
 

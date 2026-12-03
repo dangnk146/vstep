@@ -1,0 +1,130 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "sgu11-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế SGU 28/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 1.1: Informal Email Replying to James About Your 18th Birthday Party",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend, James, congratulating you on turning 18 and asking about your upcoming birthday party. Read part of his email:\n\n\"Happy 18th birthday in advance! How has everything been going with you recently? Could you let me know the exact time and place of your birthday party so I can plan ahead? Also, I bought a special birthday card with a blank space for your wish — what wish would you like to write on it for your 18th year?\"\n\nWrite an informal email responding to James.",
+    "Mã trường": "SGU",
+    "Đợt thi": "11/2026",
+    "id": "sgu11-writing-task1-1",
+    "skill": "writing",
+    "school": "SGU",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế SGU 28/11/2026 (Sáng)",
+    "title": "Task 1.1: Informal Email Replying to James About Your 18th Birthday Party",
+    "content": "You have received an email from your English-speaking friend, James, congratulating you on turning 18 and asking about your upcoming birthday party. Read part of his email:\n\n\"Happy 18th birthday in advance! How has everything been going with you recently? Could you let me know the exact time and place of your birthday party so I can plan ahead? Also, I bought a special birthday card with a blank space for your wish — what wish would you like to write on it for your 18th year?\"\n\nWrite an informal email responding to James.",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:27+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Personal Update + Provide Party Time/Place + Share 18th Birthday Wish",
+      "opening": {
+        "template": "Informal",
+        "fill": "my recent life and the details of my upcoming 18th birthday party"
+      },
+      "body": [
+        {
+          "requirement": "Answer how everything has been going recently",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm so happy to hear your warm birthday wishes! Everything has been going pretty well lately, although I have been quite busy preparing for my coming exams.",
+          "reason": "Creating a daily study timetable helps me balance schoolwork with rest, so I still feel energetic and excited about turning 18.",
+          "example": "Last week I finished my major English assignment early, so now I finally have free time to prepare for my party."
+        },
+        {
+          "requirement": "Provide the exact time and place of the birthday party",
+          "frame": "D. Provide Information",
+          "answer": "I would like to let you know that I am holding my birthday party at my house next Saturday evening, starting at 6:30 PM.",
+          "reason": "Celebrating at home offers a quiet, cozy environment where close friends can sit comfortably, enjoy home-cooked food, and chat without loud restaurant noise.",
+          "example": "My mom is going to cook seafood hotpot and bake a chocolate cake, and afterwards we can play board games and take fun group photos."
+        },
+        {
+          "requirement": "Tell James what wish to write on the birthday card",
+          "frame": "H. Provide Opinion + D. Provide Information",
+          "answer": "Thank you so much for preparing such a sweet card! For my 18th year, I would love to wish for good health for my family and passing my university entrance exam with high scores.",
+          "reason": "Entering my dream university plays an essential role in broadening my horizons and building a bright future, while my family's health means the world to me.",
+          "example": "You can write: 'Wishing you great health, happiness, and success on your new university journey!'"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "my 18th birthday party"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "daily study timetable",
+        "feel energetic",
+        "quiet, cozy environment",
+        "plays an essential role in",
+        "broaden my horizons",
+        "family means the world to me"
+      ],
+      "extraVocab": [
+        "[+] turning 18",
+        "[+] birthday card",
+        "[+] entrance exam"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "sgu11-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế SGU 28/11/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 2.1: Effects of Working from Home on the Relationship Between Parents and Children",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In recent years, working from home has become increasingly common among parents. This shift has had significant impacts on the daily relationship between parents and their children.\"\n\nWrite an essay to an educated reader discussing the positive and negative effects of working from home on the relationship between parents and their children. Support your arguments with specific reasons and examples.",
+    "Mã trường": "SGU",
+    "Đợt thi": "11/2026",
+    "id": "sgu11-writing-task2-1",
+    "skill": "writing",
+    "school": "SGU",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế SGU 28/11/2026 (Sáng)",
+    "title": "Task 2.1: Effects of Working from Home on the Relationship Between Parents and Children",
+    "content": "Read the following statement:\n\n\"In recent years, working from home has become increasingly common among parents. This shift has had significant impacts on the daily relationship between parents and their children.\"\n\nWrite an essay to an educated reader discussing the positive and negative effects of working from home on the relationship between parents and their children. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-03T09:30:28+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Positive or Negative / Effects) + Ruột ĐOẠN 1 & ĐOẠN 2 + Chunks Part 3 (#10, #12) + 24 cụm từ đa năng (#10, #23) + Câu #15 (Mâu thuẫn gia đình)",
+      "intro": {
+        "debai": "parents working from home",
+        "ld1": "strengthen parent-child bonds through more daily presence and guidance",
+        "ld2": "blurred work-life boundaries, noise stress, and accidental emotional distance"
+      },
+      "body1": {
+        "focus": "Tác động tích cực: Gần gũi con cái hơn, chia sẻ bữa ăn gia đình và kịp thời hướng dẫn con",
+        "frame": "Mở: On the one hand, working from home brings several positive effects on the parent-child relationship | Ruột ĐOẠN 1 | Chốt: Clearly, these positive impacts help families grow much closer.",
+        "point": "A very important point to consider is that saving daily commuting hours enables parents to reach a healthy balance between work and family time. This means that parents can have warm breakfasts with their kids, take them to school, and listen to their stories right after class. Another point I would like to make is that being physically present at home helps parents provide proper guidance and build a strong sense of belonging through regular face-to-face interaction. This is because of the fact that children feel safer and better supported when their parents are nearby to answer questions or notice their moods.",
+        "example": "For instance, my brother used to leave home at 6:30 AM and return late at night, so his daughter rarely talked to him about school. Therefore, he decided to arrange a remote working schedule with his manager. As a result, he finally ate lunch with his daughter and helped her with English homework every afternoon. If he had not worked from home, he would not have built such a warm bond with her."
+      },
+      "body2": {
+        "focus": "Tác động tiêu cực: Áp lực công việc tràn vào nhà, con cái bị nhắc nhở giữ im lặng và dễ gây xung đột",
+        "frame": "Mở: On the other hand, the negative effects of working from home on parent-child relationships are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that blurred work-family limits can hurt family harmony if ignored.",
+        "point": "In fact, working from home often blurs work-life balance when parents bring tight deadlines and workplace stress directly into the living room. This happens because when young children want to play or talk while parents are busy in urgent online meetings, it easily leads to impatience, shouting, and unnecessary family conflicts. In addition, children may feel lonely or ignored if they see their parents sitting right beside them yet constantly staring at work laptops all evening.",
+        "example": "For example, I was visiting my sister's family last weekend while she finished an urgent company report at the dining table. For this reason, I got to see her young son look sad after being told twice to stay quiet and watch TV alone. If I had not witnessed that scene, I would not have been able to know how easily remote work can create distance even under the same roof."
+      },
+      "conclusion": "In conclusion, working from home brings both positive and negative effects on parent-child relationships. While families can benefit from more daily time and warm guidance, they also need to handle blurred boundaries and work stress at home. Therefore, parents should set clear working rooms and phone-free family hours to make the most of remote work responsibly.",
+      "reusedVocab": [
+        "reach a healthy balance between work and family time",
+        "build a strong sense of belonging through face-to-face interaction",
+        "proper guidance",
+        "can blur work-life balance",
+        "tight deadlines",
+        "family conflicts"
+      ],
+      "extraVocab": [
+        "[+] emotionally distant",
+        "[+] urgent report",
+        "[+] phone-free hours"
+      ]
+    }
+  }
+]
+
