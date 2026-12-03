@@ -10,6 +10,7 @@ import {
   Maximize2,
   Minimize2,
   RotateCcw,
+  Shuffle,
   Sparkles,
   X,
 } from 'lucide-react';
@@ -63,18 +64,38 @@ function getAnkiDelaySeconds(nextLapses: number): number {
   return 90;
 }
 
-function shufflePrompts(list: ExamPrompt[]): ActiveCardItem[] {
+let lastFirstPromptId: string | null = null;
+
+function randomInt(maxExclusive: number): number {
+  if (maxExclusive <= 1) return 0;
+  if (typeof window !== 'undefined' && window.crypto?.getRandomValues) {
+    const buf = new Uint32Array(1);
+    window.crypto.getRandomValues(buf);
+    return buf[0] % maxExclusive;
+  }
+  return Math.floor(Math.random() * maxExclusive);
+}
+
+function shufflePrompts(list: ExamPrompt[], avoidFirstId?: string | null): ActiveCardItem[] {
   const arr = [...list];
   for (let i = arr.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(Math.random() * (i + 1));
+    const j = randomInt(i + 1);
     [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  const blockedFirst = avoidFirstId ?? lastFirstPromptId;
+  if (arr.length > 1 && blockedFirst && arr[0].id === blockedFirst) {
+    const swapIdx = 1 + randomInt(arr.length - 1);
+    [arr[0], arr[swapIdx]] = [arr[swapIdx], arr[0]];
+  }
+  if (arr.length > 0) {
+    lastFirstPromptId = arr[0].id;
   }
   return arr.map((prompt) => ({ prompt, lapses: 0, isReview: false }));
 }
 
-function createInitialSession(prompts: ExamPrompt[]): DatingSessionState {
+function createInitialSession(prompts: ExamPrompt[], avoidFirstId?: string | null): DatingSessionState {
   return {
-    activeQueue: shufflePrompts(prompts),
+    activeQueue: shufflePrompts(prompts, avoidFirstId),
     cooldownQueue: [],
     masteredCount: 0,
     totalReviewed: 0,
@@ -356,13 +377,40 @@ export function DatingDeckApp({
 
   const handleRestartSession = useCallback(() => {
     clearAnimationTimers();
-    setSession(createInitialSession(prompts));
+    const prevFirst = activeQueue[0]?.prompt.id ?? lastFirstPromptId;
+    setSession(createInitialSession(prompts, prevFirst));
     setDragX(0);
     setIsDragging(false);
     setDecisionDir(null);
     setSwipePhase('idle');
     setNow(Date.now());
-  }, [clearAnimationTimers, prompts]);
+  }, [activeQueue, clearAnimationTimers, prompts]);
+
+  const handleShuffleRemaining = useCallback(() => {
+    if (swipePhase !== 'idle' || activeQueue.length <= 1) return;
+    clearAnimationTimers();
+    setSession((prev) => {
+      if (prev.activeQueue.length <= 1) return prev;
+      const currentFirstId = prev.activeQueue[0]?.prompt.id;
+      const arr = [...prev.activeQueue];
+      for (let i = arr.length - 1; i > 0; i -= 1) {
+        const j = randomInt(i + 1);
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      if (currentFirstId && arr[0].prompt.id === currentFirstId) {
+        const swapIdx = 1 + randomInt(arr.length - 1);
+        [arr[0], arr[swapIdx]] = [arr[swapIdx], arr[0]];
+      }
+      lastFirstPromptId = arr[0].prompt.id;
+      return {
+        ...prev,
+        activeQueue: arr,
+      };
+    });
+    setDragX(0);
+    setIsDragging(false);
+    setDecisionDir(null);
+  }, [activeQueue.length, clearAnimationTimers, swipePhase]);
 
   // Desktop keyboard shortcuts
   useEffect(() => {
@@ -717,8 +765,20 @@ export function DatingDeckApp({
           )}
         </div>
 
-        {/* Right Floating Controls: ONLY Fullscreen & Close */}
+        {/* Right Floating Controls: Shuffle, Fullscreen & Close */}
         <div className="pointer-events-auto flex items-center gap-1.5">
+          {activeQueue.length > 1 && (
+            <button
+              type="button"
+              onClick={handleShuffleRemaining}
+              disabled={swipePhase !== 'idle'}
+              title="Trộn ngẫu nhiên lại bộ thẻ đang học"
+              aria-label="Trộn ngẫu nhiên lại bộ thẻ"
+              className="btn-negative-pill grid h-7.5 w-7.5 place-items-center rounded-full transition active:scale-95 cursor-pointer disabled:opacity-50"
+            >
+              <Shuffle className="h-3.5 w-3.5" />
+            </button>
+          )}
           <button
             type="button"
             onClick={() => void toggleFullscreen()}

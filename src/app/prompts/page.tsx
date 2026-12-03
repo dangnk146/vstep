@@ -21,8 +21,11 @@ import {
   getExamApiSettings,
   getExamApiSettingsSnapshot,
   getServerExamApiSettingsSnapshot,
+  parseBatchList,
   parseExamApiSettingsSnapshot,
+  parseSchoolList,
   saveExamApiSettings,
+  serializeFilterList,
   subscribeToExamApiSettings,
 } from '@/lib/examApi';
 import type { SkillFilter, PartFilter, ExportConfig, PromptSortMode } from './types';
@@ -52,8 +55,10 @@ export default function PromptBankPage() {
   // Page filters (school & batch come directly from global exam settings so there is a single source of truth)
   const [selectedSkill, setSelectedSkill] = useState<SkillFilter>('all');
   const [selectedPart, setSelectedPart] = useState<PartFilter>('all');
-  const selectedSchool = settings.school || 'all';
-  const selectedBatch = settings.batch || 'all';
+  const selectedSchools = useMemo(() => parseSchoolList(settings.school), [settings.school]);
+  const selectedBatches = useMemo(() => parseBatchList(settings.batch), [settings.batch]);
+  const selectedSchool = selectedSchools.length > 0 ? selectedSchools.join(',') : 'all';
+  const selectedBatch = selectedBatches.length > 0 ? selectedBatches.join(',') : 'all';
   const [search, setSearch] = useState('');
   const [debouncedSearch, setDebouncedSearch] = useState('');
   const [onlyNew, setOnlyNew] = useState(false);
@@ -65,6 +70,10 @@ export default function PromptBankPage() {
   const [isDownloading, setIsDownloading] = useState(false);
   const [copiedAll, setCopiedAll] = useState(false);
   const promptPanelRef = useRef<HTMLDivElement>(null);
+  const randomDrawnRef = useRef<{ scopeKey: string; seenIds: Set<string> }>({
+    scopeKey: '',
+    seenIds: new Set(),
+  });
 
   // Synchronization state/refs
   const [isUrlSynced, setIsUrlSynced] = useState(false);
@@ -199,13 +208,13 @@ export default function PromptBankPage() {
     };
   }, []);
 
-  // Sync settings when school/batch is changed
-  const handleSchoolChange = (school: string) => {
-    saveExamApiSettings({ school: school === 'all' ? '' : school });
+  // Sync settings when schools/batches are changed
+  const handleSchoolsChange = (schools: string[]) => {
+    saveExamApiSettings({ school: serializeFilterList(schools) });
   };
 
-  const handleBatchChange = (batch: string) => {
-    saveExamApiSettings({ batch: batch === 'all' ? '' : batch });
+  const handleBatchesChange = (batches: string[]) => {
+    saveExamApiSettings({ batch: serializeFilterList(batches) });
   };
 
   // Prompts matching scope before onlyNew filter (to display accurate NEW badge count)
@@ -284,11 +293,32 @@ export default function PromptBankPage() {
     });
   };
 
-  // Pick random prompt from current filtered view
+  // Pick random prompt from current filtered view without repeating until the pool is exhausted
   const handleRandomPrompt = () => {
     const list = filteredPrompts.length > 0 ? filteredPrompts : allPrompts;
     if (list.length === 0) return;
-    const random = list[Math.floor(Math.random() * list.length)];
+
+    const scopeKey = `${selectedSchool}|${selectedBatch}|${selectedSkill}|${selectedPart}|${onlyNew}|${search.trim()}`;
+    if (randomDrawnRef.current.scopeKey !== scopeKey) {
+      randomDrawnRef.current = { scopeKey, seenIds: new Set() };
+    }
+
+    const { seenIds } = randomDrawnRef.current;
+    if (selectedPrompt?.id) {
+      seenIds.add(selectedPrompt.id);
+    }
+
+    let pool = list.filter((p) => !seenIds.has(p.id));
+    if (pool.length === 0) {
+      // Exhausted current cycle -> start a fresh cycle avoiding only the current prompt
+      seenIds.clear();
+      pool = list.length > 1 && selectedPrompt?.id
+        ? list.filter((p) => p.id !== selectedPrompt.id)
+        : list;
+    }
+
+    const random = pool[Math.floor(Math.random() * pool.length)];
+    seenIds.add(random.id);
     handleSelectPrompt(random);
   };
 
@@ -341,8 +371,8 @@ export default function PromptBankPage() {
       if (cat) partLabel = cat.label;
     }
 
-    const schoolsLabel = selectedSchool !== 'all' ? selectedSchool : 'Tất cả các trường';
-    const batchesLabel = selectedBatch !== 'all' ? `Đợt ${selectedBatch}` : 'Tất cả các đợt thi';
+    const schoolsLabel = selectedSchools.length > 0 ? selectedSchools.join(', ') : 'Tất cả các trường';
+    const batchesLabel = selectedBatches.length > 0 ? `Đợt ${selectedBatches.join(', ')}` : 'Tất cả các đợt thi';
 
     const md = generatePromptsMarkdown(filteredPrompts, {
       categoryLabel: partLabel,
@@ -353,8 +383,8 @@ export default function PromptBankPage() {
     });
 
     const catSlug = selectedPart !== 'all' ? selectedPart : selectedSkill !== 'all' ? `${selectedSkill}-all` : 'all-parts';
-    const schoolSlug = selectedSchool !== 'all' ? selectedSchool : 'all-schools';
-    const batchSlug = selectedBatch !== 'all' ? selectedBatch.replace(/[\/-]/g, '') : 'all-batches';
+    const schoolSlug = selectedSchools.length > 0 ? selectedSchools.join('-') : 'all-schools';
+    const batchSlug = selectedBatches.length > 0 ? selectedBatches.map((b) => b.replace(/[\/-]/g, '')).join('-') : 'all-batches';
     const fileName = `VSTEP_${catSlug}_${schoolSlug}_${batchSlug}.md`;
 
     downloadMarkdownFile(fileName, md);
@@ -379,8 +409,8 @@ export default function PromptBankPage() {
       if (cat) partLabel = cat.label;
     }
 
-    const schoolsLabel = selectedSchool !== 'all' ? selectedSchool : 'Tất cả các trường';
-    const batchesLabel = selectedBatch !== 'all' ? `Đợt ${selectedBatch}` : 'Tất cả các đợt thi';
+    const schoolsLabel = selectedSchools.length > 0 ? selectedSchools.join(', ') : 'Tất cả các trường';
+    const batchesLabel = selectedBatches.length > 0 ? `Đợt ${selectedBatches.join(', ')}` : 'Tất cả các đợt thi';
 
     const md = generatePromptsMarkdown(filteredPrompts, {
       categoryLabel: partLabel,
@@ -403,8 +433,8 @@ export default function PromptBankPage() {
   const handleOpenExportCurrent = () => {
     setCustomExportConfig({
       category: selectedPart !== 'all' ? selectedPart : selectedSkill === 'speaking' ? 'speaking-all' : selectedSkill === 'writing' ? 'writing-all' : 'all',
-      schools: selectedSchool !== 'all' ? [selectedSchool] : [],
-      batches: selectedBatch !== 'all' ? [selectedBatch] : [],
+      schools: selectedSchools,
+      batches: selectedBatches,
     });
     setIsExportOpen(true);
   };
@@ -440,8 +470,8 @@ export default function PromptBankPage() {
         <PromptSidebar
           selectedSkill={selectedSkill}
           selectedPart={selectedPart}
-          selectedSchool={selectedSchool}
-          selectedBatch={selectedBatch}
+          selectedSchools={selectedSchools}
+          selectedBatches={selectedBatches}
           search={search}
           filteredCount={filteredPrompts.length}
           counts={counts}
@@ -451,8 +481,8 @@ export default function PromptBankPage() {
             setSelectedSkill(skill);
             setSelectedPart(part);
           }}
-          onSchoolChange={handleSchoolChange}
-          onBatchChange={handleBatchChange}
+          onSchoolsChange={handleSchoolsChange}
+          onBatchesChange={handleBatchesChange}
           onSearchChange={setSearch}
           onOpenExport={() => {
             setCustomExportConfig({});

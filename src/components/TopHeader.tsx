@@ -3,6 +3,7 @@
 import React from 'react';
 import { Dices, LoaderCircle, type LucideIcon } from 'lucide-react';
 import { useExamSettings } from '@/hooks/useExamSettings';
+import { formatFilterSummary, parseBatchList, parseSchoolList } from '@/lib/examApi';
 
 export interface TopHeaderProps {
   icon: LucideIcon;
@@ -38,8 +39,13 @@ export function TopHeader({
   const activeSchool = selectedSchool !== undefined ? selectedSchool : settings.school;
   const activeBatch = selectedBatch !== undefined ? selectedBatch : settings.batch;
 
-  const schoolText = !activeSchool || activeSchool.toLowerCase() === 'all' ? 'Tất cả' : activeSchool;
-  const batchText = !activeBatch || activeBatch.toLowerCase() === 'all' ? 'Tất cả' : activeBatch;
+  const schoolList = parseSchoolList(activeSchool);
+  const batchList = parseBatchList(activeBatch);
+
+  const schoolText = formatFilterSummary(schoolList, 'Tất cả', 2);
+  const batchText = formatFilterSummary(batchList, 'Tất cả', 2);
+  const schoolTooltip = schoolList.length > 0 ? schoolList.join(', ') : 'Tất cả';
+  const batchTooltip = batchList.length > 0 ? batchList.join(', ') : 'Tất cả';
 
   return (
     <header
@@ -57,7 +63,7 @@ export function TopHeader({
 
         {showExamFilter && (
           <span
-            title={`Bộ lọc đề đang áp dụng: Trường ${schoolText} • Đợt ${batchText}`}
+            title={`Bộ lọc đề đang áp dụng: Trường ${schoolTooltip} • Đợt ${batchTooltip}`}
             className="ml-0.5 hidden sm:inline-flex items-center px-1.5 py-0.5 rounded text-[10px] sm:text-[11px] font-bold text-white/80 bg-white/10 hover:bg-amber-400/25 hover:text-amber-200 hover:border-amber-300/40 border border-transparent transition-all duration-300 cursor-help shrink-0 shadow-2xs select-none"
           >
             ({schoolText}, {batchText})

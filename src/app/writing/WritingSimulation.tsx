@@ -335,6 +335,7 @@ export default function WritingPage() {
         school: apiSettings.school,
         batch: apiSettings.batch,
         count: 1,
+        currentIds: bankPrompt?.id ? [bankPrompt.id] : undefined,
       });
       const prompt = prompts[0];
       if (!prompt) {

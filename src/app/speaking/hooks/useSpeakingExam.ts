@@ -235,6 +235,7 @@ export function useSpeakingExam() {
         school: apiSettings.school,
         batch: apiSettings.batch,
         count: selectedPart === 'part1' ? 2 : 1,
+        currentIds: activeExamId ? activeExamId.split('+').filter(Boolean) : undefined,
       });
 
       if (!prompts.length) {

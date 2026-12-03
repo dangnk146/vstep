@@ -1,6 +1,9 @@
 import { NextResponse } from 'next/server';
+import crypto from 'crypto';
 import fs from 'fs/promises';
 import path from 'path';
+
+export const dynamic = 'force-dynamic';
 
 type ExamFileEntry = {
   school: string;
@@ -48,6 +51,31 @@ async function readJsonFile<T>(relativePath: string): Promise<T> {
   return parsed;
 }
 
+function parseFilterTokens(raw: string | null): string[] {
+  if (!raw) return [];
+  const seen = new Set<string>();
+  const result: string[] = [];
+  for (const part of raw.split(',')) {
+    const trimmed = part.trim();
+    if (!trimmed || trimmed.toLowerCase() === 'all') continue;
+    const key = trimmed.toLowerCase();
+    if (!seen.has(key)) {
+      seen.add(key);
+      result.push(trimmed);
+    }
+  }
+  return result;
+}
+
+function fisherYatesShuffle<T>(input: T[]): T[] {
+  const arr = [...input];
+  for (let i = arr.length - 1; i > 0; i -= 1) {
+    const j = crypto.randomInt(i + 1);
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
 async function getIndex(): Promise<ExamIndex> {
   return readJsonFile<ExamIndex>('index.json');
 }
@@ -57,11 +85,27 @@ export async function GET(request: Request) {
     const { searchParams } = new URL(request.url);
     const action = searchParams.get('action') || 'data';
     const skill = searchParams.get('skill')?.toLowerCase().trim();
-    const school = (searchParams.get('school') || searchParams.get('matruong'))?.trim();
-    const batch = (searchParams.get('batch') || searchParams.get('dotthi'))?.trim();
+    const rawSchool = searchParams.get('school') || searchParams.get('matruong');
+    const rawBatch = searchParams.get('batch') || searchParams.get('dotthi');
+    const requestedSchools = parseFilterTokens(rawSchool).map((s) => s.toLowerCase());
+    const requestedBatches = parseFilterTokens(rawBatch).map((b) =>
+      b.replace(/[\/-]/g, '').toLowerCase(),
+    );
     const part = searchParams.get('part')?.toLowerCase().replace(/\s+/g, '');
     const id = searchParams.get('id')?.trim();
-    const countParam = Number(searchParams.get('count')) || 1;
+    const countParam = Math.max(1, Number(searchParams.get('count')) || 1);
+    const excludeIds = new Set(
+      (searchParams.get('exclude') || '')
+        .split(/[,+]/)
+        .map((s) => s.trim())
+        .filter(Boolean),
+    );
+    const currentIds = new Set(
+      (searchParams.get('current') || '')
+        .split(/[,+]/)
+        .map((s) => s.trim())
+        .filter(Boolean),
+    );
 
     const index = await getIndex();
 
@@ -86,17 +130,19 @@ export async function GET(request: Request) {
       return NextResponse.json({ ok: true, data: readingData });
     }
 
-    // 4. Determine matching data files
+    // 4. Determine matching data files (supports comma-separated multi-select schools & batches)
     const filterMatches = (entry: ExamFileEntry) => {
       // If a specific exam id is requested, search all files for the skill so it can always be found
       if (id) return true;
-      if (school && school.toLowerCase() !== 'all' && entry.school.toLowerCase().trim() !== school.toLowerCase().trim()) {
-        return false;
+      if (requestedSchools.length > 0) {
+        const entrySchool = entry.school.toLowerCase().trim();
+        if (!requestedSchools.includes(entrySchool)) {
+          return false;
+        }
       }
-      if (batch && batch.toLowerCase() !== 'all') {
-        const cleanReqBatch = batch.replace(/[\/-]/g, '').toLowerCase().trim();
+      if (requestedBatches.length > 0) {
         const cleanEntryBatch = entry.batch.replace(/[\/-]/g, '').toLowerCase().trim();
-        if (cleanReqBatch !== cleanEntryBatch && entry.batch.toLowerCase().trim() !== batch.toLowerCase().trim()) {
+        if (!requestedBatches.includes(cleanEntryBatch)) {
           return false;
         }
       }
@@ -151,20 +197,62 @@ export async function GET(request: Request) {
       });
     }
 
-    // 5. Action: random -> shuffle and pick count items
+    // 5. Action: random -> true Fisher-Yates shuffle, prioritizing unseen items and avoiding repeats
     if (action === 'random') {
       if (items.length === 0) {
         return NextResponse.json(
           { ok: false, error: 'Không tìm thấy đề thi phù hợp với tiêu chí đã chọn.', items: [] },
-          { status: 404 },
+          {
+            status: 404,
+            headers: { 'Cache-Control': 'no-store, no-cache, must-revalidate' },
+          },
         );
       }
-      const shuffled = [...items].sort(() => Math.random() - 0.5);
-      const selected = shuffled.slice(0, Math.min(countParam, shuffled.length));
-      return NextResponse.json({
-        ok: true,
-        items: selected,
-      });
+
+      const targetCount = Math.min(countParam, items.length);
+      const allExcluded = new Set<string>([...excludeIds, ...currentIds]);
+      const unseen = items.filter((item) => !allExcluded.has(item.id));
+
+      let selected: RawExamItem[] = [];
+      let cycleReset = false;
+
+      if (unseen.length >= targetCount) {
+        selected = fisherYatesShuffle(unseen).slice(0, targetCount);
+      } else {
+        // Pool exhausted -> take any remaining unseen first, then start a fresh cycle avoiding currentIds
+        cycleReset = true;
+        const pickedUnseen = fisherYatesShuffle(unseen);
+        const pickedIds = new Set(pickedUnseen.map((item) => item.id));
+        const remainingNeeded = targetCount - pickedUnseen.length;
+
+        const nonCurrentFallback = items.filter(
+          (item) => !pickedIds.has(item.id) && !currentIds.has(item.id),
+        );
+        const currentFallback = items.filter(
+          (item) => !pickedIds.has(item.id) && currentIds.has(item.id),
+        );
+
+        const fallbackPool = [
+          ...fisherYatesShuffle(nonCurrentFallback),
+          ...fisherYatesShuffle(currentFallback),
+        ];
+
+        selected = [...pickedUnseen, ...fallbackPool.slice(0, remainingNeeded)];
+      }
+
+      return NextResponse.json(
+        {
+          ok: true,
+          items: selected,
+          totalPool: items.length,
+          cycleReset,
+        },
+        {
+          headers: {
+            'Cache-Control': 'no-store, no-cache, must-revalidate',
+          },
+        },
+      );
     }
 
     // 6. Default action: data -> return items

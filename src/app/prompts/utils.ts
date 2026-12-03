@@ -4,6 +4,7 @@ import {
   toReadablePromptText,
   type ExamPrompt,
 } from '@/utils/examPrompts';
+import { parseBatchList, parseSchoolList } from '@/lib/examApi';
 import type { SkillFilter, PartFilter, PromptSortMode } from './types';
 
 export function generatePromptsMarkdown(
@@ -103,24 +104,18 @@ export function parsePromptsUrlQuery(searchStr: string): ParsedPromptsUrlState {
   const searchParams = new URLSearchParams(clean);
   const result: ParsedPromptsUrlState = {};
 
-  // School
+  // School (supports single or comma-separated multi-select, e.g. ?matruong=VLU,UEH)
   const rawSchool = (searchParams.get('matruong') || searchParams.get('school'))?.trim();
   if (rawSchool) {
-    result.school = rawSchool.toLowerCase() === 'all' ? 'all' : rawSchool.toUpperCase();
+    const schools = parseSchoolList(rawSchool);
+    result.school = schools.length > 0 ? schools.join(',') : 'all';
   }
 
-  // Batch
+  // Batch (supports single or comma-separated multi-select, e.g. ?batch=102026,112026)
   const rawBatch = (searchParams.get('batch') || searchParams.get('dotthi'))?.trim();
   if (rawBatch) {
-    if (rawBatch.toLowerCase() === 'all') {
-      result.batch = 'all';
-    } else if (/^\d{2}\d{4}$/.test(rawBatch)) {
-      result.batch = `${rawBatch.slice(0, 2)}/${rawBatch.slice(2)}`;
-    } else if (/^\d{2}-\d{4}$/.test(rawBatch)) {
-      result.batch = rawBatch.replace('-', '/');
-    } else {
-      result.batch = rawBatch;
-    }
+    const batches = parseBatchList(rawBatch);
+    result.batch = batches.length > 0 ? batches.join(',') : 'all';
   }
 
   // Skill
@@ -203,6 +198,10 @@ export function filterExamPrompts(
   criteria: PromptsFilterCriteria
 ): ExamPrompt[] {
   const query = criteria.search.trim().toLowerCase();
+  const targetSchools = parseSchoolList(criteria.school);
+  const targetBatches = parseBatchList(criteria.batch).map((b) =>
+    b.replace(/[\/-]/g, '').toLowerCase(),
+  );
 
   const indexed = allPrompts
     .map((prompt, idx) => ({ prompt, idx }))
@@ -214,15 +213,14 @@ export function filterExamPrompts(
 
       if (criteria.part !== 'all' && prompt.category !== criteria.part) return false;
 
-      if (criteria.school !== 'all') {
+      if (targetSchools.length > 0) {
         const promptSchool = (prompt.school || '').toUpperCase().trim();
-        if (promptSchool !== criteria.school.toUpperCase().trim()) return false;
+        if (!targetSchools.includes(promptSchool)) return false;
       }
 
-      if (criteria.batch !== 'all') {
-        const cleanReq = criteria.batch.replace(/[\/-]/g, '').toLowerCase().trim();
+      if (targetBatches.length > 0) {
         const cleanPrompt = (prompt.batch || '').replace(/[\/-]/g, '').toLowerCase().trim();
-        if (cleanReq !== cleanPrompt && prompt.batch !== criteria.batch) return false;
+        if (!targetBatches.includes(cleanPrompt)) return false;
       }
 
       if (query) {
@@ -291,17 +289,16 @@ export function buildPromptsUrlQuery({
 }): string {
   const parts: string[] = [];
 
-  // 1. matruong (e.g. ?matruong=VLU)
-  if (school && school !== 'all') {
-    parts.push(`matruong=${encodeURIComponent(school.toUpperCase().trim())}`);
+  // 1. matruong (e.g. ?matruong=VLU or ?matruong=VLU,UEH)
+  const schoolList = parseSchoolList(school);
+  if (schoolList.length > 0) {
+    parts.push(`matruong=${encodeURIComponent(schoolList.join(','))}`);
   }
 
-  // 2. batch (e.g. &batch=092026)
-  if (batch && batch !== 'all') {
-    const cleanBatch = batch.replace(/[\/-]/g, '').trim();
-    if (cleanBatch) {
-      parts.push(`batch=${encodeURIComponent(cleanBatch)}`);
-    }
+  // 2. batch (e.g. &batch=092026 or &batch=102026,112026)
+  const batchList = parseBatchList(batch).map((b) => b.replace(/[\/-]/g, ''));
+  if (batchList.length > 0) {
+    parts.push(`batch=${encodeURIComponent(batchList.join(','))}`);
   }
 
   // 3. skill (e.g. &skill=speaking)

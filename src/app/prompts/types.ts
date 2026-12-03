@@ -28,4 +28,10 @@ export const SCHOOL_DISPLAY_NAMES: Record<string, string> = {
   USSH: 'ĐH KHXH&NV (USSH)',
   ULIS: 'ĐH Ngoại ngữ - ĐHQGHN (ULIS)',
   CTU: 'ĐH Cần Thơ (CTU)',
+  HUFLIS: 'ĐH Ngoại ngữ - ĐH Huế (HUFLIS)',
+  UFL: 'ĐH Ngoại ngữ - ĐH Đà Nẵng (UFL)',
+  SGU: 'ĐH Sài Gòn (SGU)',
+  HNUE: 'ĐH Sư phạm Hà Nội (HNUE)',
+  DNC: 'ĐH Nam Cần Thơ (DNC)',
+  TMU: 'ĐH Thương mại (TMU)',
 };

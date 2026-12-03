@@ -31,6 +31,8 @@ export type ExamApiResponse<T> = {
   schools?: string[];
   batches?: string[];
   data?: unknown;
+  totalPool?: number;
+  cycleReset?: boolean;
 };
 
 export type ExamApiSettings = {
@@ -38,6 +40,76 @@ export type ExamApiSettings = {
   school: string;
   batch: string;
 };
+
+export function normalizeBatchToken(raw: string): string {
+  const trimmed = raw.trim();
+  if (!trimmed) return '';
+  if (/^\d{2}\d{4}$/.test(trimmed)) {
+    return `${trimmed.slice(0, 2)}/${trimmed.slice(2)}`;
+  }
+  if (/^\d{2}-\d{4}$/.test(trimmed)) {
+    return trimmed.replace('-', '/');
+  }
+  return trimmed;
+}
+
+export function parseSchoolList(raw?: string): string[] {
+  if (!raw) return [];
+  const seen = new Set<string>();
+  const list: string[] = [];
+  for (const part of raw.split(',')) {
+    const trimmed = part.trim();
+    if (!trimmed || trimmed.toLowerCase() === 'all') continue;
+    const upper = trimmed.toUpperCase();
+    if (!seen.has(upper)) {
+      seen.add(upper);
+      list.push(upper);
+    }
+  }
+  return list;
+}
+
+export function parseBatchList(raw?: string): string[] {
+  if (!raw) return [];
+  const seen = new Set<string>();
+  const list: string[] = [];
+  for (const part of raw.split(',')) {
+    const trimmed = part.trim();
+    if (!trimmed || trimmed.toLowerCase() === 'all') continue;
+    const normalized = normalizeBatchToken(trimmed);
+    const key = normalized.replace(/[\/-]/g, '').toLowerCase();
+    if (key && !seen.has(key)) {
+      seen.add(key);
+      list.push(normalized);
+    }
+  }
+  return list;
+}
+
+export function serializeFilterList(values: string[]): string {
+  const seen = new Set<string>();
+  const clean: string[] = [];
+  for (const v of values) {
+    const trimmed = v.trim();
+    if (!trimmed || trimmed.toLowerCase() === 'all') continue;
+    const key = trimmed.toLowerCase();
+    if (!seen.has(key)) {
+      seen.add(key);
+      clean.push(trimmed);
+    }
+  }
+  return clean.join(',');
+}
+
+export function formatFilterSummary(
+  values: string[],
+  emptyLabel = 'Tất cả',
+  maxShown = 2,
+): string {
+  if (values.length === 0) return emptyLabel;
+  if (values.length <= maxShown) return values.join(', ');
+  return `${values.slice(0, maxShown).join(', ')} +${values.length - maxShown}`;
+}
 
 export const EXAM_API_SETTINGS_KEY = 'vstep_exam_api_settings_v1';
 export const DEFAULT_EXAM_API_SETTINGS: ExamApiSettings = {
@@ -48,6 +120,8 @@ export const DEFAULT_EXAM_API_SETTINGS: ExamApiSettings = {
 
 let filterOptionsPromise: Promise<ExamFilterOptions> | null = null;
 const queryCache = new Map<string, Promise<ExamPrompt[]>>();
+const randomDrawnHistory = new Map<string, string[]>();
+const MAX_EXCLUDE_HISTORY = 120;
 
 export function getExamApiSettings(): ExamApiSettings {
   if (typeof window === 'undefined') return DEFAULT_EXAM_API_SETTINGS;
@@ -178,6 +252,8 @@ export async function fetchExamPrompts(options?: {
 
 /**
  * Request random prompt(s) from the server for Speaking or Writing.
+ * Uses a per-scope shuffle-bag history + cache: 'no-store' so repeated draws
+ * cycle randomly through all matching prompts without repeating back-to-back.
  */
 export async function getRandomExamPrompts(options: {
   skill: 'speaking' | 'writing';
@@ -185,16 +261,33 @@ export async function getRandomExamPrompts(options: {
   school?: string;
   batch?: string;
   count?: number;
+  currentIds?: string[];
 }): Promise<ExamPrompt[]> {
+  const schools = parseSchoolList(options.school);
+  const batches = parseBatchList(options.batch);
+  const schoolParam = schools.join(',');
+  const batchParam = batches.join(',');
+  const scopeKey = `${options.skill}|${options.part || 'all'}|${schoolParam || 'all'}|${batchParam || 'all'}`;
+
+  const history = randomDrawnHistory.get(scopeKey) || [];
+  const currentList = (options.currentIds || []).map((id) => id.trim()).filter(Boolean);
+
   const params = new URLSearchParams();
   params.set('action', 'random');
   params.set('skill', options.skill);
   if (options.part) params.set('part', options.part);
-  if (options.school) params.set('school', options.school);
-  if (options.batch) params.set('batch', options.batch);
+  if (schoolParam) params.set('school', schoolParam);
+  if (batchParam) params.set('batch', batchParam);
   if (options.count) params.set('count', String(options.count));
+  if (history.length > 0) {
+    params.set('exclude', history.slice(-MAX_EXCLUDE_HISTORY).join(','));
+  }
+  if (currentList.length > 0) {
+    params.set('current', currentList.join(','));
+  }
+  params.set('_t', String(Date.now()));
 
-  const res = await fetch(`/api/exams?${params.toString()}`);
+  const res = await fetch(`/api/exams?${params.toString()}`, { cache: 'no-store' });
   if (!res.ok) {
     const errorJson = await res.json().catch(() => null);
     throw new Error(errorJson?.error || `Không có đề ${options.skill === 'speaking' ? 'Speaking' : 'Writing'} phù hợp.`);
@@ -205,9 +298,19 @@ export async function getRandomExamPrompts(options: {
     throw new Error(json.error || `Không có đề ${options.skill === 'speaking' ? 'Speaking' : 'Writing'} phù hợp.`);
   }
 
-  return json.items
+  const prompts = json.items
     .map((item) => toExamPrompt(item))
     .filter((prompt): prompt is ExamPrompt => Boolean(prompt));
+
+  const newIds = prompts.map((p) => p.id);
+  if (json.cycleReset) {
+    randomDrawnHistory.set(scopeKey, newIds);
+  } else {
+    const merged = [...history, ...newIds.filter((id) => !history.includes(id))];
+    randomDrawnHistory.set(scopeKey, merged.slice(-MAX_EXCLUDE_HISTORY));
+  }
+
+  return prompts;
 }
 
 /**
@@ -280,16 +383,11 @@ export function parseExamQueryString(search: string): ExamUrlQuery {
     if (key === 'exam') {
       result.exam = val;
     } else if (key === 'matruong' || key === 'school') {
-      result.matruong = val;
+      const schools = parseSchoolList(val);
+      result.matruong = schools.length > 0 ? schools.join(',') : val;
     } else if (key === 'batch' || key === 'dotthi') {
-      // Normalize batch format:
-      // If "102026" (MMYYYY) -> convert to standard "10/2026"
-      if (/^\d{2}\d{4}$/.test(val)) {
-        val = `${val.slice(0, 2)}/${val.slice(2)}`;
-      } else if (/^\d{2}-\d{4}$/.test(val)) {
-        val = val.replace('-', '/');
-      }
-      result.batch = val;
+      const batches = parseBatchList(val);
+      result.batch = batches.length > 0 ? batches.join(',') : val;
     } else if (key === 'task') {
       result.task = val;
     } else if (key === 'part') {
@@ -308,23 +406,20 @@ export function parseExamQueryString(search: string): ExamUrlQuery {
  */
 export function buildExamQueryString(query: ExamUrlQuery): string {
   const parts: string[] = [];
-  const school = query.matruong?.trim();
-  const rawBatch = query.batch?.trim();
+  const schools = parseSchoolList(query.matruong);
+  const batches = parseBatchList(query.batch).map((b) => b.replace(/[\/-]/g, ''));
   const exam = query.exam?.trim();
 
-  // Strip slashes and dashes for clean safe URL (e.g. "10/2026" -> "102026")
-  const cleanBatch = rawBatch ? rawBatch.replace(/[\/-]/g, '').trim() : '';
-
-  const isSchoolSet = Boolean(school && school.toLowerCase() !== 'all');
-  const isBatchSet = Boolean(cleanBatch && cleanBatch.toLowerCase() !== 'all');
+  const isSchoolSet = schools.length > 0;
+  const isBatchSet = batches.length > 0;
 
   if (isSchoolSet && isBatchSet) {
-    parts.push(`matruong=${encodeURIComponent(school!)}`);
-    parts.push(`batch=${encodeURIComponent(cleanBatch)}`);
+    parts.push(`matruong=${encodeURIComponent(schools.join(','))}`);
+    parts.push(`batch=${encodeURIComponent(batches.join(','))}`);
   } else if (isSchoolSet) {
-    parts.push(`matruong=${encodeURIComponent(school!)}`);
+    parts.push(`matruong=${encodeURIComponent(schools.join(','))}`);
   } else if (isBatchSet) {
-    parts.push(`batch=${encodeURIComponent(cleanBatch)}`);
+    parts.push(`batch=${encodeURIComponent(batches.join(','))}`);
   } else {
     parts.push('matruong=all');
     parts.push('batch=all');
