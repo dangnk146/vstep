@@ -30,7 +30,7 @@ export default function RootLayout({
   return (
     <html
       lang="vi"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} h-[100dvh] overflow-hidden antialiased`}
       suppressHydrationWarning
     >
       <body
@@ -38,13 +38,13 @@ export default function RootLayout({
         suppressHydrationWarning
       >
         <ThemeProvider>
-          <div className="flex h-full w-full flex-col">
+          <div className="flex h-full w-full flex-col overflow-hidden">
             <Suspense fallback={null}>
               <Sidebar />
             </Suspense>
             <main
               id="vstep-main-content"
-              className="min-h-0 flex-1 overflow-y-auto px-1 pt-1.5 sm:pt-2 pt-[calc(env(safe-area-inset-top,0px)+0.375rem)] pb-28 sm:px-3 sm:pb-24 lg:px-4 lg:pb-20"
+              className="min-h-0 flex-1 overflow-y-auto overscroll-y-contain px-1 pt-1.5 sm:pt-2 pt-[calc(env(safe-area-inset-top,0px)+0.375rem)] pb-28 sm:px-3 sm:pb-24 lg:px-4 lg:pb-20"
             >
               {children}
             </main>

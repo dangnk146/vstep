@@ -1,5 +1,6 @@
 'use client';
 
+import { useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname, useSearchParams } from 'next/navigation';
 import {
@@ -35,6 +36,27 @@ export default function Sidebar() {
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const { toggleTheme } = useTheme();
+
+  // Always reset inner <main> and outer viewport scroll to top when switching routes/tabs on mobile & desktop
+  useEffect(() => {
+    const resetScroll = () => {
+      const mainEl = document.getElementById('vstep-main-content');
+      if (mainEl) {
+        mainEl.scrollTop = 0;
+      }
+      window.scrollTo(0, 0);
+      document.documentElement.scrollTop = 0;
+      document.body.scrollTop = 0;
+    };
+
+    resetScroll();
+    const rafId = window.requestAnimationFrame(resetScroll);
+    const timerId = window.setTimeout(resetScroll, 120);
+    return () => {
+      window.cancelAnimationFrame(rafId);
+      window.clearTimeout(timerId);
+    };
+  }, [pathname]);
   const activeSection = pathname.startsWith('/listening/')
     ? pathname.match(/\/(part[123])\//)?.[1] ?? 'part1'
     : pathname.startsWith('/reading/')
@@ -106,6 +128,9 @@ export default function Sidebar() {
                       section: id,
                     },
                   }));
+                  const mainEl = document.getElementById('vstep-main-content');
+                  if (mainEl) mainEl.scrollTop = 0;
+                  window.scrollTo(0, 0);
                 }}
                 className={`flex h-8 shrink-0 items-center justify-center rounded-t-md border border-b-0 px-3 text-[11px] font-bold transition-colors cursor-pointer sm:h-8.5 sm:px-4 sm:text-xs ${
                   active
