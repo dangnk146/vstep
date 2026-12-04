@@ -1,0 +1,1016 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "vlu12-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Topic 1: Travel",
+    "Nội dung chi tiết": "1. Where do you usually travel to? Why?\n2. Do you prefer travelling alone or with other people? Why?\n3. What do you enjoy doing most when you visit a new place?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-1",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 1)",
+    "title": "Topic 1: Travel",
+    "content": "1. Where do you usually travel to? Why?\n2. Do you prefer travelling alone or with other people? Why?\n3. What do you enjoy doing most when you visit a new place?",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Travel",
+      "reusedSource": "Bộ đề 1 (Alone vs Others) + Bộ đề 2 (Coastal cities/Cuisine) + Trục Mental health & Knowledge",
+      "questions": [
+        {
+          "q": "Where do you usually travel to? Why?",
+          "pillar": "Mental health",
+          "answer": "Of course, I love travelling, and I usually travel to coastal cities like Vung Tau or Da Nang.",
+          "reason": "It is advantageous to my mental health because the fresh sea air makes me feel refreshed and peaceful, and I can recharge my batteries after hard work.",
+          "example": "Every summer vacation, I go to the beach with my family for two or three days to swim and eat fresh seafood."
+        },
+        {
+          "q": "Do you prefer travelling alone or with other people? Why?",
+          "pillar": "Social",
+          "answer": "I definitely prefer travelling with my family or close friends rather than going alone.",
+          "reason": "Travelling together lets us spend quality time, strengthen bonds, share hotel costs to fit our budget, and feel safer in unfamiliar places.",
+          "example": "Last holiday, I went to Da Lat with four university friends, and we laughed nonstop while taking group photos at the night market."
+        },
+        {
+          "q": "What do you enjoy doing most when you visit a new place?",
+          "pillar": "Knowledge",
+          "answer": "The thing I enjoy most is trying local cuisine and exploring famous landmarks.",
+          "reason": "This gives me the opportunity to broaden my horizons and gain a deeper understanding of local people, culture, and traditions.",
+          "example": "Whenever I visit a new province, I always look for small local street-food stalls recommended by friendly residents."
+        }
+      ],
+      "reusedVocab": [
+        "advantageous to my mental health",
+        "feel refreshed and peaceful",
+        "recharge my batteries",
+        "spend quality time",
+        "strengthen bonds",
+        "broaden my horizons",
+        "gain a deeper understanding of people, culture, and tradition"
+      ],
+      "extraVocab": [
+        "[+] coastal cities",
+        "[+] night market",
+        "[+] street-food stalls"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "vlu12-speaking-part1-2",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Topic 2: Weather",
+    "Nội dung chi tiết": "1. Do you like rainy days? Why or why not?\n2. Which season do you like best? Why?\n3. Does the weather affect your mood and daily activities?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-2",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 1)",
+    "title": "Topic 2: Weather",
+    "content": "1. Do you like rainy days? Why or why not?\n2. Which season do you like best? Why?\n3. Does the weather affect your mood and daily activities?",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Weather",
+      "reusedSource": "Bộ đề 2 gốc (Weather, Favorite season, Mood)",
+      "questions": [
+        {
+          "q": "Do you like rainy days? Why or why not?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Honestly, I only like rainy days when I can stay at home, not when I have to go outside.",
+          "reason": "Heavy rain causes traffic jams and makes the roads slippery, but staying indoors on a cool rainy evening makes me feel peaceful and relaxed.",
+          "example": "On rainy weekends, I love putting my feet up at home, drinking warm tea, and listening to soft music."
+        },
+        {
+          "q": "Which season do you like best? Why?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Certainly, my favorite season is spring, although autumn is also very pleasant.",
+          "reason": "Spring weather is warm and fresh, and it is the time for the Tet holiday, which is our biggest family reunion where we enjoy flowers in blossom.",
+          "example": "Every spring, my whole family cooks traditional dishes together and visits our grandparents to celebrate the New Year."
+        },
+        {
+          "q": "Does the weather affect your mood and daily activities?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Yes, weather definitely has a big impact on my emotions and daily plans.",
+          "reason": "Pleasant sunny weather lifts up my mood and makes me feel energetic, whereas gloomy or boiling-hot weather easily makes me feel lazy and tired.",
+          "example": "When the morning is cool and sunny, I usually jog in the park, but on rainy days I stay inside and watch movies."
+        }
+      ],
+      "reusedVocab": [
+        "put my feet up",
+        "warm, fresh",
+        "Tet holiday (biggest public holiday, family reunion)",
+        "enjoy flowers in blossom",
+        "lift up people's mood",
+        "feel energetic",
+        "gloomy/rainy weather",
+        "boiling-hot"
+      ],
+      "extraVocab": [
+        "[+] slippery roads",
+        "[+] staying indoors"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "vlu12-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Choosing Accommodation for a Group Trip with Friends",
+    "Nội dung chi tiết": "Situation: You and a group of friends are planning a trip together and need to choose a place to stay. There are three options:\n- Staying at a hotel (ở khách sạn)\n- Renting a homestay (thuê homestay)\n- Going camping (đi cắm trại)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part2-1",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 1)",
+    "title": "Part 2 - Situation 1: Choosing Accommodation for a Group Trip with Friends",
+    "content": "Situation: You and a group of friends are planning a trip together and need to choose a place to stay. There are three options:\n- Staying at a hotel (ở khách sạn)\n- Renting a homestay (thuê homestay)\n- Going camping (đi cắm trại)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I and a group of friends are planning a trip together and need to choose a place to stay among three options: staying at a hotel, renting a homestay, or going camping.",
+      "chosen": {
+        "option": "Renting a homestay",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable because it is easy for our whole group to stay under one roof, share good food in a shared kitchen, and chat comfortably without any complicated preparation.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "Renting a homestay fits comfortably within our student budget and gives us a cozy, private space to strengthen our friendship.",
+          "reason": "Sharing one house splits the cost cheaply among friends, and it is advantageous to our mental health because we can relax, play games, and recharge our batteries freely without disturbing other guests.",
+          "example": "On our last trip to Da Lat, my group rented a lovely wooden homestay where we cooked a warm BBQ dinner together and talked until midnight."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to help all of us forget about work and study pressure, refresh our minds, and take meaningful photos together."
+      },
+      "rejected": [
+        {
+          "option": "Staying at a hotel",
+          "cheCode": "CHÊ-1",
+          "reason": "Booking separate rooms at a hotel costs too much money for a group, and the formal space often feels stiff so friends cannot gather and talk as freely as in a homestay."
+        },
+        {
+          "option": "Going camping",
+          "cheCode": "CHÊ-6",
+          "reason": "Sleeping in tents outdoors is inconvenient and can be dangerous, especially when it rains heavily, insects appear, or the temperature drops at night."
+        }
+      ],
+      "reusedVocab": [
+        "easy to meet up, share good food, and chat comfortably",
+        "fit comfortably within my budget",
+        "advantageous to my mental health",
+        "recharge my batteries",
+        "forget about work pressure, refresh our minds, and take meaningful photos together",
+        "costs too much money",
+        "sleeping in tents outdoors is dangerous, especially when it rains heavily or the temperature drops at night"
+      ],
+      "extraVocab": [
+        "[+] shared kitchen",
+        "[+] split the cost",
+        "[+] BBQ dinner"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "vlu12-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Benefits of E-books",
+    "Nội dung chi tiết": "Topic: Benefits of reading e-books\nSuggestions:\n- Saving time (tiết kiệm thời gian)\n- Portable (gọn nhẹ, dễ mang theo)\n- Extensive (kho sách phong phú, đa dạng)\n- [Your own ideas]\n\nFollow-up questions:\n1. Do e-books have any disadvantages? Why?\n2. Will the rise of e-books reduce the popularity of printed books? Why?\n3. Should people use e-books regularly? Why or why not?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-1",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 1)",
+    "title": "Part 3 - Topic 1: Benefits of E-books",
+    "content": "Topic: Benefits of reading e-books\nSuggestions:\n- Saving time (tiết kiệm thời gian)\n- Portable (gọn nhẹ, dễ mang theo)\n- Extensive (kho sách phong phú, đa dạng)\n- [Your own ideas]\n\nFollow-up questions:\n1. Do e-books have any disadvantages? Why?\n2. Will the rise of e-books reduce the popularity of printed books? Why?\n3. Should people use e-books regularly? Why or why not?",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "technology",
+      "coreTopic": "reading e-books in modern life",
+      "mindmapPoints": [
+        {
+          "cue": "Saving time",
+          "wordForm": "V",
+          "sentence": "Reading e-books helps people save a lot of time.",
+          "expand": "because readers can download any book online in just a few seconds instead of travelling to a bookstore",
+          "impact": "good for busy people in modern-day society"
+        },
+        {
+          "cue": "Portable",
+          "wordForm": "Adj",
+          "sentence": "Digital e-books are extremely portable.",
+          "expand": "For example, students can store hundreds of books inside one light smartphone or tablet when going on trips or riding the bus",
+          "impact": "beneficial to people who travel or study on the move"
+        },
+        {
+          "cue": "Extensive",
+          "wordForm": "Adj",
+          "sentence": "Online e-book libraries are very extensive.",
+          "expand": "This is because digital platforms offer millions of titles across every subject, from novels and comics to science textbooks",
+          "impact": "positive effects on broadening readers' knowledge and horizons"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Do e-books have any disadvantages? Why?",
+          "formula": "what",
+          "answer": "Yes, there are some clear disadvantages, such as eye strain and digital distractions.",
+          "reason": "Staring at bright phone or tablet screens for hours exposes our eyes to blue light, and social media notifications easily interrupt our focus.",
+          "example": "Whenever I read an e-book on my phone at night, my eyes get tired quickly and I often end up checking messages."
+        },
+        {
+          "q": "Will the rise of e-books reduce the popularity of printed books? Why?",
+          "formula": "do you think",
+          "answer": "Yes, I think e-books will reduce printed book sales slightly, but printed books will never disappear completely.",
+          "reason": "Many readers still love holding real paper pages in quiet libraries because printed books protect our eyes from blue-light strain and feel more relaxing.",
+          "example": "Even today, bookstores and book fairs in my city are still crowded with young readers buying paper novels."
+        },
+        {
+          "q": "Should people use e-books regularly? Why or why not?",
+          "formula": "should/how",
+          "answer": "I think both individuals and schools should encourage a healthy balance between e-books and printed books.",
+          "reason": "On a personal level, people should use e-books for quick travel reading while limiting daily screen time before bed. At the same time, schools and libraries can support learners by offering both affordable digital accounts and quiet paper reading spaces.",
+          "example": "For instance, I read e-books on the bus during the day and switch to a paper book for thirty minutes before sleeping."
+        }
+      ],
+      "reusedVocab": [
+        "Digital e-books are easy to carry on trips, but printed books in quiet libraries protect our eyes from blue-light strain",
+        "fast, convenient for busy people in modern-day society",
+        "broaden my horizons",
+        "limiting daily screen time",
+        "I think both individuals and schools have a role to play"
+      ],
+      "extraVocab": [
+        "[+] eye strain",
+        "[+] social media notifications",
+        "[+] book fairs"
+      ]
+    }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "vlu12-speaking-part1-3",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 3)",
+    "Tiêu đề đề bài": "Topic 3: Hometown",
+    "Nội dung chi tiết": "1. Where is your hometown?\n2. What do you like most about your hometown?\n3. Is there anything you dislike about your hometown?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-3",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 3)",
+    "title": "Topic 3: Hometown",
+    "content": "1. Where is your hometown?\n2. What do you like most about your hometown?\n3. Is there anything you dislike about your hometown?",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Hometown",
+      "reusedSource": "Bộ đề 2 gốc (Hometown)",
+      "questions": [
+        {
+          "q": "Where is your hometown?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I was born and grew up in Ho Chi Minh City, which is located in the South of Vietnam.",
+          "reason": "It is a huge, bustling city that plays an essential role in our country's economy and offers many study and job opportunities.",
+          "example": "I have lived there with my family since I was a child, so every corner feels very familiar to me."
+        },
+        {
+          "q": "What do you like most about your hometown?",
+          "pillar": "Bộ đề gốc",
+          "answer": "What I like most about my hometown is the diverse local cuisine and the friendly, hospitable people.",
+          "reason": "There are lots of delicious, flavorful dishes at affordable prices, and local people are always kind and helpful to visitors.",
+          "example": "Every weekend, I love taking my friends around District 1 to try broken rice and iced milk coffee."
+        },
+        {
+          "q": "Is there anything you dislike about your hometown?",
+          "pillar": "Bộ đề gốc",
+          "answer": "If I had to pick one thing, I dislike the heavy traffic congestion and air pollution during rush hours.",
+          "reason": "High living expenses and noisy, crowded streets can make people feel stressed and exhausted after work.",
+          "example": "On rainy afternoons, it sometimes takes me nearly an hour to ride home from school."
+        }
+      ],
+      "reusedVocab": [
+        "I was born and grew up in ..., which is located in the South of Vietnam",
+        "huge bustling city",
+        "diverse, flavorful, lots of delicious dishes",
+        "kind, helpful, friendly, hospitable",
+        "higher living expenses",
+        "environmental pollution",
+        "stressed and exhausted"
+      ],
+      "extraVocab": [
+        "[+] broken rice",
+        "[+] iced milk coffee"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "vlu12-speaking-part1-4",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 3)",
+    "Tiêu đề đề bài": "Topic 4: Pets",
+    "Nội dung chi tiết": "1. Do you have a pet or would you like to keep one?\n2. What kinds of pets are popular in your country?\n3. What are the benefits of keeping a pet?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-4",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 3)",
+    "title": "Topic 4: Pets",
+    "content": "1. Do you have a pet or would you like to keep one?\n2. What kinds of pets are popular in your country?\n3. What are the benefits of keeping a pet?",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Pets",
+      "reusedSource": "Câu luận điểm #18 (Nuôi thú cưng) + Trục Mental health & Physical health",
+      "questions": [
+        {
+          "q": "Do you have a pet or would you like to keep one?",
+          "pillar": "Mental health",
+          "answer": "Yes, my family keeps a small friendly dog at home.",
+          "reason": "Keeping a household pet brings warm companionship every day and makes our house feel lively and happy.",
+          "example": "Every evening when I return from school, my dog runs to the gate to greet me, which immediately lifts my mood."
+        },
+        {
+          "q": "What kinds of pets are popular in your country?",
+          "pillar": "Knowledge",
+          "answer": "In Vietnam, dogs and cats are definitely the most popular pets, while some people also keep birds or small fish.",
+          "reason": "Dogs are loyal and good at guarding the house, whereas cats are quiet, clean, and easy to keep in small city apartments.",
+          "example": "Many of my friends who live in apartments love adopting cute cats and sharing their photos on social media."
+        },
+        {
+          "q": "What are the benefits of keeping a pet?",
+          "pillar": "Physical health",
+          "answer": "Keeping a pet is great for both mental health and physical fitness.",
+          "reason": "Playing with pets helps relieve stress and elevate mood, and walking a dog every day helps owners stay active, provided that owners clean up after their animals in public areas.",
+          "example": "I walk my dog in the nearby park for twenty minutes every morning, which helps me stay energetic all day."
+        }
+      ],
+      "reusedVocab": [
+        "Keeping a household pet brings warm companionship every day provided that owners clean up after their animals in public areas",
+        "can relieve stress and reduce fatigue",
+        "elevate my mood",
+        "feel energetic"
+      ],
+      "extraVocab": [
+        "[+] loyal",
+        "[+] guard the house",
+        "[+] walk a dog"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "vlu12-speaking-part2-2",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 3)",
+    "Tiêu đề đề bài": "Part 2 - Situation 2: Celebrating Parents' Wedding Anniversary",
+    "Nội dung chi tiết": "Situation: Your parents' wedding anniversary is coming up soon, and you want to choose the best way to celebrate this special day. There are three options:\n- Booking a tour (đặt một chuyến du lịch theo tour)\n- Celebrating at home (tổ chức tiệc ấm cúng tại nhà)\n- Going to a restaurant (đi ăn ở nhà hàng)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part2-2",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 3)",
+    "title": "Part 2 - Situation 2: Celebrating Parents' Wedding Anniversary",
+    "content": "Situation: Your parents' wedding anniversary is coming up soon, and you want to choose the best way to celebrate this special day. There are three options:\n- Booking a tour (đặt một chuyến du lịch theo tour)\n- Celebrating at home (tổ chức tiệc ấm cúng tại nhà)\n- Going to a restaurant (đi ăn ở nhà hàng)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My parents' wedding anniversary is coming up soon, and I want to choose the best way to celebrate among three options: booking a tour, celebrating at home, or going to a restaurant.",
+      "chosen": {
+        "option": "Celebrating at home",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable because it is easy for all family members to gather, share home-cooked food, and chat comfortably without any complicated travel plans.",
+        "khen2Pillar": "Peace & Privacy",
+        "khen2ARE": {
+          "answer": "Celebrating at home offers a quiet, cozy environment with total personal privacy that fits comfortably within my budget.",
+          "reason": "Being in crowded, noisy public venues can make my parents feel tired, whereas cooking their favorite dishes ourselves shows sincere love and strengthens family bonds.",
+          "example": "My siblings and I can decorate the living room with old family photos, cook seafood hotpot, and cut an anniversary cake together."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to help all of us forget about work pressure, refresh our minds, and take meaningful family photos together."
+      },
+      "rejected": [
+        {
+          "option": "Going to a restaurant",
+          "cheCode": "CHÊ-1",
+          "reason": "A formal dinner at an expensive restaurant costs too much money, and my parents often feel stiff in noisy restaurants and cannot talk as freely as at home."
+        },
+        {
+          "option": "Booking a tour",
+          "cheCode": "CUSTOM",
+          "reason": "Booking a multi-day tour costs a great deal of money and requires everyone to take time off work or school, and long road trips can make older parents feel exhausted."
+        }
+      ],
+      "reusedVocab": [
+        "quiet, cozy environment",
+        "enjoy total personal privacy",
+        "fit comfortably within my budget",
+        "strengthen bonds within a family",
+        "a formal dinner at an expensive restaurant costs too much money, and people often feel stiff and cannot talk as freely as at home",
+        "forget about work pressure, refresh our minds, and take meaningful photos together"
+      ],
+      "extraVocab": [
+        "[+] home-cooked food",
+        "[+] anniversary cake",
+        "[+] take time off work"
+      ]
+    }
+  },
+  {
+    "STT": "8",
+    "Mã câu hỏi": "vlu12-speaking-part3-2",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 3)",
+    "Tiêu đề đề bài": "Part 3 - Topic 2: Travelling to Disadvantaged Areas",
+    "Nội dung chi tiết": "Topic: Travelling to disadvantaged areas (volunteer and community tourism)\nSuggestions:\n- Supporting the local economy (hỗ trợ kinh tế địa phương)\n- Gaining meaningful life experience (có trải nghiệm sống ý nghĩa)\n- Raising awareness of social issues (nâng cao nhận thức về các vấn đề xã hội)\n- [Your own ideas]\n\nFollow-up questions:\n1. What difficulties might travellers face when visiting disadvantaged areas?\n2. Do you think young people should join trips to disadvantaged areas? Why?\n3. How can tourism help disadvantaged communities in a sustainable way?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-2",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 3)",
+    "title": "Part 3 - Topic 2: Travelling to Disadvantaged Areas",
+    "content": "Topic: Travelling to disadvantaged areas (volunteer and community tourism)\nSuggestions:\n- Supporting the local economy (hỗ trợ kinh tế địa phương)\n- Gaining meaningful life experience (có trải nghiệm sống ý nghĩa)\n- Raising awareness of social issues (nâng cao nhận thức về các vấn đề xã hội)\n- [Your own ideas]\n\nFollow-up questions:\n1. What difficulties might travellers face when visiting disadvantaged areas?\n2. Do you think young people should join trips to disadvantaged areas? Why?\n3. How can tourism help disadvantaged communities in a sustainable way?",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "travelling to disadvantaged areas",
+      "mindmapPoints": [
+        {
+          "cue": "Supporting the local economy",
+          "wordForm": "V",
+          "sentence": "Travelling to disadvantaged areas helps support the local economy.",
+          "expand": "because when visitors buy local food, stay at village homestays, and hire local guides, they boost economic development and improve people's living standard",
+          "impact": "good for poor families in remote regions"
+        },
+        {
+          "cue": "Gaining meaningful life experience",
+          "wordForm": "V",
+          "sentence": "Visiting disadvantaged communities helps travellers gain meaningful life experience.",
+          "expand": "For example, young visitors can teach English to rural children or join cultural exchanges, which is a gateway to self-discovery and self-development",
+          "impact": "beneficial to personal growth and empathy"
+        },
+        {
+          "cue": "Raising awareness of social issues",
+          "wordForm": "V",
+          "sentence": "These trips help raise public awareness of real social problems.",
+          "expand": "This is because seeing poor schools or lack of clean water with their own eyes encourages travellers to share stories and call for charity support",
+          "impact": "positive effects on building a caring society"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What difficulties might travellers face when visiting disadvantaged areas?",
+          "formula": "what",
+          "answer": "There are some common difficulties, such as poor road conditions, limited accommodation, and language barriers.",
+          "reason": "Remote areas often lack modern hospitals, stable internet, or comfortable hotels, so travellers need careful preparation to stay on the safe side.",
+          "example": "When university volunteers travel to mountainous villages in the rainy season, muddy roads can make transport very slow."
+        },
+        {
+          "q": "Do you think young people should join trips to disadvantaged areas? Why?",
+          "formula": "do you think",
+          "answer": "Yes, I think young people should definitely try joining at least one trip like this.",
+          "reason": "It helps them step out of their comfort zone, appreciate what they have, and make a real contribution to helping people in need.",
+          "example": "Many Vietnamese students join the Green Summer campaign to repair village roads and donate books to highland children."
+        },
+        {
+          "q": "How can tourism help disadvantaged communities sustainably?",
+          "formula": "should/how",
+          "answer": "I think both tourists and local authorities have a role to play.",
+          "reason": "On a personal level, visitors should respect local traditions, buy local products, and avoid littering. At the same time, local authorities can support communities by upgrading basic roads and protecting natural habitats from environmental damage.",
+          "example": "For example, training local villagers to run clean eco-homestays creates steady jobs without harming the forest."
+        }
+      ],
+      "reusedVocab": [
+        "Tourism brings economic benefits and cultural exchanges",
+        "boost economic development",
+        "improve people's living standard",
+        "is a gateway to self-discovery and self-development",
+        "make a contribution to",
+        "stay on the safe side",
+        "damage natural habitats"
+      ],
+      "extraVocab": [
+        "[+] remote regions",
+        "[+] language barriers",
+        "[+] eco-homestays"
+      ]
+    }
+  },
+  {
+    "STT": "9",
+    "Mã câu hỏi": "vlu12-speaking-part1-5",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Topic 5: Art",
+    "Nội dung chi tiết": "1. Do you like art? Why or why not?\n2. Have you ever visited an art gallery or museum?\n3. Do you think children should learn art at school?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-5",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 4)",
+    "title": "Topic 5: Art",
+    "content": "1. Do you like art? Why or why not?\n2. Have you ever visited an art gallery or museum?\n3. Do you think children should learn art at school?",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Art",
+      "reusedSource": "Trục Mental health + Trục Knowledge + Cụm đa năng (#9, #17)",
+      "questions": [
+        {
+          "q": "Do you like art? Why or why not?",
+          "pillar": "Mental health",
+          "answer": "Yes, I am quite into art, especially colorful landscape paintings and photography.",
+          "reason": "Enjoying art is advantageous to my mental health because it helps me relieve stress, feel peaceful, and recharge my batteries after a tiring day.",
+          "example": "Sometimes on weekends, I sketch simple pictures in my notebook while listening to soft music."
+        },
+        {
+          "q": "Have you ever visited an art gallery or museum?",
+          "pillar": "Knowledge",
+          "answer": "Yes, I have visited the Fine Arts Museum in Ho Chi Minh City a couple of times.",
+          "reason": "Walking through a quiet gallery gives me the opportunity to broaden my horizons and gain a deeper understanding of Vietnamese history and culture.",
+          "example": "Last year, I went there with two classmates on a Sunday afternoon and took lots of photos of traditional lacquer paintings."
+        },
+        {
+          "q": "Do you think children should learn art at school?",
+          "pillar": "Knowledge",
+          "answer": "Certainly, I strongly believe children should have art classes at school.",
+          "reason": "Drawing and painting allow their brain to exercise creatively, improve patience, and help kids relax between heavy academic subjects like math.",
+          "example": "My little cousin always looks forward to her Friday drawing class and proudly hangs her paintings on the living room wall."
+        }
+      ],
+      "reusedVocab": [
+        "I am keen on / into",
+        "advantageous to my mental health",
+        "can relieve stress",
+        "recharge my batteries",
+        "broaden my horizons",
+        "gain a deeper understanding of culture",
+        "allow their brain to exercise"
+      ],
+      "extraVocab": [
+        "[+] landscape paintings",
+        "[+] Fine Arts Museum",
+        "[+] lacquer paintings"
+      ]
+    }
+  },
+  {
+    "STT": "10",
+    "Mã câu hỏi": "vlu12-speaking-part1-6",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Topic 6: Friends",
+    "Nội dung chi tiết": "1. Do you have many friends or just a few close friends?\n2. What do you usually do when you hang out with your friends?\n3. What qualities make a good friend?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-6",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 4)",
+    "title": "Topic 6: Friends",
+    "content": "1. Do you have many friends or just a few close friends?\n2. What do you usually do when you hang out with your friends?\n3. What qualities make a good friend?",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Friends",
+      "reusedSource": "Bộ đề 1 (Social network, Mom/Supportive) + Cụm đa năng (#23)",
+      "questions": [
+        {
+          "q": "Do you have many friends or just a few close friends?",
+          "pillar": "Social",
+          "answer": "I know many people at school, but I only have a small group of three really close friends.",
+          "reason": "With a few close friends, we have a lot of things in common and can openly share our thoughts and feelings without any pressure.",
+          "example": "I have known my best friend since high school, and we still text or call each other almost every week."
+        },
+        {
+          "q": "What do you usually do when you hang out with your friends?",
+          "pillar": "Mental health",
+          "answer": "When we have free time, we usually go out for coffee, eat street food, or watch movies at the cinema.",
+          "reason": "Spending quality time together helps us strengthen bonds, relieve study stress, and elevate our mood.",
+          "example": "Last Saturday evening, we had grilled meat together and watched a funny comedy film."
+        },
+        {
+          "q": "What qualities make a good friend?",
+          "pillar": "Social",
+          "answer": "I think honesty, kindness, and being a good listener are the most important qualities of a true friend.",
+          "reason": "A supportive friend is always beside you when you face difficulties and helps you build a strong sense of belonging and trust.",
+          "example": "Whenever I feel down about exams, my best friend listens patiently and encourages me not to give up."
+        }
+      ],
+      "reusedVocab": [
+        "have a lot of things in common",
+        "openly and respectfully share thoughts and emotions",
+        "spend quality time with friends",
+        "strengthen bonds",
+        "always beside me when I face difficulties",
+        "build a strong sense of belonging"
+      ],
+      "extraVocab": [
+        "[+] good listener",
+        "[+] grilled meat"
+      ]
+    }
+  },
+  {
+    "STT": "11",
+    "Mã câu hỏi": "vlu12-speaking-part2-3",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Part 2 - Situation 3: Choosing Where to Shop for Daily Goods",
+    "Nội dung chi tiết": "Situation: You need to buy food and daily household items for your family, and you are deciding where to shop. There are three options:\n- At a traditional market (chợ truyền thống)\n- At a supermarket (siêu thị)\n- Shopping online (mua hàng trực tuyến)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part2-3",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 4)",
+    "title": "Part 2 - Situation 3: Choosing Where to Shop for Daily Goods",
+    "content": "Situation: You need to buy food and daily household items for your family, and you are deciding where to shop. There are three options:\n- At a traditional market (chợ truyền thống)\n- At a supermarket (siêu thị)\n- Shopping online (mua hàng trực tuyến)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I need to buy food and daily household items for my family, and I am choosing among three options: shopping at a traditional market, at a supermarket, or shopping online.",
+      "chosen": {
+        "option": "Shopping at a supermarket",
+        "khen1Code": "KHEN-0",
+        "khen1Text": "In the first place, it is convenient and suitable because everything from fresh vegetables to household products is neatly organized in one clean, air-conditioned place with clear price tags.",
+        "khen2Pillar": "Physical health",
+        "khen2ARE": {
+          "answer": "Buying groceries at a supermarket guarantees safe, clean food and fits comfortably within my family's budget and daily routine.",
+          "reason": "Fresh food in supermarkets has clear origin labels and expiry dates, which plays an essential role in protecting our family's physical health and avoiding food poisoning.",
+          "example": "Every Sunday morning, my mom and I visit the nearby Co.opmart to buy fresh vegetables, meat, and milk for the whole week without bargaining."
+        },
+        "khen3Code": "KHEN-0",
+        "khen3Text": "Finally, it is great for reducing shopping stress because prices are fixed and quality stays strictly under our control, allowing us to feel safe and confident."
+      },
+      "rejected": [
+        {
+          "option": "Shopping online",
+          "cheCode": "CUSTOM",
+          "reason": "Shopping on e-commerce apps often tempts buyers to waste money on cheap items that look nothing like the advertised photos, and you cannot touch or check the freshness of food before paying."
+        },
+        {
+          "option": "At a traditional market",
+          "cheCode": "CUSTOM",
+          "reason": "Traditional markets are often crowded, hot, and noisy with muddy floors when it rains, and buyers have to bargain carefully to avoid being overcharged."
+        }
+      ],
+      "reusedVocab": [
+        "fit comfortably within my budget and daily routine without sacrificing quality",
+        "plays an essential role in",
+        "beneficial to my physical health",
+        "Shopping on e-commerce apps often tempts buyers to waste money on cheap items that look nothing like the advertised photos",
+        "crowded, noisy public venues"
+      ],
+      "extraVocab": [
+        "[+] clear price tags",
+        "[+] expiry dates",
+        "[+] bargain"
+      ]
+    }
+  },
+  {
+    "STT": "12",
+    "Mã câu hỏi": "vlu12-speaking-part3-3",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Part 3 - Topic 3: Benefits of Travelling",
+    "Nội dung chi tiết": "Topic: Benefits of travelling\nSuggestions:\n- Relieving stress (giải tỏa căng thẳng)\n- Broadening knowledge (mở mang kiến thức)\n- Strengthening relationships (gắn kết các mối quan hệ)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some common problems people face when travelling?\n2. Do you think travelling in your own country or travelling abroad is better? Why?\n3. How can tourists protect the environment when they travel?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-3",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 4)",
+    "title": "Part 3 - Topic 3: Benefits of Travelling",
+    "content": "Topic: Benefits of travelling\nSuggestions:\n- Relieving stress (giải tỏa căng thẳng)\n- Broadening knowledge (mở mang kiến thức)\n- Strengthening relationships (gắn kết các mối quan hệ)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some common problems people face when travelling?\n2. Do you think travelling in your own country or travelling abroad is better? Why?\n3. How can tourists protect the environment when they travel?",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the benefits of travelling",
+      "mindmapPoints": [
+        {
+          "cue": "Relieving stress",
+          "wordForm": "V",
+          "sentence": "Travelling helps people relieve stress and unwind.",
+          "expand": "because in today's hectic world, visiting peaceful beaches or mountains allows us to forget our worries and recharge our batteries",
+          "impact": "has a positive effect on mental health"
+        },
+        {
+          "cue": "Broadening knowledge",
+          "wordForm": "V",
+          "sentence": "Travelling helps people broaden their knowledge and horizons.",
+          "expand": "For example, exploring new cities lets tourists learn about local history, taste traditional dishes, and experience cultural exchanges",
+          "impact": "beneficial to personal growth and self-discovery"
+        },
+        {
+          "cue": "Strengthening relationships",
+          "wordForm": "V",
+          "sentence": "Going on trips brings people together and strengthens relationships.",
+          "expand": "This is because spending quality time away from work lets families and friends talk freely and build happy shared memories",
+          "impact": "positive effects on family happiness and social life"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are some common problems people face when travelling?",
+          "formula": "what",
+          "answer": "There are some common problems, such as bad weather, flight delays, and overcrowded tourist spots.",
+          "reason": "During public holidays, high hotel prices and heavy traffic jams can easily make travellers feel tired instead of relaxed.",
+          "example": "Last summer, my trip to a beach town was delayed for three hours because of a sudden heavy storm."
+        },
+        {
+          "q": "Do you think travelling domestically or abroad is better? Why?",
+          "formula": "do you think",
+          "answer": "I think both are wonderful, but domestic travel is more practical for most people.",
+          "reason": "Travelling inside Vietnam fits comfortably within our budget, needs no visa, and still offers breathtaking landscapes and delicious food.",
+          "example": "Places like Phu Quoc, Da Nang, and Ha Long Bay are affordable yet just as beautiful as foreign destinations."
+        },
+        {
+          "q": "How can tourists protect the environment when they travel?",
+          "formula": "should/how",
+          "answer": "I think tourists and local authorities need to work together.",
+          "reason": "People should start with simple daily habits like reducing plastic use, throwing trash in bins, and respecting natural habitats, while local authorities should control crowds and apply fair rules.",
+          "example": "Bringing a reusable water bottle on hikes is an easy step that stops plastic bottles from polluting beaches and forests."
+        }
+      ],
+      "reusedVocab": [
+        "In today's hectic world, it's important to find ways to unwind and relax",
+        "provides that escape, allowing us to forget our worries",
+        "broaden my horizons",
+        "Tourism brings economic benefits and cultural exchanges",
+        "brings people together and strengthens relationships",
+        "reducing plastic use",
+        "damage natural habitats"
+      ],
+      "extraVocab": [
+        "[+] flight delays",
+        "[+] domestic travel",
+        "[+] reusable water bottle"
+      ]
+    }
+  },
+  {
+    "STT": "13",
+    "Mã câu hỏi": "vlu12-speaking-part1-7",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 04/12/2026",
+    "Tiêu đề đề bài": "Topic 7: Family",
+    "Nội dung chi tiết": "1. Do you have a big family or a small family?\n2. Who is the person you like most in your family? Why?\n3. What activities do you and your family usually do together?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-7",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 04/12/2026",
+    "title": "Topic 7: Family",
+    "content": "1. Do you have a big family or a small family?\n2. Who is the person you like most in your family? Why?\n3. What activities do you and your family usually do together?",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Family",
+      "reusedSource": "Bộ đề 1 gốc (Family, Siblings, Person you like most)",
+      "questions": [
+        {
+          "q": "Do you have a big family or a small family?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I come from a small, warm family of four people: my parents, my younger sibling, and me.",
+          "reason": "My family means the world to me because we get on really well and always support each other through difficult times.",
+          "example": "Even when we are busy with work and school, we always try to eat dinner together every evening."
+        },
+        {
+          "q": "Who is the person you like most in your family? Why?",
+          "pillar": "Bộ đề gốc",
+          "answer": "The person I love and admire most in my family is definitely my mom.",
+          "reason": "She is very understanding and supportive; she loves me unconditionally, teaches me important life skills, and is always a great source of motivation.",
+          "example": "Whenever I feel stressed before an exam, I can share everything with her and she cooks my favorite meal to cheer me up."
+        },
+        {
+          "q": "What activities do you and your family usually do together?",
+          "pillar": "Bộ đề gốc",
+          "answer": "On weekends, we usually cook special meals together, watch movies at home, or go on a short picnic.",
+          "reason": "These simple leisure activities strengthen bonds within our family and help everyone feel peaceful and happy.",
+          "example": "Last Sunday, we cooked hotpot at home and watched a comedy movie together in the living room."
+        }
+      ],
+      "reusedVocab": [
+        "My family means the world to me",
+        "get on really well",
+        "understanding and supportive",
+        "love me unconditionally",
+        "teach me important values and life skills",
+        "a great source of inspiration and motivation",
+        "strengthen bonds within a family"
+      ],
+      "extraVocab": [
+        "[+] cheer me up"
+      ]
+    }
+  },
+  {
+    "STT": "14",
+    "Mã câu hỏi": "vlu12-speaking-part1-8",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 04/12/2026",
+    "Tiêu đề đề bài": "Topic 8: Outdoor Activities",
+    "Nội dung chi tiết": "1. Do you like doing outdoor activities? Why or why not?\n2. What outdoor activities are popular in your country?\n3. Do you prefer indoor or outdoor activities in your free time?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-8",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 04/12/2026",
+    "title": "Topic 8: Outdoor Activities",
+    "content": "1. Do you like doing outdoor activities? Why or why not?\n2. What outdoor activities are popular in your country?\n3. Do you prefer indoor or outdoor activities in your free time?",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Outdoor Activities",
+      "reusedSource": "Bộ đề 1 gốc (Leisure/Outdoor) + Trục Physical health & Mental health",
+      "questions": [
+        {
+          "q": "Do you like doing outdoor activities? Why or why not?",
+          "pillar": "Physical health",
+          "answer": "Yes, I am a big fan of outdoor activities like jogging, cycling, and going on a picnic.",
+          "reason": "Being outdoors is beneficial to my physical health because it helps me keep fit, strengthen my immune system, and feel more energetic.",
+          "example": "Three mornings a week, I jog around the local park near my house with my friends to enjoy the fresh air."
+        },
+        {
+          "q": "What outdoor activities are popular in your country?",
+          "pillar": "Social",
+          "answer": "In Vietnam, playing badminton, football, walking in parks, and weekend camping are very popular.",
+          "reason": "These activities are affordable, easy to join, and allow people to meet like-minded neighbors and stay healthy together.",
+          "example": "Every evening at 6:00 PM, local parks in my city are full of families playing badminton and older people exercising."
+        },
+        {
+          "q": "Do you prefer indoor or outdoor activities in your free time?",
+          "pillar": "Mental health",
+          "answer": "It depends on the weather, but I usually prefer outdoor activities when it is cool and pleasant.",
+          "reason": "After sitting in front of a computer screen all day, going outside refreshes my mind and helps me recharge my batteries much better than staying indoors.",
+          "example": "On cool Sunday afternoons, I love riding my bike along the river instead of lying on my bed scrolling my phone."
+        }
+      ],
+      "reusedVocab": [
+        "I am a big fan of",
+        "go on a picnic",
+        "beneficial to my physical health",
+        "keep fit and stay healthy",
+        "strengthen my immune system",
+        "feel more energetic",
+        "meet like-minded people",
+        "recharge my batteries"
+      ],
+      "extraVocab": [
+        "[+] local park",
+        "[+] fresh air"
+      ]
+    }
+  },
+  {
+    "STT": "15",
+    "Mã câu hỏi": "vlu12-speaking-part3-4",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 04/12/2026",
+    "Tiêu đề đề bài": "Part 3 - Topic 4: Advantages of Eating Out",
+    "Nội dung chi tiết": "Topic: Advantages of eating out at restaurants\nSuggestions:\n- Saving time (tiết kiệm thời gian nấu nướng)\n- Diverse food choices (nhiều lựa chọn món ăn đa dạng)\n- Socializing with family and friends (giao lưu, gắn kết bạn bè và gia đình)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the disadvantages of eating out too often?\n2. Do you think people today eat out more than in the past? Why?\n3. Should people eat out regularly or cook at home more often?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-4",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 04/12/2026",
+    "title": "Part 3 - Topic 4: Advantages of Eating Out",
+    "content": "Topic: Advantages of eating out at restaurants\nSuggestions:\n- Saving time (tiết kiệm thời gian nấu nướng)\n- Diverse food choices (nhiều lựa chọn món ăn đa dạng)\n- Socializing with family and friends (giao lưu, gắn kết bạn bè và gia đình)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the disadvantages of eating out too often?\n2. Do you think people today eat out more than in the past? Why?\n3. Should people eat out regularly or cook at home more often?",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "health",
+      "coreTopic": "eating out at restaurants",
+      "mindmapPoints": [
+        {
+          "cue": "Saving time",
+          "wordForm": "V",
+          "sentence": "Eating out helps busy people save a great deal of time and effort.",
+          "expand": "because they do not have to go to the market, cook meals, or wash dishes after a long day at work",
+          "impact": "good for busy workers and students in modern-day society"
+        },
+        {
+          "cue": "Diverse food choices",
+          "wordForm": "Adj+N",
+          "sentence": "Restaurants bring diverse and delicious food choices to customers.",
+          "expand": "For example, people can easily try Japanese sushi, Korean BBQ, or traditional local dishes that are hard to cook at home",
+          "impact": "beneficial to broadening our culinary experience"
+        },
+        {
+          "cue": "Socializing with family and friends",
+          "wordForm": "V",
+          "sentence": "Eating out brings people together and strengthens relationships.",
+          "expand": "This is because meeting at a cozy restaurant lets family members and friends relax, share good food, and celebrate special occasions comfortably",
+          "impact": "positive effects on our social network and mental health"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are the disadvantages of eating out too often?",
+          "formula": "what",
+          "answer": "There are some clear disadvantages, such as high costs and health risks.",
+          "reason": "Restaurant food and fast food often contain too much fat, sugar, and salt, which can cause obesity and heart disease while costing a great deal of money.",
+          "example": "A student who eats out every meal spends twice as much money as someone who cooks simple meals at home."
+        },
+        {
+          "q": "Do you think people today eat out more than in the past? Why?",
+          "formula": "do you think",
+          "answer": "Yes, I think people today eat out much more frequently than in the past.",
+          "reason": "Modern lifestyles are much busier, incomes have improved, and food streets or restaurants are now everywhere and very convenient.",
+          "example": "In big cities like Ho Chi Minh City, most office workers eat lunch at nearby eateries instead of going home."
+        },
+        {
+          "q": "Should people eat out regularly or cook at home more often?",
+          "formula": "should/how",
+          "answer": "I think people should cook at home most days and only eat out on weekends or special occasions.",
+          "reason": "On a personal level, cooking at home lets families choose fresh food and save money, while eating out occasionally helps everyone relax and enjoy a change of taste.",
+          "example": "My family cooks healthy home meals from Monday to Friday and goes out for hotpot together on Sunday evening."
+        }
+      ],
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "brings people together and strengthens relationships",
+        "too much fat and sugar, which causes serious health problems like obesity and heart disease",
+        "costs a great deal of money",
+        "choosing fresh food"
+      ],
+      "extraVocab": [
+        "[+] wash dishes",
+        "[+] special occasions",
+        "[+] culinary experience"
+      ]
+    }
+  }
+]

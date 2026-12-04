@@ -26,9 +26,16 @@
     "02/2026",
     "09/2026",
     "10/2026",
-    "11/2026"
+    "11/2026",
+    "12/2026"
   ],
   "speaking": [
+    {
+      "school": "VLU",
+      "batch": "12/2026",
+      "file": "speaking/VLU_12-2026.json",
+      "count": 15
+    },
     {
       "school": "VLU",
       "batch": "11/2026",
@@ -193,6 +200,12 @@
     }
   ],
   "writing": [
+    {
+      "school": "VLU",
+      "batch": "12/2026",
+      "file": "writing/VLU_12-2026.json",
+      "count": 9
+    },
     {
       "school": "VLU",
       "batch": "11/2026",

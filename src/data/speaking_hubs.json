@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T02:39:49.193Z",
-  "totalSpeakingQuestions": 413,
+  "generatedAt": "2026-12-04T13:04:39.032Z",
+  "totalSpeakingQuestions": 428,
   "hubCount": 5,
   "hubs": {
     "education": {
@@ -714,10 +714,10 @@
         "Establish discipline & sustain prolonged vitality (Xây dựng lối sống kỷ luật và duy trì sự dẻo dai)"
       ],
       "stats": {
-        "total": 65,
+        "total": 66,
         "part1": 37,
         "part2": 5,
-        "part3": 23
+        "part3": 24
       },
       "questions": {
         "part1": [
@@ -1104,6 +1104,15 @@
         ],
         "part3": [
           {
+            "id": "vlu12-speaking-part3-4",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 4: Advantages of Eating Out",
+            "rawTitle": "Part 3 - Topic 4: Advantages of Eating Out",
+            "content": "Topic: Advantages of eating out at restaurants\nSuggestions:\n- Saving time (tiết kiệm thời gian nấu nướng)\n- Diverse food choices (nhiều lựa chọn món ăn đa dạng)\n- Socializing with family and friends (giao lưu, gắn kết bạn bè và gia đình)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the disadvantages of eating out too often?\n2. Do you think people today eat out more than in the past? Why?\n3. Should people eat out regularly or cook at home more often?"
+          },
+          {
             "id": "vlu11-speaking-part3-4",
             "school": "VLU",
             "batch": "11/2026",
@@ -1342,10 +1351,10 @@
         "Mitigate risks of sedentary isolation & superficial virtual relationships (Cảnh báo nguy cơ phụ thuộc công nghệ và mất kết nối thực tế)"
       ],
       "stats": {
-        "total": 32,
+        "total": 33,
         "part1": 14,
         "part2": 2,
-        "part3": 16
+        "part3": 17
       },
       "questions": {
         "part1": [
@@ -1497,6 +1506,15 @@
           }
         ],
         "part3": [
+          {
+            "id": "vlu12-speaking-part3-1",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 1: Benefits of E-books",
+            "rawTitle": "Part 3 - Topic 1: Benefits of E-books",
+            "content": "Topic: Benefits of reading e-books\nSuggestions:\n- Saving time (tiết kiệm thời gian)\n- Portable (gọn nhẹ, dễ mang theo)\n- Extensive (kho sách phong phú, đa dạng)\n- [Your own ideas]\n\nFollow-up questions:\n1. Do e-books have any disadvantages? Why?\n2. Will the rise of e-books reduce the popularity of printed books? Why?\n3. Should people use e-books regularly? Why or why not?"
+          },
           {
             "id": "vlu11-speaking-part3-1",
             "school": "VLU",
@@ -2040,13 +2058,85 @@
         "Preserve cultural identity & strengthen familial and societal bonds (Gìn giữ bản sắc truyền thống và thắt chặt tình cảm gắn kết xã hội)"
       ],
       "stats": {
-        "total": 209,
-        "part1": 108,
-        "part2": 52,
-        "part3": 49
+        "total": 222,
+        "part1": 116,
+        "part2": 55,
+        "part3": 51
       },
       "questions": {
         "part1": [
+          {
+            "id": "vlu12-speaking-part1-1",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Travel",
+            "rawTitle": "Topic 1: Travel",
+            "content": "1. Where do you usually travel to? Why?\n2. Do you prefer travelling alone or with other people? Why?\n3. What do you enjoy doing most when you visit a new place?"
+          },
+          {
+            "id": "vlu12-speaking-part1-2",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Weather",
+            "rawTitle": "Topic 2: Weather",
+            "content": "1. Do you like rainy days? Why or why not?\n2. Which season do you like best? Why?\n3. Does the weather affect your mood and daily activities?"
+          },
+          {
+            "id": "vlu12-speaking-part1-3",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Hometown",
+            "rawTitle": "Topic 3: Hometown",
+            "content": "1. Where is your hometown?\n2. What do you like most about your hometown?\n3. Is there anything you dislike about your hometown?"
+          },
+          {
+            "id": "vlu12-speaking-part1-4",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Pets",
+            "rawTitle": "Topic 4: Pets",
+            "content": "1. Do you have a pet or would you like to keep one?\n2. What kinds of pets are popular in your country?\n3. What are the benefits of keeping a pet?"
+          },
+          {
+            "id": "vlu12-speaking-part1-5",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Art",
+            "rawTitle": "Topic 5: Art",
+            "content": "1. Do you like art? Why or why not?\n2. Have you ever visited an art gallery or museum?\n3. Do you think children should learn art at school?"
+          },
+          {
+            "id": "vlu12-speaking-part1-6",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Friends",
+            "rawTitle": "Topic 6: Friends",
+            "content": "1. Do you have many friends or just a few close friends?\n2. What do you usually do when you hang out with your friends?\n3. What qualities make a good friend?"
+          },
+          {
+            "id": "vlu12-speaking-part1-7",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Family",
+            "rawTitle": "Topic 7: Family",
+            "content": "1. Do you have a big family or a small family?\n2. Who is the person you like most in your family? Why?\n3. What activities do you and your family usually do together?"
+          },
+          {
+            "id": "vlu12-speaking-part1-8",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Outdoor Activities",
+            "rawTitle": "Topic 8: Outdoor Activities",
+            "content": "1. Do you like doing outdoor activities? Why or why not?\n2. What outdoor activities are popular in your country?\n3. Do you prefer indoor or outdoor activities in your free time?"
+          },
           {
             "id": "vlu11-speaking-part1-1",
             "school": "VLU",
@@ -3022,6 +3112,33 @@
         ],
         "part2": [
           {
+            "id": "vlu12-speaking-part2-1",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Choosing Accommodation for a Group Trip with Friends",
+            "rawTitle": "Part 2 - Situation 1: Choosing Accommodation for a Group Trip with Friends",
+            "content": "Situation: You and a group of friends are planning a trip together and need to choose a place to stay. There are three options:\n- Staying at a hotel (ở khách sạn)\n- Renting a homestay (thuê homestay)\n- Going camping (đi cắm trại)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
+            "id": "vlu12-speaking-part2-2",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Celebrating Parents' Wedding Anniversary",
+            "rawTitle": "Part 2 - Situation 2: Celebrating Parents' Wedding Anniversary",
+            "content": "Situation: Your parents' wedding anniversary is coming up soon, and you want to choose the best way to celebrate this special day. There are three options:\n- Booking a tour (đặt một chuyến du lịch theo tour)\n- Celebrating at home (tổ chức tiệc ấm cúng tại nhà)\n- Going to a restaurant (đi ăn ở nhà hàng)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
+            "id": "vlu12-speaking-part2-3",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Choosing Where to Shop for Daily Goods",
+            "rawTitle": "Part 2 - Situation 3: Choosing Where to Shop for Daily Goods",
+            "content": "Situation: You need to buy food and daily household items for your family, and you are deciding where to shop. There are three options:\n- At a traditional market (chợ truyền thống)\n- At a supermarket (siêu thị)\n- Shopping online (mua hàng trực tuyến)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
             "id": "vlu11-speaking-part2-1",
             "school": "VLU",
             "batch": "11/2026",
@@ -3491,6 +3608,24 @@
           }
         ],
         "part3": [
+          {
+            "id": "vlu12-speaking-part3-2",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 2: Travelling to Disadvantaged Areas",
+            "rawTitle": "Part 3 - Topic 2: Travelling to Disadvantaged Areas",
+            "content": "Topic: Travelling to disadvantaged areas (volunteer and community tourism)\nSuggestions:\n- Supporting the local economy (hỗ trợ kinh tế địa phương)\n- Gaining meaningful life experience (có trải nghiệm sống ý nghĩa)\n- Raising awareness of social issues (nâng cao nhận thức về các vấn đề xã hội)\n- [Your own ideas]\n\nFollow-up questions:\n1. What difficulties might travellers face when visiting disadvantaged areas?\n2. Do you think young people should join trips to disadvantaged areas? Why?\n3. How can tourism help disadvantaged communities in a sustainable way?"
+          },
+          {
+            "id": "vlu12-speaking-part3-3",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 3: Benefits of Travelling",
+            "rawTitle": "Part 3 - Topic 3: Benefits of Travelling",
+            "content": "Topic: Benefits of travelling\nSuggestions:\n- Relieving stress (giải tỏa căng thẳng)\n- Broadening knowledge (mở mang kiến thức)\n- Strengthening relationships (gắn kết các mối quan hệ)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some common problems people face when travelling?\n2. Do you think travelling in your own country or travelling abroad is better? Why?\n3. How can tourists protect the environment when they travel?"
+          },
           {
             "id": "vlu11-speaking-part3-5",
             "school": "VLU",

@@ -1,0 +1,560 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "vlu12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Task 1.1: Informal Email Advising a Visiting Friend on Directions and Places to Visit",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend who is planning a trip to the city where you live. Read part of the email:\n\n\"I am so excited to visit your city next month! Could you tell me the best way to get from the airport or station to your house? Also, what interesting places should I visit during my stay, and are there any local foods or travel tips I should know about?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-1",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 1)",
+    "title": "Task 1.1: Informal Email Advising a Visiting Friend on Directions and Places to Visit",
+    "content": "You have received an email from your English-speaking friend who is planning a trip to the city where you live. Read part of the email:\n\n\"I am so excited to visit your city next month! Could you tell me the best way to get from the airport or station to your house? Also, what interesting places should I visit during my stay, and are there any local foods or travel tips I should know about?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Give Directions to Your House + Recommend Places to Visit & Local Tips",
+      "opening": {
+        "template": "Informal",
+        "fill": "your upcoming trip to my city, the best way to reach my house, and great places to visit"
+      },
+      "body": [
+        {
+          "requirement": "Explain the best way to get to your house",
+          "frame": "K. Informal Chunks + D. Provide Information + G. Suggestion",
+          "answer": "I am genuinely thrilled to hear that you are planning to visit my city! I would like to let you know that the easiest and fastest way to get to my house from the airport is by booking a taxi or Grab car.",
+          "reason": "It is fast, convenient for busy travelers, and helps you stay on the safe side without getting lost on crowded streets.",
+          "example": "The ride only takes about 25 minutes, and I will send you my exact address and wait for you right at the main gate."
+        },
+        {
+          "requirement": "Recommend interesting places to visit in your city",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make for your sightseeing schedule. Why don't you visit our historic central museum and the lively walking street near the river?",
+          "reason": "These famous landmarks help you broaden your mind and provide knowledge and experience in our local history, culture, and daily life.",
+          "example": "In the evening, the walking street is colorful and full of street music, which is a wonderful place to relax and take nice photos."
+        },
+        {
+          "requirement": "Share local food and packing tips",
+          "frame": "K. Informal Chunks",
+          "answer": "When it comes to food, you certainly shouldn't miss Pho and Banh Mi because the flavors are absolutely authentic. Also, don't forget to pack light clothes and comfortable sneakers.",
+          "reason": "The weather here is warm all year round, and we will likely do a lot of walking around the town together.",
+          "example": "I know a famous family noodle shop near my house that fits comfortably within a student budget."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your trip to my city"
+      },
+      "reusedVocab": [
+        "I am genuinely thrilled to hear that you are planning to visit",
+        "I would like to let you know that",
+        "There are two suggestions that I would like to make",
+        "fast, convenient for busy people",
+        "stay on the safe side",
+        "broaden their mind",
+        "provide knowledge and experience in",
+        "When it comes to food, you certainly shouldn't miss Pho",
+        "don't forget to pack light clothes"
+      ],
+      "extraVocab": [
+        "[+] sightseeing schedule",
+        "[+] walking street",
+        "[+] ride-hailing app"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "vlu12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Task 2.1: Advantages and Challenges of Learning a New Language",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Learning a new language brings many benefits, such as better opportunities in employment, education, and travel. However, many learners also struggle with memorizing vocabulary and lack confidence when speaking in a foreign language.\"\n\nWrite an essay to an educated reader discussing the advantages and challenges of learning a new language. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-1",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 1)",
+    "title": "Task 2.1: Advantages and Challenges of Learning a New Language",
+    "content": "Read the following statement:\n\n\"Learning a new language brings many benefits, such as better opportunities in employment, education, and travel. However, many learners also struggle with memorizing vocabulary and lack confidence when speaking in a foreign language.\"\n\nWrite an essay to an educated reader discussing the advantages and challenges of learning a new language. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + Mini-essay #5 (AI & Language) + Cụm đa năng (#4, #14, #15, #17)",
+      "intro": {
+        "debai": "learning a new language",
+        "ld1": "open better opportunities in jobs, education, and international travel",
+        "ld2": "memorizing new vocabulary and lacking speaking confidence"
+      },
+      "body1": {
+        "focus": "Advantages: Cơ hội nghề nghiệp, học tập và trải nghiệm du lịch quốc tế",
+        "frame": "Mở: On the one hand, learning a new language brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make learning a foreign language appealing to many people.",
+        "point": "A very important point to consider is that knowing a foreign language helps improve people's living standard through better career and study opportunities. This means that bilingual workers can apply for international companies, win scholarships abroad, and earn higher incomes. Another point I would like to make is that learning a new language broadens learners' minds and makes travelling much easier. This is because of the fact that speaking the local language allows travelers to communicate directly, read signs, and understand local culture deeply.",
+        "example": "For instance, my brother was working at a small local office with a low salary. Therefore, he decided to study English every evening for a year. As a result, he finally got promoted to an international project team with much better pay. If he had not learned a new language, he would not have achieved such great career growth."
+      },
+      "body2": {
+        "focus": "Challenges: Khó nhớ từ vựng và thiếu tự tin khi giao tiếp",
+        "frame": "Mở: On the other hand, the challenges of learning a new language are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that these difficulties require patience and regular practice to overcome.",
+        "point": "In fact, mastering a new language costs a great deal of time and effort because memorizing hundreds of new words and complex grammar rules is very hard. This happens because when learners do not review words regularly, they quickly forget them and feel frustrated. In addition, many people lack confidence and feel shy when speaking with foreigners because they are afraid of making pronunciation mistakes.",
+        "example": "For example, I was nervous during my first English speaking class and stayed completely silent. For this reason, I got to practice speaking daily with friends and AI language apps to build my confidence step by step. If I had not kept practicing despite my mistakes, I would not have been able to speak smoothly today."
+      },
+      "conclusion": "In conclusion, learning a new language brings both valuable advantages and real challenges. While learners can gain better job, study, and travel opportunities, they also need to handle vocabulary memory and speaking shyness. Therefore, both individuals and schools should combine daily practice with modern learning tools to make language learning easier.",
+      "reusedVocab": [
+        "improve people's living standard",
+        "broaden their mind",
+        "costs a great deal of money, time, and effort",
+        "practice English speaking daily",
+        "allow their brain to exercise"
+      ],
+      "extraVocab": [
+        "[+] bilingual workers",
+        "[+] pronunciation mistakes",
+        "[+] build confidence"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "vlu12-writing-task1-2",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 1.2: Informal Email About Joining a Chinese Language Class",
+    "Nội dung chi tiết": "You have received an email from your close friend inviting you to join a beginner Chinese language class together at a nearby language center. Read part of the email:\n\n\"A language center near our school is opening a new Chinese class for beginners next month! Would you like to join the class with me? Why are you interested in learning Chinese? Also, what class schedule would work best for you—weekday evenings or weekends?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-2",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 2)",
+    "title": "Task 1.2: Informal Email About Joining a Chinese Language Class",
+    "content": "You have received an email from your close friend inviting you to join a beginner Chinese language class together at a nearby language center. Read part of the email:\n\n\"A language center near our school is opening a new Chinese class for beginners next month! Would you like to join the class with me? Why are you interested in learning Chinese? Also, what class schedule would work best for you—weekday evenings or weekends?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Accept Invitation + Explain Reasons for Learning Chinese + Suggest Schedule",
+      "opening": {
+        "template": "Informal",
+        "fill": "joining the beginner Chinese class with you next month"
+      },
+      "body": [
+        {
+          "requirement": "Confirm whether you want to join the Chinese class together",
+          "frame": "A. Câu dẫn cảm xúc + K. Informal Chunks",
+          "answer": "I'm happy to hear about this new Chinese course, and I would love to join the class with you! It sounds like a fantastic opportunity that will bring us a lot of valuable experience.",
+          "reason": "Studying with a close friend keeps me motivated and helps us practice speaking together every week.",
+          "example": "We can even review new Chinese characters together at a quiet cafe after each lesson."
+        },
+        {
+          "requirement": "Explain why you want to learn Chinese",
+          "frame": "H. Provide Opinion + D. Provide Information",
+          "answer": "From my point of view, learning Chinese plays an essential role in improving my future career opportunities and broadening my mind.",
+          "reason": "Many international companies in Vietnam look for staff who can speak Chinese, and knowing the language also lets me enjoy Chinese movies and travel more easily.",
+          "example": "My cousin got a well-paid job at a trading company right after earning her Chinese certificate."
+        },
+        {
+          "requirement": "Suggest the best class schedule (weekday evenings vs weekends)",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "Regarding the schedule, I believe we should choose the evening class on Tuesdays and Thursdays at 7:00 PM.",
+          "reason": "An evening class is fast, convenient for busy students, and fits comfortably within my daily routine while keeping weekends free for rest and family time.",
+          "example": "Let's visit the center this Friday afternoon to ask about the tuition fee and register together."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "our Chinese language class"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "It sounds like a fantastic opportunity that will bring you a lot of valuable experience",
+        "plays an essential role in",
+        "broaden their mind",
+        "fast, convenient for busy people",
+        "fit comfortably within my budget and daily routine"
+      ],
+      "extraVocab": [
+        "[+] Chinese characters",
+        "[+] beginner class",
+        "[+] tuition fee"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "vlu12-writing-task2-2",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 2.2: Benefits of Keeping a Diary",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Despite the busy pace of modern life, many people still maintain the habit of writing in a diary or personal journal every day.\"\n\nWrite an essay to an educated reader discussing the benefits of keeping a diary. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-2",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 2)",
+    "title": "Task 2.2: Benefits of Keeping a Diary",
+    "content": "Read the following statement:\n\n\"Despite the busy pace of modern life, many people still maintain the habit of writing in a diary or personal journal every day.\"\n\nWrite an essay to an educated reader discussing the benefits of keeping a diary. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Agree or Disagree",
+      "reusedSource": "Dạng 2 (Benefits only) + Ruột ĐOẠN 1 & ĐOẠN 2 + Trục Mental health & Peace/Privacy + Cụm đa năng (#9, #17, #24)",
+      "intro": {
+        "debai": "keeping a personal diary",
+        "ld1": "relieve daily stress and improve mental health",
+        "ld2": "exercise the brain, improve writing skills, and track personal growth"
+      },
+      "body1": {
+        "focus": "Lợi ích 1: Giảm căng thẳng, giải tỏa cảm xúc và giữ bình yên tinh thần",
+        "frame": "Mở: First and foremost, people should recognize that keeping a diary is advantageous to mental health | Ruột ĐOẠN 1 | Chốt: Clearly, emotional relief brings undeniable value in modern life.",
+        "point": "A very important point to consider is that writing down daily thoughts can relieve stress and reduce fatigue after a day of hard work. This means that instead of keeping worries inside, people have a private, safe space to express their feelings honestly without fear of judgment. Another point I would like to make is that journaling helps people stay calm and think things through clearly when facing difficult problems. This is because of the fact that putting emotions into words slows the mind down and helps us see practical solutions.",
+        "example": "For instance, my brother was feeling very stressed during his final university exams. Therefore, he decided to write in a notebook for ten minutes every night before bed. As a result, he finally felt refreshed, slept better, and managed his study pressure calmly. If he had not started keeping a diary, he would not have recovered his mood so quickly."
+      },
+      "body2": {
+        "focus": "Lợi ích 2: Rèn luyện trí nhớ, kỹ năng viết và theo dõi sự trưởng thành",
+        "frame": "Mở: Secondly, there are further arguments in support of the idea that keeping a diary improves personal skills and self-development | Ruột ĐOẠN 2 | Chốt: It is clear that regular writing plays an important role in self-improvement.",
+        "point": "In fact, writing a few paragraphs every day allows our brain to exercise and strengthens both memory and writing fluency. This happens because when people regularly describe events and organize ideas on paper, they naturally build richer vocabulary and clearer thinking. In addition, a diary preserves precious life memories and helps people track their daily goals and mistakes.",
+        "example": "For example, I was trying to improve my English writing and time management last semester. For this reason, I got to write a short English diary entry every evening about my daily lessons and plans. If I had not kept that habit, I would not have been able to notice my progress and fix my repeated mistakes."
+      },
+      "conclusion": "In conclusion, I strongly believe that keeping a diary brings clear benefits, mainly because it helps relieve mental stress and supports personal growth and writing skills. Therefore, both young people and busy adults should spend a few quiet minutes each day writing to care for their minds.",
+      "reusedVocab": [
+        "advantageous to my mental health",
+        "can relieve stress and reduce fatigue",
+        "stay on the safe side and think things through calmly",
+        "allow their brain to exercise",
+        "feel refreshed and peaceful"
+      ],
+      "extraVocab": [
+        "[+] express feelings honestly",
+        "[+] track daily goals",
+        "[+] writing fluency"
+      ]
+    }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "vlu12-writing-task2-3",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 3)",
+    "Tiêu đề đề bài": "Task 2.3: Advantages and Disadvantages of Being a Successful Celebrity",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Many people dream of becoming a successful celebrity because fame often comes with wealth and admiration. However, living in the public eye also brings significant pressures and personal sacrifices.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of being a successful celebrity. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-3",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 3)",
+    "title": "Task 2.3: Advantages and Disadvantages of Being a Successful Celebrity",
+    "content": "Read the following statement:\n\n\"Many people dream of becoming a successful celebrity because fame often comes with wealth and admiration. However, living in the public eye also brings significant pressures and personal sacrifices.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of being a successful celebrity. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + Trục Peace & Privacy + Cụm đa năng (#2, #4, #10)",
+      "intro": {
+        "debai": "being a successful celebrity",
+        "ld1": "earn a high income and make a positive contribution to society",
+        "ld2": "lose personal privacy and suffer from heavy public pressure"
+      },
+      "body1": {
+        "focus": "Advantages: Thu nhập cao, nâng cao mức sống và sức ảnh hưởng tích cực cho cộng đồng",
+        "frame": "Mở: On the one hand, being a successful celebrity brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make fame appealing to many people.",
+        "point": "A very important point to consider is that famous singers, actors, or athletes can dramatically improve their living standard through high salaries and brand deals. This means that they can afford comfortable homes, support their families well, and travel around the world easily. Another point I would like to make is that celebrities have strong public influence to make a contribution to meaningful social causes. This is because of the fact that millions of fans listen to their voice when they raise awareness of charity work or environmental protection.",
+        "example": "For instance, a famous Vietnamese singer used his popularity to organize charity concerts after a severe flood. Therefore, he decided to invite fans and sponsors to donate together. As a result, they finally raised enough money to build safe homes for poor families. If he had not been a successful celebrity, he would not have been able to help so many people so quickly."
+      },
+      "body2": {
+        "focus": "Disadvantages: Mất quyền riêng tư, áp lực dư luận và thiếu thời gian cho gia đình",
+        "frame": "Mở: On the other hand, the disadvantages of being a successful celebrity are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that losing privacy and facing constant criticism can hurt mental health.",
+        "point": "In fact, living in the public eye takes away personal privacy and makes it hard to enjoy a quiet, normal life. This happens because when cameras and social media users follow their every move, even a small personal mistake easily leads to harsh online criticism and severe stress. In addition, busy filming and touring schedules make it difficult for celebrities to reach a healthy balance between work and family time.",
+        "example": "For example, I was reading an interview with a well-known young actress who could not even eat at a simple street stall without being filmed. For this reason, I got to see how lonely and exhausted famous people can feel behind the bright stage lights. If I had not read her honest story, I would not have been able to know that fame comes with such heavy mental pressure."
+      },
+      "conclusion": "In conclusion, being a successful celebrity brings both pros and cons. While famous people enjoy high income and the power to help society, they also have to handle the loss of privacy and heavy public pressure. Therefore, celebrities need strong self-control and supportive families to protect their mental well-being.",
+      "reusedVocab": [
+        "improve people's living standard",
+        "make a contribution to",
+        "raise public awareness",
+        "reach a healthy balance between work and family time",
+        "enjoy total personal privacy"
+      ],
+      "extraVocab": [
+        "[+] living in the public eye",
+        "[+] brand deals",
+        "[+] online criticism"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "vlu12-writing-task1-3",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Task 1.3: Informal Email Replying to a Friend About Center Activities (Team, Yoga vs Sports, Meeting Place)",
+    "Nội dung chi tiết": "You have received an email from your friend inviting you to take part in activities and competitions at a local community and sports center. Read part of the email:\n\n\"Our local center is hosting an exciting activity day next weekend! Would you like to join and form a team with me? Between joining the yoga session and competing in sports games, which one would you prefer? Also, where should we meet beforehand so we can go there together?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-3",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 4)",
+    "title": "Task 1.3: Informal Email Replying to a Friend About Center Activities (Team, Yoga vs Sports, Meeting Place)",
+    "content": "You have received an email from your friend inviting you to take part in activities and competitions at a local community and sports center. Read part of the email:\n\n\"Our local center is hosting an exciting activity day next weekend! Would you like to join and form a team with me? Between joining the yoga session and competing in sports games, which one would you prefer? Also, where should we meet beforehand so we can go there together?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Agree to Form a Team + Choose Yoga vs Sports + Suggest Meeting Place",
+      "opening": {
+        "template": "Informal",
+        "fill": "joining the activities at the local center and forming a team with you"
+      },
+      "body": [
+        {
+          "requirement": "Say whether you want to join and form a team together",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear about the activity day at the center, and I would definitely love to form a team with you!",
+          "reason": "Taking part in group activities is good for our social network and helps us meet like-minded people while strengthening our friendship.",
+          "example": "We can even invite two more classmates to join our team so we have more fun together."
+        },
+        {
+          "requirement": "Choose between yoga and sports competition and explain why",
+          "frame": "H. Provide Opinion",
+          "answer": "From my point of view, I think that competing in sports games like badminton or volleyball is much more exciting for us than yoga.",
+          "reason": "Playing active team sports is beneficial to our physical health, helps us keep fit and feel energetic, and relieves stress after a long week of study.",
+          "example": "We have played badminton together many times, so we already have great teamwork and a good chance to win a small prize."
+        },
+        {
+          "requirement": "Suggest where and when to meet beforehand",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "Why don't we meet at the small coffee shop right across from the sports center gate at 7:30 AM on Sunday?",
+          "reason": "That spot is close to the center, easy to find, and gives us enough time to grab a quick breakfast and warm up before the games start.",
+          "example": "Remember to wear comfortable sportswear and bring a big bottle of water."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "the activity day at the center"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "From my point of view, I think that",
+        "Why don't you / Why don't we",
+        "good for my social network",
+        "meet like-minded people",
+        "beneficial to my physical health",
+        "keep fit and stay healthy",
+        "can relieve stress and reduce fatigue"
+      ],
+      "extraVocab": [
+        "[+] form a team",
+        "[+] sports competition",
+        "[+] sportswear"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "vlu12-writing-task2-4",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Task 2.4: Advantages and Disadvantages of Using Motorbikes",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Motorbikes remain one of the most popular means of daily transport in many countries, especially in big Asian cities. However, the widespread use of motorbikes also brings several concerns.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of using motorbikes. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-4",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 4)",
+    "title": "Task 2.4: Advantages and Disadvantages of Using Motorbikes",
+    "content": "Read the following statement:\n\n\"Motorbikes remain one of the most popular means of daily transport in many countries, especially in big Asian cities. However, the widespread use of motorbikes also brings several concerns.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of using motorbikes. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + Bộ đề 3 (Transport) + Mini-essay #6 (Exhaust fumes & Air pollution)",
+      "intro": {
+        "debai": "using motorbikes as daily transport",
+        "ld1": "save money and travel flexibly through narrow city streets",
+        "ld2": "cause air pollution and increase the risk of traffic accidents"
+      },
+      "body1": {
+        "focus": "Advantages: Giá rẻ, tiện lợi, linh hoạt đi qua hẻm nhỏ và tiết kiệm thời gian",
+        "frame": "Mở: On the one hand, using motorbikes brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make motorbikes appealing to many people.",
+        "point": "A very important point to consider is that motorbikes are cheap, convenient, and fit comfortably within most people's budgets. This means that compared to buying a car, riding a motorbike saves a great deal of money on fuel, parking fees, and maintenance. Another point I would like to make is that motorbikes offer high flexibility for busy people in modern-day society. This is because of the fact that riders can choose their own routes, move easily through small alleys, and reach school or work without waiting for buses.",
+        "example": "For instance, my brother used to spend over an hour waiting for crowded buses to get to his office. Therefore, he decided to buy an affordable motorbike for his daily commute. As a result, he finally cut his travel time in half and arrived at work on time every morning. If he had not used a motorbike, he would not have saved so much time and energy."
+      },
+      "body2": {
+        "focus": "Disadvantages: Khí thải gây ô nhiễm không khí, kẹt xe và nguy cơ tai nạn cao",
+        "frame": "Mở: On the other hand, the disadvantages of using motorbikes are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that air pollution and safety risks can create serious drawbacks if ignored.",
+        "point": "In fact, millions of gasoline motorbikes release a huge amount of harmful exhaust fumes every day, causing serious air pollution and noise in big cities. This happens because when too many people ride private motorbikes during rush hour, it easily leads to severe traffic congestion and breathing problems. In addition, motorbike riders are directly exposed to bad weather and face a much higher risk of injury during road accidents than car or bus passengers.",
+        "example": "For example, many residents in Ho Chi Minh City often face thick dust, heavy rain, and dangerous traffic jams on their way home at 5:30 PM. If this issue is ignored, urban air quality and road safety will continue to get worse."
+      },
+      "conclusion": "In conclusion, using motorbikes brings both pros and cons. While people can benefit from affordable and flexible travel, they also need to handle air pollution and road safety risks. Therefore, both citizens and local authorities should promote safer riding habits, electric bikes, and better public transport.",
+      "reusedVocab": [
+        "cheap and convenient",
+        "fast, convenient for busy people in modern-day society",
+        "fit comfortably within my budget",
+        "harmful exhaust fumes",
+        "air pollution",
+        "traffic congestion"
+      ],
+      "extraVocab": [
+        "[+] narrow alleys",
+        "[+] rush hour",
+        "[+] road safety risks"
+      ]
+    }
+  },
+  {
+    "STT": "8",
+    "Mã câu hỏi": "vlu12-writing-task1-4",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 04/12/2026",
+    "Tiêu đề đề bài": "Task 1.4: Informal Email Replying to a Wedding Invitation",
+    "Nội dung chi tiết": "You have received an email from a close friend inviting you to attend a wedding next month. Read part of the email:\n\n\"I am so excited to invite you to the wedding next month! Can you make it to the ceremony? Will you be coming alone or bringing someone with you? Also, let me know when you expect to arrive and whether you need any help with directions or accommodation.\"\n\nWrite an informal email responding to your friend's wedding invitation.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-4",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 04/12/2026",
+    "title": "Task 1.4: Informal Email Replying to a Wedding Invitation",
+    "content": "You have received an email from a close friend inviting you to attend a wedding next month. Read part of the email:\n\n\"I am so excited to invite you to the wedding next month! Can you make it to the ceremony? Will you be coming alone or bringing someone with you? Also, let me know when you expect to arrive and whether you need any help with directions or accommodation.\"\n\nWrite an informal email responding to your friend's wedding invitation.",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Congratulate & Accept Invitation + Share Arrival Details + Clarify Accommodation",
+      "opening": {
+        "template": "Informal",
+        "fill": "your wonderful wedding invitation and my travel plan for the big day"
+      },
+      "body": [
+        {
+          "requirement": "Congratulate your friend and confirm that you will attend",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm so happy to hear this wonderful news! Warmest congratulations to you and your family, and I would love to confirm that I will definitely attend the wedding.",
+          "reason": "Celebrating such a special milestone together builds a strong sense of belonging and means a lot to our long friendship.",
+          "example": "I have already cleared my weekend schedule so I will not miss a single moment of the ceremony."
+        },
+        {
+          "requirement": "State who you will come with and your arrival time",
+          "frame": "D. Provide Information",
+          "answer": "I would like to let you know that I will be traveling with my younger sister, and we plan to arrive by bus on Saturday morning at around 9:30 AM.",
+          "reason": "Arriving a few hours early helps us stay on the safe side, rest a little, and avoid heavy weekend traffic.",
+          "example": "We also prepared a small home decoration gift to celebrate the happy couple."
+        },
+        {
+          "requirement": "Clarify accommodation and ask one quick practical question",
+          "frame": "D. Provide Information + C. Question",
+          "answer": "Please don't worry about accommodation because we have already booked a small hotel room near the wedding venue so we will not bother your busy family. Could you tell me if there is a dress code for the party?",
+          "reason": "Booking a nearby room fits comfortably within our budget and lets your family focus fully on preparing for the ceremony.",
+          "example": "Just send me the exact location pin of the restaurant a few days before the wedding."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "the upcoming wedding"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "Could you tell me if",
+        "build a strong sense of belonging",
+        "stay on the safe side",
+        "fit comfortably within my budget"
+      ],
+      "extraVocab": [
+        "[+] wedding ceremony",
+        "[+] dress code",
+        "[+] wedding venue"
+      ]
+    }
+  },
+  {
+    "STT": "9",
+    "Mã câu hỏi": "vlu12-writing-task2-5",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 04/12/2026",
+    "Tiêu đề đề bài": "Task 2.5: Connection Among People in a Neighborhood — Causes and Solutions",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In modern cities, people living in the same neighborhood often have much weaker connections with each other than in the past, and many neighbors barely know one another.\"\n\nWrite an essay to an educated reader discussing the causes of this weakening connection among people in a neighborhood and suggesting practical solutions to strengthen neighborhood relationships. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-5",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 04/12/2026",
+    "title": "Task 2.5: Connection Among People in a Neighborhood — Causes and Solutions",
+    "content": "Read the following statement:\n\n\"In modern cities, people living in the same neighborhood often have much weaker connections with each other than in the past, and many neighbors barely know one another.\"\n\nWrite an essay to an educated reader discussing the causes of this weakening connection among people in a neighborhood and suggesting practical solutions to strengthen neighborhood relationships. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-04T20:00:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Causes–Solutions) + Ruột ĐOẠN 1 + Ruột Solutions + Khung B (Practical Solution) + Cụm đa năng (#10, #18, #23)",
+      "intro": {
+        "debai": "the weakening connection among people in a neighborhood",
+        "ld1": "busy modern work schedules and heavy dependence on smartphones",
+        "ld2": "friendly daily habits from residents and community events organized by local authorities"
+      },
+      "body1": {
+        "focus": "Causes: Lịch làm việc bận rộn, ít thời gian rảnh và thói quen dùng điện thoại thay vì giao tiếp trực tiếp",
+        "frame": "Mở: First and foremost, there are several major causes leading to weak neighborhood connections | Ruột ĐOẠN 1 | Chốt: Clearly, these are the key causes of distant relationships among neighbors.",
+        "point": "A very important point to consider is that modern lifestyles are extremely busy, leaving residents with very little free time after long working hours. This means that most people return home exhausted in the evening, close their doors to rest, and rarely have energy to chat with people next door. Another point I would like to make is that the popularity of smartphones and social media has greatly reduced face-to-face interaction in residential areas. This is because of the fact that people prefer scrolling through their phones or chatting online instead of sitting outside and talking with their neighbors.",
+        "example": "For instance, in many big apartment buildings today, families live right next to each other for years without even knowing their neighbors' names. As a result, people feel more isolated and have no one nearby to ask for help in an emergency."
+      },
+      "body2": {
+        "focus": "Solutions: Mỗi cư dân chủ động chào hỏi/chia sẻ + chính quyền địa phương tổ chức hoạt động cộng đồng",
+        "frame": "Mở: In order to resolve such problems, both individuals and local communities should take practical measures | Ruột Solutions | Chốt: With steady effort from both sides, neighborhood bonds can be strengthened step by step.",
+        "point": "One primary solution would be that individuals should build simple friendly habits, such as greeting neighbors warmly, offering small help, and respecting shared spaces. In addition, local authorities and neighborhood committees need to create clean public parks and organize regular community events like weekend clean-ups or holiday festivals. Above all, raising awareness of community spirit plays a key role in tackling this issue, because face-to-face interaction helps residents build a strong sense of belonging and truly understand each other.",
+        "example": "For example, when my residential area hosted a simple Mid-Autumn party for local children last year, parents naturally started talking, sharing food, and helping each other look after their houses."
+      },
+      "conclusion": "In conclusion, weak neighborhood connections are closely linked to busy schedules and digital habits, and require practical steps such as everyday friendliness and local community activities. Therefore, both citizens and local authorities need to take steady, practical actions to build warmer and safer neighborhoods in the long run.",
+      "reusedVocab": [
+        "build a strong sense of belonging and help us truly understand each other through face-to-face interaction",
+        "reach a healthy balance between work and family time",
+        "reduce face-to-face interaction",
+        "local authorities and communities",
+        "With steady effort from both sides"
+      ],
+      "extraVocab": [
+        "[+] residential areas",
+        "[+] community spirit",
+        "[+] weekend clean-ups"
+      ]
+    }
+  }
+]
+
