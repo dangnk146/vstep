@@ -1,9 +1,11 @@
 'use client';
 
 import React, { useState, useRef, useEffect, useCallback, useMemo } from 'react';
+import Link from 'next/link';
 import {
   GraduationCap,
   Trees,
+  Heart,
   HeartPulse,
   Cpu,
   Briefcase,
@@ -314,6 +316,26 @@ function OutlineDocumentView({
           </div>
         </div>
 
+        {/* Lối mở nhanh sang Thẻ lật + Dating toàn bộ từ vựng (5 Topic Hubs) */}
+        <Link
+          href="/mindmap/dating"
+          className="flex w-full items-center justify-between gap-2 rounded-sm border border-pink-300/70 dark:border-pink-800/70 bg-pink-50/70 dark:bg-pink-950/30 px-2.5 py-2 text-left transition hover:bg-pink-100/80 dark:hover:bg-pink-950/55 shadow-xs"
+        >
+          <span className="flex items-center gap-2 min-w-0">
+            <span className="btn-dating-pink grid h-6 w-6 shrink-0 place-items-center rounded-md">
+              <Heart className="h-3.5 w-3.5 fill-white text-white" />
+            </span>
+            <span className="min-w-0">
+              <span className="block text-xs font-bold text-pink-700 dark:text-pink-300 truncate">
+                Thẻ lật · Ôn toàn bộ từ vựng
+              </span>
+              <span className="block text-[10px] text-slate-600 dark:text-slate-400 truncate">
+                Tất cả 5 Topic Hubs · Random theo ngày
+              </span>
+            </span>
+          </span>
+        </Link>
+
         {/* Lối mở riêng sang mục Phân tích Xu hướng đề & Đề chưa gom nhánh */}
         <button
           type="button"
@@ -413,37 +435,80 @@ function OutlineDocumentView({
           </div>
         ) : (
           <div className="space-y-3">
-            {/* BẢNG 5 CẤU TRÚC XƯƠNG SỐNG TRIỂN KHAI LUẬN ĐIỂM & LÀM RÕ Ý (Cho 5 Topic Hubs) */}
-            {activeTopicId !== 'letters' && (
+            {/* BẢNG KHUNG LẮP RÁP CHUẨN VLU (/vstep-b2-template-hints) */}
+            {activeTopicId !== 'letters' ? (
               <div className="rounded-sm border border-[#245b86]/30 dark:border-sky-800/60 bg-slate-50/90 dark:bg-slate-900/95 p-3 shadow-xs space-y-2">
-                <div className="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-1.5">
+                <div className="flex flex-wrap items-center justify-between gap-1 border-b border-slate-200 dark:border-slate-800 pb-1.5">
                   <span className="text-xs font-bold uppercase tracking-wide text-[#245b86] dark:text-sky-300">
-                    📐 5 Cấu Trúc Nối Câu Bậc Thang (Dùng Chung Cho Mọi Luận Điểm Writing Task 2 & Speaking P2, P3)
+                    📐 Khung Lắp Ráp Chuẩn VLU (Template + A-R-E — Đồng bộ /vstep-b2-template-hints)
                   </span>
                   <span className="text-[11px] font-semibold text-emerald-700 dark:text-emerald-400">
-                    Luận điểm ➔ Giải thích (Because) ➔ Làm rõ (Meaning)
+                    Từ vựng nhánh ➔ Lắp trực tiếp vào 4 phần thi Speaking &amp; Writing Task 2
                   </span>
                 </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2 text-xs">
-                  <div className="rounded-xs border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-2">
-                    <div className="font-bold text-[#245b86] dark:text-sky-300">1. One major reason is that + S + V</div>
-                    <div className="text-[11px] text-muted-foreground mt-0.5">Một lý do chính là... (Mở đầu luận điểm 1)</div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs">
+                  <div className="rounded-xs border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-2 space-y-0.5">
+                    <div className="font-bold text-[#245b86] dark:text-sky-300">
+                      1. Writing Task 2 (4 Dạng)
+                    </div>
+                    <div className="text-[11px] text-muted-foreground leading-snug">
+                      Discuss • Agree/Disagree • Adv–Disadv • Causes/Effects–Solutions. Thân bài 2 đoạn (<code>A very important point...</code> / <code>In fact...</code> / <code>Ruột Solutions</code>) + Khung <code>Balance</code> / <code>Practical Solution</code>.
+                    </div>
                   </div>
-                  <div className="rounded-xs border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-2">
-                    <div className="font-bold text-[#245b86] dark:text-sky-300">2. Furthermore, + S + V</div>
-                    <div className="text-[11px] text-muted-foreground mt-0.5">Hơn nữa... (Bổ sung luận điểm thứ 2)</div>
+                  <div className="rounded-xs border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-2 space-y-0.5">
+                    <div className="font-bold text-emerald-700 dark:text-emerald-400">
+                      2. 4 Trục Lý Do A-R-E
+                    </div>
+                    <div className="text-[11px] text-muted-foreground leading-snug">
+                      <strong>A</strong> (Trả lời thẳng) ➔ <strong>R</strong> (<code>Physical health</code> • <code>Mental health</code> • <code>Broaden knowledge</code> • <code>Peace &amp; Privacy</code>) ➔ <strong>E</strong> (Ví dụ 4W).
+                    </div>
                   </div>
-                  <div className="rounded-xs border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-2">
-                    <div className="font-bold text-rose-700 dark:text-rose-300">3. One contributing factor is that + S + V</div>
-                    <div className="text-[11px] text-muted-foreground mt-0.5">Một yếu tố góp phần là... (Nêu nguyên nhân/vấn đề)</div>
+                  <div className="rounded-xs border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-2 space-y-0.5">
+                    <div className="font-bold text-amber-700 dark:text-amber-300">
+                      3. Speaking Part 2 (KHEN / CHÊ)
+                    </div>
+                    <div className="text-[11px] text-muted-foreground leading-snug">
+                      Quét ngược loại B/C bằng <strong>CHÊ-1 → CHÊ-8</strong>; chọn A theo <strong>KHEN-0 → KHEN-5</strong> và mở rộng <strong>KHEN 2</strong> theo A-R-E.
+                    </div>
                   </div>
-                  <div className="rounded-xs border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-2">
-                    <div className="font-bold text-amber-700 dark:text-amber-300">4. This is mainly because + S + V</div>
-                    <div className="text-[11px] text-muted-foreground mt-0.5">Điều này chủ yếu là do... (Giải thích tại sao)</div>
+                  <div className="rounded-xs border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-2 space-y-0.5">
+                    <div className="font-bold text-purple-700 dark:text-purple-400">
+                      4. Speaking Part 3 (Mindmap)
+                    </div>
+                    <div className="text-[11px] text-muted-foreground leading-snug">
+                      <code>Firstly, it is the fact that...</code> / <code>Secondly, it is obvious that...</code> / <code>Finally, we cannot deny that...</code> + đổi từ loại (<code>Adj/N/V</code>) + Follow-up 2 câu.
+                    </div>
                   </div>
-                  <div className="rounded-xs border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-2">
-                    <div className="font-bold text-emerald-700 dark:text-emerald-300">5. This means that + S + V</div>
-                    <div className="text-[11px] text-muted-foreground mt-0.5">Điều này có nghĩa là... (Làm rõ kết quả/hệ quả)</div>
+                </div>
+              </div>
+            ) : (
+              <div className="rounded-sm border border-[#245b86]/30 dark:border-sky-800/60 bg-slate-50/90 dark:bg-slate-900/95 p-3 shadow-xs space-y-2">
+                <div className="flex flex-wrap items-center justify-between gap-1 border-b border-slate-200 dark:border-slate-800 pb-1.5">
+                  <span className="text-xs font-bold uppercase tracking-wide text-[#245b86] dark:text-sky-300">
+                    ✉️ Khung Writing Task 1 Chuẩn VLU (Formal / Informal + Khung Chức Năng A–K)
+                  </span>
+                  <span className="text-[11px] font-semibold text-emerald-700 dark:text-emerald-400">
+                    Xác định loại thư ➔ Liệt kê đủ Y1, Y2, Y3 ➔ Lắp khung A–K + A-R-E ngắn
+                  </span>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+                  <div className="rounded-xs border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-2 space-y-0.5">
+                    <div className="font-bold text-[#245b86] dark:text-sky-300">Mở &amp; Kết Formal (VLU)</div>
+                    <div className="text-[11px] text-muted-foreground leading-snug">
+                      <code>My name is Tom. I am 23 years old... UIT - VNUHCM... I am writing this email to...</code> ➔ Kết: <code>Best regards, Tom.</code>
+                    </div>
+                  </div>
+                  <div className="rounded-xs border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-2 space-y-0.5">
+                    <div className="font-bold text-emerald-700 dark:text-emerald-400">Mở &amp; Kết Informal (VLU)</div>
+                    <div className="text-[11px] text-muted-foreground leading-snug">
+                      <code>I was very delighted to receive your letter. How have you been doing?...</code> ➔ Kết: <code>Drop me a line... Best regards, Your friend.</code>
+                    </div>
+                  </div>
+                  <div className="rounded-xs border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-2 space-y-0.5">
+                    <div className="font-bold text-amber-700 dark:text-amber-300">Khung Thân Bài A–K</div>
+                    <div className="text-[11px] text-muted-foreground leading-snug">
+                      Request (B) • Question (C) • Provide Info (D) • Problem/Explain (E–F) • Suggestion (G) • Opinion (H) • Formal Reply (I) • Inquiry (J) • Informal Chunks (K).
+                    </div>
                   </div>
                 </div>
               </div>
@@ -475,10 +540,23 @@ function OutlineDocumentView({
 
                     {/* Kho Từ Vựng Dùng Chung Cấp Nhánh Lớn (Đánh số 1, 2, 3...) */}
                     {branchKeywords.length > 0 && (
-                      <div className="p-3 bg-amber-50/40 dark:bg-slate-950/60 border-t border-slate-200/80 dark:border-slate-800 space-y-1.5">
-                        <div className="text-[11px] font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300 flex items-center justify-between">
-                          <span>📚 Kho Từ Vựng Gốc Dùng Chung Cho Cả Nhánh ({branchKeywords.length} từ/cụm từ):</span>
-                          <span className="text-[10px] font-normal text-muted-foreground">Các chủ đề bên dưới kế thừa trực tiếp bộ từ này</span>
+                      <div className="p-3 bg-amber-50/40 dark:bg-slate-950/60 border-t border-slate-200/80 dark:border-slate-800 space-y-2">
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <div className="min-w-0 space-y-0.5">
+                            <div className="text-[11px] font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300">
+                              📚 Kho Từ Vựng Gốc Dùng Chung Cho Cả Nhánh ({branchKeywords.length} từ/cụm từ):
+                            </div>
+                            <div className="text-[10px] font-normal text-muted-foreground">
+                              Các chủ đề bên dưới kế thừa trực tiếp bộ từ này
+                            </div>
+                          </div>
+                          <Link
+                            href={`/mindmap/dating?hub=${encodeURIComponent(activeTopicId)}&branch=${encodeURIComponent(branch.id)}`}
+                            className="btn-dating-pink inline-flex h-7 shrink-0 items-center gap-1.5 rounded-full px-3 text-[11px] font-extrabold transition hover:brightness-110 active:scale-95"
+                          >
+                            <Heart className="h-3 w-3 fill-white text-white" />
+                            <span>Ôn nhánh này</span>
+                          </Link>
                         </div>
                         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-3 gap-y-1 text-xs">
                           {branchKeywords.map((kw, kIdx) => (
@@ -712,7 +790,7 @@ function OutlineDocumentView({
                                 <>
                                   <div className="flex items-baseline flex-wrap gap-1">
                                     <span className="inline-flex items-center font-bold text-[#245b86] dark:text-sky-300 bg-[#245b86]/10 dark:bg-sky-950/80 px-1.5 py-0.2 rounded-2xs shrink-0">
-                                      [Phản xạ Speaking]
+                                      [A · Luận điểm / Trả lời]
                                     </span>
                                     <span className="font-semibold text-slate-800 dark:text-slate-200">
                                       <HighlightText text={are.answer} query={searchQuery} />
@@ -722,8 +800,8 @@ function OutlineDocumentView({
                                     )}
                                   </div>
                                   <div className="flex items-baseline flex-wrap gap-1">
-                                    <span className="inline-flex items-center font-bold text-rose-700 dark:text-rose-300 bg-rose-100/70 dark:bg-rose-950/80 px-1.5 py-0.2 rounded-2xs shrink-0">
-                                      [Bác bỏ / Mở rộng]
+                                    <span className="inline-flex items-center font-bold text-amber-700 dark:text-amber-300 bg-amber-100/70 dark:bg-amber-950/80 px-1.5 py-0.2 rounded-2xs shrink-0">
+                                      [R · Lý do / Giải thích]
                                     </span>
                                     <span className="font-semibold text-slate-800 dark:text-slate-200">
                                       <HighlightText text={are.reason} query={searchQuery} />
@@ -734,11 +812,14 @@ function OutlineDocumentView({
                                   </div>
                                   <div className="flex items-baseline flex-wrap gap-1 pt-1 border-t border-slate-200/60 dark:border-slate-800">
                                     <span className="inline-flex items-center font-bold text-emerald-700 dark:text-emerald-300 bg-emerald-100/70 dark:bg-emerald-950/80 px-1.5 py-0.2 rounded-2xs shrink-0">
-                                      [Sơ đồ Lắp vào 5 Template Writing Task 2]
+                                      [E · Ví dụ thực tế]
                                     </span>
                                     <span className="font-semibold text-slate-800 dark:text-slate-200">
                                       <HighlightText text={are.example} query={searchQuery} />
                                     </span>
+                                    {showVietnamese && are.exampleVi && (
+                                      <span className="text-muted-foreground">({are.exampleVi})</span>
+                                    )}
                                   </div>
                                 </>
                               )}

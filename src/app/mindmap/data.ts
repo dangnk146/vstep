@@ -81,14 +81,14 @@ export const MINDMAP_HUBS: HubMetadata[] = [
     title: 'Education, Campus & Learning',
     vietnameseTitle: 'Giáo dục, Campus & Học tập',
     icon: 'GraduationCap',
-    topicCount: 11,
+    topicCount: 12,
   },
   {
     id: 'health',
     title: 'Health, Habits & Lifestyle',
     vietnameseTitle: 'Sức khỏe, Thói quen & Lối sống',
     icon: 'HeartPulse',
-    topicCount: 6,
+    topicCount: 7,
   },
   {
     id: 'technology',
@@ -102,7 +102,7 @@ export const MINDMAP_HUBS: HubMetadata[] = [
     title: 'Society, Charity & Environment',
     vietnameseTitle: 'Xã hội, Từ thiện, Đời sống & Môi trường',
     icon: 'Users',
-    topicCount: 21,
+    topicCount: 22,
   },
   {
     id: 'letters',

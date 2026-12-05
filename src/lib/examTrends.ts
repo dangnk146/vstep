@@ -81,7 +81,7 @@ const DATE_REGEX = /(\d{2})\/(\d{2})\/(\d{4})/;
 
 /**
  * High-precision rules mapping Speaking (P1/P2/P3) & Writing Task 2 exams
- * to the 57 mindmap subtopics. No silent fallback is used; unmatched items
+ * to the 60 mindmap subtopics. No silent fallback is used; unmatched items
  * remain null (separated cleanly as "Chưa gom nhánh").
  */
 const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
@@ -120,7 +120,8 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
       /\bwork(?:ing)?\s+from\s+home\b/i,
       /\btelecommut/i,
       /\bwork(?:ing)?\s+in\s+public\s+(?:places?|spaces?)\b/i,
-      /\bcoworking\b/i,
+      /\bco[-\s]?working\b/i,
+      /\bmodern\s+office\s+buildings?\b/i,
       /\bcoffee\s+shop.*work/i,
     ],
   },
@@ -203,7 +204,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
       /\bchoosing\s+a\s+(?:new\s+)?job\b/i,
       /\bjob\s+offers?\b/i,
       /\bcareer\s+(?:location|development|choice|plan|path)\b/i,
-      /\bchoosing\s+a\s+(?:type\s+of\s+)?company\b|\bcompany\s+to\s+work\s+for\b/i,
+      /\bchoosing\s+a\s+(?:type\s+of\s+|new\s+)?company\b|\bcompany\s+to\s+work\s+for\b/i,
       /\bfactors?\s+(?:influencing|when)\s+choosing\s+a\s+job\b/i,
       /\bwork\s*&\s*career\b/i,
       /\bsaving\s+money\b|\bmoney\s*&\s*saving\b|\bpersonal\s+finance\b/i,
@@ -256,6 +257,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
       /\be[-\s]?commerce\b/i,
       /\bshop(?:ping)?\s+on\s+the\s+internet\b/i,
     ],
+    exclude: /\bshop\s+for\s+daily\s+goods\b/i,
   },
   {
     hubId: 'technology',
@@ -330,7 +332,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
       /\be[-\s]?books?\b|\bpaper\s+books?\b|\bprinted\s+books?\b/i,
       /\blibrar(?:y|ies)\b/i,
       /\bbooks?\s*&\s*reading\b|\breading\s+to\s+children\b/i,
-      /\bnewspaper|\bmagazines?\b|\breading\s+online\b/i,
+      /\bnewspaper|\bmagazines?\b|\breading\s+online\b|\bonline\s+blogs?\b|\bblogs?\s*&\s*articles?\b/i,
     ],
   },
   {
@@ -358,13 +360,15 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     hubId: 'education',
     subtopicId: 'edu-schools-teachers-preschool',
     strong: [
-      /\bqualities\s+of\s+(?:an?\s+)?(?:effective|good|outstanding)\s+teacher\b/i,
+      /\bqualities\s+(?:of\s+)?(?:an?\s+)?(?:effective|good|outstanding)\s+teacher\b/i,
+      /\bgood\s+teacher\s+should\s+have\b/i,
       /\bpreschool\b|\bkindergarten\b|\bprimary\s+school\b|\bhigh\s+school\b/i,
       /\bparental\s+pressure.*teachers?\b/i,
       /\bhomeschool/i,
       /\bprivate\s+school|\bpublic\s+school|\bschool\s+uniform/i,
       /\bteachers?\s+(?:role|importance|qualities)\b/i,
     ],
+    exclude: /\bstress\s+among\s+students?\b/i,
   },
   {
     hubId: 'education',
@@ -390,7 +394,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     hubId: 'education',
     subtopicId: 'edu-stress-behavior-discipline',
     strong: [
-      /\bacademic\s+pressure\b|\bexam\s+(?:stress|pressure)\b/i,
+      /\bacademic\s+pressure\b|\bexam\s+(?:stress|pressure)\b|\bstress\s+among\s+students?\b|\bstudent\s+stress\b/i,
       /\bpeer\s+pressure\b|\bpressure\s+on\s+teenagers?\b/i,
       /\bcheating\s+in\s+an?\s+exam\b/i,
       /\bstudent\s+misbehavior\b|\bdiscipline\s+(?:children|students?)\b|\bschool\s+bullying\b/i,
@@ -421,10 +425,20 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     hubId: 'education',
     subtopicId: 'edu-higher-ed-success',
     strong: [
-      /\beducation\s+(?:is\s+the\s+key|as\s+the\s+key)\b/i,
+      /\beducation\s+(?:is\s+the\s+key|as\s+the\s+key|is\s+our\s+passport)\b|\bpassport\s+to\s+the\s+future\b/i,
       /\bhigher\s+education\b|\buniversity\s+degree\b|\bcollege\s+education\b/i,
       /\bfailures?\b|\bhard\s+work.*success\b|\bpersonal\s+habits?.*success\b|\blifelong\s+learning\b/i,
       /\bschool\s+days?\b|\beducation\s+system\b/i,
+    ],
+  },
+  {
+    hubId: 'education',
+    subtopicId: 'edu-difficulties-plans-competitions',
+    strong: [
+      /\bovercoming\s+(?:life\s+)?difficulties\b/i,
+      /\bpersonal\s+success\b/i,
+      /\bmaking\s*&\s*changing\s+plans?\b|\bfuture\s+plans?\s*&\s*goals?\b/i,
+      /\bparticipating\s+in\s+competitions?\b/i,
     ],
   },
 
@@ -476,7 +490,15 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     strong: [
       /\bhealthy\s+(?:lifestyle|food|habits?)\b|\bstay(?:ing)?\s+healthy\b|\beating\s+habits?\b|\bbad\s+habits?\b/i,
       /\bvegetarian\b|\bbalanced\s+diet\b|\bbreakfast\b|\bdiet\b|\bnutrition\b/i,
-      /\bmedical\s+check[-\s]?ups?\b|\bsickness\b|\bwhen\s+(?:you\s+are\s+)?sick\b|\bhealth\s+care\b/i,
+      /\bmedical\s+check[-\s]?ups?\b|\bsickness\b|\bwhen\s+(?:you\s+are\s+)?sick\b|\bbeing\s+sick\b|\bhealth\s+care\b|\bhospital\s+upgrades?\b/i,
+    ],
+  },
+  {
+    hubId: 'health',
+    subtopicId: 'health-keeping-diary',
+    strong: [
+      /\bkeep(?:ing)?\s+a\s+diary\b|\bdiar(?:y|ies)\b|\bjournaling\b/i,
+      /\bmorning\s+routines?\b/i,
     ],
   },
 
@@ -520,9 +542,9 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     strong: [
       /\burbanization\b|\burban\s+life\b|\bcity\s+(?:life|living)\b|\bbig\s+cities\b/i,
       /\bcountryside\b|\brural\s+living\b|\bhometown\b/i,
-      /\bapartment\s+living\b|\bliving\s+in\s+an?\s+apartment\b|\bhouse\s+vs\s+apartment\b|\bneighborhood\b|\bneighbours?\b|\bneighbors?\b|\baccommodation\b/i,
+      /\bapartment\s+living\b|\bliving\s+in\s+an?\s+apartment\b|\bhouse\s+vs\s+apartment\b|\bpurchasing\s+a\s+house\b|\bneighborhood\b|\bneighbours?\b|\bneighbors?\b|\baccommodation\b/i,
     ],
-    exclude: /\bmountain\s+climbing|student\s+accommodation|university\b/i,
+    exclude: /\bmountain\s+climbing|student\s+accommodation|university|group\s+trip\b/i,
   },
   {
     hubId: 'society',
@@ -537,7 +559,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     strong: [
       /\bmountain\s+climbing\s+trip\b|\bplanning\s+a\s+(?:summer\s+)?holiday\s+trip\b/i,
       /\btravel\s+(?:tour|information|itinerary)\b|\bhosting\s+a\s+foreign\s+friend\b|\bvisiting\s+friend\b/i,
-      /\btrip\s+to\s+singapore\b|\baccommodation\s+for\s+a\s+.*trip\b/i,
+      /\btrip\s+to\s+singapore\b|\baccommodation\s+for\s+a\s+.*trip\b|\bgroup\s+trip\b/i,
     ],
   },
   {
@@ -553,7 +575,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     subtopicId: 'soc-family-marriage-life',
     strong: [
       /\bnuclear\s+famil|\bextended\s+famil|\bmarriage\b|\bmarrying\b|\bstaying\s+single\b|\bsingle\s+life\b/i,
-      /\bgetting\s+married\b|\bdelaying\s+marriage\b|\bdivorce\b|\bdomestic\s+relationships?\b|\bfamily\s+(?:life|bonding|members?|&)\b/i,
+      /\bgetting\s+married\b|\bdelaying\s+marriage\b|\bdivorce\b|\bdomestic\s+relationships?\b|\bfamily\s+(?:life|bonding|members?)\b|\bfamily\s*&|^(?:topic\s+\d+:\s*)?family$/i,
       /\bparents?\s+and\s+teenagers?\b|\bconflicts?\s+between\s+parents?\b/i,
     ],
   },
@@ -571,7 +593,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     strong: [
       /\bfriendships?\b|\bclose\s+friends?\b|\bmaking\s+friends?\b|\bfit\s+in\s+with\s+friends\b/i,
       /\bcelebrity\b|\bfamous\s+people\b|\bfame\b/i,
-      /\bshopping\b|\bclothes?\s*&\s*shopping\b|\bfashion\b|\bconsumer\b|\badvertising\b/i,
+      /\bshopping\b|\bshop\s+for\s+daily\s+goods\b|\bclothes?\s*&\s*shopping\b|\bfashion\b|\bconsumer\b|\badvertis(?:ing|ements?)\b/i,
     ],
     exclude: /\bonline\s+shopping|shopping\s+online|fast\s+fashion|birthday\s+gift|sick\s+friend|visiting\s+friend\b/i,
   },
@@ -638,7 +660,14 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     hubId: 'society',
     subtopicId: 'soc-free-time-weekends',
     strong: [
-      /\bweekend\s+(?:activities|outing|plans?)\b|\bspending\s+a\s+free\s+weekend\b|\boutdoor\s+activities\b|\bfree\s+time\b|\bhobbies?\b|\bleisure\b|\bweather\b|\brainy\s+days?\b|\bseasons?\b/i,
+      /\bweekend\s+(?:activities|outing|plans?|planning)\b|\bspending\s+a\s+free\s+weekend\b|\bouting\s+venue\b|\boutdoor\s+activities\b|\bfree\s+time\b|\bhobbies?\b|\bleisure\b|\bweather\b|\brainy\s+days?\b|\bseasons?\b/i,
+    ],
+  },
+  {
+    hubId: 'society',
+    subtopicId: 'soc-home-decoration-colors',
+    strong: [
+      /\bhome\s+decoration\b|\bfavorite\s+colors?\b|\bcolors?\s*&\s*personal\s+preferences?\b/i,
     ],
   },
 ];

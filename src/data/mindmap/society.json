@@ -2,19 +2,19 @@
   "id": "society",
   "title": "Society, Charity & Environment",
   "vietnameseTitle": "Xã hội, Từ thiện, Đời sống & Môi trường",
-  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP Speaking & Writing (21 chủ đề cốt lõi, 125 cụm từ B2 chuẩn xác).",
+  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP Speaking & Writing (22 chủ đề cốt lõi, 146 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
   "icon": "Users",
   "centerNode": {
     "title": "Society & Environment Hub",
-    "subtitle": "125 Từ Vựng B2 Bám Đề – 21 Chủ Đề Cốt Lõi",
-    "categoryBadge": "Topic Hub 5 (Hệ Thống Kế Thừa Ý B2)"
+    "subtitle": "146 Từ Vựng B2 Bám Đề – 22 Chủ Đề Cốt Lõi",
+    "categoryBadge": "Topic Hub 5 (Cập nhật T11–T12/2026)"
   },
   "leftBranches": [
     {
       "id": "soc-group-charity-family-urban",
       "title": "Family, Friends, Charity, Agriculture & Safety (Gia đình, Bạn bè, Từ thiện, Nông nghiệp & Cộng đồng)",
       "viTitle": "Gia đình - Hôn nhân, Tự lập, Tình bạn, Thú cưng, Từ thiện, Nông nghiệp & An ninh",
-      "badge": "Nhánh 1 (42 Từ Vựng Gốc + 7 Chủ Đề Cốt Lõi)",
+      "badge": "Nhánh 1 (46 Từ Vựng Gốc + 7 Chủ Đề Cốt Lõi)",
       "tags": [
         "Family & Marriage",
         "Chores & Youth",
@@ -192,6 +192,22 @@
         {
           "word": "strict penalties",
           "meaning": "mức xử phạt nghiêm khắc"
+        },
+        {
+          "word": "divorce",
+          "meaning": "ly hôn (ảnh hưởng cảm xúc & gia đình)"
+        },
+        {
+          "word": "clear price tags",
+          "meaning": "bảng giá niêm yết rõ ràng"
+        },
+        {
+          "word": "expiry dates",
+          "meaning": "hạn sử dụng sản phẩm"
+        },
+        {
+          "word": "advertisements",
+          "meaning": "quảng cáo sản phẩm / dịch vụ"
         }
       ],
       "children": [
@@ -200,10 +216,10 @@
           "title": "Gia đình Hạt nhân, Hôn nhân & Lối sống Độc thân (Family, Marriage & Single Life)",
           "viTitle": "Từ vựng B2: nuclear family, extended family, love marriage, arranged marriage, single life, financial freedom",
           "examTags": [
+            "Speaking P3: Negative Effects of Divorce (VLU 12/2026)",
+            "Speaking P1: Family & Decision-Making (VLU 11–12/2026 & DTHU 11/2026)",
             "Writing T2: Nuclear Families versus Extended Families",
             "Writing T2: Love Marriages versus Arranged Marriages",
-            "Writing T2: Love Marriage versus Arranged Marriage",
-            "Writing T2: Love Marriage vs Arranged Marriage",
             "Writing T2: Benefits of Single Life"
           ],
           "keywords": [
@@ -230,6 +246,10 @@
             {
               "word": "financial freedom",
               "meaning": "sự tự do tài chính"
+            },
+            {
+              "word": "divorce",
+              "meaning": "ly hôn (ảnh hưởng cảm xúc & gia đình)"
             }
           ],
           "items": [
@@ -344,12 +364,12 @@
           "title": "Tình bạn, Tiêu dùng theo Xu hướng & Sự Nổi tiếng (Friendship, Trends & Fame)",
           "viTitle": "Từ vựng B2: true friendship, follow trends, personal needs, peer pressure, famous people, personal privacy",
           "examTags": [
+            "Writing T2: Advantages and Disadvantages of Being a Successful Celebrity (VLU 12/2026)",
+            "Speaking P2: Choosing Where to Shop for Daily Goods (VLU 12/2026)",
+            "Speaking P1: Advertisements (SGU 11/2026) & Friends (VLU 12/2026)",
             "Writing T2: Perceptions of Friendship in Modern Society",
-            "Writing T2: Differing Perspectives on the Nature and Longevity of Friendships",
             "Writing T2: Buying Products to Fit in with Friends: Conformity vs Individuality",
-            "Writing T2: Buying Products Based on Others' Trends vs Personal Needs",
-            "Writing T2: Advantages and Disadvantages of Being Famous",
-            "Writing T2: Becoming Famous: Benefits and Drawbacks"
+            "Writing T2: Advantages and Disadvantages of Being Famous"
           ],
           "keywords": [
             {
@@ -375,6 +395,18 @@
             {
               "word": "personal privacy",
               "meaning": "sự riêng tư cá nhân"
+            },
+            {
+              "word": "clear price tags",
+              "meaning": "bảng giá niêm yết rõ ràng"
+            },
+            {
+              "word": "expiry dates",
+              "meaning": "hạn sử dụng sản phẩm"
+            },
+            {
+              "word": "advertisements",
+              "meaning": "quảng cáo sản phẩm / dịch vụ"
             }
           ],
           "items": [
@@ -697,16 +729,17 @@
     },
     {
       "id": "soc-group-everyday-events",
-      "title": "Weekends, Dining, Gifts, Kids Outings & Parties (Cuối tuần, Ăn uống, Quà tặng & Sự kiện)",
-      "viTitle": "Sinh hoạt Cuối tuần, Ăn ngoài, Tặng quà, Trẻ em & Tiệc Tập thể",
-      "badge": "Nhánh 2 (36 Từ Vựng Gốc + 6 Chủ Đề Cốt Lõi)",
+      "title": "Weekends, Dining, Gifts, Parties & Home Decor (Cuối tuần, Ăn uống, Quà tặng, Tiệc & Trang trí Nhà)",
+      "viTitle": "Sinh hoạt Cuối tuần, Ăn ngoài, Tặng quà, Trẻ em, Tiệc & Trang trí Nhà cửa",
+      "badge": "Nhánh 2 (45 Từ Vựng Gốc + 7 Chủ Đề Cốt Lõi)",
       "tags": [
         "Weekends & Clubs",
         "Dining Out",
         "Colleague Gifts",
         "Family Gifts",
         "Kids Outings",
-        "Parties & Events"
+        "Parties & Events",
+        "Home Decor & Colors"
       ],
       "color": "#f59e0b",
       "keywords": [
@@ -853,6 +886,42 @@
         {
           "word": "mini-games",
           "meaning": "các trò chơi nhỏ tương tác"
+        },
+        {
+          "word": "fresh air",
+          "meaning": "không khí trong lành"
+        },
+        {
+          "word": "special occasions",
+          "meaning": "những dịp đặc biệt (kỷ niệm, sinh nhật)"
+        },
+        {
+          "word": "wash dishes",
+          "meaning": "rửa chén bát sau bữa ăn"
+        },
+        {
+          "word": "home decoration",
+          "meaning": "trang trí nhà cửa / không gian sống"
+        },
+        {
+          "word": "bright colors",
+          "meaning": "màu sắc tươi sáng (tạo cảm giác thoáng đãng)"
+        },
+        {
+          "word": "cozy atmosphere",
+          "meaning": "không gian ấm cúng, dễ chịu"
+        },
+        {
+          "word": "indoor plants",
+          "meaning": "cây xanh trồng trong nhà"
+        },
+        {
+          "word": "lift my mood",
+          "meaning": "làm tâm trạng vui vẻ hơn"
+        },
+        {
+          "word": "personal style",
+          "meaning": "phong cách / gu thẩm mỹ cá nhân"
         }
       ],
       "children": [
@@ -861,13 +930,11 @@
           "title": "Hoạt động Cuối tuần, Dã ngoại & Câu lạc bộ (Weekends, Outings & Clubs)",
           "viTitle": "Từ vựng B2: free weekend, close friends, outdoor activities, unwind after exams, swimming club, natural park",
           "examTags": [
+            "Speaking P1: Outdoor Activities & Weather (VLU 12/2026) | Weekend Planning (DNC 11/2026)",
             "Speaking P2: Spending a Free Weekend",
-            "Speaking P2: Free Time Activities",
             "Speaking P2: Choosing a Club to Join with Friends",
-            "Speaking P2: Choosing an Outing Venue for an Anniversary",
-            "Speaking P2: Choosing a Weekend Activity with a Visiting Friend",
+            "Speaking P2: Choosing an Outing Venue for an Anniversary (AJC 11/2026)",
             "Speaking P2: Weekend Outing Destination with Friends",
-            "Speaking P2: Choosing a Weekend Outing Destination",
             "Speaking P1: Movies & Cinema"
           ],
           "keywords": [
@@ -884,16 +951,16 @@
               "meaning": "các hoạt động ngoài trời"
             },
             {
+              "word": "fresh air",
+              "meaning": "không khí trong lành"
+            },
+            {
               "word": "unwind after exams",
               "meaning": "thư giãn sau kỳ thi căng thẳng"
             },
             {
               "word": "swimming club",
               "meaning": "câu lạc bộ bơi lội"
-            },
-            {
-              "word": "movies at the cinema",
-              "meaning": "xem phim tại rạp chiếu phim"
             }
           ],
           "items": [
@@ -936,9 +1003,10 @@
           "title": "Ăn uống Tại nhà, Nhà hàng & Họp lớp (Dining Out, Cooking & Reunions)",
           "viTitle": "Từ vựng B2: home-cooked meal, eating out, cozy restaurant, save cooking time, fast food, high prices",
           "examTags": [
+            "Speaking P2: Celebrating Parents' Wedding Anniversary (VLU 12/2026)",
+            "Speaking P3: Advantages of Eating Out (VLU 12/2026)",
             "Speaking P2: Choosing a Place to Dine with Friends",
             "Speaking P2: Offering a Meal to Visiting Friends",
-            "Speaking P3: Benefits of Eating Out",
             "Speaking P2: Choosing a Venue for a Class Reunion"
           ],
           "keywords": [
@@ -959,8 +1027,12 @@
               "meaning": "tiết kiệm thời gian nấu nướng"
             },
             {
-              "word": "fast food",
-              "meaning": "đồ ăn nhanh"
+              "word": "special occasions",
+              "meaning": "những dịp đặc biệt (kỷ niệm, sinh nhật)"
+            },
+            {
+              "word": "wash dishes",
+              "meaning": "rửa chén bát sau bữa ăn"
             },
             {
               "word": "high prices",
@@ -1284,6 +1356,76 @@
             "example": "Organizing interactive team mini-games for young pupils creates inclusive laughter safely and leaves sweet year-end memories.",
             "exampleVi": "Tổ chức trò chơi đồng đội nhỏ cho học sinh tiểu học mang lại tiếng cười an toàn, hòa đồng và kỷ niệm cuối năm ngọt ngào."
           }
+        },
+        {
+          "id": "soc-home-decoration-colors",
+          "title": "Trang trí Nhà cửa & Màu sắc Yêu thích (Home Decoration & Favorite Colors)",
+          "viTitle": "Từ vựng B2: home decoration, bright colors, cozy atmosphere, indoor plants, lift my mood, personal style",
+          "examTags": [
+            "Speaking P1: Home Decoration & Favorite Colors (CTU & HUST 11/2026)",
+            "Speaking P1: Favorite Colors (HUFLIS 11/2026)",
+            "Speaking P1: Colors & Personal Preferences (HNUE 02/2026)"
+          ],
+          "keywords": [
+            {
+              "word": "home decoration",
+              "meaning": "trang trí nhà cửa / không gian sống"
+            },
+            {
+              "word": "bright colors",
+              "meaning": "màu sắc tươi sáng (tạo cảm giác thoáng đãng)"
+            },
+            {
+              "word": "cozy atmosphere",
+              "meaning": "không gian ấm cúng, dễ chịu"
+            },
+            {
+              "word": "indoor plants",
+              "meaning": "cây xanh trồng trong nhà"
+            },
+            {
+              "word": "lift my mood",
+              "meaning": "làm tâm trạng vui vẻ hơn"
+            },
+            {
+              "word": "personal style",
+              "meaning": "phong cách / gu thẩm mỹ cá nhân"
+            }
+          ],
+          "items": [
+            {
+              "id": "soc-home-decoration-colors-1",
+              "badge": "✅ Nhánh 1 – Màu sắc & Tâm trạng (Colors & Mental Health)",
+              "text": "Choosing favorite colors like light blue or soft white helps lift my mood and makes me feel refreshed and peaceful at home. While bright colors make small rooms look wider and more energetic, dark colors can feel heavy after a long day of work or study.",
+              "viText": "Chọn màu yêu thích như xanh dương nhạt hay trắng dịu giúp tâm trạng vui hơn và thấy thư thái khi ở nhà. Trong khi màu sáng giúp phòng nhỏ trông rộng và giàu năng lượng hơn, màu tối dễ tạo cảm giác nặng nề sau một ngày làm việc học tập."
+            },
+            {
+              "id": "soc-home-decoration-colors-2",
+              "badge": "✅ Nhánh 2 – Trang trí Nhà Gọn gàng (Cozy Space & Plants)",
+              "text": "Simple home decoration with small indoor plants, warm lamps, and framed family photos creates a cozy atmosphere without costing a lot of money. A clean, tidy room lets us truly slow down, focus better on study, and enjoy quiet privacy.",
+              "viText": "Trang trí nhà đơn giản bằng vài chậu cây xanh trong nhà, đèn ánh sáng ấm và khung ảnh gia đình tạo không gian ấm cúng mà không tốn nhiều tiền. Một căn phòng sạch gọn giúp ta chậm lại, tập trung học tốt hơn và tận hưởng sự riêng tư yên tĩnh."
+            },
+            {
+              "id": "soc-home-decoration-colors-3",
+              "badge": "💡 Nhánh 3 – Trang phục & Phong cách (Personal Style)",
+              "text": "Colors also express our personal style in clothes and everyday items. Many Vietnamese families choose red and yellow during the Tet holiday for good luck, whereas young students often wear simple white, navy, or black outfits because they are easy to match.",
+              "viText": "Màu sắc còn thể hiện phong cách cá nhân qua trang phục và đồ dùng hằng ngày. Nhiều gia đình Việt chọn màu đỏ, vàng dịp Tết để cầu may mắn, còn sinh viên thường mặc màu trắng, xanh đậm hay đen vì dễ phối đồ."
+            },
+            {
+              "id": "soc-home-decoration-colors-4",
+              "badge": "🎯 Nhánh 4 – Ý kiến & Ví dụ (My Study Corner)",
+              "text": "In my opinion, simple and bright colors always work best for both bedrooms and clothes. For example, I put a small green plant and a warm desk lamp on my study desk so I feel comfortable and calm every evening.",
+              "viText": "Theo tôi, tông màu sáng giản dị luôn phù hợp nhất cho cả phòng ngủ lẫn quần áo. Ví dụ, tôi đặt một chậu cây xanh nhỏ và đèn bàn ánh sáng ấm ở góc học tập để thấy thoải mái và thư thái mỗi tối."
+            }
+          ],
+          "areSkeleton": {
+            "answer": "I prefer bright, calm colors like blue and white and simple home decoration because they create a cozy atmosphere and lift my mood.",
+            "answerVi": "Tôi thích màu sáng dịu như xanh dương, trắng và cách trang trí nhà đơn giản vì chúng tạo không gian ấm cúng và nâng tâm trạng.",
+            "reason": "Adding small indoor plants and keeping a tidy space fits my personal style, costs very little, and helps me relax after a hard day.",
+            "reasonVi": "Đặt thêm cây xanh trong nhà và giữ phòng gọn gàng hợp phong cách cá nhân, ít tốn kém và giúp thư giãn sau một ngày vất vả.",
+            "example": "Putting a small green plant and framed photos near my study desk in Ho Chi Minh City makes my room feel peaceful every evening.",
+            "exampleVi": "Đặt một chậu cây nhỏ và khung ảnh gần bàn học ở TP.HCM giúp căn phòng của tôi luôn yên bình mỗi tối."
+          }
         }
       ]
     }
@@ -1293,7 +1435,7 @@
       "id": "soc-group-agriculture-environment-tourism",
       "title": "Urban Life, Traffic, Environment & Tourism (Đô thị hóa, Giao thông, Môi trường & Du lịch)",
       "viTitle": "Đô thị hóa, Xe điện - Kẹt xe, Ô nhiễm - Rác nhựa, Du lịch & Lễ hội",
-      "badge": "Nhánh 3 (48 Từ Vựng Gốc + 8 Chủ Đề Cốt Lõi)",
+      "badge": "Nhánh 3 (55 Từ Vựng Gốc + 8 Chủ Đề Cốt Lõi)",
       "tags": [
         "Urbanization",
         "Traffic & Safety",
@@ -1495,6 +1637,34 @@
         {
           "word": "visiting friend",
           "meaning": "người bạn từ xa đến thăm"
+        },
+        {
+          "word": "noisy neighbors",
+          "meaning": "hàng xóm gây ồn ào"
+        },
+        {
+          "word": "neighborhood connection",
+          "meaning": "sự gắn kết giữa hàng xóm trong khu phố"
+        },
+        {
+          "word": "rush hour",
+          "meaning": "giờ cao điểm giao thông"
+        },
+        {
+          "word": "night market",
+          "meaning": "chợ đêm địa phương"
+        },
+        {
+          "word": "street food",
+          "meaning": "ẩm thực đường phố"
+        },
+        {
+          "word": "eco-homestays",
+          "meaning": "homestay sinh thái gần gũi thiên nhiên"
+        },
+        {
+          "word": "split the cost",
+          "meaning": "chia đều chi phí (chuyến đi nhóm)"
         }
       ],
       "children": [
@@ -1503,8 +1673,10 @@
           "title": "Đô thị hóa & Cuộc sống Thành phố Lớn vs Nông thôn (Urbanization & City Living)",
           "viTitle": "Từ vựng B2: rapid urbanization, job opportunities, high cost of living, overcrowding, public services, rural areas",
           "examTags": [
+            "Writing T2: Connection Among People in a Neighborhood — Causes and Solutions (VLU 12/2026)",
+            "Speaking P2: Dealing with Noisy New Neighbors at Night (VLU 12/2026)",
+            "Speaking P2: Prioritizing Factors when Purchasing a House (DTU 11/2026)",
             "Writing T2: Advantages and Disadvantages of Urbanization",
-            "Writing T2: Rapid Urbanization: Advantages and Disadvantages",
             "Writing T2: Benefits of Living in Big Cities",
             "Writing T2: Moving from Big Cities to Rural Areas: Pros and Cons"
           ],
@@ -1532,6 +1704,14 @@
             {
               "word": "rural areas",
               "meaning": "khu vực nông thôn / vùng quê"
+            },
+            {
+              "word": "noisy neighbors",
+              "meaning": "hàng xóm gây ồn ào"
+            },
+            {
+              "word": "neighborhood connection",
+              "meaning": "sự gắn kết giữa hàng xóm trong khu phố"
             }
           ],
           "items": [
@@ -1574,16 +1754,20 @@
           "title": "Kẹt xe, Xe máy, Đèn giao thông & Tai nạn (Traffic & Road Safety)",
           "viTitle": "Từ vựng B2: traffic congestion, public transport, motorbike use, traffic laws, traffic safety, traffic lights",
           "examTags": [
+            "Speaking P2: Choosing a Solution to Improve Traffic in Your City (VLU 12/2026)",
+            "Writing T2: Advantages and Disadvantages of Using Motorbikes (VLU 12/2026)",
             "Speaking P2: Measures to Reduce Urban Traffic Congestion and Accidents",
-            "Speaking P2: Measures to Reduce Traffic Accidents",
             "Speaking P3: Solutions to Traffic Congestion",
-            "Writing T2: Advantages and Disadvantages of Using Motorbikes in Major Cities",
             "Writing T2: Removing Traffic Lights to Reduce Traffic Congestion"
           ],
           "keywords": [
             {
               "word": "traffic congestion",
               "meaning": "tắc nghẽn / kẹt xe giao thông"
+            },
+            {
+              "word": "rush hour",
+              "meaning": "giờ cao điểm giao thông"
             },
             {
               "word": "public transport",
@@ -1936,7 +2120,8 @@
           "title": "Lợi ích Du lịch, Nghỉ Tết & Lễ hội Truyền thống (Travel, Tet & Festivals)",
           "viTitle": "Từ vựng B2: travel abroad, broaden perspectives, Tet holiday, family reunion, traditional festivals, local customs",
           "examTags": [
-            "Speaking P3: Benefits of Travelling",
+            "Speaking P3: Travelling to Disadvantaged Areas & Benefits of Travelling (VLU 12/2026)",
+            "Speaking P1: Travel & Travelling (VLU 12/2026)",
             "Speaking P3: Benefits of Travelling for Young People",
             "Writing T2: Traveling Continuously Throughout the Tet Holiday",
             "Speaking P3: The Significance of Traditional Festivals"
@@ -1949,6 +2134,18 @@
             {
               "word": "broaden perspectives",
               "meaning": "mở rộng góc nhìn và thế giới quan"
+            },
+            {
+              "word": "night market",
+              "meaning": "chợ đêm địa phương"
+            },
+            {
+              "word": "street food",
+              "meaning": "ẩm thực đường phố"
+            },
+            {
+              "word": "eco-homestays",
+              "meaning": "homestay sinh thái gần gũi thiên nhiên"
             },
             {
               "word": "Tet holiday",
@@ -2007,13 +2204,13 @@
           "title": "Lên Kế hoạch Du lịch, Chỗ ở & Tour cho Bạn (Trip Planning & Hosting)",
           "viTitle": "Từ vựng B2: travel style, guided tour, local homestay, group vacation, summer holiday, visiting friend",
           "examTags": [
+            "Speaking P2: Choosing Accommodation for a Group Trip with Friends (VLU 12/2026)",
             "Speaking P2: Hosting a Foreign Friend during Exam Week",
             "Speaking P2: Choosing a Travel Tour Style for a Visiting Friend",
             "Speaking P2: Choosing a Group Vacation Destination",
             "Speaking P2: Accommodation for a Mountain Climbing Trip",
             "Speaking P2: Planning a Summer Holiday Trip",
-            "Speaking P1: Airplane Travel & Flying Experiences",
-            "Speaking P1: Natural Landscapes & Drawing Scenery"
+            "Speaking P1: Airplane Travel & Natural Landscapes"
           ],
           "keywords": [
             {
@@ -2027,6 +2224,10 @@
             {
               "word": "local homestay",
               "meaning": "nhà nghỉ cộng đồng bản địa (homestay)"
+            },
+            {
+              "word": "split the cost",
+              "meaning": "chia đều chi phí (chuyến đi nhóm)"
             },
             {
               "word": "natural landscapes",

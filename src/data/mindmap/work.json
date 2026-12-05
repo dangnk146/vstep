@@ -2,19 +2,19 @@
   "id": "work",
   "title": "Work, Career, Job Hugging & Skills",
   "vietnameseTitle": "Công việc, Sự nghiệp, Bám việc & Kỹ năng",
-  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP Speaking & Writing (10 chủ đề cốt lõi, 62 cụm từ B2 chuẩn xác).",
+  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP Speaking & Writing (10 chủ đề cốt lõi, 69 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
   "icon": "Briefcase",
   "centerNode": {
     "title": "Work & Career Hub",
-    "subtitle": "62 Từ Vựng B2 Bám Đề – 10 Chủ Đề Cốt Lõi",
-    "categoryBadge": "Topic Hub 4 (Hệ Thống Kế Thừa Ý B2)"
+    "subtitle": "69 Từ Vựng B2 Bám Đề – 10 Chủ Đề Cốt Lõi",
+    "categoryBadge": "Topic Hub 4 (Cập nhật T11–T12/2026)"
   },
   "leftBranches": [
     {
       "id": "work-group-career-transitions",
       "title": "Job Hugging, Job-Hopping, Self-Employment, Remote Work & Gap Year (Bám việc, Nhảy việc, Tự làm chủ & Gap Year)",
       "viTitle": "Bám trụ Công việc (Job Hugging), Nhảy việc, Tự làm chủ, Làm từ xa & Gap Year",
-      "badge": "Nhánh 1 (32 Từ Vựng Gốc + 5 Chủ Đề Cốt Lõi)",
+      "badge": "Nhánh 1 (35 Từ Vựng Gốc + 5 Chủ Đề Cốt Lõi)",
       "tags": [
         "Job-Hopping & Job Hugging",
         "Self-Employment",
@@ -151,6 +151,18 @@
         {
           "word": "work experience",
           "meaning": "kinh nghiệm làm việc"
+        },
+        {
+          "word": "co-working spaces",
+          "meaning": "không gian làm việc chung"
+        },
+        {
+          "word": "public Wi-Fi",
+          "meaning": "mạng Wi-Fi công cộng"
+        },
+        {
+          "word": "modern office buildings",
+          "meaning": "tòa nhà văn phòng hiện đại"
         }
       ],
       "children": [
@@ -316,8 +328,9 @@
           "title": "Làm việc Từ xa, Quán cà phê & Dùng Điện thoại Nơi làm việc (Remote & Mobile)",
           "viTitle": "Từ vựng B2: remote work, public spaces, digital distractions, save commuting time, team communication, work-life boundaries",
           "examTags": [
+            "Speaking P3: Benefits of Co-working Spaces (UEH 11/2026)",
+            "Writing T2: Advantages and Disadvantages of Working in Modern Office Buildings (TMU 11/2026)",
             "Writing T2: Remote Working and Working from Home: Pros and Cons",
-            "Writing T2: Working in Public Places: Pros and Cons",
             "Writing T2: Advantages and Disadvantages of Working in Public Spaces",
             "Writing T2: Workplace Mobile Phone Use: Advantages and Disadvantages"
           ],
@@ -329,6 +342,18 @@
             {
               "word": "public spaces",
               "meaning": "không gian công cộng (quán cà phê, coworking)"
+            },
+            {
+              "word": "co-working spaces",
+              "meaning": "không gian làm việc chung"
+            },
+            {
+              "word": "public Wi-Fi",
+              "meaning": "mạng Wi-Fi công cộng"
+            },
+            {
+              "word": "modern office buildings",
+              "meaning": "tòa nhà văn phòng hiện đại"
             },
             {
               "word": "digital distractions",
@@ -528,7 +553,7 @@
       "id": "work-group-leadership-finance",
       "title": "Career Choices, Soft Skills, Leadership & Work-Life Balance (Chọn nghề, Kỹ năng Mềm, Lãnh đạo & Cân bằng)",
       "viTitle": "Lựa chọn Nghề nghiệp, Địa điểm, Kỹ năng Mềm, Lãnh đạo & Cân bằng",
-      "badge": "Nhánh 2 (31 Từ Vựng Gốc + 5 Chủ Đề Cốt Lõi)",
+      "badge": "Nhánh 2 (34 Từ Vựng Gốc + 5 Chủ Đề Cốt Lõi)",
       "tags": [
         "Job Offers",
         "Soft Skills",
@@ -661,6 +686,18 @@
         {
           "word": "clear boundaries",
           "meaning": "ranh giới rõ ràng (giữa giờ làm và nghỉ)"
+        },
+        {
+          "word": "part-time job",
+          "meaning": "công việc làm thêm bán thời gian"
+        },
+        {
+          "word": "saving money",
+          "meaning": "tiết kiệm tiền dự phòng"
+        },
+        {
+          "word": "banking app",
+          "meaning": "ứng dụng ngân hàng trên điện thoại"
         }
       ],
       "children": [
@@ -669,6 +706,8 @@
           "title": "Tiêu chí Chọn việc, Công ty & Địa điểm Lập nghiệp (Job Choice, Company & Location)",
           "viTitle": "Từ vựng B2: competitive salary, working environment, personal passion, multinational company, career growth, cost of living",
           "examTags": [
+            "Speaking P1: Saving Money & Banking (VLU 12/2026)",
+            "Speaking P2: Advising a Friend on Choosing a New Company (HNUE)",
             "Speaking P3: Factors Influencing Job Choice",
             "Speaking P2: Choosing Among Three Job Offers",
             "Speaking P2: Choosing a Company for Career Development",
@@ -698,6 +737,18 @@
             {
               "word": "cost of living",
               "meaning": "chi phí sinh hoạt"
+            },
+            {
+              "word": "part-time job",
+              "meaning": "công việc làm thêm bán thời gian"
+            },
+            {
+              "word": "saving money",
+              "meaning": "tiết kiệm tiền dự phòng"
+            },
+            {
+              "word": "banking app",
+              "meaning": "ứng dụng ngân hàng trên điện thoại"
             }
           ],
           "items": [

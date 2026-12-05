@@ -2,19 +2,19 @@
   "id": "technology",
   "title": "Technology, Social Media & AI",
   "vietnameseTitle": "Công nghệ, Mạng xã hội & Trí tuệ nhân tạo",
-  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP cho Writing Task 2 & Speaking Part 2, 3 (9 chủ đề cốt lõi, 54 cụm từ B2 chuẩn xác).",
+  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP cho Writing Task 2 & Speaking Part 1, 2, 3 (9 chủ đề cốt lõi, 60 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
   "icon": "Laptop",
   "centerNode": {
     "title": "Technology & Digital Hub",
-    "subtitle": "54 Từ Vựng B2 Bám Đề – 9 Chủ Đề Cốt Lõi",
-    "categoryBadge": "Topic Hub 3 (Hệ Thống Kế Thừa Ý B2)"
+    "subtitle": "60 Từ Vựng B2 Bám Đề – 9 Chủ Đề Cốt Lõi",
+    "categoryBadge": "Topic Hub 3 (Cập nhật T11–T12/2026)"
   },
   "leftBranches": [
     {
       "id": "tech-group-social-media-phones",
       "title": "Social Media, Internet Habits, Phones & Communication (Mạng xã hội, Internet, Điện thoại & Giao tiếp)",
       "viTitle": "Mạng xã hội, Nghiện Internet, Điện thoại Nơi làm & Giao tiếp Trực tiếp",
-      "badge": "Nhánh 1 (24 Từ Vựng Gốc + 4 Chủ Đề Cốt Lõi)",
+      "badge": "Nhánh 1 (28 Từ Vựng Gốc + 4 Chủ Đề Cốt Lõi)",
       "tags": [
         "Social Media",
         "Internet Overuse",
@@ -119,6 +119,22 @@
         {
           "word": "cultural differences",
           "meaning": "sự khác biệt văn hóa"
+        },
+        {
+          "word": "screen-time limit",
+          "meaning": "giới hạn thời gian dùng màn hình"
+        },
+        {
+          "word": "short videos",
+          "meaning": "video ngắn dễ gây cuốn (TikTok, Reels)"
+        },
+        {
+          "word": "study groups",
+          "meaning": "nhóm học tập trực tuyến"
+        },
+        {
+          "word": "video calls",
+          "meaning": "cuộc gọi video trực tuyến"
         }
       ],
       "children": [
@@ -127,12 +143,12 @@
           "title": "Mạng xã hội, Áp lực Thành tích & Sáng tạo Nội dung (Social Media & Online Circles)",
           "viTitle": "Từ vựng B2: social media, online friends, personal privacy, share achievements, psychological pressure, content creation",
           "examTags": [
+            "Writing T2: Advantages and Disadvantages of Using Social Media Among Young People (VLU 12/2026)",
+            "Speaking P1: Social Media (VLU 12/2026)",
             "Writing T2: Advantages and Disadvantages of Social Networking Sites",
             "Writing T2: Advantages and Disadvantages of Having Large Online Social Circles",
             "Writing T2: Pressure from Sharing Achievements on Social Media",
-            "Speaking P3: The Impacts of Using Social Media",
-            "Speaking P3: Wide-Ranging Uses of Social Media Platforms",
-            "Speaking P3: Posting Videos Online & Content Creation"
+            "Speaking P3: Wide-Ranging Uses of Social Media Platforms & Content Creation"
           ],
           "keywords": [
             {
@@ -158,6 +174,22 @@
             {
               "word": "content creation",
               "meaning": "sáng tạo nội dung số / quay video"
+            },
+            {
+              "word": "screen-time limit",
+              "meaning": "giới hạn thời gian dùng màn hình"
+            },
+            {
+              "word": "short videos",
+              "meaning": "video ngắn dễ gây cuốn (TikTok, Reels)"
+            },
+            {
+              "word": "study groups",
+              "meaning": "nhóm học tập trực tuyến"
+            },
+            {
+              "word": "video calls",
+              "meaning": "cuộc gọi video trực tuyến"
             }
           ],
           "items": [
@@ -415,7 +447,7 @@
       "id": "tech-group-ai-ecommerce-cashless",
       "title": "E-Commerce, Cashless Payment, Cybercrime, AI & E-Waste (Mua sắm Online, Không tiền mặt, An ninh mạng, AI & Rác điện tử)",
       "viTitle": "Mua sắm Trực tuyến, Thanh toán Không tiền mặt, Tội phạm mạng, AI & Rác thải Điện tử",
-      "badge": "Nhánh 2 (30 Từ Vựng Gốc + 5 Chủ Đề Cốt Lõi)",
+      "badge": "Nhánh 2 (32 Từ Vựng Gốc + 5 Chủ Đề Cốt Lõi)",
       "tags": [
         "Online Shopping",
         "Cashless",
@@ -544,6 +576,14 @@
         {
           "word": "manufacturers",
           "meaning": "các nhà sản xuất thiết bị"
+        },
+        {
+          "word": "customer reviews",
+          "meaning": "đánh giá của người mua trước"
+        },
+        {
+          "word": "online scams",
+          "meaning": "lừa đảo qua mạng"
         }
       ],
       "children": [
@@ -579,6 +619,10 @@
             {
               "word": "impulse buying",
               "meaning": "mua sắm bốc đồng (theo cảm xúc)"
+            },
+            {
+              "word": "customer reviews",
+              "meaning": "đánh giá của người mua trước"
             }
           ],
           "items": [
@@ -698,6 +742,10 @@
             {
               "word": "cybercrime",
               "meaning": "tội phạm mạng"
+            },
+            {
+              "word": "online scams",
+              "meaning": "lừa đảo qua mạng"
             },
             {
               "word": "fraud schemes",

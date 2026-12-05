@@ -22,6 +22,7 @@ import {
 import {
   type ClassifiedExamRecord,
   type TrendBadgeType,
+  type TrendComparisonMode,
   type TrendDatasetResponse,
   type TrendFilterState,
   type TrendSkillFilter,
@@ -148,6 +149,7 @@ export function ExamTrendsView({
       initialTargetSub && initialTargetSub.hubId !== 'letters'
         ? initialTargetSub.hubId
         : 'all',
+    comparisonMode: 'combined-latest',
   }));
   const [rankingTab, setRankingTab] = useState<RankingTab>(() =>
     initialFocusSubtopicId ? 'all' : 'multi-school'
@@ -232,7 +234,8 @@ export function ExamTrendsView({
     if (!report) return [];
     let list = report.unclassifiedExams;
     if (unclassifiedScope === 'latest') {
-      list = list.filter((e) => e.batch === report.latestBatch);
+      const latestSet = new Set(report.latestBatches);
+      list = list.filter((e) => latestSet.has(e.batch));
     } else if (unclassifiedScope === 'new') {
       list = list.filter((e) => e.isNew);
     }
@@ -271,6 +274,13 @@ export function ExamTrendsView({
   }
 
   const isLetterMode = filters.skill === 'writing-task1';
+  const sortedBatches = dataset.batches;
+  const newestBatch = sortedBatches[sortedBatches.length - 1] || '12/2026';
+  const prevBatch = sortedBatches[sortedBatches.length - 2] || '11/2026';
+  const prev2Batch = sortedBatches[sortedBatches.length - 3] || '10/2026';
+  const canCombineLatest = sortedBatches.length >= 3;
+  const activeComparisonMode: TrendComparisonMode = report.comparisonMode;
+  const latestBatchSet = new Set(report.latestBatches);
   const maxHubShare = Math.max(
     1,
     ...report.hubRows.map((h) => Math.max(h.latestShare, h.baselineShare))
@@ -348,27 +358,72 @@ export function ExamTrendsView({
               </select>
             </div>
 
-            {/* Công tắc tách/gộp đợt 09/2026 */}
-            <button
-              type="button"
-              onClick={() =>
-                setFilters((prev) => ({
-                  ...prev,
-                  includeSeptBaseline: !prev.includeSeptBaseline,
-                }))
-              }
-              title="Đợt 09/2026 là bộ ngân hàng ôn tập riêng của VLU chưa gắn ngày thi. Mặc định tách riêng khi tính biến thiên Δ pp giữa 10/2026 và 11/2026."
-              className={`flex h-7 items-center gap-1.5 rounded-xs border px-2.5 text-xs font-semibold transition cursor-pointer ${
-                filters.includeSeptBaseline
-                  ? 'border-amber-300 bg-amber-50 text-amber-900 dark:border-amber-700 dark:bg-amber-950/60 dark:text-amber-200'
-                  : 'border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-300'
-              }`}
-            >
-              <Calendar className="h-3.5 w-3.5" />
-              <span>
-                Kỳ nền: {filters.includeSeptBaseline ? 'Gộp 09+10/2026' : 'Tách 09/2026 (chỉ 10/2026)'}
-              </span>
-            </button>
+            {/* Chọn chế độ so sánh đợt (Mặc định gộp 2 đợt cuối vs đợt trước để đủ mẫu liên trường) */}
+            {canCombineLatest && (
+              <div className="flex items-center rounded-xs border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 p-0.5">
+                <button
+                  type="button"
+                  onClick={() =>
+                    setFilters((prev) => ({
+                      ...prev,
+                      comparisonMode: 'combined-latest',
+                    }))
+                  }
+                  title={`Gộp đợt ${prevBatch} + ${newestBatch} làm kỳ hiện tại so với ${prev2Batch} để đủ mẫu liên trường`}
+                  className={`h-6 rounded-2xs px-2 text-[11px] font-bold transition cursor-pointer ${
+                    activeComparisonMode === 'combined-latest'
+                      ? 'bg-[#245b86] text-white shadow-2xs'
+                      : 'text-slate-600 dark:text-slate-300 hover:text-foreground'
+                  }`}
+                >
+                  Gộp {prevBatch.split('/')[0]}+{newestBatch.split('/')[0]} vs {prev2Batch.split('/')[0]}
+                </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setFilters((prev) => ({
+                      ...prev,
+                      comparisonMode: 'latest-only',
+                    }))
+                  }
+                  title={`So riêng đợt mới nhất (${newestBatch}) với đợt liền trước (${prevBatch})`}
+                  className={`h-6 rounded-2xs px-2 text-[11px] font-bold transition cursor-pointer ${
+                    activeComparisonMode === 'latest-only'
+                      ? 'bg-[#245b86] text-white shadow-2xs'
+                      : 'text-slate-600 dark:text-slate-300 hover:text-foreground'
+                  }`}
+                >
+                  Riêng {newestBatch.split('/')[0]} vs {prevBatch.split('/')[0]}
+                </button>
+              </div>
+            )}
+
+            {/* Công tắc tách/gộp các đợt nền cũ (vd 02/2026 + 09/2026) */}
+            {report.olderBaselineBatches.length > 0 && (
+              <button
+                type="button"
+                onClick={() =>
+                  setFilters((prev) => ({
+                    ...prev,
+                    includeSeptBaseline: !prev.includeSeptBaseline,
+                  }))
+                }
+                title={`Mặc định chỉ lấy đợt ${report.baselineDefaultBatch} làm kỳ nền. Bật nút này để gộp thêm các đợt cũ (${report.olderBaselineBatches.join(', ')}).`}
+                className={`flex h-7 items-center gap-1.5 rounded-xs border px-2.5 text-xs font-semibold transition cursor-pointer ${
+                  filters.includeSeptBaseline
+                    ? 'border-amber-300 bg-amber-50 text-amber-900 dark:border-amber-700 dark:bg-amber-950/60 dark:text-amber-200'
+                    : 'border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-300'
+                }`}
+              >
+                <Calendar className="h-3.5 w-3.5" />
+                <span>
+                  Kỳ nền:{' '}
+                  {filters.includeSeptBaseline
+                    ? `Gộp ${report.baselineLabel}`
+                    : `Chỉ ${report.baselineDefaultBatch}`}
+                </span>
+              </button>
+            )}
 
             {/* Nút nhảy nhanh xuống mục tách riêng Đề chưa gom nhánh */}
             <button
@@ -395,9 +450,14 @@ export function ExamTrendsView({
             </strong>
             . Mọi so sánh đều chuẩn hóa theo tỷ trọng phần trăm trong từng đợt.
           </span>
-          {filters.includeSeptBaseline && (
+          {report.latestSchoolCount <= 1 && (
             <span className="text-amber-700 dark:text-amber-400 font-semibold">
-              Lưu ý: Đợt 09/2026 chỉ gồm dữ liệu VLU không gắn ngày thi cụ thể.
+              Lưu ý cỡ mẫu nhỏ: Đợt {report.latestBatch} hiện chỉ có {report.latestBatchTotal} đề ({report.latestSchoolCount} trường) trong bộ lọc đang chọn — nên dùng chế độ Gộp {prevBatch.split('/')[0]}+{newestBatch.split('/')[0]} để xem xu hướng liên trường ổn định hơn.
+            </span>
+          )}
+          {filters.includeSeptBaseline && report.latestSchoolCount > 1 && (
+            <span className="text-amber-700 dark:text-amber-400 font-semibold">
+              Lưu ý: Kỳ nền đang gộp thêm các đợt cũ ({report.olderBaselineBatches.join(', ')}), trong đó đợt 09/2026 chỉ gồm bộ VLU không gắn ngày thi.
             </span>
           )}
         </div>
@@ -1129,7 +1189,7 @@ export function ExamTrendsView({
               {report.unclassifiedExams.length} đề)
             </h2>
             <p className="text-[11px] text-muted-foreground mt-0.5">
-              Các đề dưới đây chưa khớp trực tiếp vào 57 chủ đề con hoặc 6 dạng thư hiện có nên được tách biệt hoàn toàn khỏi 5 Topic Hubs, giúp giữ đúng tỷ trọng từng Hub và phát hiện các chủ đề lẻ mới xuất hiện cần bổ sung vào Mindmap.
+              Các đề dưới đây chưa khớp trực tiếp vào {report.thematicSubtopicCount} chủ đề con hoặc {report.letterSubtopicCount} dạng thư hiện có nên được tách biệt hoàn toàn khỏi 5 Topic Hubs, giúp giữ đúng tỷ trọng từng Hub và phát hiện các chủ đề lẻ mới xuất hiện cần bổ sung vào Mindmap.
             </p>
           </div>
 
@@ -1140,8 +1200,8 @@ export function ExamTrendsView({
                 {
                   id: 'latest',
                   label: `Đợt ${report.latestBatch} (${
-                    report.unclassifiedExams.filter(
-                      (e) => e.batch === report.latestBatch
+                    report.unclassifiedExams.filter((e) =>
+                      latestBatchSet.has(e.batch)
                     ).length
                   })`,
                 },
@@ -1235,14 +1295,21 @@ export function ExamTrendsView({
         {showMethodology && (
           <div className="border-t border-slate-200/80 dark:border-slate-800 px-3.5 py-3 text-xs text-slate-600 dark:text-slate-300 leading-relaxed space-y-2">
             <p>
-              Toàn bộ chỉ số trên trang được tính trực tiếp từ
+              Toàn bộ chỉ số trên trang được tính trực tiếp từ{' '}
               <code className="rounded bg-slate-100 dark:bg-slate-800 px-1 py-0.5 text-[11px]">
                 bộ đề hiện tại
               </code>{' '}
-              và đối chiếu quy tắc có trọng số (tiêu đề trọng số 4, mục đích hoặc nhóm đề trọng số 2,5, nội dung đề trọng số 1) vào 57 chủ đề con cùng 6 dạng thư của Mindmap. Các đề không đạt ngưỡng khớp được giữ tách biệt ở mục riêng thay vì gán mặc định vào nhóm Xã hội, nhờ đó tỷ trọng các Topic Hub không bị sai lệch.
+              và đối chiếu quy tắc có trọng số (tiêu đề trọng số 4, mục đích hoặc nhóm đề trọng số 2,5, nội dung đề trọng số 1) vào {report.thematicSubtopicCount} chủ đề con cùng {report.letterSubtopicCount} dạng thư của Mindmap. Các đề không đạt ngưỡng khớp được giữ tách biệt ở mục riêng thay vì gán mặc định vào nhóm Xã hội, nhờ đó tỷ trọng các Topic Hub không bị sai lệch.
             </p>
             <p>
-              Do tổng cỡ mẫu giữa các đợt chênh lệch rõ rệt (đợt 09/2026 gồm 154 đề tổng hợp riêng của VLU không có ngày thi, đợt 10/2026 gồm 116 đề từ 7 trường và đợt 11/2026 gồm 336 đề từ 11 trường), phép đo xu hướng dùng tỷ trọng phần trăm trong từng đợt và biến thiên điểm phần trăm (Δ pp) thay cho số đếm tuyệt đối. Cửa sổ 14 ngày gần đây luôn neo theo ngày thi cuối cùng ghi nhận trong dữ liệu nhằm tránh khoảng trống thời gian.
+              Cỡ mẫu thực tế theo đợt trong bộ lọc hiện tại:{' '}
+              {report.batchStats
+                .map(
+                  (st) =>
+                    `đợt ${st.batch} gồm ${st.count} đề (${st.schoolCount} trường)`
+                )
+                .join('; ')}
+              . Do tổng cỡ mẫu giữa các đợt chênh lệch rõ rệt, phép đo xu hướng dùng tỷ trọng phần trăm trong từng kỳ và biến thiên điểm phần trăm (Δ pp) thay cho số đếm tuyệt đối, đồng thời cho phép gộp 2 đợt gần nhất ({prevBatch} + {newestBatch}) để đảm bảo độ phủ liên trường. Cửa sổ 14 ngày gần đây luôn neo theo ngày thi cuối cùng ghi nhận trong dữ liệu nhằm tránh khoảng trống thời gian.
             </p>
             <p>
               Các nhãn trạng thái áp dụng ngưỡng cố định để hạn chế nhiễu từ đề xuất hiện đơn lẻ: <strong>Mới xuất hiện</strong> yêu cầu tối thiểu 2 lượt hoặc 2 trường ở đợt hiện tại và bằng 0 ở kỳ nền; <strong>Tăng tỷ trọng</strong> yêu cầu tối thiểu 3 lượt, biến thiên từ +1,0 pp trở lên và tỷ trọng tương đối tăng tối thiểu 25%; <strong>Liên trường</strong> đánh dấu các chủ đề xuất hiện đồng thời từ 3 hội đồng thi trở lên. Kết quả phản ánh dữ liệu thực tế đã thu thập trong kho đề và không đóng vai trò dự báo xác suất ra đề.

@@ -2,19 +2,19 @@
   "id": "education",
   "title": "Education, Campus & Learning",
   "vietnameseTitle": "Giáo dục, Khuôn viên Trường & Học tập",
-  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP cho Writing Task 2 & Speaking Part 2, 3 (11 chủ đề cốt lõi, 66 cụm từ B2 chuẩn xác).",
+  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP cho Writing Task 2 & Speaking Part 1, 2, 3 (12 chủ đề cốt lõi, 78 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
   "icon": "GraduationCap",
   "centerNode": {
     "title": "Education & Learning Hub",
-    "subtitle": "66 Từ Vựng B2 Bám Đề – 11 Chủ Đề Cốt Lõi",
-    "categoryBadge": "Topic Hub 1 (Hệ Thống Kế Thừa Ý B2)"
+    "subtitle": "78 Từ Vựng B2 Bám Đề – 12 Chủ Đề Cốt Lõi",
+    "categoryBadge": "Topic Hub 1 (Cập nhật T11–T12/2026)"
   },
   "leftBranches": [
     {
       "id": "edu-group-campus-higher-ed",
       "title": "Higher Ed, Teachers, Science, History & Student Pressure (Đại học, Giáo viên, Khoa học & Áp lực Học đường)",
       "viTitle": "Thành công, Khuôn viên Đại học, Giáo viên, Khoa học - Lịch sử & Áp lực Học sinh",
-      "badge": "Nhánh 1 (42 Từ Vựng Gốc + 7 Chủ Đề Cốt Lõi)",
+      "badge": "Nhánh 1 (49 Từ Vựng Gốc + 8 Chủ Đề Cốt Lõi)",
       "tags": [
         "Higher Ed",
         "Campus Dorm",
@@ -22,7 +22,8 @@
         "Teachers",
         "Science & STEM",
         "Museums & Arts",
-        "Exam Pressure"
+        "Exam Pressure",
+        "Difficulties & Plans"
       ],
       "color": "#245b86",
       "keywords": [
@@ -193,6 +194,34 @@
         {
           "word": "exam cheating",
           "meaning": "gian lận trong thi cử"
+        },
+        {
+          "word": "lose focus",
+          "meaning": "mất tập trung khi học/làm việc"
+        },
+        {
+          "word": "overcome difficulties",
+          "meaning": "vượt qua khó khăn trong cuộc sống"
+        },
+        {
+          "word": "set clear goals",
+          "meaning": "đặt ra mục tiêu rõ ràng"
+        },
+        {
+          "word": "change plans",
+          "meaning": "thay đổi / điều chỉnh kế hoạch linh hoạt"
+        },
+        {
+          "word": "join a competition",
+          "meaning": "tham gia cuộc thi (học thuật, thể thao)"
+        },
+        {
+          "word": "gain real experience",
+          "meaning": "tích lũy kinh nghiệm thực tế"
+        },
+        {
+          "word": "stay motivated",
+          "meaning": "giữ vững động lực"
         }
       ],
       "children": [
@@ -201,6 +230,7 @@
           "title": "Giáo dục, Nỗ lực Cá nhân, Thói quen & Thất bại (Education, Effort & Habits)",
           "viTitle": "Từ vựng B2: formal education, personal success, hard work, good habits, learn from failure, natural talent",
           "examTags": [
+            "Writing T2: Education Is Our Passport to the Future (VLU 12/2026)",
             "Writing T2: Education is the Key to the Future",
             "Writing T2: Education as the Key to Success in Modern Life",
             "Writing T2: Natural Ability versus Hard Work in Achieving Success",
@@ -636,6 +666,7 @@
           "title": "Áp lực Thi cử, Bạn bè, Kỷ luật Học đường & Gian lận (Pressure & Discipline)",
           "viTitle": "Từ vựng B2: academic pressure, peer pressure, student misbehavior, positive discipline, mental exhaustion, exam cheating",
           "examTags": [
+            "Writing T2: Causes of Stress Among Students and Possible Solutions (VLU 12/2026)",
             "Speaking P3: Detrimental Effects of Academic Pressure on Students",
             "Speaking P3: Negative Effects of Student Peer Pressure",
             "Speaking P3: Causes and Solutions for Student Misbehavior",
@@ -666,6 +697,10 @@
             {
               "word": "exam cheating",
               "meaning": "gian lận trong thi cử"
+            },
+            {
+              "word": "lose focus",
+              "meaning": "mất tập trung khi học/làm việc"
             }
           ],
           "items": [
@@ -708,6 +743,78 @@
             "example": "Setting steady weekly study goals and resting on Sunday evenings protects me from exam anxiety and burnout.",
             "exampleVi": "Đặt mục tiêu học tập vừa sức mỗi tuần và nghỉ ngơi tối Chủ nhật giúp tôi tránh lo âu thi cử và kiệt sức."
           }
+        },
+        {
+          "id": "edu-difficulties-plans-competitions",
+          "title": "Vượt khó, Lập Kế hoạch & Tham gia Cuộc thi (Difficulties, Plans & Competitions)",
+          "viTitle": "Từ vựng B2: overcome difficulties, set clear goals, change plans, join a competition, gain real experience, stay motivated",
+          "examTags": [
+            "Speaking P1: Overcoming Life Difficulties (VLU & DTHU 11/2026)",
+            "Speaking P1: Personal Success (SGU 11/2026)",
+            "Speaking P1: Making & Changing Plans (VLU 11/2026)",
+            "Speaking P1: Participating in Competitions (HANU 11/2026)",
+            "Speaking P1: Future Plans & Goals (VLU 10/2026)"
+          ],
+          "keywords": [
+            {
+              "word": "overcome difficulties",
+              "meaning": "vượt qua khó khăn trong cuộc sống"
+            },
+            {
+              "word": "set clear goals",
+              "meaning": "đặt ra mục tiêu rõ ràng"
+            },
+            {
+              "word": "change plans",
+              "meaning": "thay đổi / điều chỉnh kế hoạch linh hoạt"
+            },
+            {
+              "word": "join a competition",
+              "meaning": "tham gia cuộc thi (học thuật, thể thao)"
+            },
+            {
+              "word": "gain real experience",
+              "meaning": "tích lũy kinh nghiệm thực tế"
+            },
+            {
+              "word": "stay motivated",
+              "meaning": "giữ vững động lực"
+            }
+          ],
+          "items": [
+            {
+              "id": "edu-difficulties-plans-competitions-1",
+              "badge": "✅ Nhánh 1 – Vượt qua Khó khăn (Calm Mindset & Family Support)",
+              "text": "When facing tough exams or work setbacks, staying calm and breaking big problems into small daily steps helps us overcome difficulties faster. Asking parents or close friends for advice gives us emotional comfort and helps us stay motivated instead of giving up.",
+              "viText": "Khi gặp kỳ thi khó hay trở ngại công việc, giữ bình tĩnh và chia nhỏ vấn đề thành từng bước hằng ngày giúp ta vượt khó nhanh hơn. Hỏi lời khuyên từ cha mẹ hay bạn thân mang lại sự động viên và giúp giữ động lực thay vì bỏ cuộc."
+            },
+            {
+              "id": "edu-difficulties-plans-competitions-2",
+              "badge": "✅ Nhánh 2 – Lập & Thay đổi Kế hoạch (Clear Goals & Flexibility)",
+              "text": "Making a simple weekly schedule helps students set clear goals, save time, and avoid missing deadlines. At the same time, unexpected events like bad weather or extra assignments happen often, so we should stay flexible and change plans calmly without feeling stressed.",
+              "viText": "Lập lịch trình tuần đơn giản giúp sinh viên đặt mục tiêu rõ ràng, tiết kiệm thời gian và tránh trễ hạn. Đồng thời, những chuyện bất ngờ như thời tiết xấu hay bài tập đột xuất thường xuyên xảy ra nên cần linh hoạt điều chỉnh kế hoạch một cách bình tĩnh."
+            },
+            {
+              "id": "edu-difficulties-plans-competitions-3",
+              "badge": "💡 Nhánh 3 – Tham gia Cuộc thi (Experience & Confidence)",
+              "text": "Choosing to join a competition at school or university gives young people a great chance to test their skills, meet like-minded people, and gain real experience. Even if we do not win first prize, friendly contests still build confidence and broaden our knowledge.",
+              "viText": "Tham gia cuộc thi ở trường mang lại cơ hội tuyệt vời để thử sức, gặp người cùng chí hướng và tích lũy kinh nghiệm thực tế. Dù không đạt giải nhất, những cuộc thi lành mạnh vẫn giúp tăng sự tự tin và mở rộng kiến thức."
+            },
+            {
+              "id": "edu-difficulties-plans-competitions-4",
+              "badge": "🎯 Nhánh 4 – Ý kiến & Ví dụ (Tom's Study & Coding Contest)",
+              "text": "In my opinion, setting clear goals while staying flexible is the key to personal growth. For example, joining a university coding competition taught me how to manage tight deadlines and handle unexpected bugs calmly with my teammates.",
+              "viText": "Theo tôi, đặt mục tiêu rõ ràng đi kèm sự linh hoạt là chìa khóa phát triển bản thân. Ví dụ, tham gia cuộc thi lập trình ở trường giúp tôi học cách quản lý thời gian gấp rút và xử lý lỗi phát sinh bình tĩnh cùng đồng đội."
+            }
+          ],
+          "areSkeleton": {
+            "answer": "Overcoming difficulties, keeping flexible plans, and joining friendly competitions help young people build confidence and personal maturity.",
+            "answerVi": "Vượt qua khó khăn, giữ kế hoạch linh hoạt và tham gia các cuộc thi lành mạnh giúp người trẻ xây dựng sự tự tin và trưởng thành hơn.",
+            "reason": "Breaking tasks into small steps helps us set clear goals and stay motivated, while competing with peers lets us gain real experience even when we do not win.",
+            "reasonVi": "Chia nhỏ công việc giúp đặt mục tiêu rõ ràng và giữ động lực, còn thi đấu cùng bạn bè giúp tích lũy kinh nghiệm thực tế ngay cả khi không giành giải.",
+            "example": "When my study plan had to change before a coding contest, staying calm and asking teammates for help let us finish on time.",
+            "exampleVi": "Khi lịch học phải đổi gấp trước một cuộc thi lập trình, việc giữ bình tĩnh và nhờ đồng đội hỗ trợ giúp chúng tôi hoàn thành đúng hạn."
+          }
         }
       ]
     }
@@ -717,7 +824,7 @@
       "id": "edu-group-digital-reading-skills",
       "title": "Online Learning, AI, Books, Libraries, Languages & Skills (Học trực tuyến, AI, Sách, Ngoại ngữ & Kỹ năng)",
       "viTitle": "Học trực tuyến - AI, Sách - Thư viện, Ngoại ngữ, Âm nhạc & Kỹ năng Mềm",
-      "badge": "Nhánh 2 (24 Từ Vựng Gốc + 4 Chủ Đề Cốt Lõi)",
+      "badge": "Nhánh 2 (29 Từ Vựng Gốc + 4 Chủ Đề Cốt Lõi)",
       "tags": [
         "Online & AI",
         "Books & E-books",
@@ -822,6 +929,26 @@
         {
           "word": "reduce stress",
           "meaning": "giảm căng thẳng"
+        },
+        {
+          "word": "AI tools",
+          "meaning": "công cụ trí tuệ nhân tạo hỗ trợ học tập"
+        },
+        {
+          "word": "self-study",
+          "meaning": "tự học chủ động"
+        },
+        {
+          "word": "book fairs",
+          "meaning": "hội sách"
+        },
+        {
+          "word": "pronunciation",
+          "meaning": "phát âm ngoại ngữ"
+        },
+        {
+          "word": "language barriers",
+          "meaning": "rào cản ngôn ngữ"
         }
       ],
       "children": [
@@ -830,6 +957,7 @@
           "title": "Học Trực tuyến, Trí tuệ Nhân tạo & Điện thoại Ở trường (Online, AI & Phones)",
           "viTitle": "Từ vựng B2: online learning, artificial intelligence, personalized feedback, human teachers, schedule flexibility, school rules",
           "examTags": [
+            "Speaking P3: Advantages of Online Learning (VLU 12/2026)",
             "Writing T2: Online Learning vs Traditional Classroom Learning",
             "Speaking P3: Artificial Intelligence in Education",
             "Speaking P3: Artificial Intelligence in Modern Education",
@@ -844,6 +972,14 @@
             {
               "word": "artificial intelligence",
               "meaning": "trí tuệ nhân tạo (AI)"
+            },
+            {
+              "word": "AI tools",
+              "meaning": "công cụ trí tuệ nhân tạo hỗ trợ học tập"
+            },
+            {
+              "word": "self-study",
+              "meaning": "tự học chủ động"
             },
             {
               "word": "personalized feedback",
@@ -902,10 +1038,10 @@
           "title": "Văn hóa Đọc sách, Sách điện tử & Thư viện Truyền thống (Books, E-Books & Libraries)",
           "viTitle": "Từ vựng B2: reading habits, printed books, digital e-books, public libraries, broaden knowledge, short-form videos",
           "examTags": [
+            "Speaking P3: Benefits of E-books & The Importance of Libraries (VLU 12/2026)",
             "Writing T2: The Decline of Reading Habits: Effects and Solutions",
             "Speaking P3: Benefits of Reading Books",
             "Speaking P3: Benefits of E-Books and Digital Reading",
-            "Speaking P3: Benefits of Reading E-books",
             "Speaking P3: The Importance of Traditional Libraries",
             "Speaking P3: The Value of Public Libraries in Modern Society"
           ],
@@ -933,6 +1069,10 @@
             {
               "word": "short-form videos",
               "meaning": "video ngắn (TikTok, Reels)"
+            },
+            {
+              "word": "book fairs",
+              "meaning": "hội sách"
             }
           ],
           "items": [
@@ -975,11 +1115,9 @@
           "title": "Học Ngoại ngữ & Công nghệ Hỗ trợ Tiếng Anh (Foreign Languages & EdTech)",
           "viTitle": "Từ vựng B2: foreign language, career opportunities, language apps, speaking skills, practice regularly, cultural understanding",
           "examTags": [
-            "Writing T2: Benefits and Challenges of Learning a New Language",
+            "Writing T2: Advantages and Challenges of Learning a New Language (VLU 12/2026)",
             "Writing T2: Measures to Promote Foreign Language Education",
-            "Speaking P3: Benefits of Learning a Foreign Language",
-            "Speaking P3: Benefits of Mastering Foreign Languages",
-            "Writing T2: Computer Technology in Language Learning",
+            "Speaking P3: Benefits of Learning / Mastering Foreign Languages",
             "Writing T2: Computer Technology and AI in English Language Learning",
             "Speaking P2: Best Method to Improve English Speaking Skills"
           ],
@@ -1007,6 +1145,14 @@
             {
               "word": "cultural understanding",
               "meaning": "sự thấu hiểu văn hóa"
+            },
+            {
+              "word": "pronunciation",
+              "meaning": "phát âm ngoại ngữ"
+            },
+            {
+              "word": "language barriers",
+              "meaning": "rào cản ngôn ngữ"
             }
           ],
           "items": [

@@ -122,8 +122,8 @@ export function ExamHintDrawer({
         Chưa có gợi ý cho đề này
       </p>
       <p className="text-[11.5px] leading-relaxed text-muted-foreground max-w-xs">
-        Hệ thống gợi ý theo Template + A-R-E hiện đã hỗ trợ trọn bộ 416 đề đợt{' '}
-        <strong className="text-foreground">10/2026 &amp; 11/2026</strong>. Hãy bốc đề trong đợt này để xem gợi ý nhé.
+        Hệ thống gợi ý theo Template + A-R-E hiện đã hỗ trợ trọn bộ các đề thi có ngày thi từ{' '}
+        <strong className="text-foreground">02/2026, 10/2026, 11/2026 đến 12/2026</strong>. Hãy bốc đề trong các đợt này để xem gợi ý nhé.
       </p>
     </div>
   );

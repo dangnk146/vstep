@@ -112,6 +112,21 @@ export async function GET(request: Request) {
       });
     }
 
+    // 1b. Action: all -> Return full payload for all 6 hubs (used by /mindmap/dating vocab flashcard deck)
+    if (action === 'all') {
+      const hubs = await Promise.all(
+        VALID_HUBS.map(async (id) => ({
+          id,
+          data: await getHubData(id),
+        }))
+      );
+
+      return NextResponse.json({
+        ok: true,
+        hubs,
+      });
+    }
+
     // 2. Action: Return specific hub data (default: education)
     const targetHub: ValidHub = VALID_HUBS.includes(hubParam) ? hubParam : 'education';
     const hubData = await getHubData(targetHub);

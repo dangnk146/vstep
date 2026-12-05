@@ -2,12 +2,12 @@
   "id": "health",
   "title": "Health, Habits & Lifestyle",
   "vietnameseTitle": "Sức khỏe, Thói quen & Lối sống Lành mạnh",
-  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP cho Writing Task 2 & Speaking Part 2, 3 (6 chủ đề cốt lõi, 36 cụm từ B2 chuẩn xác).",
+  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP cho Writing Task 2 & Speaking Part 1, 2, 3 (7 chủ đề cốt lõi, 46 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
   "icon": "HeartPulse",
   "centerNode": {
     "title": "Health & Lifestyle Hub",
-    "subtitle": "36 Từ Vựng B2 Bám Đề – 6 Chủ Đề Cốt Lõi",
-    "categoryBadge": "Topic Hub 2 (Hệ Thống Kế Thừa Ý B2)"
+    "subtitle": "46 Từ Vựng B2 Bám Đề – 7 Chủ Đề Cốt Lõi",
+    "categoryBadge": "Topic Hub 2 (Cập nhật T11–T12/2026)"
   },
   "leftBranches": [
     {
@@ -315,15 +315,16 @@
   "rightBranches": [
     {
       "id": "health-group-sports-mental",
-      "title": "Healthy Lifestyle, Sports, Exercise & Staying Calm (Lối sống Lành mạnh, Thể thao & Giữ Bình tĩnh)",
-      "viTitle": "Lối sống Lành mạnh, Thể thao, Tập luyện & Giữ Bình tĩnh",
-      "badge": "Nhánh 2 (18 Từ Vựng Gốc + 3 Chủ Đề Cốt Lõi)",
+      "title": "Healthy Lifestyle, Sports, Staying Calm & Keeping a Diary (Lối sống Lành mạnh, Thể thao, Bình tĩnh & Viết Nhật ký)",
+      "viTitle": "Lối sống Lành mạnh, Thể thao, Giữ Bình tĩnh & Viết Nhật ký",
+      "badge": "Nhánh 2 (28 Từ Vựng Gốc + 4 Chủ Đề Cốt Lõi)",
       "tags": [
         "Healthy Lifestyle",
         "Bad Habits",
         "Team Sports",
         "Exercise Risks",
-        "Staying Calm"
+        "Staying Calm",
+        "Keeping a Diary"
       ],
       "color": "#059669",
       "keywords": [
@@ -398,6 +399,46 @@
         {
           "word": "stressful situations",
           "meaning": "những tình huống căng thẳng"
+        },
+        {
+          "word": "skip breakfast",
+          "meaning": "bỏ bữa sáng"
+        },
+        {
+          "word": "hospital upgrades",
+          "meaning": "nâng cấp cơ sở vật chất bệnh viện"
+        },
+        {
+          "word": "badminton court",
+          "meaning": "sân cầu lông"
+        },
+        {
+          "word": "fitness center",
+          "meaning": "trung tâm thể hình / phòng tập gym"
+        },
+        {
+          "word": "keep a diary",
+          "meaning": "viết nhật ký hằng ngày"
+        },
+        {
+          "word": "express emotions",
+          "meaning": "bày tỏ / giải tỏa cảm xúc"
+        },
+        {
+          "word": "personal reflection",
+          "meaning": "tự chiêm nghiệm, nhìn lại bản thân"
+        },
+        {
+          "word": "morning routine",
+          "meaning": "thói quen buổi sáng"
+        },
+        {
+          "word": "track personal goals",
+          "meaning": "theo dõi mục tiêu cá nhân"
+        },
+        {
+          "word": "keep memories alive",
+          "meaning": "lưu giữ những kỷ niệm đáng nhớ"
         }
       ],
       "children": [
@@ -409,7 +450,9 @@
             "Writing T2: Benefits of Maintaining a Healthy Lifestyle",
             "Speaking P3: Effective Ways to Stay Healthy",
             "Speaking P3: Methods to Break Bad Habits",
-            "Speaking P1: Health & Dealing with Sickness"
+            "Speaking P1: Health & Being Sick (VLU 12/2026)",
+            "Speaking P1: Breakfast & Healthy Habits (VLU 11/2026)",
+            "Speaking P2: Prioritizing Hospital Upgrades and Improvements (UFM 11/2026)"
           ],
           "keywords": [
             {
@@ -435,6 +478,14 @@
             {
               "word": "see a doctor",
               "meaning": "đi khám bác sĩ (khi bị ốm)"
+            },
+            {
+              "word": "skip breakfast",
+              "meaning": "bỏ bữa sáng"
+            },
+            {
+              "word": "hospital upgrades",
+              "meaning": "nâng cấp cơ sở vật chất bệnh viện"
             }
           ],
           "items": [
@@ -479,7 +530,8 @@
           "examTags": [
             "Speaking P3: Benefits of Playing Team Sports",
             "Speaking P3: Risks of Improper Exercise and Physical Activity",
-            "Speaking P3: Disadvantages of Doing Exercise"
+            "Speaking P3: Disadvantages of Doing Exercise",
+            "Speaking P1: Sports (VLU 12/2026)"
           ],
           "keywords": [
             {
@@ -505,6 +557,14 @@
             {
               "word": "outdoor exercise",
               "meaning": "tập luyện ngoài trời"
+            },
+            {
+              "word": "badminton court",
+              "meaning": "sân cầu lông"
+            },
+            {
+              "word": "fitness center",
+              "meaning": "trung tâm thể hình / phòng tập gym"
             }
           ],
           "items": [
@@ -608,6 +668,75 @@
             "reasonVi": "Khi kiểm soát cơn giận trong tình huống căng thẳng bằng cách hít thở sâu, ta giao tiếp rõ ràng hơn thay vì làm tổn hại mối quan hệ.",
             "example": "During sudden technical errors at university, stepping back for deep breathing allows me to find the bug twice as fast.",
             "exampleVi": "Khi gặp lỗi kỹ thuật bất ngờ ở trường, dừng lại hít thở sâu giúp tôi tìm ra lỗi nhanh gấp đôi."
+          }
+        },
+        {
+          "id": "health-keeping-diary",
+          "title": "Viết Nhật ký & Thói quen Hằng ngày (Keeping a Diary & Morning Routines)",
+          "viTitle": "Từ vựng B2: keep a diary, express emotions, personal reflection, morning routine, track personal goals, keep memories alive",
+          "examTags": [
+            "Writing T2: Benefits of Keeping a Diary (VLU 03/12 & DTHU 29/11)",
+            "Speaking P1: Morning Routines (DTHU 11/2026)"
+          ],
+          "keywords": [
+            {
+              "word": "keep a diary",
+              "meaning": "viết nhật ký hằng ngày"
+            },
+            {
+              "word": "express emotions",
+              "meaning": "bày tỏ / giải tỏa cảm xúc"
+            },
+            {
+              "word": "personal reflection",
+              "meaning": "tự chiêm nghiệm, nhìn lại bản thân"
+            },
+            {
+              "word": "morning routine",
+              "meaning": "thói quen buổi sáng"
+            },
+            {
+              "word": "track personal goals",
+              "meaning": "theo dõi mục tiêu cá nhân"
+            },
+            {
+              "word": "keep memories alive",
+              "meaning": "lưu giữ những kỷ niệm đáng nhớ"
+            }
+          ],
+          "items": [
+            {
+              "id": "health-keeping-diary-1",
+              "badge": "✅ Nhánh 1 – Giải tỏa Tinh thần (Mental Health & Emotions)",
+              "text": "Writing down daily thoughts in a private notebook is advantageous to our mental health. It gives busy students and workers a safe, quiet space to express emotions honestly, relieve stress, and feel refreshed and peaceful after a day of hard work.",
+              "viText": "Ghi lại suy nghĩ mỗi ngày vào sổ tay riêng rất có lợi cho sức khỏe tinh thần. Nó mang lại không gian yên tĩnh, an toàn để bày tỏ cảm xúc thật, giảm căng thẳng và thấy nhẹ nhõm sau một ngày làm việc mệt mỏi."
+            },
+            {
+              "id": "health-keeping-diary-2",
+              "badge": "✅ Nhánh 2 – Tự Chiêm nghiệm & Mục tiêu (Reflection & Writing Skills)",
+              "text": "Keeping a diary also builds strong personal reflection and helps people track personal goals clearly. Reviewing old pages lets us learn from past mistakes, stay organized in our morning routine, and naturally improve our writing skills over time.",
+              "viText": "Viết nhật ký còn rèn thói quen tự chiêm nghiệm và giúp theo dõi mục tiêu cá nhân rõ ràng. Đọc lại các trang cũ giúp rút kinh nghiệm từ sai lầm, duy trì nề nếp buổi sáng và cải thiện kỹ năng viết một cách tự nhiên."
+            },
+            {
+              "id": "health-keeping-diary-3",
+              "badge": "💡 Nhánh 3 – Lưu giữ Kỷ niệm & Cách duy trì (Paper vs Digital Notes)",
+              "text": "A diary helps keep memories alive for years so we never forget special trips or family moments. Busy people do not need to write long pages every night—jotting down three short lines on paper or a phone app before bed is easy to maintain without losing privacy.",
+              "viText": "Nhật ký giúp lưu giữ kỷ niệm suốt nhiều năm để ta không quên những chuyến đi hay khoảnh khắc gia đình. Người bận rộn không cần viết dài mỗi tối, chỉ cần ghi nhanh ba dòng ngắn vào sổ giấy hoặc ứng dụng ghi chú trước khi ngủ là rất dễ duy trì."
+            },
+            {
+              "id": "health-keeping-diary-4",
+              "badge": "🎯 Nhánh 4 – Ý kiến & Ví dụ (Tom's Study & Daily Note)",
+              "text": "In my opinion, keeping a simple daily diary brings clear benefits for both emotional balance and self-discipline. For example, writing a short five-minute journal entry before sleeping helps me clear my mind and plan my morning study tasks calmly.",
+              "viText": "Theo tôi, duy trì viết nhật ký đơn giản hằng ngày mang lại lợi ích rõ rệt cho cả cảm xúc lẫn tính kỷ luật. Ví dụ, viết vài dòng ngắn năm phút trước khi ngủ giúp tôi nhẹ đầu và lên kế hoạch học buổi sáng thật bình tĩnh."
+            }
+          ],
+          "areSkeleton": {
+            "answer": "Keeping a diary brings clear benefits because it supports mental health, personal reflection, and daily goal tracking.",
+            "answerVi": "Viết nhật ký mang lại lợi ích rõ rệt vì nó hỗ trợ sức khỏe tinh thần, tự chiêm nghiệm và theo dõi mục tiêu hằng ngày.",
+            "reason": "Writing privately allows people to express emotions freely, relieve stress, improve writing habits, and keep memories alive over the years.",
+            "reasonVi": "Viết riêng tư giúp mọi người thoải mái bày tỏ cảm xúc, giảm căng thẳng, cải thiện thói quen viết và lưu giữ kỷ niệm qua nhiều năm.",
+            "example": "Spending five minutes noting down daily lessons before bed helps me sleep peacefully and follow a more organized morning routine.",
+            "exampleVi": "Dành năm phút ghi lại bài học trong ngày trước khi ngủ giúp tôi ngủ ngon hơn và giữ thói quen buổi sáng ngăn nắp hơn."
           }
         }
       ]

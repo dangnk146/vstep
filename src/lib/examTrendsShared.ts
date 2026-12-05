@@ -9,6 +9,15 @@ export type TrendSkillFilter =
 
 export type TrendBadgeType = 'emerging' | 'rising' | 'multi-school' | 'steady';
 
+export type TrendComparisonMode = 'combined-latest' | 'latest-only';
+
+export interface BatchAuditStat {
+  batch: string;
+  count: number;
+  schoolCount: number;
+  datedCount: number;
+}
+
 export interface ClassifiedExamRecord {
   id: string;
   title: string;
@@ -55,6 +64,11 @@ export interface TrendFilterState {
   school: string;
   includeSeptBaseline: boolean;
   hubFilter: string; // 'all' or specific hubId
+  /**
+   * 'combined-latest' (default when >=3 batches): combines the 2 newest batches (e.g. 11+12/2026) vs preceding batch (10/2026).
+   * 'latest-only': compares only the newest batch (12/2026) vs previous batch (11/2026).
+   */
+  comparisonMode?: TrendComparisonMode;
 }
 
 export interface HubTrendRow {
@@ -148,12 +162,20 @@ export interface TrendReport {
   activeSchools: string[];
   vluCount: number;
   vluSharePct: number;
+  comparisonMode: TrendComparisonMode;
   latestBatch: string;
+  latestBatches: string[];
+  latestSchoolCount: number;
   baselineLabel: string;
+  baselineDefaultBatch: string;
+  olderBaselineBatches: string[];
   latestBatchTotal: number;
   baselineTotal: number;
   latestBatchThematicTotal: number;
   baselineThematicTotal: number;
+  thematicSubtopicCount: number;
+  letterSubtopicCount: number;
+  batchStats: BatchAuditStat[];
   emergingCount: number;
   risingCount: number;
   multiSchoolCount: number;
@@ -358,6 +380,18 @@ function computeBadges(params: {
   return badges;
 }
 
+function formatBatchListLabel(batches: string[]): string {
+  if (batches.length === 0) return '';
+  if (batches.length === 1) return batches[0];
+  const years = new Set(batches.map((b) => b.split('/')[1] || ''));
+  if (years.size === 1) {
+    const year = [...years][0];
+    const months = batches.map((b) => b.split('/')[0]);
+    return `${months.join('+')}/${year}`;
+  }
+  return batches.join(' + ');
+}
+
 export function computeTrendReport(
   allRecords: ClassifiedExamRecord[],
   subtopics: SubtopicDescriptor[],
@@ -366,16 +400,33 @@ export function computeTrendReport(
   filters: TrendFilterState
 ): TrendReport {
   const sortedBatches = sortBatchesChronologically(batchesRaw);
-  const latestBatch = sortedBatches[sortedBatches.length - 1] || '11/2026';
-  const prevBatch =
-    sortedBatches.length >= 2 ? sortedBatches[sortedBatches.length - 2] : '10/2026';
+  const effectiveMode: TrendComparisonMode =
+    filters.comparisonMode ||
+    (sortedBatches.length >= 3 ? 'combined-latest' : 'latest-only');
+
+  let latestBatches: string[];
+  let priorBatches: string[];
+  if (effectiveMode === 'combined-latest' && sortedBatches.length >= 3) {
+    latestBatches = sortedBatches.slice(-2);
+    priorBatches = sortedBatches.slice(0, -2);
+  } else {
+    latestBatches = sortedBatches.length >= 1 ? sortedBatches.slice(-1) : ['12/2026'];
+    priorBatches = sortedBatches.slice(0, -1);
+  }
+
+  const baselineDefaultBatch =
+    priorBatches[priorBatches.length - 1] || sortedBatches[0] || '10/2026';
+  const olderBaselineBatches =
+    priorBatches.length > 1 ? priorBatches.slice(0, -1) : [];
+
   const baselineBatches = filters.includeSeptBaseline
-    ? sortedBatches.slice(0, -1)
-    : [prevBatch];
+    ? priorBatches
+    : [baselineDefaultBatch];
+
+  const latestSet = new Set(latestBatches);
   const baselineSet = new Set(baselineBatches);
-  const baselineLabel = filters.includeSeptBaseline
-    ? baselineBatches.join(' + ')
-    : prevBatch;
+  const latestBatch = formatBatchListLabel(latestBatches);
+  const baselineLabel = formatBatchListLabel(baselineBatches);
 
   // Apply skill + school filters
   const filtered = allRecords.filter(
@@ -383,6 +434,19 @@ export function computeTrendReport(
       matchesSkillFilter(rec, filters.skill) &&
       matchesSchoolFilter(rec, filters.school)
   );
+
+  // Per-batch stats on the full (unfiltered or filtered? Use filtered for accurate sample audit in active scope)
+  const batchStats: BatchAuditStat[] = sortedBatches.map((b) => {
+    const inBatch = filtered.filter((r) => r.batch === b);
+    const schoolsInBatch = new Set(inBatch.map((r) => r.school).filter(Boolean));
+    const datedInBatch = inBatch.filter((r) => Boolean(r.date)).length;
+    return {
+      batch: b,
+      count: inBatch.length,
+      schoolCount: schoolsInBatch.size,
+      datedCount: datedInBatch,
+    };
+  });
 
   // Determine latest exam date in filtered set (fallback to global)
   let latestExamDate: string | null = null;
@@ -417,27 +481,29 @@ export function computeTrendReport(
   const recent14dCount = filtered.filter(isRecent14d).length;
 
   const activeSchoolsSet = new Set<string>();
+  const latestSchoolsSet = new Set<string>();
   let vluCount = 0;
   for (const r of filtered) {
     if (r.school) activeSchoolsSet.add(r.school);
+    if (r.school && latestSet.has(r.batch)) latestSchoolsSet.add(r.school);
     if (r.school.toUpperCase() === 'VLU') vluCount++;
   }
   const activeSchools = [...activeSchoolsSet].sort();
 
-  const latestBatchTotal = filtered.filter((r) => r.batch === latestBatch).length;
+  const latestBatchTotal = filtered.filter((r) => latestSet.has(r.batch)).length;
   const baselineTotal = filtered.filter((r) => baselineSet.has(r.batch)).length;
 
   // Choose primary denominator pool for hub & subtopic shares
   const isLetterOnlyMode = filters.skill === 'writing-task1';
   const primaryRecords = isLetterOnlyMode ? letterRecords : thematicRecords;
-  const latestBatchPrimaryTotal = primaryRecords.filter(
-    (r) => r.batch === latestBatch
+  const latestBatchPrimaryTotal = primaryRecords.filter((r) =>
+    latestSet.has(r.batch)
   ).length;
   const baselinePrimaryTotal = primaryRecords.filter((r) =>
     baselineSet.has(r.batch)
   ).length;
 
-  // Build subtopic rows for ALL 63 subtopics (so both OutlineDocumentView and TrendsView can look up any subtopicId)
+  // Build subtopic rows for ALL subtopics (so both OutlineDocumentView and TrendsView can look up any subtopicId)
   const examsBySubtopic = new Map<string, ClassifiedExamRecord[]>();
   for (const r of filtered) {
     if (!r.subtopicId) continue;
@@ -446,13 +512,13 @@ export function computeTrendReport(
     examsBySubtopic.set(r.subtopicId, arr);
   }
 
-  const letterLatestTotal = letterRecords.filter((r) => r.batch === latestBatch).length;
+  const letterLatestTotal = letterRecords.filter((r) => latestSet.has(r.batch)).length;
   const letterBaselineTotal = letterRecords.filter((r) =>
     baselineSet.has(r.batch)
   ).length;
 
-  const thematicLatestTotal = thematicRecords.filter(
-    (r) => r.batch === latestBatch
+  const thematicLatestTotal = thematicRecords.filter((r) =>
+    latestSet.has(r.batch)
   ).length;
   const thematicBaselineTotal = thematicRecords.filter((r) =>
     baselineSet.has(r.batch)
@@ -464,7 +530,7 @@ export function computeTrendReport(
     const denomLatest = isLetter ? letterLatestTotal : thematicLatestTotal;
     const denomBaseline = isLetter ? letterBaselineTotal : thematicBaselineTotal;
 
-    const latestCount = matched.filter((r) => r.batch === latestBatch).length;
+    const latestCount = matched.filter((r) => latestSet.has(r.batch)).length;
     const baselineCount = matched.filter((r) => baselineSet.has(r.batch)).length;
     const latestShare = pct(latestCount, denomLatest);
     const baselineShare = pct(baselineCount, denomBaseline);
@@ -545,7 +611,7 @@ export function computeTrendReport(
         .sort((a, b) => b.latestShare - a.latestShare || b.totalCount - a.totalCount)
     : THEMATIC_HUB_IDS.map((hubId) => {
         const matched = thematicRecords.filter((r) => r.hubId === hubId);
-        const latestCount = matched.filter((r) => r.batch === latestBatch).length;
+        const latestCount = matched.filter((r) => latestSet.has(r.batch)).length;
         const baselineCount = matched.filter((r) => baselineSet.has(r.batch)).length;
         const latestShare = pct(latestCount, thematicLatestTotal);
         const baselineShare = pct(baselineCount, thematicBaselineTotal);
@@ -577,7 +643,7 @@ export function computeTrendReport(
   );
   const labeledT2 = writingT2Pool.filter((r) => Boolean(r.essayType));
   const unlabeledT2Count = writingT2Pool.length - labeledT2.length;
-  const labeledT2Latest = labeledT2.filter((r) => r.batch === latestBatch);
+  const labeledT2Latest = labeledT2.filter((r) => latestSet.has(r.batch));
   const labeledT2Baseline = labeledT2.filter((r) => baselineSet.has(r.batch));
 
   const essayTypeNames = [
@@ -690,6 +756,9 @@ export function computeTrendReport(
     r.badges.includes('multi-school')
   ).length;
 
+  const thematicSubtopicCount = subtopics.filter((s) => s.hubId !== 'letters').length;
+  const letterSubtopicCount = subtopics.filter((s) => s.hubId === 'letters').length;
+
   return {
     totalRecords: filtered.length,
     thematicTotal: thematicRecords.length,
@@ -710,12 +779,20 @@ export function computeTrendReport(
     activeSchools,
     vluCount,
     vluSharePct: pct(vluCount, filtered.length),
+    comparisonMode: effectiveMode,
     latestBatch,
+    latestBatches,
+    latestSchoolCount: latestSchoolsSet.size,
     baselineLabel,
+    baselineDefaultBatch,
+    olderBaselineBatches,
     latestBatchTotal,
     baselineTotal,
     latestBatchThematicTotal: latestBatchPrimaryTotal,
     baselineThematicTotal: baselinePrimaryTotal,
+    thematicSubtopicCount,
+    letterSubtopicCount,
+    batchStats,
     emergingCount,
     risingCount,
     multiSchoolCount,
