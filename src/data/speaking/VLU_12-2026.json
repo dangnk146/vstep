@@ -1545,6 +1545,277 @@
         "[+] charging sockets"
       ]
     }
+  },
+  {
+    "STT": "24",
+    "Mã câu hỏi": "vlu12-speaking-part1-13",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Topic 13: Travelling",
+    "Nội dung chi tiết": "1. Do you like travelling? Why or why not?\n2. Where do you usually travel to?\n3. Do you prefer travelling alone or with friends? Why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-13",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 5)",
+    "title": "Topic 13: Travelling",
+    "content": "1. Do you like travelling? Why or why not?\n2. Where do you usually travel to?\n3. Do you prefer travelling alone or with friends? Why?",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Travelling",
+      "reusedSource": "Trục Mental health + Trục Knowledge + Bộ đề 1 (Alone vs With others)",
+      "questions": [
+        {
+          "q": "Do you like travelling? Why or why not?",
+          "pillar": "Mental health",
+          "answer": "Of course, I am a big fan of travelling whenever I have a long holiday.",
+          "reason": "It is advantageous to my mental health because it helps me relieve stress, recharge my batteries, and broaden my horizons about different cultures.",
+          "example": "Even a short two-day weekend trip outside the city makes me feel refreshed and ready for the new week."
+        },
+        {
+          "q": "Where do you usually travel to?",
+          "pillar": "Knowledge",
+          "answer": "I usually travel to famous domestic places like Da Lat, Nha Trang, or Vung Tau.",
+          "reason": "These places are close enough for short trips, fit comfortably within my budget, and offer breathtaking nature and delicious local food.",
+          "example": "Last summer, I visited Da Lat with my cousins to enjoy the cool weather and drink hot soy milk at the night market."
+        },
+        {
+          "q": "Do you prefer travelling alone or with friends? Why?",
+          "pillar": "Social",
+          "answer": "I definitely prefer travelling with my close friends rather than going alone.",
+          "reason": "Going with friends lets us spend quality time together, strengthen our bonds, share hotel and food expenses, and stay safer in new places.",
+          "example": "On our recent beach trip, my friends and I played volleyball on the sand and took so many funny group photos."
+        }
+      ],
+      "reusedVocab": [
+        "I am a big fan of",
+        "advantageous to my mental health",
+        "can relieve stress",
+        "recharge my batteries",
+        "broaden my horizons",
+        "fit comfortably within my budget",
+        "breathtaking",
+        "spend quality time"
+      ],
+      "extraVocab": [
+        "[+] domestic places",
+        "[+] night market"
+      ]
+    }
+  },
+  {
+    "STT": "25",
+    "Mã câu hỏi": "vlu12-speaking-part1-14",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Topic 14: Social Media",
+    "Nội dung chi tiết": "1. Do you often use social media? Why or why not?\n2. What is your favorite social media platform?\n3. How much time do you spend on social media every day?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-14",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 5)",
+    "title": "Topic 14: Social Media",
+    "content": "1. Do you often use social media? Why or why not?\n2. What is your favorite social media platform?\n3. How much time do you spend on social media every day?",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Social Media",
+      "reusedSource": "Trục Knowledge & Social + Cụm đa năng (#18) + Khung chữa cháy Nhóm 2 (Limiting screen time)",
+      "questions": [
+        {
+          "q": "Do you often use social media? Why or why not?",
+          "pillar": "Social",
+          "answer": "Certainly, I use social media every day to keep in touch with friends and read daily news.",
+          "reason": "It is fast and convenient for busy students, and it helps me stay updated on school announcements and relieve stress during short breaks.",
+          "example": "Every morning, I check my class group chat on Facebook to make sure I don't miss any schedule changes."
+        },
+        {
+          "q": "What is your favorite social media platform?",
+          "pillar": "Knowledge",
+          "answer": "My favorite platform is YouTube, along with Facebook for chatting with friends and family.",
+          "reason": "YouTube offers endless educational videos that help me broaden my horizons, learn English tips, and listen to relaxing music in my spare time.",
+          "example": "I often watch short English speaking lessons and cooking tutorials on YouTube in the evening."
+        },
+        {
+          "q": "How much time do you spend on social media every day?",
+          "pillar": "Peace & Privacy",
+          "answer": "I usually spend around one to two hours a day on social media, mostly in the evening.",
+          "reason": "I try to limit my daily screen time so it does not hurt my eyes, waste my study hours, or disturb my sleep at night.",
+          "example": "When I have an important exam coming up, I turn off app notifications and put my phone in another room."
+        }
+      ],
+      "reusedVocab": [
+        "fast, convenient for busy people",
+        "can relieve stress",
+        "broaden my horizons",
+        "limiting daily screen time",
+        "checking trusted sources"
+      ],
+      "extraVocab": [
+        "[+] class group chat",
+        "[+] cooking tutorials",
+        "[+] app notifications"
+      ]
+    }
+  },
+  {
+    "STT": "26",
+    "Mã câu hỏi": "vlu12-speaking-part2-6",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Part 2 - Situation 6: Choosing a Birthday Gift for Your Best Friend",
+    "Nội dung chi tiết": "Situation: Your best friend's birthday is coming soon, and you want to buy a meaningful gift for them. There are three options:\n- A book (một cuốn sách)\n- A watch (một chiếc đồng hồ)\n- A pair of headphones (một chiếc tai nghe)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part2-6",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 5)",
+    "title": "Part 2 - Situation 6: Choosing a Birthday Gift for Your Best Friend",
+    "content": "Situation: Your best friend's birthday is coming soon, and you want to buy a meaningful gift for them. There are three options:\n- A book (một cuốn sách)\n- A watch (một chiếc đồng hồ)\n- A pair of headphones (một chiếc tai nghe)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My best friend's birthday is coming soon, and I want to buy a meaningful gift among three options: a book, a watch, or a pair of headphones.",
+      "chosen": {
+        "option": "A book",
+        "khen1Code": "KHEN-2",
+        "khen1Text": "In the first place, it is convenient and suitable because a good book is easy to find in local shops, fits comfortably within my student budget, and my friend can read or see it on their bookshelf every day.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Giving a thoughtful book helps my friend relax, broaden their horizons, and feel truly understood.",
+          "reason": "Diving into the world of a book is advantageous to mental health and allows our brain to exercise, and I can even write a warm handwritten birthday message on the first page.",
+          "example": "Last year, I bought a bestselling novel for my close friend's birthday with a short note inside, and she still keeps it on her desk and talks about how much she loved it."
+        },
+        "khen3Code": "KHEN-2",
+        "khen3Text": "Finally, it is a warm and meaningful keepsake that reminds my best friend of our care and sincere friendship for many years to come."
+      },
+      "rejected": [
+        {
+          "option": "A watch",
+          "cheCode": "CHÊ-2",
+          "reason": "Spending too much money on a nice brand watch will burden my pocket as a student, and my friend might feel embarrassed and hesitate to accept such an expensive gift."
+        },
+        {
+          "option": "A pair of headphones",
+          "cheCode": "CUSTOM",
+          "reason": "Good-quality headphones are quite expensive while cheap ones break quickly, and my friend probably already owns earbuds that match their phone."
+        }
+      ],
+      "reusedVocab": [
+        "easy to find in local shops, fits our budget",
+        "a warm and meaningful keepsake that reminds the person of our care and sincere friendship for many years to come",
+        "dive into the world of a book",
+        "broaden my horizons",
+        "allow their brain to exercise",
+        "spending too much money on a luxury brand item will burden our pockets, and the receiver might feel embarrassed and hesitate to accept it"
+      ],
+      "extraVocab": [
+        "[+] handwritten message",
+        "[+] bestselling novel",
+        "[+] earbuds"
+      ]
+    }
+  },
+  {
+    "STT": "27",
+    "Mã câu hỏi": "vlu12-speaking-part3-7",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Part 3 - Topic 7: Advantages of Online Learning",
+    "Nội dung chi tiết": "Topic: Advantages of online learning\nSuggestions:\n- Flexibility (sự linh hoạt về thời gian, địa điểm)\n- Saving time (tiết kiệm thời gian đi lại)\n- Easy access to materials (dễ dàng tiếp cận tài liệu học tập)\n- [Your own ideas]\n\nFollow-up questions:\n1. Can online learning completely replace face-to-face learning? Why or why not?\n2. What difficulties do students often face when studying online?\n3. What do you think the future of online learning will look like?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-7",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 5)",
+    "title": "Part 3 - Topic 7: Advantages of Online Learning",
+    "content": "Topic: Advantages of online learning\nSuggestions:\n- Flexibility (sự linh hoạt về thời gian, địa điểm)\n- Saving time (tiết kiệm thời gian đi lại)\n- Easy access to materials (dễ dàng tiếp cận tài liệu học tập)\n- [Your own ideas]\n\nFollow-up questions:\n1. Can online learning completely replace face-to-face learning? Why or why not?\n2. What difficulties do students often face when studying online?\n3. What do you think the future of online learning will look like?",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "education",
+      "coreTopic": "the advantages of online learning",
+      "mindmapPoints": [
+        {
+          "cue": "Flexibility",
+          "wordForm": "N",
+          "sentence": "Online learning offers great flexibility for students and working adults.",
+          "expand": "because learners can study from home or anywhere at times that fit their daily timetable and even replay recorded lectures",
+          "impact": "good for busy people in modern-day society"
+        },
+        {
+          "cue": "Saving time",
+          "wordForm": "V",
+          "sentence": "Studying online helps learners save a lot of commuting time and travel money.",
+          "expand": "For example, students can join an evening English class right on their laptop without sitting in heavy traffic jams or hot weather",
+          "impact": "beneficial to reducing fatigue and saving energy"
+        },
+        {
+          "cue": "Easy access to materials",
+          "wordForm": "Adj+N",
+          "sentence": "Online courses provide easy access to rich learning materials.",
+          "expand": "This is because slides, practice tests, and reference videos are uploaded in one folder so students can review lessons anytime with one click",
+          "impact": "positive effects on self-study and broadening knowledge"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Can online learning completely replace face-to-face learning? Why or why not?",
+          "formula": "do you think",
+          "answer": "No, I don't think online learning can completely replace traditional classrooms.",
+          "reason": "Face-to-face classes build a strong sense of belonging, allow real teamwork and lab practice, and technology can never completely replace a devoted teacher guiding students directly.",
+          "example": "Subjects like medicine, sports, or chemistry experiments definitely require students to practice in person at school."
+        },
+        {
+          "q": "What difficulties do students often face when studying online?",
+          "formula": "what",
+          "answer": "There are some common difficulties, such as unstable internet, digital distractions, and eye strain.",
+          "reason": "Without a teacher in the room, students who lack self-control easily lose concentration and open social media, while staring at screens all day makes them tired.",
+          "example": "During online classes at home, noisy background sounds or slow Wi-Fi often interrupt group discussions."
+        },
+        {
+          "q": "What do you think the future of online learning will look like?",
+          "formula": "should/how",
+          "answer": "I think the future will be a smart mix of both online and classroom learning, supported by AI tools.",
+          "reason": "On a personal level, students will use online platforms and AI apps for flexible self-study, while schools and universities will upgrade modern teaching tools and keep in-person classes for discussion and hands-on practice.",
+          "example": "Many universities already combine recorded online theory lessons with weekly interactive workshops on campus."
+        }
+      ],
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "Join from home via laptop without heavy traffic",
+        "Technology can never completely replace a devoted teacher",
+        "build a strong sense of belonging and help us truly understand each other through face-to-face interaction",
+        "lack proper guidance and self-control",
+        "lose concentration",
+        "be equipped with state-of-the-art facilities and modern teaching tools"
+      ],
+      "extraVocab": [
+        "[+] recorded lectures",
+        "[+] unstable internet",
+        "[+] hands-on practice"
+      ]
+    }
   }
 ]
+
 

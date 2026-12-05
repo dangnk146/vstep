@@ -813,7 +813,137 @@
         "[+] fall behind"
       ]
     }
+  },
+  {
+    "STT": "14",
+    "Mã câu hỏi": "vlu12-writing-task1-7",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Task 1.7: Informal Email Replying to Selena About Healthy Lifestyle and Going to the Gym Together",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend, Selena, who is doing a project on healthy lifestyles. Read part of her email:\n\n\"I'm working on a school project about healthy lifestyles and would love to hear about yours! Could you tell me about your exercise routine and your favorite sport? What else do you usually do to maintain good health? Also, would you like to go to the gym with me sometime this week?\"\n\nWrite an informal email responding to Selena.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-7",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 5)",
+    "title": "Task 1.7: Informal Email Replying to Selena About Healthy Lifestyle and Going to the Gym Together",
+    "content": "You have received an email from your English-speaking friend, Selena, who is doing a project on healthy lifestyles. Read part of her email:\n\n\"I'm working on a school project about healthy lifestyles and would love to hear about yours! Could you tell me about your exercise routine and your favorite sport? What else do you usually do to maintain good health? Also, would you like to go to the gym with me sometime this week?\"\n\nWrite an informal email responding to Selena.",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Exercise Routine & Favorite Sport + Healthy Habits + Arrange Gym Session",
+      "opening": {
+        "template": "Informal",
+        "fill": "my healthy lifestyle habits for your project and going to the gym together"
+      },
+      "body": [
+        {
+          "requirement": "Share your exercise routine and favorite sport",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear about your healthy lifestyle project! I would like to let you know that I exercise four times a week, and my favorite sport is badminton.",
+          "reason": "Playing sports is beneficial to my physical health because it helps me keep fit, strengthen my immune system, and feel more energetic after class.",
+          "example": "I usually jog around the park for twenty minutes in the morning and play badminton with my classmates every Sunday."
+        },
+        {
+          "requirement": "Explain other habits you follow to maintain good health",
+          "frame": "D. Provide Information + H. Provide Opinion",
+          "answer": "Besides regular exercise, I think that eating fresh food and getting enough sleep play an essential role in maintaining good health.",
+          "reason": "Eating clean home-cooked meals with plenty of green vegetables provides vitamins and prevents common illnesses, while limiting fast food avoids too much fat and sugar.",
+          "example": "I also drink two liters of water daily and try to go to bed before 11:00 PM."
+        },
+        {
+          "requirement": "Accept the gym invitation and suggest a time and place",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "I would love to work out at the gym with you this week! Why don't we go to the fitness center near our school at 5:30 PM this Thursday?",
+          "reason": "Exercising with a close friend keeps us motivated, helps us relieve stress, and fits comfortably within our evening routine.",
+          "example": "After our workout, we can grab a fresh fruit smoothie and talk more about your project."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your healthy lifestyle project and our gym session"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "plays an essential role in",
+        "beneficial to my physical health",
+        "keep fit and stay healthy",
+        "strengthen my immune system",
+        "Eating clean food provides vitamins & prevents common illnesses",
+        "can relieve stress"
+      ],
+      "extraVocab": [
+        "[+] exercise routine",
+        "[+] fitness center",
+        "[+] fruit smoothie"
+      ]
+    }
+  },
+  {
+    "STT": "15",
+    "Mã câu hỏi": "vlu12-writing-task2-8",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 03/12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Task 2.8: Advantages and Disadvantages of Using Social Media Among Young People",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In recent years, social media platforms such as Facebook, Instagram, and TikTok have become an inseparable part of young people's daily lives.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of using social media among young people. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-8",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 03/12/2026 (Ca 5)",
+    "title": "Task 2.8: Advantages and Disadvantages of Using Social Media Among Young People",
+    "content": "Read the following statement:\n\n\"In recent years, social media platforms such as Facebook, Instagram, and TikTok have become an inseparable part of young people's daily lives.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of using social media among young people. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + Mini-essay #3 (Peer Pressure & Social Media) + Câu luận điểm #11 (An ninh mạng) + Cụm đa năng (#14, #18)",
+      "intro": {
+        "debai": "young people using social media",
+        "ld1": "stay connected easily and broaden their knowledge through online learning",
+        "ld2": "suffer from peer pressure, wasted time, and online privacy risks"
+      },
+      "body1": {
+        "focus": "Advantages: Kết nối bạn bè nhanh chóng, mở rộng quan hệ và học hỏi kiến thức mới miễn phí",
+        "frame": "Mở: On the one hand, using social media brings a lot of advantages to young people in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make social media appealing to millions of young users.",
+        "point": "A very important point to consider is that social media is a fast, convenient way to stay in touch with friends and meet like-minded people around the world. This means that students can share daily moments, join study groups, and collaborate on school projects without meeting in person. Another point I would like to make is that educational pages and short videos help young people broaden their minds and learn practical skills for free. This is because of the fact that users can follow English teachers, science channels, and career mentors right on their smartphones.",
+        "example": "For instance, my brother used to struggle with English pronunciation and had no one to practice with. Therefore, he decided to join an English speaking group on Facebook and follow daily learning clips on TikTok. As a result, he finally improved his speaking confidence and made several helpful study partners. If he had not made good use of social media, he would not have progressed so quickly."
+      },
+      "body2": {
+        "focus": "Disadvantages: Áp lực đồng trang lứa, nghiện lướt mạng tốn thời gian và rủi ro mất an toàn thông tin cá nhân",
+        "frame": "Mở: On the other hand, the disadvantages of using social media among young people are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that uncontrolled screen time can harm both mental health and personal safety.",
+        "point": "In fact, spending too many hours scrolling through Facebook, TikTok, and Instagram creates terrible peer pressure and wastes valuable study time. This happens because when teenagers see friends posting pictures of expensive clothes or luxury vacations, they feel insecure, stressed, and unhappy with their own reality. In addition, sharing private details online or clicking strange links allows cyber criminals to steal personal accounts and reduces real face-to-face interaction with family.",
+        "example": "For example, I was staying up past midnight every day last semester just watching endless short videos on my phone. For this reason, I got to feel exhausted in morning classes and fell behind on my homework. If I had not set a strict daily screen-time limit, I would not have been able to regain my focus and energy."
+      },
+      "conclusion": "In conclusion, using social media brings both pros and cons for young people. While they can benefit from easy connection and rich learning resources, they also need to handle peer pressure, wasted time, and online security risks. Therefore, both young users and parents or schools should encourage healthy screen limits and safe online habits.",
+      "reusedVocab": [
+        "fast, convenient for busy people",
+        "meet like-minded people",
+        "broaden their mind",
+        "scrolling through Facebook, TikTok, and Instagram",
+        "peer pressure",
+        "feel stressed, lonely, and unhappy with their own reality",
+        "Sharing private details online or clicking strange links allows cyber criminals to steal bank accounts and personal identities easily",
+        "limiting daily screen time"
+      ],
+      "extraVocab": [
+        "[+] study groups",
+        "[+] screen-time limit",
+        "[+] endless short videos"
+      ]
+    }
   }
 ]
+
 
 

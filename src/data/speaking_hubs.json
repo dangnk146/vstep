@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T09:23:59.992Z",
-  "totalSpeakingQuestions": 436,
+  "generatedAt": "2026-12-05T09:29:45.860Z",
+  "totalSpeakingQuestions": 440,
   "hubCount": 5,
   "hubs": {
     "education": {
@@ -32,10 +32,10 @@
         "Foster interpersonal communication & teamwork abilities (Rèn luyện giao tiếp xã hội và khả năng làm việc nhóm)"
       ],
       "stats": {
-        "total": 72,
+        "total": 73,
         "part1": 15,
         "part2": 33,
-        "part3": 24
+        "part3": 25
       },
       "questions": {
         "part1": [
@@ -483,6 +483,15 @@
             "title": "Part 3 - Topic 6: The Importance of Libraries",
             "rawTitle": "Part 3 - Topic 6: The Importance of Libraries",
             "content": "Topic: The importance of public libraries in modern society\nSuggestions:\n- Quiet study space (không gian học tập yên tĩnh)\n- Free access to books and knowledge (tiếp cận sách và tri thức miễn phí)\n- Community activities (các hoạt động học tập và văn hóa cộng đồng)\n- [Your own ideas]\n\nFollow-up questions:\n1. Why do fewer young people visit traditional libraries nowadays?\n2. Do you think digital e-books and the internet will completely replace libraries in the future?\n3. How can libraries attract more young readers today?"
+          },
+          {
+            "id": "vlu12-speaking-part3-7",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 7: Advantages of Online Learning",
+            "rawTitle": "Part 3 - Topic 7: Advantages of Online Learning",
+            "content": "Topic: Advantages of online learning\nSuggestions:\n- Flexibility (sự linh hoạt về thời gian, địa điểm)\n- Saving time (tiết kiệm thời gian đi lại)\n- Easy access to materials (dễ dàng tiếp cận tài liệu học tập)\n- [Your own ideas]\n\nFollow-up questions:\n1. Can online learning completely replace face-to-face learning? Why or why not?\n2. What difficulties do students often face when studying online?\n3. What do you think the future of online learning will look like?"
           },
           {
             "id": "vlu11-speaking-part3-2",
@@ -1378,13 +1387,22 @@
         "Mitigate risks of sedentary isolation & superficial virtual relationships (Cảnh báo nguy cơ phụ thuộc công nghệ và mất kết nối thực tế)"
       ],
       "stats": {
-        "total": 33,
-        "part1": 14,
+        "total": 34,
+        "part1": 15,
         "part2": 2,
         "part3": 17
       },
       "questions": {
         "part1": [
+          {
+            "id": "vlu12-speaking-part1-14",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Social Media",
+            "rawTitle": "Topic 14: Social Media",
+            "content": "1. Do you often use social media? Why or why not?\n2. What is your favorite social media platform?\n3. How much time do you spend on social media every day?"
+          },
           {
             "id": "speaking-part1-2",
             "school": "VLU",
@@ -2094,9 +2112,9 @@
         "Preserve cultural identity & strengthen familial and societal bonds (Gìn giữ bản sắc truyền thống và thắt chặt tình cảm gắn kết xã hội)"
       ],
       "stats": {
-        "total": 226,
-        "part1": 117,
-        "part2": 57,
+        "total": 228,
+        "part1": 118,
+        "part2": 58,
         "part3": 52
       },
       "questions": {
@@ -2181,6 +2199,15 @@
             "title": "Reading Books",
             "rawTitle": "Topic 9: Reading Books",
             "content": "1. Do you often read books? Why or why not?\n2. What types of books do you usually read?\n3. How does reading books help you?"
+          },
+          {
+            "id": "vlu12-speaking-part1-13",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Travelling",
+            "rawTitle": "Topic 13: Travelling",
+            "content": "1. Do you like travelling? Why or why not?\n2. Where do you usually travel to?\n3. Do you prefer travelling alone or with friends? Why?"
           },
           {
             "id": "vlu11-speaking-part1-1",
@@ -3200,6 +3227,15 @@
             "title": "Choosing a Solution to Improve Traffic in Your City",
             "rawTitle": "Part 2 - Situation 5: Choosing a Solution to Improve Traffic in Your City",
             "content": "Situation: Traffic congestion and road safety are becoming serious problems in your city. The local authority is considering three solutions to improve the traffic situation:\n- Upgrading and expanding public transport (nâng cấp và mở rộng giao thông công cộng)\n- Building wider roads and more bridges (mở rộng đường xá và xây thêm cầu)\n- Enforcing stricter traffic laws and heavier fines (áp dụng luật giao thông nghiêm khắc và phạt nặng hơn)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
+            "id": "vlu12-speaking-part2-6",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Choosing a Birthday Gift for Your Best Friend",
+            "rawTitle": "Part 2 - Situation 6: Choosing a Birthday Gift for Your Best Friend",
+            "content": "Situation: Your best friend's birthday is coming soon, and you want to buy a meaningful gift for them. There are three options:\n- A book (một cuốn sách)\n- A watch (một chiếc đồng hồ)\n- A pair of headphones (một chiếc tai nghe)\n\nWhich option do you think is the best choice and why?"
           },
           {
             "id": "vlu11-speaking-part2-1",
