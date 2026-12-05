@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T13:04:39.032Z",
-  "totalSpeakingQuestions": 428,
+  "generatedAt": "2026-12-05T09:23:59.992Z",
+  "totalSpeakingQuestions": 436,
   "hubCount": 5,
   "hubs": {
     "education": {
@@ -32,10 +32,10 @@
         "Foster interpersonal communication & teamwork abilities (Rèn luyện giao tiếp xã hội và khả năng làm việc nhóm)"
       ],
       "stats": {
-        "total": 71,
+        "total": 72,
         "part1": 15,
         "part2": 33,
-        "part3": 23
+        "part3": 24
       },
       "questions": {
         "part1": [
@@ -476,6 +476,15 @@
         ],
         "part3": [
           {
+            "id": "vlu12-speaking-part3-6",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 6: The Importance of Libraries",
+            "rawTitle": "Part 3 - Topic 6: The Importance of Libraries",
+            "content": "Topic: The importance of public libraries in modern society\nSuggestions:\n- Quiet study space (không gian học tập yên tĩnh)\n- Free access to books and knowledge (tiếp cận sách và tri thức miễn phí)\n- Community activities (các hoạt động học tập và văn hóa cộng đồng)\n- [Your own ideas]\n\nFollow-up questions:\n1. Why do fewer young people visit traditional libraries nowadays?\n2. Do you think digital e-books and the internet will completely replace libraries in the future?\n3. How can libraries attract more young readers today?"
+          },
+          {
             "id": "vlu11-speaking-part3-2",
             "school": "VLU",
             "batch": "11/2026",
@@ -714,13 +723,31 @@
         "Establish discipline & sustain prolonged vitality (Xây dựng lối sống kỷ luật và duy trì sự dẻo dai)"
       ],
       "stats": {
-        "total": 66,
-        "part1": 37,
+        "total": 68,
+        "part1": 39,
         "part2": 5,
         "part3": 24
       },
       "questions": {
         "part1": [
+          {
+            "id": "vlu12-speaking-part1-11",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Sports",
+            "rawTitle": "Topic 11: Sports",
+            "content": "1. Do you like playing sports? Why or why not?\n2. What is your favorite sport?\n3. Do you prefer watching sports on TV or playing them yourself?"
+          },
+          {
+            "id": "vlu12-speaking-part1-12",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Health & Being Sick",
+            "rawTitle": "Topic 12: Health & Being Sick",
+            "content": "1. What do you usually do when you feel sick or catch a cold?\n2. Do you prefer resting at home or seeing a doctor right away when you are unwell?\n3. What do you do to keep yourself healthy and prevent common illnesses?"
+          },
           {
             "id": "vlu11-speaking-part1-8",
             "school": "VLU",
@@ -1691,13 +1718,22 @@
         "Harness personal strengths to contribute meaningfully to organization (Phát huy sở trường và cống hiến cho tổ chức)"
       ],
       "stats": {
-        "total": 36,
-        "part1": 6,
+        "total": 37,
+        "part1": 7,
         "part2": 15,
         "part3": 15
       },
       "questions": {
         "part1": [
+          {
+            "id": "vlu12-speaking-part1-10",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Saving Money & Banking",
+            "rawTitle": "Topic 10: Saving Money & Banking",
+            "content": "1. Do you have a habit of saving money? Why or why not?\n2. Do you prefer paying in cash or by bank transfer? Why?\n3. What banking services are you currently using?"
+          },
           {
             "id": "vlu11-speaking-part1-36",
             "school": "VLU",
@@ -2058,10 +2094,10 @@
         "Preserve cultural identity & strengthen familial and societal bonds (Gìn giữ bản sắc truyền thống và thắt chặt tình cảm gắn kết xã hội)"
       ],
       "stats": {
-        "total": 222,
-        "part1": 116,
-        "part2": 55,
-        "part3": 51
+        "total": 226,
+        "part1": 117,
+        "part2": 57,
+        "part3": 52
       },
       "questions": {
         "part1": [
@@ -2136,6 +2172,15 @@
             "title": "Outdoor Activities",
             "rawTitle": "Topic 8: Outdoor Activities",
             "content": "1. Do you like doing outdoor activities? Why or why not?\n2. What outdoor activities are popular in your country?\n3. Do you prefer indoor or outdoor activities in your free time?"
+          },
+          {
+            "id": "vlu12-speaking-part1-9",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Reading Books",
+            "rawTitle": "Topic 9: Reading Books",
+            "content": "1. Do you often read books? Why or why not?\n2. What types of books do you usually read?\n3. How does reading books help you?"
           },
           {
             "id": "vlu11-speaking-part1-1",
@@ -3139,6 +3184,24 @@
             "content": "Situation: You need to buy food and daily household items for your family, and you are deciding where to shop. There are three options:\n- At a traditional market (chợ truyền thống)\n- At a supermarket (siêu thị)\n- Shopping online (mua hàng trực tuyến)\n\nWhich option do you think is the best choice and why?"
           },
           {
+            "id": "vlu12-speaking-part2-4",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Dealing with Noisy New Neighbors at Night",
+            "rawTitle": "Part 2 - Situation 4: Dealing with Noisy New Neighbors at Night",
+            "content": "Situation: A new neighbor has just moved in next door and frequently makes loud noise late at night, disturbing your sleep. You are considering three options to handle this problem:\n- Reporting them to the police (báo cảnh sát)\n- Talking to them politely to remind them (tự sang nhắc nhở nhẹ nhàng)\n- Moving to another place (chuyển nhà đi nơi khác)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
+            "id": "vlu12-speaking-part2-5",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Choosing a Solution to Improve Traffic in Your City",
+            "rawTitle": "Part 2 - Situation 5: Choosing a Solution to Improve Traffic in Your City",
+            "content": "Situation: Traffic congestion and road safety are becoming serious problems in your city. The local authority is considering three solutions to improve the traffic situation:\n- Upgrading and expanding public transport (nâng cấp và mở rộng giao thông công cộng)\n- Building wider roads and more bridges (mở rộng đường xá và xây thêm cầu)\n- Enforcing stricter traffic laws and heavier fines (áp dụng luật giao thông nghiêm khắc và phạt nặng hơn)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
             "id": "vlu11-speaking-part2-1",
             "school": "VLU",
             "batch": "11/2026",
@@ -3625,6 +3688,15 @@
             "title": "Part 3 - Topic 3: Benefits of Travelling",
             "rawTitle": "Part 3 - Topic 3: Benefits of Travelling",
             "content": "Topic: Benefits of travelling\nSuggestions:\n- Relieving stress (giải tỏa căng thẳng)\n- Broadening knowledge (mở mang kiến thức)\n- Strengthening relationships (gắn kết các mối quan hệ)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some common problems people face when travelling?\n2. Do you think travelling in your own country or travelling abroad is better? Why?\n3. How can tourists protect the environment when they travel?"
+          },
+          {
+            "id": "vlu12-speaking-part3-5",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 5: Negative Effects of Divorce",
+            "rawTitle": "Part 3 - Topic 5: Negative Effects of Divorce",
+            "content": "Topic: Negative effects of divorce\nSuggestions:\n- Finance (tài chính gia đình)\n- Communication (giao tiếp giữa các thành viên)\n- Children (ảnh hưởng đến con cái)\n- [Your own ideas]\n\nFollow-up questions:\n1. Why do many young people today choose not to get married or delay marriage?\n2. What are the main causes of divorce in modern society?\n3. How can couples maintain a happy and lasting marriage?"
           },
           {
             "id": "vlu11-speaking-part3-5",

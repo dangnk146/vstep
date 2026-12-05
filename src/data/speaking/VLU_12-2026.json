@@ -1012,5 +1012,539 @@
         "[+] culinary experience"
       ]
     }
+  },
+  {
+    "STT": "16",
+    "Mã câu hỏi": "vlu12-speaking-part1-9",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Topic 9: Reading Books",
+    "Nội dung chi tiết": "1. Do you often read books? Why or why not?\n2. What types of books do you usually read?\n3. How does reading books help you?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-9",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 1)",
+    "title": "Topic 9: Reading Books",
+    "content": "1. Do you often read books? Why or why not?\n2. What types of books do you usually read?\n3. How does reading books help you?",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:25:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Reading Books",
+      "reusedSource": "Bộ đề 4 gốc (Reading Books) + Cụm đa năng (#14, #16, #17)",
+      "questions": [
+        {
+          "q": "Do you often read books? Why or why not?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Of course, I try to read books almost every evening in my spare time.",
+          "reason": "Diving into the world of a book is advantageous to my mental health because it helps me relax my mind, reduce stress, and recharge my batteries after a long day.",
+          "example": "I usually read for about twenty to thirty minutes before going to sleep instead of scrolling my phone."
+        },
+        {
+          "q": "What types of books do you usually read?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I am a big fan of light novels, comic books, and practical self-help books.",
+          "reason": "Novels and comics are fun and easy to read, while non-fiction books give me useful study tips and life skills.",
+          "example": "One of my favorite books from childhood is Harry Potter, which is still a must-read for me whenever I want to relax."
+        },
+        {
+          "q": "How does reading books help you?",
+          "pillar": "Knowledge",
+          "answer": "Reading brings me many benefits in both study and daily communication.",
+          "reason": "It allows my brain to exercise, gives me richer vocabulary and general knowledge, broadens my horizons, and makes me more interesting to talk to.",
+          "example": "Thanks to reading English short stories regularly, I have improved my writing ideas and reading speed for my university exams."
+        }
+      ],
+      "reusedVocab": [
+        "dive into the world of a book",
+        "advantageous to my mental health",
+        "relax my mind, recharge my batteries, reduce stress",
+        "allow their brain to exercise",
+        "richer vocab, gain general knowledge, broaden horizons",
+        "a must-read"
+      ],
+      "extraVocab": [
+        "[+] self-help books",
+        "[+] reading speed"
+      ]
+    }
+  },
+  {
+    "STT": "17",
+    "Mã câu hỏi": "vlu12-speaking-part1-10",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Topic 10: Saving Money & Banking",
+    "Nội dung chi tiết": "1. Do you have a habit of saving money? Why or why not?\n2. Do you prefer paying in cash or by bank transfer? Why?\n3. What banking services are you currently using?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-10",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 1)",
+    "title": "Topic 10: Saving Money & Banking",
+    "content": "1. Do you have a habit of saving money? Why or why not?\n2. Do you prefer paying in cash or by bank transfer? Why?\n3. What banking services are you currently using?",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:25:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Saving Money and Banking",
+      "reusedSource": "Cụm đa năng (#18, #21, #24) + Câu luận điểm #11 (An ninh mạng)",
+      "questions": [
+        {
+          "q": "Do you have a habit of saving money? Why or why not?",
+          "pillar": "Peace & Privacy",
+          "answer": "Certainly, I always try to save a small portion of my monthly allowance or part-time income.",
+          "reason": "Having savings helps me stay on the safe side for unexpected emergencies and lets me buy useful things without asking my parents for extra money.",
+          "example": "Every month, I put around twenty percent of my pocket money into a separate savings account to pay for future English courses."
+        },
+        {
+          "q": "Do you prefer paying in cash or by bank transfer? Why?",
+          "pillar": "Knowledge",
+          "answer": "I definitely prefer paying by bank transfer or QR code rather than carrying a lot of cash.",
+          "reason": "Cashless payment is fast, convenient for busy people in modern-day society, and makes it easy to track my daily spending so everything fits comfortably within my budget.",
+          "example": "Even when I buy a quick cup of iced coffee or pay for lunch near school, I just scan a QR code on my phone in seconds."
+        },
+        {
+          "q": "What banking services are you currently using?",
+          "pillar": "Knowledge",
+          "answer": "Right now, I mainly use a mobile banking app, a debit card, and an online savings account.",
+          "reason": "Mobile banking lets me transfer money, pay utility bills, and check my balance anytime without waiting in long queues at the bank, as long as I never click strange links to keep my account safe.",
+          "example": "Last week, I used my banking app to pay my monthly dorm electricity bill right from my room."
+        }
+      ],
+      "reusedVocab": [
+        "stay on the safe side",
+        "fast, convenient for busy people in modern-day society",
+        "fit comfortably within my budget",
+        "clicking strange links allows cyber criminals to steal bank accounts"
+      ],
+      "extraVocab": [
+        "[+] bank transfer",
+        "[+] QR code",
+        "[+] mobile banking app"
+      ]
+    }
+  },
+  {
+    "STT": "18",
+    "Mã câu hỏi": "vlu12-speaking-part2-4",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Part 2 - Situation 4: Dealing with Noisy New Neighbors at Night",
+    "Nội dung chi tiết": "Situation: A new neighbor has just moved in next door and frequently makes loud noise late at night, disturbing your sleep. You are considering three options to handle this problem:\n- Reporting them to the police (báo cảnh sát)\n- Talking to them politely to remind them (tự sang nhắc nhở nhẹ nhàng)\n- Moving to another place (chuyển nhà đi nơi khác)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part2-4",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 1)",
+    "title": "Part 2 - Situation 4: Dealing with Noisy New Neighbors at Night",
+    "content": "Situation: A new neighbor has just moved in next door and frequently makes loud noise late at night, disturbing your sleep. You are considering three options to handle this problem:\n- Reporting them to the police (báo cảnh sát)\n- Talking to them politely to remind them (tự sang nhắc nhở nhẹ nhàng)\n- Moving to another place (chuyển nhà đi nơi khác)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:25:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "A new neighbor has just moved in next door and often makes loud noise late at night, so I have to choose among three options: reporting them to the police, talking to them politely to remind them, or moving to another place.",
+      "chosen": {
+        "option": "Talking to them politely to remind them",
+        "khen1Code": "KHEN-5",
+        "khen1Text": "In the first place, it is convenient and suitable because it solves the problem calmly and privately, without causing a big argument or breaking our neighborhood relationship.",
+        "khen2Pillar": "Peace & Privacy",
+        "khen2ARE": {
+          "answer": "Having a friendly face-to-face talk helps both sides truly understand each other and quickly restores peace and quiet at night.",
+          "reason": "Maybe the new neighbor does not even realize the walls are thin or that their music is disturbing my sleep, so a polite reminder solves the problem fast without wasting money or creating tension.",
+          "example": "Last year, my next-door neighbor played loud karaoke after 10 PM, and after I knocked politely and explained I had early classes, they apologized warmly and turned the volume down immediately."
+        },
+        "khen3Code": "KHEN-5",
+        "khen3Text": "Finally, it is the right, respectful action that keeps our neighborhood friendly, avoids unnecessary trouble, and protects my sleep and mental peace."
+      },
+      "rejected": [
+        {
+          "option": "Moving to another place",
+          "cheCode": "CHÊ-3",
+          "reason": "Moving house costs a great deal of money, time, and effort for rent deposits and packing, creating unnecessary financial worry just because of a minor noise issue."
+        },
+        {
+          "option": "Reporting them to the police",
+          "cheCode": "CUSTOM",
+          "reason": "Calling the police immediately without warning is too extreme as a first step and can embarrass the neighbor, leading to long-term conflict and an uncomfortable living environment."
+        }
+      ],
+      "reusedVocab": [
+        "solves the problem calmly and privately, without causing an argument",
+        "help us truly understand each other through face-to-face interaction",
+        "stay on the safe side and think things through calmly to avoid unnecessary trouble",
+        "costs a great deal of money, time, and effort",
+        "creating constant financial worry"
+      ],
+      "extraVocab": [
+        "[+] turn the volume down",
+        "[+] thin walls",
+        "[+] rent deposit"
+      ]
+    }
+  },
+  {
+    "STT": "19",
+    "Mã câu hỏi": "vlu12-speaking-part3-5",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Part 3 - Topic 5: Negative Effects of Divorce",
+    "Nội dung chi tiết": "Topic: Negative effects of divorce\nSuggestions:\n- Finance (tài chính gia đình)\n- Communication (giao tiếp giữa các thành viên)\n- Children (ảnh hưởng đến con cái)\n- [Your own ideas]\n\nFollow-up questions:\n1. Why do many young people today choose not to get married or delay marriage?\n2. What are the main causes of divorce in modern society?\n3. How can couples maintain a happy and lasting marriage?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-5",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 1)",
+    "title": "Part 3 - Topic 5: Negative Effects of Divorce",
+    "content": "Topic: Negative effects of divorce\nSuggestions:\n- Finance (tài chính gia đình)\n- Communication (giao tiếp giữa các thành viên)\n- Children (ảnh hưởng đến con cái)\n- [Your own ideas]\n\nFollow-up questions:\n1. Why do many young people today choose not to get married or delay marriage?\n2. What are the main causes of divorce in modern society?\n3. How can couples maintain a happy and lasting marriage?",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:25:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the negative effects of divorce",
+      "mindmapPoints": [
+        {
+          "cue": "Finance",
+          "wordForm": "N",
+          "sentence": "Divorce creates serious financial difficulties for both partners.",
+          "expand": "because instead of sharing housing and living expenses together, each person has to pay separate rent, bills, and child-raising costs alone",
+          "impact": "has a negative effect on their living standard"
+        },
+        {
+          "cue": "Communication",
+          "wordForm": "N",
+          "sentence": "Divorce often damages communication within the whole family.",
+          "expand": "For example, divorced parents may argue over schedules or stop talking politely, which creates cold distance between relatives",
+          "impact": "harmful to family harmony and mental health"
+        },
+        {
+          "cue": "Children",
+          "wordForm": "N",
+          "sentence": "Divorce has a deep negative impact on young children.",
+          "expand": "This is because kids may feel sad, lonely, and lack proper guidance when they cannot live with both parents under one roof",
+          "impact": "negative effects on children's emotions and school performance"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Why do many young people today choose not to get married or delay marriage?",
+          "formula": "what",
+          "answer": "There are some main reasons, such as career focus, high living costs, and the desire for personal freedom.",
+          "reason": "Staying single in their twenties gives young people full freedom to build a stable career and save enough money before raising a family, and some fear unhappy divorces.",
+          "example": "Many of my older cousins in Ho Chi Minh City want to buy a small apartment and enjoy travelling before thinking about marriage."
+        },
+        {
+          "q": "What are the main causes of divorce in modern society?",
+          "formula": "what",
+          "answer": "There are some common causes, such as financial stress, poor communication, and unequal sharing of housework.",
+          "reason": "When busy couples fail to reach a healthy balance between work and family time, small daily arguments easily grow into serious family conflicts.",
+          "example": "If one partner has to carry the entire housework and childcare burden alone, resentment builds up quickly."
+        },
+        {
+          "q": "How can couples maintain a happy and lasting marriage?",
+          "formula": "should/how",
+          "answer": "I think both partners need to share responsibilities and communicate openly every day.",
+          "reason": "On a personal level, couples should listen to each other with patience, share daily housework fairly, and spend quality time together. At the same time, families and communities can support them by offering helpful marriage advice when needed.",
+          "example": "Simple habits like eating dinner together without phones help husbands and wives stay connected and solve problems calmly."
+        }
+      ],
+      "reusedVocab": [
+        "Staying single in your twenties gives you full freedom to build a stable career and save enough money before raising a family",
+        "lack proper guidance",
+        "reach a healthy balance between work and family time",
+        "family conflicts",
+        "Sharing daily housework prevents mothers from carrying the entire family burden alone",
+        "spend quality time"
+      ],
+      "extraVocab": [
+        "[+] living expenses",
+        "[+] child-raising costs",
+        "[+] delay marriage"
+      ]
+    }
+  },
+  {
+    "STT": "20",
+    "Mã câu hỏi": "vlu12-speaking-part1-11",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Topic 11: Sports",
+    "Nội dung chi tiết": "1. Do you like playing sports? Why or why not?\n2. What is your favorite sport?\n3. Do you prefer watching sports on TV or playing them yourself?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-11",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 2)",
+    "title": "Topic 11: Sports",
+    "content": "1. Do you like playing sports? Why or why not?\n2. What is your favorite sport?\n3. Do you prefer watching sports on TV or playing them yourself?",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:25:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Sports",
+      "reusedSource": "Trục Physical health + Trục Mental health (Social network) + Bộ đề 1 (Free time)",
+      "questions": [
+        {
+          "q": "Do you like playing sports? Why or why not?",
+          "pillar": "Physical health",
+          "answer": "Of course, I am keen on playing sports in my free time.",
+          "reason": "It is beneficial to my physical health because it helps me keep fit, stay healthy, strengthen my immune system, and feel more energetic.",
+          "example": "I usually play badminton with my classmates twice a week after afternoon lectures."
+        },
+        {
+          "q": "What is your favorite sport?",
+          "pillar": "Social",
+          "answer": "My favorite sport is definitely badminton, although I also enjoy swimming in the summer.",
+          "reason": "Badminton is cheap, easy to play anywhere, and good for my social network because I can meet like-minded people and relieve study stress together.",
+          "example": "Every Sunday morning, my friends and I book a local badminton court near my house for two hours."
+        },
+        {
+          "q": "Do you prefer watching sports on TV or playing them yourself?",
+          "pillar": "Physical health",
+          "answer": "I enjoy both, but I prefer playing sports myself rather than just sitting on the sofa watching TV.",
+          "reason": "Playing actively helps me get into good shape and elevate my mood, whereas watching TV for hours makes me feel lazy.",
+          "example": "Still, when the Vietnam national football team plays a big match, I love watching it on TV and cheering with my family."
+        }
+      ],
+      "reusedVocab": [
+        "I am keen on",
+        "beneficial to my physical health",
+        "keep fit and stay healthy",
+        "strengthen my immune system",
+        "get into good shape",
+        "good for my social network",
+        "meet like-minded people"
+      ],
+      "extraVocab": [
+        "[+] badminton court",
+        "[+] national football team"
+      ]
+    }
+  },
+  {
+    "STT": "21",
+    "Mã câu hỏi": "vlu12-speaking-part1-12",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Topic 12: Health & Being Sick",
+    "Nội dung chi tiết": "1. What do you usually do when you feel sick or catch a cold?\n2. Do you prefer resting at home or seeing a doctor right away when you are unwell?\n3. What do you do to keep yourself healthy and prevent common illnesses?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-12",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 2)",
+    "title": "Topic 12: Health & Being Sick",
+    "content": "1. What do you usually do when you feel sick or catch a cold?\n2. Do you prefer resting at home or seeing a doctor right away when you are unwell?\n3. What do you do to keep yourself healthy and prevent common illnesses?",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:25:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Health and Being Sick",
+      "reusedSource": "Trục Physical health + Mẫu A-R-E #1 (Fresh food/Health) + Cụm đa năng (#19, #24)",
+      "questions": [
+        {
+          "q": "What do you usually do when you feel sick or catch a cold?",
+          "pillar": "Physical health",
+          "answer": "When I catch a mild cold, I usually drink plenty of warm water, take basic medicine, and get extra sleep.",
+          "reason": "Proper rest allows my body to recover naturally and recharge my energy much faster.",
+          "example": "Last month when I had a sore throat, my mom cooked hot ginger soup for me, and I felt much better the next morning."
+        },
+        {
+          "q": "Do you prefer resting at home or seeing a doctor right away when you are unwell?",
+          "pillar": "Peace & Privacy",
+          "answer": "For a simple headache or mild cold, I prefer resting at home first, but if I have a high fever for more than two days, I see a doctor immediately.",
+          "reason": "Visiting a doctor when symptoms get worse helps me stay on the safe side and get the right treatment early.",
+          "example": "Earlier this year, I went to a nearby clinic when my cough did not stop after three days, and the doctor's prescription helped me recover quickly."
+        },
+        {
+          "q": "What do you do to keep yourself healthy and prevent common illnesses?",
+          "pillar": "Physical health",
+          "answer": "I try to eat fresh home-cooked meals with lots of vegetables, exercise regularly, and sleep seven to eight hours a night.",
+          "reason": "Eating clean food provides vitamins and prevents common illnesses, while regular exercise strengthens my immune system and keeps me energetic.",
+          "example": "Every morning, I avoid fast food, eat a healthy breakfast at home, and jog for twenty minutes."
+        }
+      ],
+      "reusedVocab": [
+        "Eating clean food provides vitamins & prevents common illnesses",
+        "strengthen my immune system",
+        "feel more energetic",
+        "stay on the safe side",
+        "choosing fresh food and keeping regular exercise"
+      ],
+      "extraVocab": [
+        "[+] catch a cold",
+        "[+] sore throat",
+        "[+] high fever"
+      ]
+    }
+  },
+  {
+    "STT": "22",
+    "Mã câu hỏi": "vlu12-speaking-part2-5",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Part 2 - Situation 5: Choosing a Solution to Improve Traffic in Your City",
+    "Nội dung chi tiết": "Situation: Traffic congestion and road safety are becoming serious problems in your city. The local authority is considering three solutions to improve the traffic situation:\n- Upgrading and expanding public transport (nâng cấp và mở rộng giao thông công cộng)\n- Building wider roads and more bridges (mở rộng đường xá và xây thêm cầu)\n- Enforcing stricter traffic laws and heavier fines (áp dụng luật giao thông nghiêm khắc và phạt nặng hơn)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part2-5",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 2)",
+    "title": "Part 2 - Situation 5: Choosing a Solution to Improve Traffic in Your City",
+    "content": "Situation: Traffic congestion and road safety are becoming serious problems in your city. The local authority is considering three solutions to improve the traffic situation:\n- Upgrading and expanding public transport (nâng cấp và mở rộng giao thông công cộng)\n- Building wider roads and more bridges (mở rộng đường xá và xây thêm cầu)\n- Enforcing stricter traffic laws and heavier fines (áp dụng luật giao thông nghiêm khắc và phạt nặng hơn)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:25:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "Traffic congestion and road safety are becoming serious issues in my city, and I have to choose the best solution among three options: upgrading public transport, building wider roads and bridges, or enforcing stricter traffic laws and heavier fines.",
+      "chosen": {
+        "option": "Upgrading and expanding public transport",
+        "khen1Code": "KHEN-3",
+        "khen1Text": "In the first place, it is convenient and suitable because affordable, modern buses and metro lines save daily fuel and parking costs and are easy for students and workers to afford.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "Better public transport directly reduces traffic congestion, cuts harmful air pollution, and offers stress-free daily travel.",
+          "reason": "When clean, punctual bus and metro networks encourage people to leave their private cars and motorbikes at home, streets immediately become less crowded and passengers can relax, read, or listen to music on board.",
+          "example": "In Ho Chi Minh City, the new electric buses and metro line allow thousands of commuters to reach the city center comfortably without sitting in hot traffic jams."
+        },
+        "khen3Code": "KHEN-0",
+        "khen3Text": "Finally, it is a sustainable long-term solution that protects our environment, improves city living standards, and makes daily travel safer for everyone."
+      },
+      "rejected": [
+        {
+          "option": "Building wider roads and more bridges",
+          "cheCode": "CUSTOM",
+          "reason": "Building new roads costs a great deal of money and takes years of dusty construction, and wider roads still get jammed quickly if everyone keeps buying private vehicles."
+        },
+        {
+          "option": "Enforcing stricter traffic laws and heavier fines",
+          "cheCode": "DEFAULT",
+          "reason": "Although strict fines help reduce accidents, they do not solve the root cause of having too many vehicles on the street, so this option alone cannot stop daily rush-hour congestion."
+        }
+      ],
+      "reusedVocab": [
+        "Public transport reduces traffic congestion and carbon emissions. For instance, bus networks encourage people to leave their cars at home",
+        "reduce fuel, parking fees, vehicle maintenance",
+        "stress-free travel: relax, work, study on the bus",
+        "improve people's living standard",
+        "costs a great deal of money, time, and effort"
+      ],
+      "extraVocab": [
+        "[+] metro line",
+        "[+] electric buses",
+        "[+] root cause"
+      ]
+    }
+  },
+  {
+    "STT": "23",
+    "Mã câu hỏi": "vlu12-speaking-part3-6",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Part 3 - Topic 6: The Importance of Libraries",
+    "Nội dung chi tiết": "Topic: The importance of public libraries in modern society\nSuggestions:\n- Quiet study space (không gian học tập yên tĩnh)\n- Free access to books and knowledge (tiếp cận sách và tri thức miễn phí)\n- Community activities (các hoạt động học tập và văn hóa cộng đồng)\n- [Your own ideas]\n\nFollow-up questions:\n1. Why do fewer young people visit traditional libraries nowadays?\n2. Do you think digital e-books and the internet will completely replace libraries in the future?\n3. How can libraries attract more young readers today?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-6",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 2)",
+    "title": "Part 3 - Topic 6: The Importance of Libraries",
+    "content": "Topic: The importance of public libraries in modern society\nSuggestions:\n- Quiet study space (không gian học tập yên tĩnh)\n- Free access to books and knowledge (tiếp cận sách và tri thức miễn phí)\n- Community activities (các hoạt động học tập và văn hóa cộng đồng)\n- [Your own ideas]\n\nFollow-up questions:\n1. Why do fewer young people visit traditional libraries nowadays?\n2. Do you think digital e-books and the internet will completely replace libraries in the future?\n3. How can libraries attract more young readers today?",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:25:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "education",
+      "coreTopic": "the importance of public libraries",
+      "mindmapPoints": [
+        {
+          "cue": "Quiet study space",
+          "wordForm": "Adj+N",
+          "sentence": "Libraries provide a quiet and focused study space.",
+          "expand": "because unlike noisy coffee shops or busy homes, libraries offer a peaceful environment without distractions where students can concentrate deeply",
+          "impact": "good for improving study performance and inner peace"
+        },
+        {
+          "cue": "Free access to books and knowledge",
+          "wordForm": "N",
+          "sentence": "People can gain free access to reliable books and knowledge at libraries.",
+          "expand": "For example, students from low-income families can borrow textbooks, novels, and reference materials for free without buying expensive books",
+          "impact": "beneficial to broadening everyone's horizons equally"
+        },
+        {
+          "cue": "Community activities",
+          "wordForm": "Adj+N",
+          "sentence": "Libraries organize useful community activities and reading clubs.",
+          "expand": "This is because book talks and children's storytelling sessions bring like-minded people together and build a strong love of reading",
+          "impact": "positive effects on education and local community bonds"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Why do fewer young people visit traditional libraries nowadays?",
+          "formula": "what",
+          "answer": "There are some main reasons, such as busy schedules and the convenience of smartphones and e-books.",
+          "reason": "Searching for information online at home is fast and convenient for busy students, so many young people feel lazy to travel to a physical library.",
+          "example": "Most university students today download PDF slides on their laptops instead of borrowing printed textbooks."
+        },
+        {
+          "q": "Do you think digital e-books and the internet will completely replace libraries in the future?",
+          "formula": "do you think",
+          "answer": "No, I don't think digital tools will completely replace physical libraries.",
+          "reason": "Printed books in quiet libraries protect our eyes from blue-light strain, and many students still need a calm public space with air conditioning and desks to focus on exam revision.",
+          "example": "During final exam weeks, my university library is always completely full of students studying together."
+        },
+        {
+          "q": "How can libraries attract more young readers today?",
+          "formula": "should/how",
+          "answer": "I think both individuals and local authorities or schools have a role to play.",
+          "reason": "On a personal level, young people should join reading groups and spend less time on social media. At the same time, schools and local authorities can support libraries by upgrading facilities with free Wi-Fi, modern study corners, and fun book clubs.",
+          "example": "Adding bright reading sofas, charging sockets, and weekend English speaking clubs makes libraries much more inviting for teenagers."
+        }
+      ],
+      "reusedVocab": [
+        "quiet, cozy environment without any distractions",
+        "Digital e-books are easy to carry on trips, but printed books in quiet libraries protect our eyes from blue-light strain",
+        "meet like-minded people",
+        "broaden my horizons",
+        "fast, convenient for busy people in modern-day society",
+        "be equipped with state-of-the-art facilities",
+        "I think both individuals and schools have a role to play"
+      ],
+      "extraVocab": [
+        "[+] reference materials",
+        "[+] storytelling sessions",
+        "[+] charging sockets"
+      ]
+    }
   }
 ]
+

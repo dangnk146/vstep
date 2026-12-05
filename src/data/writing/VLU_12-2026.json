@@ -555,6 +555,265 @@
         "[+] weekend clean-ups"
       ]
     }
+  },
+  {
+    "STT": "10",
+    "Mã câu hỏi": "vlu12-writing-task1-5",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Task 1.5: Informal Email Replying to Alex About Reading Habits and Meeting for Coffee",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend, Alex, who is doing a school project on reading habits. Read part of his email:\n\n\"I'm currently working on a project about young people's reading habits and would love your help! Could you share a bit about your reading habit and what types of books you usually read? Also, do you think people should read online e-books or printed books? If you have free time this week, would you like to meet for a cup of coffee so we can talk more about it?\"\n\nWrite an informal email responding to Alex.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-5",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 1)",
+    "title": "Task 1.5: Informal Email Replying to Alex About Reading Habits and Meeting for Coffee",
+    "content": "You have received an email from your English-speaking friend, Alex, who is doing a school project on reading habits. Read part of his email:\n\n\"I'm currently working on a project about young people's reading habits and would love your help! Could you share a bit about your reading habit and what types of books you usually read? Also, do you think people should read online e-books or printed books? If you have free time this week, would you like to meet for a cup of coffee so we can talk more about it?\"\n\nWrite an informal email responding to Alex.",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:25:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Reading Habit & Favorite Genres + Opinion on Online vs Print Books + Arrange Coffee Meetup",
+      "opening": {
+        "template": "Informal",
+        "fill": "my reading habits for your project and our plan to meet for coffee"
+      },
+      "body": [
+        {
+          "requirement": "Share your reading habit and favorite book types",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear about your interesting project! I would like to let you know that I try to read for about thirty minutes every evening, and I am a big fan of novels, comic books, and self-development books.",
+          "reason": "Diving into the world of a book helps me relieve stress, broaden my mind, and allow my brain to exercise after a tiring day at school.",
+          "example": "Right now, I am reading a short mystery novel before bed to relax and improve my English vocabulary."
+        },
+        {
+          "requirement": "Give your opinion on reading online e-books vs printed books",
+          "frame": "H. Provide Opinion",
+          "answer": "From my point of view, I think that combining both formats is best, though I personally prefer printed books at home.",
+          "reason": "Digital e-books are easy to carry on trips and fast for busy people, but printed books in quiet places protect our eyes from blue-light strain and help us focus better.",
+          "example": "I usually read short articles on my phone while taking the bus, and read real paper books on weekends."
+        },
+        {
+          "requirement": "Accept the coffee invitation and suggest a time and place",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "I would definitely love to meet you for coffee to share more details! Why don't we meet at the quiet coffee shop near our university gate at 4:00 PM this Saturday?",
+          "reason": "It offers a quiet, cozy environment with affordable drinks where we can chat comfortably without any noise.",
+          "example": "I can even bring two of my favorite paper books to show you for your project notes."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your reading habits project"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "From my point of view, I think that",
+        "dive into the world of a book",
+        "allow their brain to exercise",
+        "broaden their mind",
+        "Digital e-books are easy to carry on trips, but printed books in quiet libraries protect our eyes from blue-light strain",
+        "quiet, cozy environment"
+      ],
+      "extraVocab": [
+        "[+] reading habits",
+        "[+] self-development books",
+        "[+] mystery novel"
+      ]
+    }
+  },
+  {
+    "STT": "11",
+    "Mã câu hỏi": "vlu12-writing-task2-6",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Task 2.6: Causes of Stress Among Students and Possible Solutions",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Nowadays, stress has become an increasingly common problem among students at both high school and university levels.\"\n\nWrite an essay to an educated reader discussing the causes of stress among students and suggesting some possible solutions to this problem. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-6",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 1)",
+    "title": "Task 2.6: Causes of Stress Among Students and Possible Solutions",
+    "content": "Read the following statement:\n\n\"Nowadays, stress has become an increasingly common problem among students at both high school and university levels.\"\n\nWrite an essay to an educated reader discussing the causes of stress among students and suggesting some possible solutions to this problem. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:25:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Causes–Solutions) + Ruột ĐOẠN 1 + Ruột Solutions + Mini-essay #3 (Peer Pressure) & #4 (Tight deadlines) + Mẫu A-R-E #3 (Daily study timetable)",
+      "intro": {
+        "debai": "academic and mental stress among students",
+        "ld1": "heavy exam pressure, tight deadlines, and peer pressure on social media",
+        "ld2": "better personal time management and practical support from schools and families"
+      },
+      "body1": {
+        "focus": "Causes: Áp lực điểm số/thi cử, lịch học dày đặc và áp lực đồng trang lứa từ gia đình & mạng xã hội",
+        "frame": "Mở: First and foremost, there are several major causes leading to stress among students | Ruột ĐOẠN 1 | Chốt: Clearly, these are the key causes of student stress today.",
+        "point": "A very important point to consider is that high competition at school and heavy exam loads put constant pressure on young learners. This means that many students stay up late to finish tight deadlines, skip rest, and worry endlessly about getting high grades. Another point I would like to make is that high expectations from parents and peer pressure on social media make students feel insecure and exhausted. This is because of the fact that when teenagers constantly compare their scores or lifestyles with others online, they easily lose confidence and feel unhappy with their own reality.",
+        "example": "For instance, my brother was preparing for his university entrance exam while attending extra evening classes every day. Therefore, he slept less than five hours a night and felt constantly tired and anxious. As a result, he finally lost focus in class and caught a bad cold right before his mock test. If he had not pushed himself so hard without rest, he would not have suffered such serious stress."
+      },
+      "body2": {
+        "focus": "Solutions: Sinh viên lập thời gian biểu & tập thể dục + gia đình và nhà trường lắng nghe, giảm tải áp lực",
+        "frame": "Mở: In order to resolve such problems, both individuals and organizations should take practical measures | Ruột Solutions | Chốt: With steady effort from both sides, student stress can be reduced step by step.",
+        "point": "One primary solution would be that students should create a daily study timetable to break large tasks into small daily steps and spend time exercising or relaxing to recharge their batteries. In addition, schools and families need to provide clear guidance, listen to young people with patience instead of forcing unrealistic grades, and organize fun sports or club activities. Above all, mental health education plays a key role in tackling this issue, because students need to know how to manage pressure and ask for help early.",
+        "example": "For example, when my university opened a free weekly sports club and counseling corner, many stressed students joined to play badminton, make new friends, and feel much more energetic."
+      },
+      "conclusion": "In conclusion, stress among students is closely linked to heavy study pressure and peer comparison, and requires practical steps such as smart time management and caring support from schools and parents. Therefore, both students and educators need to take steady, practical actions to build a healthier learning environment in the long run.",
+      "reusedVocab": [
+        "high competition at school puts pressure on people",
+        "tight deadlines",
+        "peer pressure",
+        "feel stressed, lonely, and unhappy with their own reality",
+        "daily study timetable",
+        "break large tasks into small daily steps",
+        "recharge my batteries",
+        "schools and families",
+        "With steady effort from both sides"
+      ],
+      "extraVocab": [
+        "[+] exam loads",
+        "[+] unrealistic grades",
+        "[+] counseling corner"
+      ]
+    }
+  },
+  {
+    "STT": "12",
+    "Mã câu hỏi": "vlu12-writing-task1-6",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Task 1.6: Informal Email Recommending Places to Visit in Vietnam to a Friend",
+    "Nội dung chi tiết": "You have received an email from your foreign friend who is planning an upcoming trip to Vietnam. Read part of the email:\n\n\"I'm finally planning my first trip to Vietnam next month! Could you recommend some must-visit places I should go to during my stay? What makes those places special? Also, do you have any tips about local food, weather, or things I should pack?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-6",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 2)",
+    "title": "Task 1.6: Informal Email Recommending Places to Visit in Vietnam to a Friend",
+    "content": "You have received an email from your foreign friend who is planning an upcoming trip to Vietnam. Read part of the email:\n\n\"I'm finally planning my first trip to Vietnam next month! Could you recommend some must-visit places I should go to during my stay? What makes those places special? Also, do you have any tips about local food, weather, or things I should pack?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:25:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Recommend Famous Destinations in Vietnam + Explain Why + Give Food & Packing Tips",
+      "opening": {
+        "template": "Informal",
+        "fill": "your exciting upcoming trip to Vietnam and the best destinations you should visit"
+      },
+      "body": [
+        {
+          "requirement": "Recommend famous places to visit in Vietnam",
+          "frame": "K. Informal Chunks + G. Provide Instruction / Suggestion",
+          "answer": "I am genuinely thrilled to hear that you are planning to visit Vietnam! There are two suggestions that I would like to make: Why don't you visit Hoi An Ancient Town and Ha Long Bay?",
+          "reason": "These two destinations offer breathtaking natural beauty and rich history, helping you broaden your mind and gain a deeper understanding of Vietnamese culture and tradition.",
+          "example": "In Hoi An, you can walk along quiet lantern-lit streets at night and take wonderful photos, while in Ha Long Bay you can take a relaxing boat tour among limestone islands."
+        },
+        {
+          "requirement": "Recommend a vibrant big city stop and local people's hospitality",
+          "frame": "D. Provide Information + G. Suggestion",
+          "answer": "I also believe you should spend two days in Ho Chi Minh City to experience our bustling modern life and visit the War Remnants Museum.",
+          "reason": "Local people here are very kind, friendly, and hospitable, and moving around by ride-hailing apps is fast, convenient, and fits comfortably within your budget.",
+          "example": "If you stop by my city, I will gladly be your free tour guide for the weekend!"
+        },
+        {
+          "requirement": "Share local food, weather, and packing tips",
+          "frame": "K. Informal Chunks",
+          "answer": "When it comes to food, you certainly shouldn't miss Pho, Banh Mi, and Vietnamese iced coffee because the flavors are absolutely authentic. Also, don't forget to pack light clothes, sunscreen, and a light jacket.",
+          "reason": "The weather in the South is warm and sunny while the North can be quite cool in December, and you will likely do a lot of walking around each town.",
+          "example": "Bringing comfortable walking shoes will help you enjoy every sightseeing day without getting tired."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your trip to Vietnam"
+      },
+      "reusedVocab": [
+        "I am genuinely thrilled to hear that you are planning to visit",
+        "There are two suggestions that I would like to make",
+        "breathtaking",
+        "broaden their mind",
+        "gain a deeper understanding of people, culture, and tradition",
+        "kind, friendly, hospitable",
+        "When it comes to food, you certainly shouldn't miss Pho",
+        "don't forget to pack light clothes"
+      ],
+      "extraVocab": [
+        "[+] lantern-lit streets",
+        "[+] boat tour",
+        "[+] tour guide"
+      ]
+    }
+  },
+  {
+    "STT": "13",
+    "Mã câu hỏi": "vlu12-writing-task2-7",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Task 2.7: Education Is Our Passport to the Future — Explain and Give Opinion",
+    "Nội dung chi tiết": "Read the following quotation:\n\n\"Education is our passport to the future, for tomorrow belongs to the people who prepare for it today.\"\n\nWrite an essay to an educated reader explaining what this quotation means to you and giving your opinion on how education prepares people for the future. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-7",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 2)",
+    "title": "Task 2.7: Education Is Our Passport to the Future — Explain and Give Opinion",
+    "content": "Read the following quotation:\n\n\"Education is our passport to the future, for tomorrow belongs to the people who prepare for it today.\"\n\nWrite an essay to an educated reader explaining what this quotation means to you and giving your opinion on how education prepares people for the future. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-05T16:25:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Agree or Disagree",
+      "reusedSource": "Dạng 2 (Agree or Disagree) + Ruột ĐOẠN 1 & ĐOẠN 2 + Cụm đa năng (#1, #4, #6, #14, #15) + Chunk Part 3 #7 (Hard work)",
+      "intro": {
+        "debai": "the vital role of education in preparing for the future",
+        "ld1": "equip people with knowledge and practical skills for better career opportunities",
+        "ld2": "help individuals adapt to fast social changes and keep learning throughout life"
+      },
+      "body1": {
+        "focus": "Giải thích câu nói & Luận điểm 1: Học tập hôm nay là nền tảng kiến thức, kỹ năng mở ra cơ hội nghề nghiệp và mức sống tốt hơn",
+        "frame": "Mở: First and foremost, people should recognize that education plays an essential role in opening doors to future career success | Ruột ĐOẠN 1 | Chốt: Clearly, early preparation through education brings undeniable value in modern life.",
+        "point": "A very important point to consider is that this quotation means learning today gives us the key to enter a brighter tomorrow, just like a passport lets travelers cross borders. This means that students who study hard and gain practical skills now will have more job opportunities and improve their living standard later. Another point I would like to make is that education broadens our minds and teaches us discipline, teamwork, and problem-solving. This is because of the fact that people who train diligently in school are more likely to do well in their field and avoid being replaced easily.",
+        "example": "For instance, my brother used to work a low-paid part-time job right after high school. Therefore, he decided to enroll in a computer science degree and study English seriously every evening. As a result, he finally landed a stable job at a technology company and supported our parents well. If he had not prepared through education earlier, he would not have built such a bright future."
+      },
+      "body2": {
+        "focus": "Luận điểm 2: Giáo dục giúp con người thích nghi với công nghệ mới và giữ tinh thần học tập suốt đời (cân bằng bằng cấp với thực hành)",
+        "frame": "Mở: Secondly, there are further arguments in support of the idea that continuous learning helps people keep pace with our fast-changing world | Ruột ĐOẠN 2 | Chốt: It is clear that preparing today through lifelong education plays an important role for both individuals and society.",
+        "point": "In fact, modern science and technology change rapidly every year, so people who stop learning easily fall behind. This happens because when workers refuse to learn new digital skills, it easily leads to lower work performance and fewer promotion chances. In addition, good education is not only about memorizing textbook theory; combining school lessons with real-life internships and self-study makes young people truly ready for tomorrow.",
+        "example": "For example, I was worried about my future career until I joined a practical IT workshop and practiced English every day. For this reason, I got to feel much more confident about entering the job market after graduation. If I had not taken my studies seriously today, I would not have been able to prepare myself for future challenges."
+      },
+      "conclusion": "In conclusion, I strongly agree that education is our passport to the future, mainly because it helps people build strong career skills and adapt smoothly to modern society. Therefore, both individuals and schools should invest steady effort in practical, lifelong learning starting today.",
+      "reusedVocab": [
+        "plays an essential role in",
+        "improve people's living standard",
+        "broaden their mind",
+        "People who train diligently are more likely to do well in their field",
+        "keep pace with the fast-paced development of modern science",
+        "adjust and adapt to the social environment",
+        "real company internships"
+      ],
+      "extraVocab": [
+        "[+] lifelong learning",
+        "[+] brighter tomorrow",
+        "[+] fall behind"
+      ]
+    }
   }
 ]
+
 
