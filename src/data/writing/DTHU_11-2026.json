@@ -506,5 +506,130 @@
         "[+] dry seasons"
       ]
     }
+  },
+  {
+    "STT": "9",
+    "Mã câu hỏi": "dthu11-writing-task1-5",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 29/11/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 1.5: Informal Email Advising a Friend Starting a Job at a Library",
+    "Nội dung chi tiết": "You have received an email from your close friend who is about to start a new job at a library and asks for your advice. Read part of the email:\n\n\"I'm super excited yet a bit nervous because I'm starting my new job at a library next week! Since you have worked in a library before, could you give me some tips on how to communicate well with the library manager? Also, how should I organize and arrange the books neatly, and do you have any other advice for my first week?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-writing-task1-5",
+    "skill": "writing",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế DTHU 29/11/2026 (Chiều)",
+    "title": "Task 1.5: Informal Email Advising a Friend Starting a Job at a Library",
+    "content": "You have received an email from your close friend who is about to start a new job at a library and asks for your advice. Read part of the email:\n\n\"I'm super excited yet a bit nervous because I'm starting my new job at a library next week! Since you have worked in a library before, could you give me some tips on how to communicate well with the library manager? Also, how should I organize and arrange the books neatly, and do you have any other advice for my first week?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:20:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Congratulate Friend + Advise Communicating with Manager + Advise Organizing Library Books",
+      "opening": {
+        "template": "Informal",
+        "fill": "your exciting new library job and some helpful tips for your first week"
+      },
+      "body": [
+        {
+          "requirement": "Congratulate and advise how to communicate with the library manager",
+          "frame": "K. Informal Chunks + G. Suggestion",
+          "answer": "It sounds like a fantastic opportunity that will bring you a lot of valuable experience! Regarding your boss, I believe you should listen carefully, ask polite questions whenever you are unsure, and take clear notes.",
+          "reason": "Showing a positive work attitude and willingness to learn helps you adjust and adapt to the new environment smoothly and earn your manager's trust.",
+          "example": "Life can be quite hectic at first, but greeting your manager warmly every morning and reporting tasks clearly makes everything smoother."
+        },
+        {
+          "requirement": "Advise how to organize and manage the library",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make for managing the shelves: Why don't you group returned books by topic code right away and check the most popular reading sections every afternoon?",
+          "reason": "Breaking tasks into small daily steps prevents books from piling up and keeps the library neat and convenient for busy readers.",
+          "example": "Using the library's computer database to double-check missing titles also saves a lot of searching time."
+        },
+        {
+          "requirement": "Give one extra friendly tip for the first week",
+          "frame": "G. Suggestion + D. Provide Information",
+          "answer": "Also, don't forget to wear comfortable shoes and stay patient when helping visitors look for books.",
+          "reason": "You will likely do a lot of walking between bookshelves, and a friendly smile makes visitors love coming back to the library.",
+          "example": "Let's meet for coffee next weekend so you can tell me all about your first week!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your new job at the library"
+      },
+      "reusedVocab": [
+        "It sounds like a fantastic opportunity that will bring you a lot of valuable experience",
+        "Life can be quite hectic at first, but things always get smoother with time",
+        "There are two suggestions that I would like to make",
+        "adjust and adapt to the social environment",
+        "break large tasks into small daily steps",
+        "don't forget to"
+      ],
+      "extraVocab": [
+        "[+] topic code",
+        "[+] returned books",
+        "[+] library database"
+      ]
+    }
+  },
+  {
+    "STT": "10",
+    "Mã câu hỏi": "dthu11-writing-task2-5",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 29/11/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 2.5: Advantages and Disadvantages of Working from Home",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Thanks to modern technology, working from home has become an increasingly popular choice for many employees and companies around the world.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of working from home. Support your arguments with specific reasons and examples.",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-writing-task2-5",
+    "skill": "writing",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế DTHU 29/11/2026 (Chiều)",
+    "title": "Task 2.5: Advantages and Disadvantages of Working from Home",
+    "content": "Read the following statement:\n\n\"Thanks to modern technology, working from home has become an increasingly popular choice for many employees and companies around the world.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of working from home. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:20:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + Chunks Part 3 (#10, #11, #12 Remote work) + Cụm đa năng (#8, #10)",
+      "intro": {
+        "debai": "working from home",
+        "ld1": "offer flexibility, save commuting time, and improve work-family balance",
+        "ld2": "blur work-life boundaries, cause isolation, and make teamwork harder"
+      },
+      "body1": {
+        "focus": "Advantages: Linh hoạt thời gian, tiết kiệm thời gian & chi phí đi lại, có thêm thời gian cho gia đình",
+        "frame": "Mở: On the one hand, working from home brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make remote work appealing to modern workers.",
+        "point": "A very important point to consider is that remote work offers great flexibility and reduces daily commuting stress. This means that employees save hours stuck in heavy traffic jams, spend less on fuel and office lunches, and make the most of new technology to improve productivity in a quiet home environment. Another point I would like to make is that working remotely helps people reach a healthy balance between work and family time. This is because of the fact that parents can cook fresh meals, take care of young children, and exercise more easily.",
+        "example": "For instance, my brother used to spend two hours commuting in hot weather every day and always came home exhausted. Therefore, he decided to apply for a remote IT position. As a result, he finally had energy to jog every morning and eat warm dinners with our family. If he had not worked from home, he would not have enjoyed such a balanced lifestyle."
+      },
+      "body2": {
+        "focus": "Disadvantages: Mất ranh giới công việc–cuộc sống, cảm giác cô lập và khó phối hợp giao tiếp nhóm",
+        "frame": "Mở: On the other hand, the disadvantages of working from home are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that isolation and weak teamwork can create serious drawbacks if ignored.",
+        "point": "In fact, working from home can blur work-life balance and lead to feelings of isolation. This happens because when employees stay alone in their bedroom all week without face-to-face interaction, it easily leads to loneliness, household distractions, and checking work messages late at night. In addition, online meetings often create challenges in collaboration and communication compared to quick office discussions.",
+        "example": "For example, I was doing a remote internship last summer where slow Wi-Fi and delayed chat replies made a simple group task take twice as long. For this reason, I got to see how much easier teamwork is when colleagues sit in the same room. If I had not experienced remote work myself, I would not have been able to know its hidden pressures."
+      },
+      "conclusion": "In conclusion, working from home brings both pros and cons. While workers enjoy flexibility and saved commuting time, they also face blurred boundaries, loneliness, and teamwork difficulties. Therefore, both employees and companies should consider flexible hybrid schedules and clear working hours to make the most of remote work responsibly.",
+      "reusedVocab": [
+        "Remote work offers flexibility and reduces commuting stress",
+        "may enhance productivity but also create challenges in collaboration and communication",
+        "can blur work-life balance and lead to isolation",
+        "make the most of new technology to improve productivity",
+        "reach a healthy balance between work and family time"
+      ],
+      "extraVocab": [
+        "[+] hybrid schedules",
+        "[+] household distractions",
+        "[+] remote internship"
+      ]
+    }
   }
 ]
+

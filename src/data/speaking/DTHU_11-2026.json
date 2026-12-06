@@ -922,5 +922,91 @@
         "[+] bare minimum"
       ]
     }
+  },
+  {
+    "STT": "14",
+    "Mã câu hỏi": "dthu11-speaking-part3-6",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTHU 29/11/2026 (Chiều)",
+    "Tiêu đề đề bài": "Part 3 - Topic 6: Benefits of Learning a New Language",
+    "Nội dung chi tiết": "Topic: Benefits of learning a new language\nSuggestions:\n- Better career opportunities (cơ hội nghề nghiệp tốt hơn)\n- Broadening cultural knowledge and travel experiences (mở rộng hiểu biết văn hóa và du lịch)\n- Exercising the brain and making international friends (rèn luyện trí não và kết bạn quốc tế)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the biggest challenges people face when learning a new language?\n2. Do you think children should start learning a foreign language early? Why?\n3. How can technology help people learn a new language more effectively?",
+    "Mã trường": "DTHU",
+    "Đợt thi": "11/2026",
+    "id": "dthu11-speaking-part3-6",
+    "skill": "speaking",
+    "school": "DTHU",
+    "batch": "11/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế DTHU 29/11/2026 (Chiều)",
+    "title": "Part 3 - Topic 6: Benefits of Learning a New Language",
+    "content": "Topic: Benefits of learning a new language\nSuggestions:\n- Better career opportunities (cơ hội nghề nghiệp tốt hơn)\n- Broadening cultural knowledge and travel experiences (mở rộng hiểu biết văn hóa và du lịch)\n- Exercising the brain and making international friends (rèn luyện trí não và kết bạn quốc tế)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the biggest challenges people face when learning a new language?\n2. Do you think children should start learning a foreign language early? Why?\n3. How can technology help people learn a new language more effectively?",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:20:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "education",
+      "coreTopic": "the benefits of learning a new language",
+      "mindmapPoints": [
+        {
+          "cue": "Better career opportunities",
+          "wordForm": "Adj+N",
+          "sentence": "Learning a new language brings much better career opportunities.",
+          "expand": "because bilingual workers can apply for international companies, win overseas scholarships, and improve their living standard with higher salaries",
+          "impact": "good for long-term career success and financial stability"
+        },
+        {
+          "cue": "Broadening cultural knowledge and travel experiences",
+          "wordForm": "V",
+          "sentence": "Speaking a foreign language helps people broaden their horizons and enjoy travel more.",
+          "expand": "For example, travellers can talk directly with local residents, read menus easily, and gain a deeper understanding of foreign traditions",
+          "impact": "beneficial to cultural exchange and confident travelling"
+        },
+        {
+          "cue": "Exercising the brain and making international friends",
+          "wordForm": "V",
+          "sentence": "Studying a new language allows our brain to exercise and expands our social network.",
+          "expand": "This is because memorizing vocabulary improves memory and focus, while joining language clubs helps us meet like-minded people worldwide",
+          "impact": "positive effects on mental sharpness and friendships"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are the biggest challenges people face when learning a new language?",
+          "formula": "what",
+          "answer": "There are some common challenges, such as memorizing new vocabulary, mastering pronunciation, and lacking confidence when speaking.",
+          "reason": "Many learners feel shy about making grammar mistakes and do not have a daily environment to practice speaking regularly.",
+          "example": "Vietnamese students often study English grammar for years yet still feel nervous when talking to a foreign tourist."
+        },
+        {
+          "q": "Do you think children should start learning a foreign language early? Why?",
+          "formula": "do you think",
+          "answer": "Yes, I think starting at primary school is great as long as lessons stay fun and light.",
+          "reason": "Young children absorb natural pronunciation much faster than adults and feel less afraid of making mistakes when learning through songs and games.",
+          "example": "My little cousin watches English cartoons for twenty minutes a day and already pronounces simple words very clearly."
+        },
+        {
+          "q": "How can technology help people learn a new language more effectively?",
+          "formula": "should/how",
+          "answer": "I think both learners and schools should make the most of modern AI and language apps.",
+          "reason": "With advanced AI tools, students can practice speaking daily, ask questions anytime, and receive instant feedback on grammar errors at an affordable cost, while teachers guide their motivation.",
+          "example": "Free apps and YouTube channels let busy learners practice listening for fifteen minutes every morning on the bus."
+        }
+      ],
+      "reusedVocab": [
+        "improve people's living standard",
+        "broaden my horizons",
+        "gain a deeper understanding of people, culture, and tradition",
+        "allow their brain to exercise",
+        "meet like-minded people",
+        "with advanced AI tools, students can ask questions anytime, practice English speaking daily, and receive instant feedback on their grammar errors"
+      ],
+      "extraVocab": [
+        "[+] bilingual workers",
+        "[+] overseas scholarships",
+        "[+] natural pronunciation"
+      ]
+    }
   }
 ]
+

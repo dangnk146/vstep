@@ -1,0 +1,148 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "bav12-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế BAV 05/12/2026",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Recommending Accommodation for a Friend's Trip",
+    "Nội dung chi tiết": "Situation: Your friend is planning a holiday trip and asks for your advice on choosing a place to stay. There are three options:\n- Staying at a hotel (thuê khách sạn)\n- Renting a homestay (thuê homestay)\n- Camping outside (cắm trại ngoài trời)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "BAV",
+    "Đợt thi": "12/2026",
+    "id": "bav12-speaking-part2-1",
+    "skill": "speaking",
+    "school": "BAV",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế BAV 05/12/2026",
+    "title": "Part 2 - Situation 1: Recommending Accommodation for a Friend's Trip",
+    "content": "Situation: Your friend is planning a holiday trip and asks for your advice on choosing a place to stay. There are three options:\n- Staying at a hotel (thuê khách sạn)\n- Renting a homestay (thuê homestay)\n- Camping outside (cắm trại ngoài trời)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:20:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My friend is planning a holiday trip and asks for my advice on choosing accommodation among three options: staying at a hotel, renting a homestay, or camping outside.",
+      "chosen": {
+        "option": "Renting a homestay",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable because a homestay offers a warm, cozy space where my friend can cook, relax, and chat comfortably with friendly local hosts without complicated preparation.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Renting a homestay fits comfortably within a reasonable budget while giving my friend an authentic taste of local life and culture.",
+          "reason": "Unlike standard hotels, local hosts often recommend hidden street-food stalls and scenic spots, helping my friend broaden their horizons and save money on accommodation.",
+          "example": "When I stayed at a small homestay in Hoi An last summer, the host lent me a free bicycle and showed me the best local noodle shop in town."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to help my friend forget about work pressure, refresh their mind, and take meaningful photos in a lovely home-like setting."
+      },
+      "rejected": [
+        {
+          "option": "Staying at a hotel",
+          "cheCode": "CHÊ-1",
+          "reason": "Staying at a nice hotel costs too much money, especially during holiday seasons, and the formal atmosphere often feels stiff and less warm than a homestay."
+        },
+        {
+          "option": "Camping outside",
+          "cheCode": "CHÊ-6",
+          "reason": "Sleeping in tents outdoors is inconvenient and can be dangerous, especially when it rains heavily, insects appear, or the temperature drops at night."
+        }
+      ],
+      "reusedVocab": [
+        "fit comfortably within my budget",
+        "broaden my horizons",
+        "forget about work pressure, refresh our minds, and take meaningful photos",
+        "costs too much money, and people often feel stiff",
+        "sleeping in tents outdoors is dangerous, especially when it rains heavily or the temperature drops at night"
+      ],
+      "extraVocab": [
+        "[+] local hosts",
+        "[+] hidden street-food stalls",
+        "[+] home-like setting"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "bav12-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế BAV 05/12/2026",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Benefits of E-books",
+    "Nội dung chi tiết": "Topic: Benefits of e-books\nSuggestions:\n- Time saving (tiết kiệm thời gian)\n- Extensive (kho sách phong phú, đa dạng)\n- Portable (gọn nhẹ, dễ mang theo)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the main disadvantages of reading e-books?\n2. Do you think e-books will completely replace printed books in the future? Why?\n3. How can people combine e-books and printed books in a healthy way?",
+    "Mã trường": "BAV",
+    "Đợt thi": "12/2026",
+    "id": "bav12-speaking-part3-1",
+    "skill": "speaking",
+    "school": "BAV",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế BAV 05/12/2026",
+    "title": "Part 3 - Topic 1: Benefits of E-books",
+    "content": "Topic: Benefits of e-books\nSuggestions:\n- Time saving (tiết kiệm thời gian)\n- Extensive (kho sách phong phú, đa dạng)\n- Portable (gọn nhẹ, dễ mang theo)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the main disadvantages of reading e-books?\n2. Do you think e-books will completely replace printed books in the future? Why?\n3. How can people combine e-books and printed books in a healthy way?",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:20:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "technology",
+      "coreTopic": "the benefits of e-books",
+      "mindmapPoints": [
+        {
+          "cue": "Time saving",
+          "wordForm": "Adj",
+          "sentence": "Reading e-books is extremely time-saving for modern readers.",
+          "expand": "because people can search for and download any book online in seconds without travelling to a bookstore or waiting for delivery",
+          "impact": "good for busy people in modern-day society"
+        },
+        {
+          "cue": "Extensive",
+          "wordForm": "Adj",
+          "sentence": "Digital e-book collections are very extensive.",
+          "expand": "For example, online platforms provide millions of titles across novels, business, and science in many languages at affordable prices",
+          "impact": "beneficial to broadening readers' knowledge and horizons"
+        },
+        {
+          "cue": "Portable",
+          "wordForm": "Adj",
+          "sentence": "E-books are super portable and easy to carry anywhere.",
+          "expand": "This is because hundreds of heavy books fit inside one light smartphone or e-reader when going on trips or commuting by bus",
+          "impact": "positive effects on maintaining a daily reading habit everywhere"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are the main disadvantages of reading e-books?",
+          "formula": "what",
+          "answer": "There are some clear disadvantages, such as blue-light eye strain, battery dependence, and pop-up distractions.",
+          "reason": "Staring at bright phone screens for long periods tires our eyes, and social media notifications easily interrupt deep reading.",
+          "example": "When I read an e-book on my phone late at night, I often end up checking messages instead of finishing a chapter."
+        },
+        {
+          "q": "Do you think e-books will completely replace printed books in the future? Why?",
+          "formula": "do you think",
+          "answer": "No, I don't think e-books will ever completely replace printed books.",
+          "reason": "Printed books in quiet libraries protect our eyes from blue-light strain, need no electricity, and feel more special to collect or give as meaningful gifts.",
+          "example": "Many young readers still love visiting book fairs and building a cozy paper bookshelf in their bedrooms."
+        },
+        {
+          "q": "How can people combine e-books and printed books in a healthy way?",
+          "formula": "should/how",
+          "answer": "I think both individuals and schools should encourage a balanced reading habit.",
+          "reason": "On a personal level, readers should use e-books when travelling or commuting and switch to printed books at night to limit daily screen time. At the same time, schools and libraries can offer both digital catalogs and quiet paper reading spaces.",
+          "example": "Using an e-reader with dark mode on the bus and reading a real novel before bed gives us the best of both worlds."
+        }
+      ],
+      "reusedVocab": [
+        "Digital e-books are easy to carry on trips, but printed books in quiet libraries protect our eyes from blue-light strain",
+        "fast, convenient for busy people in modern-day society",
+        "broaden my horizons",
+        "limiting daily screen time",
+        "I think both individuals and schools have a role to play"
+      ],
+      "extraVocab": [
+        "[+] e-reader",
+        "[+] pop-up distractions",
+        "[+] dark mode"
+      ]
+    }
+  }
+]
+

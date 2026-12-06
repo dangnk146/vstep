@@ -942,8 +942,1161 @@
         "[+] endless short videos"
       ]
     }
+  },
+  {
+    "STT": "16",
+    "Mã câu hỏi": "vlu12-writing-task1-8",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 02/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 1.8: Informal Email Giving Advice on Online Shopping to a Close Friend",
+    "Nội dung chi tiết": "You have received an email from your close friend asking for your opinion and advice about shopping online. Read part of the email:\n\n\"I've never bought anything online before, so I'm still a bit hesitant. Do you think I should shop online? What kinds of items are best to buy online, like books or CDs? Also, what should I do if an item arrives damaged or does not match my expectations?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-8",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 02/12/2026 (Chiều)",
+    "title": "Task 1.8: Informal Email Giving Advice on Online Shopping to a Close Friend",
+    "content": "You have received an email from your close friend asking for your opinion and advice about shopping online. Read part of the email:\n\n\"I've never bought anything online before, so I'm still a bit hesitant. Do you think I should shop online? What kinds of items are best to buy online, like books or CDs? Also, what should I do if an item arrives damaged or does not match my expectations?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:10:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Give Opinion on Online Shopping + Suggest Safe Items + Advise Handling Damaged Goods",
+      "opening": {
+        "template": "Informal",
+        "fill": "my thoughts and practical tips about shopping online safely"
+      },
+      "body": [
+        {
+          "requirement": "Give your opinion on whether your friend should shop online",
+          "frame": "H. Provide Opinion",
+          "answer": "From my point of view, I think that you should definitely give online shopping a try as long as you choose trusted stores.",
+          "reason": "It is fast, convenient for busy people in modern-day society, and lets you compare prices easily so everything fits comfortably within your budget.",
+          "example": "I often order school supplies on Shopee in five minutes instead of riding through crowded city streets."
+        },
+        {
+          "requirement": "Recommend what items are best to buy online",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make for beginners: Why don't you start with standard items like books, CDs, or stationery instead of expensive clothes?",
+          "reason": "Books and CDs have fixed quality and titles, whereas cheap clothes on e-commerce apps often look nothing like the advertised photos.",
+          "example": "Last month, I bought three English grammar books online at a 20% discount and they arrived in perfect condition."
+        },
+        {
+          "requirement": "Advise what to do if an item arrives damaged or not as expected",
+          "frame": "G. Provide Instruction / Suggestion + D. Provide Information",
+          "answer": "To stay on the safe side, I believe you should record a short unboxing video when opening your parcel and request a return or refund immediately on the app if anything is damaged.",
+          "reason": "Clear photo and video proof helps customer service solve the problem quickly without any argument.",
+          "example": "Once I received a cracked mug, sent a photo to the seller, and got a full refund within two days."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "online shopping"
+      },
+      "reusedVocab": [
+        "From my point of view, I think that",
+        "There are two suggestions that I would like to make",
+        "fast, convenient for busy people in modern-day society",
+        "fit comfortably within my budget",
+        "look nothing like the advertised photos",
+        "stay on the safe side",
+        "solve the problem"
+      ],
+      "extraVocab": [
+        "[+] unboxing video",
+        "[+] full refund",
+        "[+] trusted stores"
+      ]
+    }
+  },
+  {
+    "STT": "17",
+    "Mã câu hỏi": "vlu12-writing-task2-9",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 02/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 2.9: Pros and Cons of Using Social Networking Sites",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Social networking sites have transformed how people communicate, work, and entertain themselves every day. However, their rapid growth also raises many concerns.\"\n\nWrite an essay to an educated reader discussing the pros and cons of using social networking sites. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-9",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 02/12/2026 (Chiều)",
+    "title": "Task 2.9: Pros and Cons of Using Social Networking Sites",
+    "content": "Read the following statement:\n\n\"Social networking sites have transformed how people communicate, work, and entertain themselves every day. However, their rapid growth also raises many concerns.\"\n\nWrite an essay to an educated reader discussing the pros and cons of using social networking sites. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:10:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + Mini-essay #3 (Peer Pressure) + Câu luận điểm #11 (An ninh mạng) + Cụm đa năng (#14, #18)",
+      "intro": {
+        "debai": "using social networking sites",
+        "ld1": "connect people quickly and share useful knowledge and business opportunities",
+        "ld2": "cause screen addiction, peer pressure, and personal data risks"
+      },
+      "body1": {
+        "focus": "Pros: Giữ liên lạc tiện lợi không khoảng cách, mở mang kiến thức và hỗ trợ kinh doanh",
+        "frame": "Mở: On the one hand, using social networking sites brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make social networks appealing to modern users.",
+        "point": "A very important point to consider is that social networks offer a fast, convenient way for busy people to stay in touch with relatives and meet like-minded people worldwide. This means that even family members living abroad can video-call, share photos, and encourage each other every day for free. Another point I would like to make is that these platforms broaden our minds and boost economic development by helping small shops advertise products easily. This is because of the fact that both students and small business owners can reach useful study resources or new customers in seconds.",
+        "example": "For instance, my brother opened a small handmade coffee shop last year with a very limited budget. Therefore, he decided to share short brewing videos on Facebook and TikTok to attract local buyers. As a result, he finally gained steady daily orders and built a loyal customer community. If he had not used social networking sites, he would not have grown his shop so quickly."
+      },
+      "body2": {
+        "focus": "Cons: Giảm tương tác trực tiếp, áp lực so sánh và nguy cơ lộ thông tin cá nhân / lừa đảo mạng",
+        "frame": "Mở: On the other hand, the disadvantages of using social networking sites are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that overuse and poor online safety can create serious drawbacks if ignored.",
+        "point": "In fact, spending excessive hours scrolling through Facebook, TikTok, and Instagram reduces real face-to-face interaction and creates heavy peer pressure. This happens because when users compare their daily lives to polished luxury posts online, it easily leads to stress, loneliness, and wasted hours. In addition, sharing private details online or clicking strange links allows cyber criminals to steal bank accounts and personal identities easily.",
+        "example": "For example, I was careless enough to click a fake prize link sent on social media two years ago. For this reason, I got to learn how quickly hackers can lock an account and message friends for money. If I had not changed my password immediately, I would not have been able to protect my personal data."
+      },
+      "conclusion": "In conclusion, social networking sites bring both pros and cons. While users can enjoy fast communication and learning or business opportunities, they also need to handle screen addiction, peer pressure, and cyber safety risks. Therefore, both individuals and tech platforms should promote balanced screen time and stronger privacy protection.",
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "meet like-minded people",
+        "broaden their mind",
+        "boost economic development",
+        "peer pressure",
+        "Sharing private details online or clicking strange links allows cyber criminals to steal bank accounts and personal identities easily",
+        "reduce face-to-face interaction"
+      ],
+      "extraVocab": [
+        "[+] screen addiction",
+        "[+] fake prize link",
+        "[+] privacy protection"
+      ]
+    }
+  },
+  {
+    "STT": "18",
+    "Mã câu hỏi": "vlu12-writing-task1-9",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 3)",
+    "Tiêu đề đề bài": "Task 1.9: Informal Email Replying to a Friend About Upcoming Summer Plans",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend asking about your upcoming summer vacation. Read part of the email:\n\n\"Summer holiday is almost here! What do you usually do during your summer break, and where do you plan to spend it this year? Also, are you going to learn any new skills or hobbies this summer?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-9",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 3)",
+    "title": "Task 1.9: Informal Email Replying to a Friend About Upcoming Summer Plans",
+    "content": "You have received an email from your English-speaking friend asking about your upcoming summer vacation. Read part of the email:\n\n\"Summer holiday is almost here! What do you usually do during your summer break, and where do you plan to spend it this year? Also, are you going to learn any new skills or hobbies this summer?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:10:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Usual Summer Activities + Where to Spend Summer + New Skill to Learn",
+      "opening": {
+        "template": "Informal",
+        "fill": "my upcoming summer vacation plans and the new skill I want to learn"
+      },
+      "body": [
+        {
+          "requirement": "Say what you usually do during summer vacation",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm so happy to hear from you! Usually during the summer break, I spend quality time with my family, play outdoor sports, and read my favorite novels.",
+          "reason": "Having a relaxed summer schedule is advantageous to my mental health because it helps me relieve stress and recharge my batteries after busy final exams.",
+          "example": "Every June, I love swimming in the morning and cooking simple dishes with my mom."
+        },
+        {
+          "requirement": "Explain where you plan to spend your summer this year",
+          "frame": "D. Provide Information",
+          "answer": "I would like to let you know that this year I will spend the first two weeks in my hometown visiting my grandparents, and then take a short beach trip to Da Nang with my friends.",
+          "reason": "Visiting my grandparents strengthens our family bonds, while going to a coastal city lets us enjoy breathtaking beaches and fresh seafood within our budget.",
+          "example": "We already booked a cozy homestay near the sea so we can watch the sunrise together."
+        },
+        {
+          "requirement": "Share whether you plan to learn anything new this summer",
+          "frame": "D. Provide Information + H. Provide Opinion",
+          "answer": "Yes! I am planning to join a beginner guitar class and practice English speaking daily.",
+          "reason": "Learning guitar allows my brain to exercise creatively and helps me meet like-minded people, while better English will broaden my horizons for my future career.",
+          "example": "I plan to practice for thirty minutes every evening so I can play a full song before the new semester starts."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "my summer plans"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "spend quality time with family",
+        "advantageous to my mental health",
+        "recharge my batteries",
+        "Learning guitar allows your brain to exercise creatively",
+        "meet like-minded people",
+        "broaden my horizons"
+      ],
+      "extraVocab": [
+        "[+] summer break",
+        "[+] coastal city",
+        "[+] new semester"
+      ]
+    }
+  },
+  {
+    "STT": "19",
+    "Mã câu hỏi": "vlu12-writing-task2-10",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 3)",
+    "Tiêu đề đề bài": "Task 2.10: Advantages and Disadvantages of Glass Office Buildings",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Nowadays, an increasing number of modern office buildings are designed with large glass walls and windows instead of traditional brick or concrete walls.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of using a lot of glass in office buildings. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-10",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 3)",
+    "title": "Task 2.10: Advantages and Disadvantages of Glass Office Buildings",
+    "content": "Read the following statement:\n\n\"Nowadays, an increasing number of modern office buildings are designed with large glass walls and windows instead of traditional brick or concrete walls.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of using a lot of glass in office buildings. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:10:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + Trục Mental health & Peace/Privacy + Cụm đa năng (#8, #9, #14)",
+      "intro": {
+        "debai": "using large glass walls in modern office buildings",
+        "ld1": "bring natural sunlight, improve workers' mood, and create a modern look",
+        "ld2": "increase indoor heat, energy costs, and reduce personal privacy"
+      },
+      "body1": {
+        "focus": "Advantages: Tận dụng ánh sáng tự nhiên giúp giảm căng thẳng, tăng năng suất và tạo vẻ hiện đại cho văn phòng",
+        "frame": "Mở: On the one hand, glass office buildings bring a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make glass architecture appealing to many companies.",
+        "point": "A very important point to consider is that large glass windows let in plenty of natural daylight, which reduces the need for electric lights during the day and improves workers' mental health. This means that employees can enjoy open city views, feel more energetic, and relieve stress during long office hours. Another point I would like to make is that glass walls make offices look bright, spacious, and professional. This is because of the fact that a clean, modern workspace leaves a strong impression on clients and boosts workplace productivity.",
+        "example": "For instance, my brother used to work in a dark, closed office room where he always felt sleepy and tired. Therefore, his company decided to move to a bright new glass building downtown. As a result, he finally felt refreshed every morning and completed his tasks much faster. If he had not worked in a naturally lit office, he would not have enjoyed his job so much."
+      },
+      "body2": {
+        "focus": "Disadvantages: Hấp thụ nhiệt gây nóng tốn điện điều hòa, chi phí lau dọn/bảo trì cao và giảm sự riêng tư",
+        "frame": "Mở: On the other hand, the disadvantages of glass office buildings are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that high energy costs and privacy issues can create serious drawbacks if ignored.",
+        "point": "In fact, glass buildings trap strong sunlight heat in hot tropical cities, which forces offices to run air conditioners at maximum power all day. This happens because when indoor temperatures rise quickly, it easily leads to high electricity bills and greater energy waste. In addition, transparent glass walls cost a great deal of money to clean and repair, and they reduce personal privacy while bright glare on computer screens can distract staff.",
+        "example": "For example, many office workers in Ho Chi Minh City often have to pull down heavy blinds every afternoon because direct sun glare through glass walls makes their desks boiling hot. If building designers ignore heat control, glass offices will waste huge amounts of energy."
+      },
+      "conclusion": "In conclusion, using a lot of glass in office buildings brings both pros and cons. While natural light and modern design improve mood and productivity, high cooling costs, maintenance, and glare remain real challenges. Therefore, companies and architects should use heat-resistant glass and smart shading to enjoy the benefits responsibly.",
+      "reusedVocab": [
+        "advantageous to my mental health",
+        "feel more energetic",
+        "can relieve stress",
+        "improve productivity",
+        "costs a great deal of money, time, and effort",
+        "lose personal privacy",
+        "boiling-hot"
+      ],
+      "extraVocab": [
+        "[+] natural daylight",
+        "[+] sun glare",
+        "[+] heat-resistant glass"
+      ]
+    }
+  },
+  {
+    "STT": "20",
+    "Mã câu hỏi": "vlu12-writing-task1-10",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 4)",
+    "Tiêu đề đề bài": "Task 1.10: Informal Email Replying to Your Brother About Your Birthday Party and Gift",
+    "Nội dung chi tiết": "You have received an email from your older brother who wants to organize a birthday party for you. Read part of his email:\n\n\"Your birthday is coming up next week, and I really want to throw a nice party for you! Where would you like to hold the party, and what date and time work best for you? Also, what birthday gift would you like me to get you this year?\"\n\nWrite an informal email responding to your brother.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-10",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 4)",
+    "title": "Task 1.10: Informal Email Replying to Your Brother About Your Birthday Party and Gift",
+    "content": "You have received an email from your older brother who wants to organize a birthday party for you. Read part of his email:\n\n\"Your birthday is coming up next week, and I really want to throw a nice party for you! Where would you like to hold the party, and what date and time work best for you? Also, what birthday gift would you like me to get you this year?\"\n\nWrite an informal email responding to your brother.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:10:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Suggest Party Venue + Confirm Date & Time + Tell Desired Birthday Gift",
+      "opening": {
+        "template": "Informal",
+        "fill": "my upcoming birthday party plans and the gift I would like"
+      },
+      "body": [
+        {
+          "requirement": "Suggest where to hold the birthday party",
+          "frame": "A. Câu dẫn cảm xúc + G. Suggestion",
+          "answer": "I'm so happy to hear that you want to organize my birthday party! Why don't we celebrate right at our family house instead of booking a noisy restaurant?",
+          "reason": "Celebrating at home offers a quiet, cozy environment where our family and close friends can share good food, talk comfortably, and save money.",
+          "example": "We can cook a big pot of seafood hotpot together and decorate the living room with simple balloons."
+        },
+        {
+          "requirement": "Confirm the best date and time for the party",
+          "frame": "D. Provide Information",
+          "answer": "I would like to let you know that Saturday evening at 6:30 PM works best for me.",
+          "reason": "On Saturday night, neither of us has to worry about work or early morning classes, so everyone can relax and enjoy the party freely.",
+          "example": "I will also finish my university group assignment on Friday so I will be completely free to help you shop for food."
+        },
+        {
+          "requirement": "Tell your brother what birthday gift you would like",
+          "frame": "H. Provide Opinion + D. Provide Information",
+          "answer": "You really don't need to buy anything expensive, but if you insist, I would love a simple pair of running shoes or a good English novel.",
+          "reason": "Running shoes will help me keep fit and stay healthy every morning, and they are practical items that I can use every day.",
+          "example": "My old sneakers are almost worn out, so a comfortable new pair in blue or white would be a wonderful keepsake from you."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "my birthday party"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "Why don't we",
+        "I would like to let you know that",
+        "quiet, cozy environment",
+        "keep fit and stay healthy",
+        "a warm and meaningful keepsake"
+      ],
+      "extraVocab": [
+        "[+] seafood hotpot",
+        "[+] worn out",
+        "[+] running shoes"
+      ]
+    }
+  },
+  {
+    "STT": "21",
+    "Mã câu hỏi": "vlu12-writing-task2-11",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 4)",
+    "Tiêu đề đề bài": "Task 2.11: Pros and Cons of Moving from Big Cities to the Countryside",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In recent years, an increasing number of people have decided to leave busy big cities and move to the countryside in search of a different lifestyle.\"\n\nWrite an essay to an educated reader discussing the pros and cons of moving from big cities to the countryside. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-11",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 4)",
+    "title": "Task 2.11: Pros and Cons of Moving from Big Cities to the Countryside",
+    "content": "Read the following statement:\n\n\"In recent years, an increasing number of people have decided to leave busy big cities and move to the countryside in search of a different lifestyle.\"\n\nWrite an essay to an educated reader discussing the pros and cons of moving from big cities to the countryside. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:10:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + Bộ đề 2 (City vs Countryside) + Trục Peace & Privacy + Mẫu A-R-E #1 (Fresh food)",
+      "intro": {
+        "debai": "moving from big cities to the countryside",
+        "ld1": "enjoy fresh air, lower living costs, and a peaceful lifestyle",
+        "ld2": "face limited job opportunities and fewer modern schools or hospitals"
+      },
+      "body1": {
+        "focus": "Pros: Không khí trong lành, không gian yên tĩnh, thực phẩm sạch và chi phí sinh hoạt thấp hơn",
+        "frame": "Mở: On the one hand, moving to the countryside brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make rural life appealing to many tired city dwellers.",
+        "point": "A very important point to consider is that living in a peaceful rural area is great for both physical and mental health. This means that people can breathe clean fresh air, eat fresh local vegetables, and escape crowded, noisy city streets that cause daily stress. Another point I would like to make is that housing and daily living expenses in the countryside are much lower than in big cities. This is because of the fact that families can afford larger houses with gardens and reach a healthier balance between work and family time.",
+        "example": "For instance, my brother used to pay high rent for a tiny noisy apartment in Ho Chi Minh City and felt exhausted every evening. Therefore, he decided to switch to remote work and move to a quiet town in Lam Dong. As a result, he finally planted a small vegetable garden, slept deeply, and saved half of his monthly salary. If he had not moved to the countryside, he would not have improved his health and happiness so much."
+      },
+      "body2": {
+        "focus": "Cons: Ít cơ hội việc làm lương cao, thiếu bệnh viện/trường học hiện đại và ít dịch vụ giải trí",
+        "frame": "Mở: On the other hand, the disadvantages of moving to the countryside are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that limited career paths and public services can create serious challenges.",
+        "point": "In fact, rural areas offer far fewer well-paid job opportunities and career promotion paths than major economic hubs. This happens because when big companies and modern offices are mostly located in cities, young professionals who move away easily struggle to find stable work or grow their income. In addition, small towns often lack state-of-the-art hospitals, quality international schools, and convenient entertainment facilities.",
+        "example": "For example, I was visiting my aunt in a small rural village when my cousin had a sudden toothache late at night. For this reason, I got to see how stressful it was to drive forty kilometers just to reach a proper clinic. If I had not experienced that situation, I would not have been able to know how inconvenient limited healthcare services can be."
+      },
+      "conclusion": "In conclusion, moving from big cities to the countryside brings both pros and cons. While people can enjoy clean air, lower costs, and inner peace, they also need to handle fewer job choices and weaker public services. Therefore, individuals should plan their remote income carefully while governments should invest more in rural hospitals, schools, and internet infrastructure.",
+      "reusedVocab": [
+        "peaceful rural area",
+        "higher living expenses",
+        "limited job opportunities",
+        "lack of services",
+        "crowded, noisy public venues",
+        "reach a healthy balance between work and family time",
+        "state-of-the-art facilities"
+      ],
+      "extraVocab": [
+        "[+] city dwellers",
+        "[+] remote work",
+        "[+] healthcare services"
+      ]
+    }
+  },
+  {
+    "STT": "22",
+    "Mã câu hỏi": "vlu12-writing-task1-11",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 5)",
+    "Tiêu đề đề bài": "Task 1.11: Formal Email from Language Center Director to a Mother Inquiring About a Kids' English Course",
+    "Nội dung chi tiết": "You are the director of an English language center. You have received an email from a mother asking about an English course for her 7-year-old daughter who has never learned English before. Write a formal email replying to her. In your email, you should:\n- State how long the course lasts and how many sessions there are per week.\n- Describe the main learning activities included in the course.\n- Recommend the most suitable class level for her 7-year-old beginner daughter.\n- Give extra helpful information about your center's facilities or support services.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-11",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 5)",
+    "title": "Task 1.11: Formal Email from Language Center Director to a Mother Inquiring About a Kids' English Course",
+    "content": "You are the director of an English language center. You have received an email from a mother asking about an English course for her 7-year-old daughter who has never learned English before. Write a formal email replying to her. In your email, you should:\n- State how long the course lasts and how many sessions there are per week.\n- Describe the main learning activities included in the course.\n- Recommend the most suitable class level for her 7-year-old beginner daughter.\n- Give extra helpful information about your center's facilities or support services.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:10:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Formal",
+      "purpose": "Reply to Parent Inquiry (Duration & Schedule + Activities + Recommended Class + Extra Center Services)",
+      "opening": {
+        "template": "Formal",
+        "fill": "provide detailed information regarding our English courses for your 7-year-old daughter"
+      },
+      "body": [
+        {
+          "requirement": "State course duration and weekly schedule",
+          "frame": "I. [Formal] Thư Trả lời Thông tin",
+          "answer": "First of all, I would like to inform you that each level of our Young Learners course lasts for 12 weeks, with two 90-minute sessions per week on either weekday evenings or weekends.",
+          "reason": "This flexible schedule fits comfortably within busy family routines without putting too much study pressure on young children.",
+          "example": "Parents can choose Tuesday–Thursday evenings from 6:00 PM to 7:30 PM, or Saturday–Sunday mornings."
+        },
+        {
+          "requirement": "Describe activities included in the course",
+          "frame": "I. [Formal] Thư Trả lời Thông tin",
+          "answer": "Regarding the classroom activities, our lessons combine interactive games, English songs, storytelling, drawing, and simple speaking practice.",
+          "reason": "Learning through fun activities allows children's brains to exercise naturally and helps them feel confident speaking English from the very first week.",
+          "example": "Every Friday, students join a short role-play corner to practice greetings and daily vocabulary with friendly teachers."
+        },
+        {
+          "requirement": "Recommend the suitable class for a 7-year-old beginner",
+          "frame": "I. [Formal] Thư Trả lời Thông tin + G. Suggestion",
+          "answer": "As to your next concern, since your daughter is 7 years old and completely new to English, I believe she should start with our 'Starters Foundation' class.",
+          "reason": "This class has a maximum of 12 students so teachers can give clear guidance and personal care to every child.",
+          "example": "Students begin with the alphabet, basic phonics, colors, and simple family words at a gentle pace."
+        },
+        {
+          "requirement": "Provide extra helpful info about center facilities and support",
+          "frame": "I. [Formal] Thư Trả lời Thông tin + D. Provide Information",
+          "answer": "Regarding additional support at our center, please be advised that all classrooms are equipped with state-of-the-art facilities and modern teaching tools, and we offer a free trial lesson plus weekly progress reports for parents.",
+          "reason": "These services help parents stay updated on their child's learning and ensure a safe, inspiring environment.",
+          "example": "We also have a bright mini-library where children can read colorful English picture books before class."
+        }
+      ],
+      "closing": {
+        "template": "Formal",
+        "topic": "our English courses for your daughter"
+      },
+      "reusedVocab": [
+        "First of all, I would like to inform you that",
+        "Regarding",
+        "As to your next concern",
+        "Please be advised that",
+        "be equipped with state-of-the-art facilities and modern teaching tools",
+        "allow their brain to exercise",
+        "fit comfortably within my budget and daily routine"
+      ],
+      "extraVocab": [
+        "[+] Young Learners course",
+        "[+] free trial lesson",
+        "[+] progress reports"
+      ]
+    }
+  },
+  {
+    "STT": "23",
+    "Mã câu hỏi": "vlu12-writing-task2-12",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 5)",
+    "Tiêu đề đề bài": "Task 2.12: The Importance of People's Connection During Natural Disasters",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"When natural disasters such as storms, floods, or earthquakes strike, strong connections and cooperation among people become more vital than ever.\"\n\nWrite an essay to an educated reader discussing the importance of people's connection during natural disasters. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-12",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Sáng - Ca 5)",
+    "title": "Task 2.12: The Importance of People's Connection During Natural Disasters",
+    "content": "Read the following statement:\n\n\"When natural disasters such as storms, floods, or earthquakes strike, strong connections and cooperation among people become more vital than ever.\"\n\nWrite an essay to an educated reader discussing the importance of people's connection during natural disasters. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:10:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Agree or Disagree",
+      "reusedSource": "Dạng 2 (Benefits / Importance) + Ruột ĐOẠN 1 & ĐOẠN 2 + Cụm đa năng (#1, #2, #3, #23) + Khung B (Citizens & Local authorities)",
+      "intro": {
+        "debai": "strong connections among people during natural disasters",
+        "ld1": "save lives through fast practical rescue and essential supplies",
+        "ld2": "provide emotional comfort and speed up post-disaster community recovery"
+      },
+      "body1": {
+        "focus": "Luận điểm 1: Cứu hộ kịp thời, chia sẻ lương thực, nước sạch và chỗ trú an toàn khi thiên tai ập đến",
+        "frame": "Mở: First and foremost, people should recognize that close human connection plays an essential role in saving lives and meeting urgent needs during disasters | Ruột ĐOẠN 1 | Chốt: Clearly, practical mutual support brings undeniable value in emergency situations.",
+        "point": "A very important point to consider is that neighbors and local volunteers are often the very first people able to help before official rescue teams arrive. This means that connected communities can quickly share flood warnings, carry elderly residents to higher ground, and provide clean water, food, and dry clothes. Another point I would like to make is that digital networks and charity groups help collect donations from across the whole country rapidly. This is because of the fact that when thousands of citizens make even a small contribution together, they can solve urgent supply shortages much faster.",
+        "example": "For instance, in many central provinces of Vietnam during severe typhoon floods, local neighbors immediately opened their two-story houses to shelter families whose homes were underwater. As a result, hundreds of children and elderly people stayed safe and received hot meals until the water went down."
+      },
+      "body2": {
+        "focus": "Luận điểm 2: Nâng đỡ tinh thần vượt qua nỗi sợ mất mát và chung tay dọn dẹp, khôi phục cuộc sống sau bão lũ",
+        "frame": "Mở: Secondly, there are further arguments in support of the idea that community solidarity heals mental stress and speeds up recovery after disasters | Ruột ĐOẠN 2 | Chốt: It is clear that emotional care and teamwork play an important role in rebuilding normal life.",
+        "point": "In fact, losing a home or crops causes deep fear and sadness, and knowing that others care builds a strong sense of belonging and hope. This happens because when victims receive kind words and face-to-face support from friends and volunteers, they feel less lonely and find strength to start again. In addition, rebuilding muddy roads, schools, and houses requires steady teamwork from both local residents and authorities.",
+        "example": "For example, many university students and local citizens often join weekend clean-up teams right after a storm to repair flooded classrooms and donate notebooks so children can return to school within days."
+      },
+      "conclusion": "In conclusion, I strongly believe that connection among people is vital during natural disasters, mainly because it saves lives through quick practical help and heals communities through emotional support and teamwork. Therefore, both citizens and local authorities should continuously strengthen community spirit and disaster readiness every day.",
+      "reusedVocab": [
+        "plays an essential role in",
+        "make a contribution to",
+        "solve the problem",
+        "build a strong sense of belonging and help us truly understand each other through face-to-face interaction",
+        "local authorities and communities",
+        "With steady effort from both sides"
+      ],
+      "extraVocab": [
+        "[+] rescue teams",
+        "[+] community solidarity",
+        "[+] flood warnings"
+      ]
+    }
+  },
+  {
+    "STT": "24",
+    "Mã câu hỏi": "vlu12-writing-task1-12",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 1)",
+    "Tiêu đề đề bài": "Task 1.12: Informal Email Replying to a Classmate About Taking the Train, Food, and Evening Plans",
+    "Nội dung chi tiết": "You have received an email from your English classmate about your upcoming visit to their city. Read part of the email below:\n\n\"I'm really sorry that I won't be able to pick you up at the airport because my exam schedule has changed. I suggest taking a train from the airport to the city centre. Would that be OK with you? We can meet in the city centre and find a small café on a quiet street to have something to eat. What kind of food would you like to try? I also think we should go out in the evening. Is there anything in particular you would like to do? I'm looking forward to seeing you!\"\n\nWrite an informal email responding to your classmate.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-12",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 1)",
+    "title": "Task 1.12: Informal Email Replying to a Classmate About Taking the Train, Food, and Evening Plans",
+    "content": "You have received an email from your English classmate about your upcoming visit to their city. Read part of the email below:\n\n\"I'm really sorry that I won't be able to pick you up at the airport because my exam schedule has changed. I suggest taking a train from the airport to the city centre. Would that be OK with you? We can meet in the city centre and find a small café on a quiet street to have something to eat. What kind of food would you like to try? I also think we should go out in the evening. Is there anything in particular you would like to do? I'm looking forward to seeing you!\"\n\nWrite an informal email responding to your classmate.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:10:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Accept Airport Train Suggestion + Choose Food to Try + Suggest Evening Activity",
+      "opening": {
+        "template": "Informal",
+        "fill": "my arrival by train and our meetup plans in your city"
+      },
+      "body": [
+        {
+          "requirement": "Respond warmly to the exam change and agree to take the train from the airport",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "Please don't worry at all about picking me up—your exam comes first, and I wish you the best of luck! Taking the airport train to the city centre is totally fine with me.",
+          "reason": "Public trains are cheap, fast, and stress-free, so I can relax and enjoy the city view on my way in.",
+          "example": "Just send me the name of the central station where we should meet, and I will text you as soon as my flight lands."
+        },
+        {
+          "requirement": "Say what kind of food you would like to try at the quiet café",
+          "frame": "H. Provide Opinion + D. Provide Information",
+          "answer": "Meeting at a small café on a quiet street sounds wonderful! I would love to try your city's traditional local dishes or homemade pastries with a cup of hot tea.",
+          "reason": "A quiet, cozy environment lets us catch up comfortably without loud noise, and trying local food helps me gain a deeper understanding of your culture.",
+          "example": "I am not a picky eater at all, so I am happy to try whichever local specialty you recommend most."
+        },
+        {
+          "requirement": "Suggest what you would like to do in the evening",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "For the evening, why don't we take a relaxing walk along the riverfront or visit a lively night market and listen to some live street music?",
+          "reason": "It is a fun, affordable way to explore the city atmosphere, relieve travel fatigue, and take nice photos together.",
+          "example": "After a long flight, a gentle evening stroll sounds much better than going to a loud club."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "my upcoming visit to your city"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "Why don't we",
+        "cheap and convenient",
+        "stress-free travel",
+        "quiet, cozy environment",
+        "gain a deeper understanding of culture",
+        "can relieve stress and reduce fatigue"
+      ],
+      "extraVocab": [
+        "[+] central station",
+        "[+] picky eater",
+        "[+] evening stroll"
+      ]
+    }
+  },
+  {
+    "STT": "25",
+    "Mã câu hỏi": "vlu12-writing-task2-13",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 1)",
+    "Tiêu đề đề bài": "Task 2.13: Consumer Behaviour — Buying the Same Products or Clothes as Friends",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Nowadays, many people tend to buy the same products or clothes as their friends.\"\n\nWrite an essay to an educated reader discussing this trend, including its main reasons and impacts. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-13",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 1)",
+    "title": "Task 2.13: Consumer Behaviour — Buying the Same Products or Clothes as Friends",
+    "content": "Read the following statement:\n\n\"Nowadays, many people tend to buy the same products or clothes as their friends.\"\n\nWrite an essay to an educated reader discussing this trend, including its main reasons and impacts. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:10:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Effects",
+      "reusedSource": "Dạng 4 (Causes–Effects) + Ruột ĐOẠN 1 & ĐOẠN 2 + Mini-essay #3 (Peer Pressure) + Câu luận điểm #10 (Mua sắm) + Cụm đa năng (#21, #23)",
+      "intro": {
+        "debai": "people buying the same products or clothes as their friends",
+        "ld1": "peer pressure, trust in friends' reviews, and the desire to fit in",
+        "ld2": "wasting money on unnecessary items and losing personal style"
+      },
+      "body1": {
+        "focus": "Causes: Muốn hòa nhập nhóm bạn, tin tưởng đánh giá thật từ bạn bè và áp lực đồng trang lứa trên mạng xã hội",
+        "frame": "Mở: First and foremost, there are several major causes leading to people buying the same items as their friends | Ruột ĐOẠN 1 | Chốt: Clearly, social trust and the wish to fit in are the key causes of this shopping habit.",
+        "point": "A very important point to consider is that buyers naturally trust their friends' real experience more than online advertisements. This means that when a friend recommends a good pair of sneakers or a phone, people buy the same one to stay on the safe side and save searching time. Another point I would like to make is that peer pressure and the desire for a strong sense of belonging push young people to copy group fashion trends. This is because of the fact that seeing friends post stylish clothes on Facebook or TikTok makes many people feel insecure if they do not own similar items.",
+        "example": "For instance, my brother noticed three of his classmates wearing the same trending sports jacket last winter. Therefore, he decided to order the exact same brand online so he would feel trendy and fit in with his group. As a result, he felt confident at first, even though he already owned two warm jackets."
+      },
+      "body2": {
+        "focus": "Effects: Lãng phí tiền bạc vượt ngân sách, tạo rác thải tiêu dùng và đánh mất cá tính riêng",
+        "frame": "Mở: Secondly, there are several serious effects of following friends' shopping choices blindly | Ruột ĐOẠN 2 | Chốt: It is clear that copying others without considering personal needs cannot be overlooked.",
+        "point": "In fact, trying to match friends' luxury clothes or phones costs a great deal of money and easily breaks a student's monthly budget. This happens because when people buy expensive items just to impress others, it easily leads to financial stress, regret, and closets full of unused clothes. In addition, wearing identical products reduces personal creativity and encourages fast-fashion waste that harms the environment.",
+        "example": "For example, I was tempted to buy a pricey pair of branded shoes just because my best friend loved them. For this reason, I got to spend nearly my whole month's allowance and later realized the shoes did not even fit my feet comfortably. If I had not learned from that mistake, I would not have been able to know the value of smart, independent shopping."
+      },
+      "conclusion": "In conclusion, buying the same products as friends is closely linked to peer pressure and trusted word-of-mouth, and can lead to overspending and loss of individuality. Therefore, consumers should consider their real needs and personal budget carefully instead of copying every trend.",
+      "reusedVocab": [
+        "stay on the safe side",
+        "peer pressure",
+        "build a strong sense of belonging",
+        "feel insecure and try hard to compete with them",
+        "costs a great deal of money",
+        "fit comfortably within my budget"
+      ],
+      "extraVocab": [
+        "[+] fit in with a group",
+        "[+] overspending",
+        "[+] word-of-mouth"
+      ]
+    }
+  },
+  {
+    "STT": "26",
+    "Mã câu hỏi": "vlu12-writing-task1-13",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Task 1.13: Informal Email Advising a Returning Friend on Accommodation, Souvenirs, and Places to Visit in Vietnam",
+    "Nội dung chi tiết": "You have received an email from your close friend who is planning to come back to Vietnam for another holiday soon. Read part of the email:\n\n\"I'm so excited to return to Vietnam next month! Could you recommend a good place to stay during my trip? Also, what interesting places should I visit this time, and what meaningful Vietnamese souvenirs should I buy for my family back home?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-13",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 2)",
+    "title": "Task 1.13: Informal Email Advising a Returning Friend on Accommodation, Souvenirs, and Places to Visit in Vietnam",
+    "content": "You have received an email from your close friend who is planning to come back to Vietnam for another holiday soon. Read part of the email:\n\n\"I'm so excited to return to Vietnam next month! Could you recommend a good place to stay during my trip? Also, what interesting places should I visit this time, and what meaningful Vietnamese souvenirs should I buy for my family back home?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:10:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Recommend Accommodation + Places to Visit + Meaningful Souvenirs in Vietnam",
+      "opening": {
+        "template": "Informal",
+        "fill": "your exciting return trip to Vietnam, including places to stay, sights to see, and great souvenirs"
+      },
+      "body": [
+        {
+          "requirement": "Recommend a good place to stay",
+          "frame": "K. Informal Chunks + G. Suggestion",
+          "answer": "I am genuinely thrilled to hear that you are coming back to Vietnam! For accommodation, why don't you rent a cozy local homestay in the city center instead of an expensive hotel?",
+          "reason": "A homestay fits comfortably within your budget, offers a warm, quiet environment, and lets you chat with friendly local hosts.",
+          "example": "I know a clean boutique homestay near Ben Thanh Market that is very convenient for walking and trying street food."
+        },
+        {
+          "requirement": "Recommend interesting places to visit",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make for sightseeing: I believe you should visit Da Lat for cool mountain air and Ninh Binh for breathtaking river scenery.",
+          "reason": "Both destinations help you relieve stress, recharge your batteries, and gain a deeper understanding of Vietnam's diverse nature and culture.",
+          "example": "Don't forget to pack a light jacket for Da Lat and comfortable walking shoes for exploring ancient temples."
+        },
+        {
+          "requirement": "Suggest meaningful Vietnamese souvenirs to buy for family",
+          "frame": "G. Suggestion + D. Provide Information",
+          "answer": "When it comes to souvenirs, you certainly shouldn't miss Vietnamese roasted coffee, silk scarves, or hand-painted ceramic cups.",
+          "reason": "They are easy to find in local shops, lightweight for your suitcase, and serve as warm keepsakes that remind your family of Vietnamese culture.",
+          "example": "I can take you to a reliable local craft market so you get authentic quality at fair prices."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your return trip to Vietnam"
+      },
+      "reusedVocab": [
+        "I am genuinely thrilled to hear that you are planning to visit",
+        "There are two suggestions that I would like to make",
+        "fit comfortably within my budget",
+        "breathtaking",
+        "recharge my batteries",
+        "When it comes to ... you certainly shouldn't miss",
+        "easy to find in local shops",
+        "warm and meaningful keepsake"
+      ],
+      "extraVocab": [
+        "[+] roasted coffee",
+        "[+] silk scarves",
+        "[+] craft market"
+      ]
+    }
+  },
+  {
+    "STT": "27",
+    "Mã câu hỏi": "vlu12-writing-task2-14",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Task 2.14: Fast Fashion, Carbon Emissions, and Solutions to Protect the Environment",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"The fast fashion industry has a huge negative impact on the environment because it releases a massive amount of CO2 and creates tons of clothing waste every year.\"\n\nWrite an essay to an educated reader discussing this environmental problem and giving practical advice on how people and organizations can solve it. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-14",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 2)",
+    "title": "Task 2.14: Fast Fashion, Carbon Emissions, and Solutions to Protect the Environment",
+    "content": "Read the following statement:\n\n\"The fast fashion industry has a huge negative impact on the environment because it releases a massive amount of CO2 and creates tons of clothing waste every year.\"\n\nWrite an essay to an educated reader discussing this environmental problem and giving practical advice on how people and organizations can solve it. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:10:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Effects–Solutions) + Ruột ĐOẠN 1 + Ruột Solutions + Khung B (Practical Solution) + Cụm đa năng (#11, #13) + Mini-essay #6 (CO2/Global warming)",
+      "intro": {
+        "debai": "environmental damage and CO2 emissions caused by the fast fashion industry",
+        "ld1": "massive carbon emissions, water pollution, and mountains of textile waste",
+        "ld2": "smart consumer shopping habits and stricter green rules for clothing companies"
+      },
+      "body1": {
+        "focus": "Effects / Problem: Sản xuất quần áo giá rẻ ồ ạt thải lượng lớn CO2, lãng phí nước sạch và chất đầy rác thải vải",
+        "frame": "Mở: First and foremost, the fast fashion industry leads to several serious negative effects on our environment | Ruột ĐOẠN 1 | Chốt: Clearly, these are the key environmental impacts of fast fashion.",
+        "point": "A very important point to consider is that producing cheap, trendy clothes every week burns huge amounts of fossil fuels and releases harmful CO2 emissions, accelerating global warming. This means that factories and international shipping planes pollute the air nonstop just to keep up with short-lived fashion trends. Another point I would like to make is that dyeing synthetic fabrics wastes clean water and leaves millions of low-quality shirts thrown away after only a few wears. This is because of the fact that cheap clothing tears quickly and ends up filling landfills for decades.",
+        "example": "For instance, in many big cities today, shoppers buy dozens of cheap trendy outfits online every season and throw away bags of barely worn clothes every year. As a result, textile waste and factory carbon emissions continue to damage rivers and air quality."
+      },
+      "body2": {
+        "focus": "Solutions: Người tiêu dùng mua ít nhưng bền, tái sử dụng/trao đổi quần áo + chính phủ và nhãn hàng áp dụng quy định xanh",
+        "frame": "Mở: In order to resolve such problems, both individuals and organizations should take practical measures | Ruột Solutions | Chốt: With steady effort from both sides, pollution from fast fashion can be reduced step by step.",
+        "point": "One primary solution would be that individuals should buy fewer, durable clothes, donate or swap old outfits instead of throwing them away, and choose second-hand shops when possible. In addition, governments and clothing brands need to enforce stricter rules on factory CO2 emissions, promote recycled fabrics, and run clear public awareness campaigns. Above all, education plays a key role in tackling this issue, because shoppers need to be aware of environmental impacts so that they can make responsible buying choices.",
+        "example": "For example, several student clubs at my university organize monthly second-hand clothing fairs where young people exchange clean outfits for free, saving both money and the environment."
+      },
+      "conclusion": "In conclusion, fast fashion is closely linked to severe carbon emissions and textile waste, and requires practical steps such as mindful buying habits and cleaner production rules. Therefore, both citizens and local authorities need to take steady, practical actions to protect our green planet in the long run.",
+      "reusedVocab": [
+        "should be involved in environmental protection",
+        "raise the public's awareness",
+        "carbon emissions",
+        "global warming",
+        "local authorities and communities",
+        "With steady effort from both sides",
+        "making responsible choices"
+      ],
+      "extraVocab": [
+        "[+] fast fashion",
+        "[+] textile waste",
+        "[+] second-hand shops"
+      ]
+    }
+  },
+  {
+    "STT": "28",
+    "Mã câu hỏi": "vlu12-writing-task1-14",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 06/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 1.14: Informal Email Replying to a Friend About Your Favorite Sport and Summer Sport Advice",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend asking about sports. Read part of the email:\n\n\"I'm thinking of being more active this summer! What is your favorite sport? Do you actually play it regularly, or do you just prefer watching it on TV? Also, could you recommend a fun and easy sport I should try during the summer holiday?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-14",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 06/12/2026 (Chiều)",
+    "title": "Task 1.14: Informal Email Replying to a Friend About Your Favorite Sport and Summer Sport Advice",
+    "content": "You have received an email from your English-speaking friend asking about sports. Read part of the email:\n\n\"I'm thinking of being more active this summer! What is your favorite sport? Do you actually play it regularly, or do you just prefer watching it on TV? Also, could you recommend a fun and easy sport I should try during the summer holiday?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:10:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Favorite Sport + Playing vs Watching on TV + Recommend a Summer Sport",
+      "opening": {
+        "template": "Informal",
+        "fill": "my favorite sport and a great sport you should try this summer"
+      },
+      "body": [
+        {
+          "requirement": "Share your favorite sport",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear that you want to be more active this summer! I would like to let you know that my favorite sport is badminton.",
+          "reason": "It is affordable, easy to start right away, and beneficial to my physical health because it helps me keep fit and feel energetic.",
+          "example": "You only need two rackets and a shuttlecock to have a great match in any park or local court."
+        },
+        {
+          "requirement": "Explain whether you play it or just watch it on TV",
+          "frame": "D. Provide Information + H. Provide Opinion",
+          "answer": "I definitely prefer playing it myself twice a week rather than just watching sports on TV, although I still enjoy watching big football matches with my family.",
+          "reason": "Playing actively strengthens my immune system, relieves study stress, and helps me meet like-minded people.",
+          "example": "Every Sunday morning, my friends and I play doubles for two hours and always leave feeling refreshed."
+        },
+        {
+          "requirement": "Recommend a sport for your friend to try during the summer",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "For the boiling-hot summer holiday, why don't you try swimming at a local pool?",
+          "reason": "Swimming cools you down in summer heat, exercises your whole body safely, and makes you feel relaxed and peaceful.",
+          "example": "Going to the pool three afternoons a week is super fun, and we can even go together when I visit!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "playing sports this summer"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "Why don't you",
+        "beneficial to my physical health",
+        "keep fit and stay healthy",
+        "strengthen my immune system",
+        "meet like-minded people",
+        "boiling-hot"
+      ],
+      "extraVocab": [
+        "[+] shuttlecock",
+        "[+] local pool",
+        "[+] play doubles"
+      ]
+    }
+  },
+  {
+    "STT": "29",
+    "Mã câu hỏi": "vlu12-writing-task2-15",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 06/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 2.15: Practical Measures to Save Fresh Air and Reduce Air Pollution",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Air quality in many modern cities is getting worse every year due to heavy traffic, factory smoke, and disappearing green spaces.\"\n\nWrite an essay to an educated reader discussing practical measures that individuals and governments can take to save fresh air and protect air quality. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-15",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 06/12/2026 (Chiều)",
+    "title": "Task 2.15: Practical Measures to Save Fresh Air and Reduce Air Pollution",
+    "content": "Read the following statement:\n\n\"Air quality in many modern cities is getting worse every year due to heavy traffic, factory smoke, and disappearing green spaces.\"\n\nWrite an essay to an educated reader discussing practical measures that individuals and governments can take to save fresh air and protect air quality. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:10:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Solutions focus) + Khung B (Practical Solution) + Mini-essay #6 (Electric Vehicles) + Mẫu A-R-E #2 (Planting trees) + Chunks Part 3 (#15, #16)",
+      "intro": {
+        "debai": "protecting fresh air and reducing urban air pollution",
+        "ld1": "daily green habits from citizens like using public transport and planting trees",
+        "ld2": "stronger government investment in clean public transit, electric vehicles, and strict factory rules"
+      },
+      "body1": {
+        "focus": "Giải pháp từ cá nhân & cộng đồng: Đi xe buýt/xe đạp/xe điện, trồng cây xanh và hạn chế đốt rác",
+        "frame": "Mở: First and foremost, everyday citizens play an essential role in saving fresh air through simple daily habits | Ruột ĐOẠN 1 | Chốt: Clearly, responsible daily choices by individuals make a real contribution to cleaner air.",
+        "point": "A very important point to consider is that reducing private gasoline vehicle use directly cuts harmful exhaust fumes and carbon emissions. This means that commuters should walk, cycle for short distances, take public buses, or switch to electric vehicles whenever possible. Another point I would like to make is that planting more green trees and rooftop gardens makes a great contribution to cleaning urban air. This is because of the fact that green plants naturally absorb CO2, trap fine dust, and keep residential areas cooler and fresher.",
+        "example": "For instance, my brother used to ride his old motorbike alone to university every morning. Therefore, he decided to switch to the electric city bus and plant several green pots on our balcony. As a result, he saved fuel money while helping reduce street pollution. If more young people changed their daily commuting habits, city air would become noticeably cleaner."
+      },
+      "body2": {
+        "focus": "Giải pháp từ chính phủ & tổ chức: Mở rộng giao thông công cộng sạch, kiểm soát khí thải nhà máy và phát triển công viên xanh",
+        "frame": "Mở: In order to resolve air pollution on a larger scale, governments and local authorities also need to take practical measures | Ruột Solutions | Chốt: With steady effort from both sides, fresh air can be protected step by step in the long run.",
+        "point": "One primary solution would be that the government should invest more money and effort in upgrading clean public transport networks like metro lines and electric buses so residents willingly leave private vehicles at home. In addition, local authorities need to enforce strict emission standards on factories, protect city parks, and encourage clean energy like solar and wind power instead of fossil fuels. Above all, environmental education plays a key role in tackling this issue, because raising public awareness encourages everyone to follow green rules responsibly.",
+        "example": "For example, in many big cities that expanded metro routes and added more public parks, traffic smoke dropped significantly and citizens could breathe much cleaner air every morning."
+      },
+      "conclusion": "In conclusion, saving fresh air requires steady cooperation between everyday eco-friendly habits and strong government policies on clean transport, green spaces, and factory emissions. Therefore, both citizens and local authorities need to take practical actions today to protect public health and our green planet.",
+      "reusedVocab": [
+        "make a contribution to",
+        "should be involved in environmental protection",
+        "harmful exhaust fumes",
+        "carbon emissions",
+        "switch to electric cars",
+        "Green plants absorb CO2",
+        "Public transport reduces traffic congestion and carbon emissions",
+        "solar and wind power reduce dependence on fossil fuels",
+        "With steady effort from both sides"
+      ],
+      "extraVocab": [
+        "[+] fine dust",
+        "[+] emission standards",
+        "[+] electric city bus"
+      ]
+    }
+  },
+  {
+    "STT": "30",
+    "Mã câu hỏi": "vlu12-writing-task1-15",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 04/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 1.15: Informal Email Inviting a Friend to Your New House and Garden",
+    "Nội dung chi tiết": "You have just moved into a new house and received an email from your English-speaking friend who wants to visit you. Read part of the email:\n\n\"Congratulations on moving into your new house! What do you like most about it? Where is your new house located, and what is the easiest way for me to get there? I also heard your house has a garden—what are you planning to do with it?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-15",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 04/12/2026 (Sáng)",
+    "title": "Task 1.15: Informal Email Inviting a Friend to Your New House and Garden",
+    "content": "You have just moved into a new house and received an email from your English-speaking friend who wants to visit you. Read part of the email:\n\n\"Congratulations on moving into your new house! What do you like most about it? Where is your new house located, and what is the easiest way for me to get there? I also heard your house has a garden—what are you planning to do with it?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:20:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Favorite Feature of New House + Give Location & Directions + Explain Garden Plan",
+      "opening": {
+        "template": "Informal",
+        "fill": "my new house, how to get here, and my plan for the garden"
+      },
+      "body": [
+        {
+          "requirement": "Say what you like most about the new house",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm so happy to hear your warm wishes! What I like most about my new house is that it has bright, sunny rooms and sits in a quiet, peaceful neighborhood.",
+          "reason": "Having a quiet, cozy environment without street noise is advantageous to my mental health and helps me relax and focus on studying.",
+          "example": "My bedroom window overlooks tall green trees, so waking up every morning feels wonderfully refreshing."
+        },
+        {
+          "requirement": "State where the house is and how to get there",
+          "frame": "D. Provide Information + G. Suggestion",
+          "answer": "I would like to let you know that my house is located in a residential area about twenty minutes from the city center. The easiest way to get here is to take Bus 18 or book a Grab car straight to Green Park Gate.",
+          "reason": "That route is fast, convenient, and easy to find so you will stay on the safe side without getting lost.",
+          "example": "Just text me when you reach the park gate, and I will walk out in two minutes to welcome you."
+        },
+        {
+          "requirement": "Describe what you plan to do with the garden",
+          "frame": "D. Provide Information + H. Provide Opinion",
+          "answer": "About the garden, I plan to plant fresh organic vegetables like green lettuce and tomatoes, along with a small tea table for weekend gatherings.",
+          "reason": "Fresh organic vegetables play an essential role in maintaining my family's health, and green plants make a great contribution to keeping the air fresh and cool.",
+          "example": "When you visit next weekend, we can sit in the garden, drink iced tea, and enjoy a cozy home-cooked meal."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "visiting my new house"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "quiet, cozy environment",
+        "advantageous to my mental health",
+        "stay on the safe side",
+        "Fresh organic vegetables play an essential role in maintaining our family's health",
+        "Green plants absorb CO2, keep air fresh"
+      ],
+      "extraVocab": [
+        "[+] residential area",
+        "[+] overlooks green trees",
+        "[+] tea table"
+      ]
+    }
+  },
+  {
+    "STT": "31",
+    "Mã câu hỏi": "vlu12-writing-task2-16",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 04/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 2.16: Removing Traffic Light Countdown Timers at Busy Intersections — Discuss Both Views",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Some cities are considering removing traffic light countdown timers at busy intersections. Some people believe that this measure can reduce traffic congestion and reckless speeding, whereas others argue that removing countdown numbers will increase the risk of accidents and sudden traffic jams.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-16",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 04/12/2026 (Sáng)",
+    "title": "Task 2.16: Removing Traffic Light Countdown Timers at Busy Intersections — Discuss Both Views",
+    "content": "Read the following statement:\n\n\"Some cities are considering removing traffic light countdown timers at busy intersections. Some people believe that this measure can reduce traffic congestion and reckless speeding, whereas others argue that removing countdown numbers will increase the risk of accidents and sudden traffic jams.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:20:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Discuss both views",
+      "reusedSource": "Dạng 1 (Discuss both views) + Ruột ĐOẠN 1 & ĐOẠN 2 + Cụm đa năng (#3, #24) + Khung A/B (Local authorities & Drivers)",
+      "intro": {
+        "debai": "removing traffic light countdown timers at busy intersections",
+        "ld1": "help drivers stay alert and stop rushing through the final seconds of a green light",
+        "ld2": "keep countdown timers so drivers can control their speed smoothly and stay on the safe side"
+      },
+      "body1": {
+        "focus": "Quan điểm 1 (Ủng hộ bỏ đếm số): Giảm tình trạng tăng ga vượt đèn giây cuối, phóng sớm khi còn vài giây đỏ và giúp điều chỉnh đèn linh hoạt",
+        "frame": "Mở: First and foremost, people should recognize why some support removing traffic light countdown timers | Ruột ĐOẠN 1 | Chốt: Clearly, this perspective has reasonable points for reducing reckless driving.",
+        "point": "A very important point to consider is that countdown numbers often tempt impatient drivers to speed up dangerously during the last three seconds of a green light. This means that without timers, commuters have to watch the road carefully and slow down steadily instead of racing to beat the red light. Another point I would like to make is that removing fixed countdowns makes it easier for smart traffic systems to adjust signal times automatically during heavy rush hours. This is because of the fact that flexible lights can clear crowded lanes faster and reduce long queues.",
+        "example": "For instance, in many big cities today, motorbike riders frequently start moving when the red timer still has three seconds left, colliding with late cross-traffic. As a result, traffic experts believe removing timers could stop drivers from jumping the light early."
+      },
+      "body2": {
+        "focus": "Quan điểm 2 (Lo ngại tai nạn / Ủng hộ giữ lại): Không có đếm giây khiến tài xế phanh gấp khi đèn đổi bất ngờ, gây đâm đuôi và tăng căng thẳng khi chờ đèn đỏ",
+        "frame": "Mở: On the other hand, there are stronger arguments in support of keeping traffic light countdown timers | Ruột ĐOẠN 2 | Chốt: It is clear that keeping timers is a more practical choice for everyday road safety.",
+        "point": "In fact, when drivers cannot see how many seconds remain before a green light turns yellow, they often brake suddenly right in the middle of a busy intersection. This happens because when a car stops abruptly with dozens of motorbikes riding closely behind it, it easily leads to rear-end collisions and unexpected traffic jams. In addition, knowing the exact waiting time at long red lights helps drivers turn off their engines to save fuel, reduce harmful exhaust fumes, and feel much calmer while waiting.",
+        "example": "For example, I was riding behind a taxi at an intersection with a broken timer last month when the light suddenly turned yellow. For this reason, the taxi braked hard and I nearly crashed into its back bumper. If the countdown timer had been working, both of us would have slowed down smoothly and stayed on the safe side."
+      },
+      "conclusion": "In conclusion, although both views have reasonable points, I prefer keeping traffic light countdown timers at busy intersections because they help drivers slow down smoothly, avoid sudden braking accidents, and wait calmly. Therefore, local authorities should combine clear timers with strict traffic cameras and public road-safety education.",
+      "reusedVocab": [
+        "stay on the safe side",
+        "traffic congestion",
+        "harmful exhaust fumes",
+        "local authorities and communities",
+        "solve the problem"
+      ],
+      "extraVocab": [
+        "[+] countdown timers",
+        "[+] sudden braking",
+        "[+] rear-end collisions"
+      ]
+    }
+  },
+  {
+    "STT": "32",
+    "Mã câu hỏi": "vlu12-writing-task1-16",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 06/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 1.16: Informal Email Advising a Friend Visiting a Vietnamese City (Weather, Accommodation, Sightseeing)",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend who is planning a trip to a city in Vietnam soon. Read part of the email:\n\n\"I'm planning a short holiday to your city in Vietnam next month! Could you tell me what the weather is usually like at that time of year so I know what to pack? Also, where do you recommend I stay, and what interesting places should I visit during my trip?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-16",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 06/12/2026 (Sáng)",
+    "title": "Task 1.16: Informal Email Advising a Friend Visiting a Vietnamese City (Weather, Accommodation, Sightseeing)",
+    "content": "You have received an email from your English-speaking friend who is planning a trip to a city in Vietnam soon. Read part of the email:\n\n\"I'm planning a short holiday to your city in Vietnam next month! Could you tell me what the weather is usually like at that time of year so I know what to pack? Also, where do you recommend I stay, and what interesting places should I visit during my trip?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:25:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Describe Local Weather & Packing Tips + Suggest Accommodation + Recommend Places to Visit",
+      "opening": {
+        "template": "Informal",
+        "fill": "your upcoming trip to my city, including the weather, places to stay, and sightseeing spots"
+      },
+      "body": [
+        {
+          "requirement": "Describe the weather and packing advice",
+          "frame": "K. Informal Chunks + D. Provide Information",
+          "answer": "I am genuinely thrilled to hear that you are planning to visit my city! I would like to let you know that the weather next month is warm, sunny, and very pleasant, with cool breezes in the evening.",
+          "reason": "Pleasant dry weather makes it easy to explore outdoors, so don't forget to pack light clothes, sunglasses, and comfortable walking shoes.",
+          "example": "We will likely do a lot of walking around the town, so a light cotton shirt and sneakers will keep you super comfortable."
+        },
+        {
+          "requirement": "Recommend where to stay",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "For accommodation, why don't you rent a clean, cozy homestay near the city center instead of an expensive five-star hotel?",
+          "reason": "A central homestay fits comfortably within your budget, offers a quiet environment, and saves daily travel time to major attractions.",
+          "example": "I know a friendly family-run homestay just ten minutes on foot from the riverfront and local street food."
+        },
+        {
+          "requirement": "Suggest interesting places to visit and local food",
+          "frame": "G. Suggestion + K. Informal Chunks",
+          "answer": "There are two suggestions that I would like to make for sightseeing: I believe you should visit our historic museum and the lively walking street by the river. When it comes to food, you certainly shouldn't miss Pho and Banh Mi.",
+          "reason": "These landmarks and authentic dishes help you broaden your mind and gain a deeper understanding of Vietnamese culture and daily life.",
+          "example": "I would love to meet you on Saturday evening and show you around my favorite local coffee street!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your upcoming trip to Vietnam"
+      },
+      "reusedVocab": [
+        "I am genuinely thrilled to hear that you are planning to visit",
+        "I would like to let you know that",
+        "don't forget to pack light clothes because we will likely do a lot of walking around the town",
+        "fit comfortably within my budget",
+        "There are two suggestions that I would like to make",
+        "When it comes to food, you certainly shouldn't miss Pho",
+        "gain a deeper understanding of people, culture, and tradition"
+      ],
+      "extraVocab": [
+        "[+] cool breezes",
+        "[+] family-run homestay",
+        "[+] riverfront"
+      ]
+    }
+  },
+  {
+    "STT": "33",
+    "Mã câu hỏi": "vlu12-writing-task2-17",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 06/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 2.17: Measures for Governments, Schools, and Universities to Promote Foreign Language Education",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In today's globalized world, foreign language proficiency plays an essential role in education, career growth, and international exchange. Many people believe that governments, schools, and universities should take stronger measures to promote foreign language education.\"\n\nWrite an essay to an educated reader discussing practical measures that governments, schools, and universities can take to promote foreign language learning. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-17",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 06/12/2026 (Sáng)",
+    "title": "Task 2.17: Measures for Governments, Schools, and Universities to Promote Foreign Language Education",
+    "content": "Read the following statement:\n\n\"In today's globalized world, foreign language proficiency plays an essential role in education, career growth, and international exchange. Many people believe that governments, schools, and universities should take stronger measures to promote foreign language education.\"\n\nWrite an essay to an educated reader discussing practical measures that governments, schools, and universities can take to promote foreign language learning. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:25:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Solutions focus) + Ruột ĐOẠN 1 + Ruột Solutions + Mini-essay #5 (AI & Language learning) + Cụm đa năng (#1, #4, #5, #20)",
+      "intro": {
+        "debai": "promoting foreign language education in schools and universities",
+        "ld1": "government funding for teacher training, modern facilities, and affordable learning programs",
+        "ld2": "practical communication classes, language clubs, and AI tools at schools and universities"
+      },
+      "body1": {
+        "focus": "Biện pháp từ Chính phủ (Government): Đầu tư cơ sở vật chất hiện đại, đào tạo giáo viên chất lượng và hỗ trợ học sinh vùng xa",
+        "frame": "Mở: First and foremost, the government plays an essential role by investing money and clear policies to upgrade foreign language education | Ruột ĐOẠN 1 | Chốt: Clearly, strong national investment builds a fair foundation for every learner.",
+        "point": "A very important point to consider is that the government should invest more money and effort in equipping public schools with state-of-the-art facilities, modern teaching tools, and well-trained teachers. This means that students not only in big cities but also in rural provinces can access quality English or foreign language classes without paying expensive private tutor fees. Another point I would like to make is that education authorities should reform exam formats to value real listening and speaking skills instead of only textbook grammar. This is because of the fact that practical exams motivate students to communicate confidently and boost future economic development.",
+        "example": "For instance, when local governments funded free summer English workshops and audio labs for rural high schools in my province, students' speaking scores improved noticeably within one year."
+      },
+      "body2": {
+        "focus": "Biện pháp từ Trường học & Đại học (Schools & Universities): Tạo môi trường giao tiếp thực tế, câu lạc bộ ngoại ngữ, trao đổi sinh viên và ứng dụng công nghệ AI",
+        "frame": "Mở: Secondly, schools and universities need to take practical measures inside everyday classrooms | Ruột Solutions | Chốt: With steady effort from both governments and educators, foreign language skills will improve step by step.",
+        "point": "One primary solution would be that schools and universities should organize lively English clubs, international student exchanges, and interactive speaking projects so learners can practice face to face with like-minded peers. In addition, educators should encourage students to make the most of modern AI language apps to practice speaking daily and receive instant feedback on grammar and pronunciation errors. Above all, connecting language classes to real career opportunities helps students see clear motivation and study diligently.",
+        "example": "For example, my brother's university introduced weekly coffee-chat clubs with foreign exchange students and free AI speaking accounts, which helped shy freshmen speak smoothly before graduation."
+      },
+      "conclusion": "In conclusion, promoting foreign language education requires coordinated steps from both governments—through better funding, teacher training, and practical exams—and schools and universities through interactive clubs and modern technology. Therefore, leaders, educators, and students should work together to build confident global citizens for the future.",
+      "reusedVocab": [
+        "plays an essential role in",
+        "First and foremost, the government should invest more money and effort in improving",
+        "be equipped with state-of-the-art facilities and modern teaching tools",
+        "boost economic development",
+        "with advanced AI tools, students can practice English speaking daily, and receive instant feedback on their grammar errors",
+        "meet like-minded people",
+        "With steady effort from both sides"
+      ],
+      "extraVocab": [
+        "[+] foreign language proficiency",
+        "[+] teacher training",
+        "[+] student exchanges"
+      ]
+    }
   }
 ]
+
+
+
 
 
 

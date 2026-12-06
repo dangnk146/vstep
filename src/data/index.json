@@ -23,7 +23,6 @@
     "TMU"
   ],
   "batches": [
-    "02/2026",
     "09/2026",
     "10/2026",
     "11/2026",
@@ -34,7 +33,19 @@
       "school": "VLU",
       "batch": "12/2026",
       "file": "speaking/VLU_12-2026.json",
-      "count": 27
+      "count": 61
+    },
+    {
+      "school": "DTU",
+      "batch": "12/2026",
+      "file": "speaking/DTU_12-2026.json",
+      "count": 4
+    },
+    {
+      "school": "BAV",
+      "batch": "12/2026",
+      "file": "speaking/BAV_12-2026.json",
+      "count": 2
     },
     {
       "school": "VLU",
@@ -154,7 +165,7 @@
       "school": "DTHU",
       "batch": "11/2026",
       "file": "speaking/DTHU_11-2026.json",
-      "count": 13
+      "count": 14
     },
     {
       "school": "UEH",
@@ -204,7 +215,19 @@
       "school": "VLU",
       "batch": "12/2026",
       "file": "writing/VLU_12-2026.json",
-      "count": 15
+      "count": 33
+    },
+    {
+      "school": "DTU",
+      "batch": "12/2026",
+      "file": "writing/DTU_12-2026.json",
+      "count": 2
+    },
+    {
+      "school": "BAV",
+      "batch": "12/2026",
+      "file": "writing/BAV_12-2026.json",
+      "count": 2
     },
     {
       "school": "VLU",
@@ -324,7 +347,7 @@
       "school": "DTHU",
       "batch": "11/2026",
       "file": "writing/DTHU_11-2026.json",
-      "count": 8
+      "count": 10
     },
     {
       "school": "UEH",

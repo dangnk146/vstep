@@ -1,0 +1,131 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "dtu12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 1.1: Informal Email Replying to a Friend About Your Favorite Magazine",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend asking about magazines. Read part of the email:\n\n\"I'm doing a small survey about reading magazines and would love to know your thoughts! What kind of magazine do you usually read? Do you buy magazines regularly? Also, do you prefer reading magazines online or in print, and why?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "DTU",
+    "Đợt thi": "12/2026",
+    "id": "dtu12-writing-task1-1",
+    "skill": "writing",
+    "school": "DTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
+    "title": "Task 1.1: Informal Email Replying to a Friend About Your Favorite Magazine",
+    "content": "You have received an email from your English-speaking friend asking about magazines. Read part of the email:\n\n\"I'm doing a small survey about reading magazines and would love to know your thoughts! What kind of magazine do you usually read? Do you buy magazines regularly? Also, do you prefer reading magazines online or in print, and why?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:20:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Favorite Magazine Type + Buying Frequency + Preference for Online vs Print",
+      "opening": {
+        "template": "Informal",
+        "fill": "my favorite type of magazine and how I prefer to read it"
+      },
+      "body": [
+        {
+          "requirement": "Say what type of magazine you usually read",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear about your survey! I would like to let you know that I am a big fan of travel, technology, and student lifestyle magazines.",
+          "reason": "Reading these magazines helps me broaden my mind, stay updated on modern science, and relieve stress in my free time.",
+          "example": "I especially love short travel articles with breathtaking photos of local food and destinations in Vietnam."
+        },
+        {
+          "requirement": "Say whether you buy magazines regularly",
+          "frame": "D. Provide Information",
+          "answer": "Honestly, I do not buy paper magazines very often—maybe only once every two or three months when there is a special holiday issue.",
+          "reason": "Paper magazines can be quite pricey for a student, so reading free articles online fits comfortably within my budget.",
+          "example": "Sometimes I also read printed magazines for free at my university library between classes."
+        },
+        {
+          "requirement": "Explain whether you prefer reading online or in print",
+          "frame": "H. Provide Opinion",
+          "answer": "From my point of view, I prefer reading magazines online on weekdays, though printed issues are nicer on relaxing weekends.",
+          "reason": "Digital articles are fast, convenient for busy people, and easy to carry anywhere, whereas printed magazines protect our eyes from blue-light strain.",
+          "example": "I usually scroll through travel articles on my phone while taking the bus and enjoy a paper copy at a quiet café on Sunday."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "reading magazines"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "From my point of view",
+        "broaden their mind",
+        "can relieve stress",
+        "fit comfortably within my budget",
+        "fast, convenient for busy people",
+        "protect our eyes from blue-light strain"
+      ],
+      "extraVocab": [
+        "[+] special holiday issue",
+        "[+] student lifestyle magazines",
+        "[+] paper copy"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "dtu12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 2.1: Reasons Why Students Use Smartphones in Class",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Nowadays, an increasing number of students bring and use smartphones during school lessons, even when it is discouraged by teachers.\"\n\nWrite an essay to an educated reader discussing the main reasons why students use smartphones in class and suggesting practical ways to manage this habit. Support your arguments with specific reasons and examples.",
+    "Mã trường": "DTU",
+    "Đợt thi": "12/2026",
+    "id": "dtu12-writing-task2-1",
+    "skill": "writing",
+    "school": "DTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
+    "title": "Task 2.1: Reasons Why Students Use Smartphones in Class",
+    "content": "Read the following statement:\n\n\"Nowadays, an increasing number of students bring and use smartphones during school lessons, even when it is discouraged by teachers.\"\n\nWrite an essay to an educated reader discussing the main reasons why students use smartphones in class and suggesting practical ways to manage this habit. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:20:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Causes–Solutions) + Ruột ĐOẠN 1 + Ruột Solutions + Mini-essay #5 (AI & Study tools) + Cụm đa năng (#8, #18, #22)",
+      "intro": {
+        "debai": "students using smartphones during class",
+        "ld1": "quick study support on one hand, and boredom or social media addiction on the other",
+        "ld2": "student self-discipline combined with clear, balanced classroom phone rules"
+      },
+      "body1": {
+        "focus": "Causes (2 phía thực tế): Cần tra cứu từ điển/tài liệu nhanh + nhàm chán, thiếu tự kiểm soát và thói quen check mạng xã hội",
+        "frame": "Mở: First and foremost, there are several major causes leading to students using smartphones in class | Ruột ĐOẠN 1 | Chốt: Clearly, both learning convenience and weak self-control explain why phones appear in classrooms.",
+        "point": "A very important point to consider is that smartphones are fast, convenient study tools that let students look up new English vocabulary, take photos of lecture slides, and join online class quizzes instantly. This means that many learners genuinely bring out their phones to make the most of modern technology and keep up with lessons. Another point I would like to make is that some students secretly use phones because boring textbook lectures and strong social media habits make them lose concentration. This is because of the fact that young people who lack proper guidance and self-control cannot resist checking Facebook, TikTok, or group messages even during class.",
+        "example": "For instance, my brother noticed half of his classmates looking down under their desks during a long theory lecture. Some were translating difficult words on dictionary apps, while others were chatting with friends or playing games. As a result, distracted students missed key exam notes."
+      },
+      "body2": {
+        "focus": "Solutions: Sinh viên tự rèn kỷ luật tắt thông báo + nhà trường và giáo viên quy định rõ thời điểm dùng điện thoại cho học tập",
+        "frame": "Mở: In order to manage smartphone use wisely, both students and schools should take practical measures | Ruột Solutions | Chốt: With steady effort from both sides, classrooms can become more focused and productive.",
+        "point": "One primary solution would be that students should build better self-discipline by turning on silent mode, placing phones inside their bags during lectures, and only taking them out for approved study tasks. In addition, schools and teachers need to set clear, fair classroom rules—such as allowing phones only during interactive quizzes—while making lessons more lively and engaging. Above all, parents and teachers play a key role in guiding young people to limit daily screen time and stay focused.",
+        "example": "For example, when my English teacher placed a simple 'phone basket' at the front desk during speaking practice and let us use phones only for a 5-minute Kahoot quiz, everyone concentrated much better and enjoyed the class."
+      },
+      "conclusion": "In conclusion, students use smartphones in class both for fast learning support and because of digital distractions, which requires practical management through student self-control and clear school policies. Therefore, both learners and educators should work together to use smartphones responsibly in education.",
+      "reusedVocab": [
+        "fast, convenient for busy people",
+        "make the most of new technology to improve productivity",
+        "lose concentration",
+        "lack proper guidance and self-control",
+        "limiting daily screen time",
+        "schools and families",
+        "With steady effort from both sides"
+      ],
+      "extraVocab": [
+        "[+] dictionary apps",
+        "[+] silent mode",
+        "[+] interactive quizzes"
+      ]
+    }
+  }
+]
+

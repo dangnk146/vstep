@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T09:29:45.860Z",
-  "totalSpeakingQuestions": 440,
+  "generatedAt": "2026-12-06T13:22:05.393Z",
+  "totalSpeakingQuestions": 481,
   "hubCount": 5,
   "hubs": {
     "education": {
@@ -32,13 +32,22 @@
         "Foster interpersonal communication & teamwork abilities (Rèn luyện giao tiếp xã hội và khả năng làm việc nhóm)"
       ],
       "stats": {
-        "total": 73,
-        "part1": 15,
-        "part2": 33,
-        "part3": 25
+        "total": 81,
+        "part1": 16,
+        "part2": 37,
+        "part3": 28
       },
       "questions": {
         "part1": [
+          {
+            "id": "vlu12-speaking-part1-18",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "School Activities",
+            "rawTitle": "Topic 18: School Activities",
+            "content": "1. What extracurricular or school activities did you enjoy joining?\n2. Do you think school activities are important for students? Why?\n3. Do you prefer joining sports clubs or academic clubs at school?"
+          },
           {
             "id": "vlu11-speaking-part1-7",
             "school": "VLU",
@@ -176,6 +185,42 @@
           }
         ],
         "part2": [
+          {
+            "id": "vlu12-speaking-part2-11",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Choosing a Soft Skills Course for Your Brother at University",
+            "rawTitle": "Part 2 - Situation 11: Choosing a Soft Skills Course for Your Brother at University",
+            "content": "Situation: Your brother is going to take a soft skills course at university and asks for your advice. There are three options for him to choose from:\n- Presentation skills (kỹ năng thuyết trình)\n- Time management skills (kỹ năng quản lý thời gian)\n- Independent learning skills (kỹ năng tự học)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
+            "id": "vlu12-speaking-part2-13",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Handling a Friend Cheating During an Exam",
+            "rawTitle": "Part 2 - Situation 13: Handling a Friend Cheating During an Exam",
+            "content": "Situation: During an important school test, you notice that your close friend sitting near you is cheating. You are considering three options:\n- Ignoring it (bỏ qua, coi như không thấy)\n- Reporting them to the teacher (báo với giáo viên)\n- Asking them to stop cheating (nhắc nhở yêu cầu bạn ngừng gian lận)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
+            "id": "vlu12-speaking-part2-14",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Advising a Friend on Choosing a School to Teach",
+            "rawTitle": "Part 2 - Situation 14: Advising a Friend on Choosing a School to Teach",
+            "content": "Situation: Your friend has just graduated as a teacher and has received job offers from three different schools. They ask for your advice on where to teach:\n- Teaching at an international school (dạy ở trường quốc tế)\n- Teaching at a public school (dạy ở trường công lập)\n- Teaching at a small school in their hometown (dạy ở một trường nhỏ ở quê)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
+            "id": "dtu12-speaking-part2-1",
+            "school": "DTU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Choosing a Method to Prepare for an Important Exam",
+            "rawTitle": "Part 2 - Situation 1: Choosing a Method to Prepare for an Important Exam",
+            "content": "Situation: You have an important upcoming exam and want to choose the most effective way to study and improve your skills. There are three options:\n- Joining a study group with friends (tham gia học nhóm cùng bạn bè)\n- Registering for a preparation course at a center (đăng ký một khóa học tại trung tâm)\n- Self-studying at home using online materials (tự học tại nhà qua tài liệu online)\n\nWhich option do you think is the best choice and why?"
+          },
           {
             "id": "vlu11-speaking-part2-3",
             "school": "VLU",
@@ -494,6 +539,33 @@
             "content": "Topic: Advantages of online learning\nSuggestions:\n- Flexibility (sự linh hoạt về thời gian, địa điểm)\n- Saving time (tiết kiệm thời gian đi lại)\n- Easy access to materials (dễ dàng tiếp cận tài liệu học tập)\n- [Your own ideas]\n\nFollow-up questions:\n1. Can online learning completely replace face-to-face learning? Why or why not?\n2. What difficulties do students often face when studying online?\n3. What do you think the future of online learning will look like?"
           },
           {
+            "id": "vlu12-speaking-part3-11",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 11: Benefits of Doing Research for University Students",
+            "rawTitle": "Part 3 - Topic 11: Benefits of Doing Research for University Students",
+            "content": "Topic: Benefits of doing research for university students\nSuggestions:\n- Developing critical thinking (phát triển tư duy phản biện)\n- Opening more career opportunities (có nhiều cơ hội nghề nghiệp hơn)\n- Deepening academic knowledge and teamwork skills (mở rộng kiến thức chuyên sâu và kỹ năng làm việc nhóm)\n- [Your own ideas]\n\nFollow-up questions:\n1. What difficulties do university students often face when doing research?\n2. Do you think universities should make research compulsory for all students? Why?\n3. How can universities support students in doing better research?"
+          },
+          {
+            "id": "vlu12-speaking-part3-13",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 13: The Value of Traditional Teachers vs Virtual Reality / AI Teachers",
+            "rawTitle": "Part 3 - Topic 13: The Value of Traditional Teachers vs Virtual Reality / AI Teachers",
+            "content": "Topic: The value of traditional human teachers compared to virtual reality (VR) / online teachers\nSuggestions:\n- Emotional care and personal guidance (sự quan tâm cảm xúc và định hướng cá nhân của giáo viên truyền thống)\n- Real-time interaction and moral role models (tương tác trực tiếp và tấm gương đạo đức)\n- Interactive visual experience from VR technology (trải nghiệm trực quan sinh động từ giáo viên thực tế ảo)\n- [Your own ideas]\n\nFollow-up questions:\n1. Do you think virtual reality or AI teachers will replace human teachers in the future? Why?\n2. What are the advantages of using virtual reality and AI tools in classrooms?\n3. How can schools combine human teachers and modern technology effectively?"
+          },
+          {
+            "id": "vlu12-speaking-part3-15",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 15: Factors Influencing Student Misbehaviour",
+            "rawTitle": "Part 3 - Topic 15: Factors Influencing Student Misbehaviour",
+            "content": "Topic: Factors influencing student misbehaviour\nSuggestions:\n- School discipline (kỷ luật nhà trường)\n- Family (gia đình)\n- Internet influence (ảnh hưởng của Internet)\n- [Your own ideas]\n\nFollow-up questions:\n1. Who plays the biggest role in shaping a child's behavior—parents or teachers? Why?\n2. How does violent or harmful content on the internet affect teenagers?\n3. What should schools and families do to reduce student misbehaviour?"
+          },
+          {
             "id": "vlu11-speaking-part3-2",
             "school": "VLU",
             "batch": "11/2026",
@@ -732,8 +804,8 @@
         "Establish discipline & sustain prolonged vitality (Xây dựng lối sống kỷ luật và duy trì sự dẻo dai)"
       ],
       "stats": {
-        "total": 68,
-        "part1": 39,
+        "total": 73,
+        "part1": 44,
         "part2": 5,
         "part3": 24
       },
@@ -756,6 +828,51 @@
             "title": "Health & Being Sick",
             "rawTitle": "Topic 12: Health & Being Sick",
             "content": "1. What do you usually do when you feel sick or catch a cold?\n2. Do you prefer resting at home or seeing a doctor right away when you are unwell?\n3. What do you do to keep yourself healthy and prevent common illnesses?"
+          },
+          {
+            "id": "vlu12-speaking-part1-20",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Breakfast Habits",
+            "rawTitle": "Topic 20: Breakfast Habits",
+            "content": "1. Do you often eat breakfast?\n2. Do you usually eat breakfast at home or eat out?\n3. Do you think people should skip breakfast? Why or why not?"
+          },
+          {
+            "id": "vlu12-speaking-part1-21",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Food & Eating Out",
+            "rawTitle": "Topic 21: Food & Eating Out",
+            "content": "1. How often do you eat out?\n2. Do you prefer cooking at home or eating out? Why?\n3. Apart from Vietnamese food, what kind of foreign food would you like to try?"
+          },
+          {
+            "id": "vlu12-speaking-part1-26",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Home-cooked Food vs Ready-made Food",
+            "rawTitle": "Topic 26: Home-cooked Food vs Ready-made Food",
+            "content": "1. Do you prefer home-cooked meals or ready-made food? Why?\n2. What kinds of ready-made food are popular in your country?\n3. Do you prefer Vietnamese food or international food? Why?"
+          },
+          {
+            "id": "vlu12-speaking-part1-27",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Health & Medical Check-ups",
+            "rawTitle": "Topic 27: Health & Medical Check-ups",
+            "content": "1. Do you often get sick?\n2. Do you regularly go for health check-ups? Why or why not?\n3. What do you do to maintain good health?"
+          },
+          {
+            "id": "dtu12-speaking-part1-1",
+            "school": "DTU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Drinks",
+            "rawTitle": "Topic 1: Drinks",
+            "content": "1. What is your favorite drink? Why?\n2. Do you prefer drinking tea, coffee, or fruit juice?\n3. Do you think it is important to drink enough water every day?"
           },
           {
             "id": "vlu11-speaking-part1-8",
@@ -1387,10 +1504,10 @@
         "Mitigate risks of sedentary isolation & superficial virtual relationships (Cảnh báo nguy cơ phụ thuộc công nghệ và mất kết nối thực tế)"
       ],
       "stats": {
-        "total": 34,
-        "part1": 15,
+        "total": 39,
+        "part1": 17,
         "part2": 2,
-        "part3": 17
+        "part3": 20
       },
       "questions": {
         "part1": [
@@ -1402,6 +1519,24 @@
             "title": "Social Media",
             "rawTitle": "Topic 14: Social Media",
             "content": "1. Do you often use social media? Why or why not?\n2. What is your favorite social media platform?\n3. How much time do you spend on social media every day?"
+          },
+          {
+            "id": "vlu12-speaking-part1-16",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Social Media",
+            "rawTitle": "Topic 16: Social Media",
+            "content": "1. Do you often use social media? Why or why not?\n2. Which social media platforms do you use most often?\n3. What do you mainly use social media for?"
+          },
+          {
+            "id": "vlu12-speaking-part1-30",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Using the Internet",
+            "rawTitle": "Topic 30: Using the Internet",
+            "content": "1. Do you often use the internet?\n2. What do you mainly use the internet for?\n3. How does using the internet affect your daily life?"
           },
           {
             "id": "speaking-part1-2",
@@ -1559,6 +1694,33 @@
             "title": "Part 3 - Topic 1: Benefits of E-books",
             "rawTitle": "Part 3 - Topic 1: Benefits of E-books",
             "content": "Topic: Benefits of reading e-books\nSuggestions:\n- Saving time (tiết kiệm thời gian)\n- Portable (gọn nhẹ, dễ mang theo)\n- Extensive (kho sách phong phú, đa dạng)\n- [Your own ideas]\n\nFollow-up questions:\n1. Do e-books have any disadvantages? Why?\n2. Will the rise of e-books reduce the popularity of printed books? Why?\n3. Should people use e-books regularly? Why or why not?"
+          },
+          {
+            "id": "vlu12-speaking-part3-12",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 12: Purposes of Using Social Media",
+            "rawTitle": "Part 3 - Topic 12: Purposes of Using Social Media",
+            "content": "Topic: Social media is widely used by people nowadays for various purposes\nSuggestions:\n- Entertaining (giải trí)\n- Doing business (kinh doanh, bán hàng)\n- Keeping in touch (giữ liên lạc)\n- [Your own ideas]\n\nFollow-up questions:\n1. Do you think parents should allow their children to use social media? Why or why not?\n2. How does social media affect today's generation?\n3. What can people do to stay safe when using social media?"
+          },
+          {
+            "id": "vlu12-speaking-part3-14",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 14: Benefits of Cashless Payment",
+            "rawTitle": "Part 3 - Topic 14: Benefits of Cashless Payment",
+            "content": "Topic: Benefits of cashless payment in modern society\nSuggestions:\n- Fast and convenient (nhanh chóng và tiện lợi)\n- Safer than carrying cash (an toàn hơn mang theo nhiều tiền mặt)\n- Easier spending tracking (dễ dàng theo dõi chi tiêu)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the disadvantages of cashless payment?\n2. Do older people face any difficulties with cashless payment? Why?\n3. Do you think cashless payment will become even more popular in the future? Why?"
+          },
+          {
+            "id": "bav12-speaking-part3-1",
+            "school": "BAV",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 1: Benefits of E-books",
+            "rawTitle": "Part 3 - Topic 1: Benefits of E-books",
+            "content": "Topic: Benefits of e-books\nSuggestions:\n- Time saving (tiết kiệm thời gian)\n- Extensive (kho sách phong phú, đa dạng)\n- Portable (gọn nhẹ, dễ mang theo)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the main disadvantages of reading e-books?\n2. Do you think e-books will completely replace printed books in the future? Why?\n3. How can people combine e-books and printed books in a healthy way?"
           },
           {
             "id": "vlu11-speaking-part3-1",
@@ -1736,8 +1898,8 @@
         "Harness personal strengths to contribute meaningfully to organization (Phát huy sở trường và cống hiến cho tổ chức)"
       ],
       "stats": {
-        "total": 37,
-        "part1": 7,
+        "total": 39,
+        "part1": 9,
         "part2": 15,
         "part3": 15
       },
@@ -1751,6 +1913,24 @@
             "title": "Saving Money & Banking",
             "rawTitle": "Topic 10: Saving Money & Banking",
             "content": "1. Do you have a habit of saving money? Why or why not?\n2. Do you prefer paying in cash or by bank transfer? Why?\n3. What banking services are you currently using?"
+          },
+          {
+            "id": "vlu12-speaking-part1-28",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Saving Money",
+            "rawTitle": "Topic 28: Saving Money",
+            "content": "1. Do you often save money? Why or why not?\n2. What do you usually spend your savings on?\n3. Do you think young people nowadays have a habit of saving money?"
+          },
+          {
+            "id": "vlu12-speaking-part1-29",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Saving Money",
+            "rawTitle": "Topic 29: Saving Money",
+            "content": "1. Do you often save money?\n2. How do you save money in your daily life?\n3. Why do you think saving money is important for young people?"
           },
           {
             "id": "vlu11-speaking-part1-36",
@@ -2112,10 +2292,10 @@
         "Preserve cultural identity & strengthen familial and societal bonds (Gìn giữ bản sắc truyền thống và thắt chặt tình cảm gắn kết xã hội)"
       ],
       "stats": {
-        "total": 228,
-        "part1": 118,
-        "part2": 58,
-        "part3": 52
+        "total": 249,
+        "part1": 126,
+        "part2": 65,
+        "part3": 58
       },
       "questions": {
         "part1": [
@@ -2208,6 +2388,78 @@
             "title": "Travelling",
             "rawTitle": "Topic 13: Travelling",
             "content": "1. Do you like travelling? Why or why not?\n2. Where do you usually travel to?\n3. Do you prefer travelling alone or with friends? Why?"
+          },
+          {
+            "id": "vlu12-speaking-part1-15",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Colors",
+            "rawTitle": "Topic 15: Colors",
+            "content": "1. What is your favorite color? Why?\n2. What is the main color of your house?\n3. Do you often spend a lot of time choosing the colors of your clothes every day?"
+          },
+          {
+            "id": "vlu12-speaking-part1-17",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Travelling",
+            "rawTitle": "Topic 17: Travelling",
+            "content": "1. Do you often travel? Why or why not?\n2. Where do you usually like to go when you travel?\n3. What do you prepare before going on a trip?"
+          },
+          {
+            "id": "vlu12-speaking-part1-19",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Television",
+            "rawTitle": "Topic 19: Television",
+            "content": "1. Do you often watch television? Why or why not?\n2. What kinds of TV programs do you like watching most?\n3. Do you think children watch too much TV nowadays?"
+          },
+          {
+            "id": "vlu12-speaking-part1-22",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Famous People",
+            "rawTitle": "Topic 22: Famous People",
+            "content": "1. Is there any famous person you like? Why?\n2. Have you ever met a famous person in real life?\n3. Would you like to become famous? Why or why not?"
+          },
+          {
+            "id": "vlu12-speaking-part1-23",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Family & Generation Gap",
+            "rawTitle": "Topic 23: Family & Generation Gap",
+            "content": "1. What is a memorable memory you have with your family?\n2. What do you and your family usually do together?\n3. Does the generation gap often happen in your country? Why?"
+          },
+          {
+            "id": "vlu12-speaking-part1-24",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Free Time Activities",
+            "rawTitle": "Topic 24: Free Time Activities",
+            "content": "1. What do you usually do in your free time?\n2. Who do you usually do these activities with?\n3. Which activity do you like most and what does it mean to you?"
+          },
+          {
+            "id": "vlu12-speaking-part1-25",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Parks & Green Spaces",
+            "rawTitle": "Topic 25: Parks & Green Spaces",
+            "content": "1. Are there many green spaces or parks in your area?\n2. Do you often go to the park? Why or why not?\n3. What activities do people usually do in the park?"
+          },
+          {
+            "id": "dtu12-speaking-part1-2",
+            "school": "DTU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Clothes",
+            "rawTitle": "Topic 2: Clothes",
+            "content": "1. What kind of clothes do you usually wear every day?\n2. Do you prefer comfortable clothes or fashionable clothes? Why?\n3. Where do you usually buy your clothes?"
           },
           {
             "id": "vlu11-speaking-part1-1",
@@ -3238,6 +3490,69 @@
             "content": "Situation: Your best friend's birthday is coming soon, and you want to buy a meaningful gift for them. There are three options:\n- A book (một cuốn sách)\n- A watch (một chiếc đồng hồ)\n- A pair of headphones (một chiếc tai nghe)\n\nWhich option do you think is the best choice and why?"
           },
           {
+            "id": "vlu12-speaking-part2-7",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Choosing a Gift for a Friend (Backpack, Eyeglass Case, Watch Box)",
+            "rawTitle": "Part 2 - Situation 7: Choosing a Gift for a Friend (Backpack, Eyeglass Case, Watch Box)",
+            "content": "Situation: You want to buy a practical gift for a close friend on a special occasion. There are three options:\n- A backpack / bag (một chiếc cặp / ba lô)\n- An eyeglass case (một hộp đựng mắt kính)\n- A watch box (một hộp đựng đồng hồ)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
+            "id": "vlu12-speaking-part2-8",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Choosing a New Skill to Learn in Your Free Time",
+            "rawTitle": "Part 2 - Situation 8: Choosing a New Skill to Learn in Your Free Time",
+            "content": "Situation: You want to spend your free time learning something new to improve yourself. There are three options:\n- Learning a new language (học một ngôn ngữ mới)\n- Learning a musical instrument you have always wanted to play (học một loại nhạc cụ yêu thích)\n- Learning to cook or swim (học nấu ăn hoặc bơi lội)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
+            "id": "vlu12-speaking-part2-9",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Handling Money Mistakenly Transferred to Your Bank Account",
+            "rawTitle": "Part 2 - Situation 9: Handling Money Mistakenly Transferred to Your Bank Account",
+            "content": "Situation: You suddenly discover that a stranger has accidentally transferred a large sum of money into your bank account. You are considering three options:\n- Reporting it to the police (báo cảnh sát)\n- Reporting it to the bank (báo với ngân hàng)\n- Keeping the money (giữ lại số tiền đó)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
+            "id": "vlu12-speaking-part2-10",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Choosing a Presentation Topic About Vietnam for Your Friend",
+            "rawTitle": "Part 2 - Situation 10: Choosing a Presentation Topic About Vietnam for Your Friend",
+            "content": "Situation: Your friend is going to give a presentation about Vietnam to an international audience and asks for your advice on choosing a topic. There are three options:\n- Vietnamese traditional music (âm nhạc truyền thống Việt Nam)\n- Vietnamese food (ẩm thực Việt Nam)\n- Vietnamese tourist attractions (các địa điểm du lịch hấp dẫn của Việt Nam)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
+            "id": "vlu12-speaking-part2-12",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Advising Your Newly Graduated Older Brother on His Next Step",
+            "rawTitle": "Part 2 - Situation 12: Advising Your Newly Graduated Older Brother on His Next Step",
+            "content": "Situation: Your older brother has just graduated from university and is deciding what to do next. There are three options for him:\n- Finding a job right away (tìm việc làm ngay)\n- Continuing further study (tiếp tục học lên cao học)\n- Joining volunteer activities (tham gia các hoạt động tình nguyện)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
+            "id": "vlu12-speaking-part2-15",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Choosing a Pet for Your Family (Cat, Dog, Fish)",
+            "rawTitle": "Part 2 - Situation 15: Choosing a Pet for Your Family (Cat, Dog, Fish)",
+            "content": "Situation: Your family is planning to adopt a pet to keep at home and is deciding which animal to choose. There are three options:\n- A cat (một con mèo)\n- A dog (một con chó)\n- A fish (nuôi cá)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
+            "id": "bav12-speaking-part2-1",
+            "school": "BAV",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Recommending Accommodation for a Friend's Trip",
+            "rawTitle": "Part 2 - Situation 1: Recommending Accommodation for a Friend's Trip",
+            "content": "Situation: Your friend is planning a holiday trip and asks for your advice on choosing a place to stay. There are three options:\n- Staying at a hotel (thuê khách sạn)\n- Renting a homestay (thuê homestay)\n- Camping outside (cắm trại ngoài trời)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
             "id": "vlu11-speaking-part2-1",
             "school": "VLU",
             "batch": "11/2026",
@@ -3735,6 +4050,51 @@
             "content": "Topic: Negative effects of divorce\nSuggestions:\n- Finance (tài chính gia đình)\n- Communication (giao tiếp giữa các thành viên)\n- Children (ảnh hưởng đến con cái)\n- [Your own ideas]\n\nFollow-up questions:\n1. Why do many young people today choose not to get married or delay marriage?\n2. What are the main causes of divorce in modern society?\n3. How can couples maintain a happy and lasting marriage?"
           },
           {
+            "id": "vlu12-speaking-part3-8",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 8: Benefits of Living in a Dormitory",
+            "rawTitle": "Part 3 - Topic 8: Benefits of Living in a Dormitory",
+            "content": "Topic: Benefits of living in a dormitory\nSuggestions:\n- Being closer to roommates (gần gũi hơn với bạn cùng phòng)\n- Making more friends (kết bạn được nhiều hơn)\n- Developing social skills (có thêm các kỹ năng xã hội)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the disadvantages of living in a dormitory?\n2. Do you prefer living in a dormitory or renting a private room? Why?\n3. How can students get along well with their roommates in a dormitory?"
+          },
+          {
+            "id": "vlu12-speaking-part3-9",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 9: Effective Ways to Attract More Tourists",
+            "rawTitle": "Part 3 - Topic 9: Effective Ways to Attract More Tourists",
+            "content": "Topic: Effective ways to attract more tourists to a destination\nSuggestions:\n- Building attractive check-in spots (xây thêm các địa điểm check-in đẹp)\n- Promoting on social media platforms (quảng bá trên các nền tảng mạng xã hội)\n- Improving service quality and hospitality (nâng cao chất lượng dịch vụ và sự thân thiện)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the negative effects of having too many tourists in one area?\n2. Do you think social media influencers help boost tourism? Why?\n3. How can local authorities develop tourism without harming the environment?"
+          },
+          {
+            "id": "vlu12-speaking-part3-10",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 10: Benefits of Spending Holidays at Home",
+            "rawTitle": "Part 3 - Topic 10: Benefits of Spending Holidays at Home",
+            "content": "Topic: Benefits of spending holidays at home\nSuggestions:\n- Not expensive (không tốn kém)\n- Safe (an toàn)\n- Reducing stress (giảm căng thẳng)\n- [Your own ideas]\n\nFollow-up questions:\n1. Do you prefer travelling alone or with a group of people? Why?\n2. Do you think most people like travelling during holidays? Why?\n3. How is the way people enjoy holidays today different from the past?"
+          },
+          {
+            "id": "vlu12-speaking-part3-16",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 16: Benefits of Electric Cars",
+            "rawTitle": "Part 3 - Topic 16: Benefits of Electric Cars",
+            "content": "Topic: Benefits of electric cars\nSuggestions:\n- Reducing air pollution (giảm ô nhiễm không khí)\n- Saving fuel and running costs (tiết kiệm chi phí nhiên liệu và bảo dưỡng)\n- Reducing traffic noise (giảm tiếng ồn giao thông)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the main disadvantages or challenges of using electric cars?\n2. Do you think electric cars will completely replace gasoline vehicles in the future? Why?\n3. How can governments encourage more people to switch to electric cars?"
+          },
+          {
+            "id": "dtu12-speaking-part3-1",
+            "school": "DTU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 1: Benefits of Travelling",
+            "rawTitle": "Part 3 - Topic 1: Benefits of Travelling",
+            "content": "Topic: Benefits of travelling\nSuggestions:\n- Relieving stress and relaxing (giảm căng thẳng và thư giãn)\n- Broadening knowledge and cultural experience (mở mang kiến thức và trải nghiệm văn hóa)\n- Strengthening relationships (gắn kết các mối quan hệ)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some common challenges people face when travelling?\n2. Do you prefer travelling by yourself or joining a guided tour? Why?\n3. How can tourists travel responsibly to protect local nature and culture?"
+          },
+          {
             "id": "vlu11-speaking-part3-5",
             "school": "VLU",
             "batch": "11/2026",
@@ -4147,6 +4507,15 @@
             "title": "Part 3 - Topic 4: Benefits of Experiencing Failures",
             "rawTitle": "Part 3 - Topic 4: Benefits of Experiencing Failures",
             "content": "Topic: Benefits of experiencing failures in life\nSuggestions:\n- Building personal resilience and patience\n- Gaining practical experience and valuable lessons\n- Identifying personal weaknesses and areas for improvement\n- [Your own ideas]\n\nFollow-up questions:\n1. In your opinion, what are some of the main disadvantages of failure in a person's life?\n2. What do you think are the primary causes of failure when people pursue their goals?\n3. There is a common view that \"if you love what you do, you will definitely be successful.\" Do you agree with this statement?"
+          },
+          {
+            "id": "dthu11-speaking-part3-6",
+            "school": "DTHU",
+            "batch": "11/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 6: Benefits of Learning a New Language",
+            "rawTitle": "Part 3 - Topic 6: Benefits of Learning a New Language",
+            "content": "Topic: Benefits of learning a new language\nSuggestions:\n- Better career opportunities (cơ hội nghề nghiệp tốt hơn)\n- Broadening cultural knowledge and travel experiences (mở rộng hiểu biết văn hóa và du lịch)\n- Exercising the brain and making international friends (rèn luyện trí não và kết bạn quốc tế)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the biggest challenges people face when learning a new language?\n2. Do you think children should start learning a foreign language early? Why?\n3. How can technology help people learn a new language more effectively?"
           },
           {
             "id": "ueh11-speaking-part3-2",

@@ -1,0 +1,131 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "bav12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế BAV 05/12/2026",
+    "Tiêu đề đề bài": "Task 1.1: Informal Email Telling a Friend About Festivals in Vietnam and What to Prepare",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend who is planning to visit Vietnam during a traditional festival season. Read part of the email:\n\n\"I would love to experience traditional festivals when I visit Vietnam! Could you tell me about one or two popular festivals in Vietnam and what people usually do? Also, what clothes or items should I prepare and bring along for the trip?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "BAV",
+    "Đợt thi": "12/2026",
+    "id": "bav12-writing-task1-1",
+    "skill": "writing",
+    "school": "BAV",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế BAV 05/12/2026",
+    "title": "Task 1.1: Informal Email Telling a Friend About Festivals in Vietnam and What to Prepare",
+    "content": "You have received an email from your English-speaking friend who is planning to visit Vietnam during a traditional festival season. Read part of the email:\n\n\"I would love to experience traditional festivals when I visit Vietnam! Could you tell me about one or two popular festivals in Vietnam and what people usually do? Also, what clothes or items should I prepare and bring along for the trip?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:20:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Introduce Vietnamese Festivals & Activities + Advise What Clothes & Items to Bring",
+      "opening": {
+        "template": "Informal",
+        "fill": "famous traditional festivals in Vietnam and what you should prepare for your trip"
+      },
+      "body": [
+        {
+          "requirement": "Introduce popular Vietnamese festivals (Tet & Mid-Autumn Festival)",
+          "frame": "K. Informal Chunks + D. Provide Information",
+          "answer": "I am genuinely thrilled to hear that you are planning to visit Vietnam! I would like to give you information on two of our biggest festivals: the Tet holiday in spring and the Mid-Autumn Festival in autumn.",
+          "reason": "Joining these colorful festivals helps you broaden your mind and gain a deeper understanding of Vietnamese family traditions and hospitality.",
+          "example": "During Tet, families reunite, enjoy flowers in blossom, cook traditional Banh Chung, and give lucky money to children; during Mid-Autumn, streets light up with lion dances, lanterns, and mooncakes."
+        },
+        {
+          "requirement": "Recommend traditional food to try during the festival",
+          "frame": "K. Informal Chunks",
+          "answer": "When it comes to food, you certainly shouldn't miss Pho, Banh Chung, and sweet mooncakes because the flavors are absolutely authentic.",
+          "reason": "Sharing festive dishes with friendly local families builds a warm sense of belonging and makes your holiday unforgettable.",
+          "example": "You are always welcome to join my family dinner so you can try home-cooked holiday dishes."
+        },
+        {
+          "requirement": "Advise what clothes and items to prepare and bring",
+          "frame": "G. Provide Instruction / Suggestion + K. Informal Chunks",
+          "answer": "Also, don't forget to pack light clothes, comfortable walking shoes, a light jacket for cool evenings, and a good camera.",
+          "reason": "We will likely do a lot of walking around crowded flower streets and temples, and bringing a small crossbody bag keeps your phone and cash safe.",
+          "example": "I also recommend packing one polite long-sleeved outfit in case we visit local pagodas together."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "Vietnamese festivals and your upcoming trip"
+      },
+      "reusedVocab": [
+        "I am genuinely thrilled to hear that you are planning to visit",
+        "I would like to give you information on",
+        "Tet holiday (biggest public holiday, family reunion); enjoy flowers in blossom",
+        "Mid-autumn festival",
+        "gain a deeper understanding of people, culture, and tradition",
+        "When it comes to food, you certainly shouldn't miss Pho",
+        "don't forget to pack light clothes because we will likely do a lot of walking"
+      ],
+      "extraVocab": [
+        "[+] lucky money",
+        "[+] lion dances",
+        "[+] long-sleeved outfit"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "bav12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế BAV 05/12/2026",
+    "Tiêu đề đề bài": "Task 2.1: Impacts of Work-Related Stress",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In modern workplaces, an increasing number of employees suffer from serious work-related stress due to heavy workloads and tight deadlines.\"\n\nWrite an essay to an educated reader discussing the impacts of work-related stress on individuals and companies, and suggesting practical solutions. Support your arguments with specific reasons and examples.",
+    "Mã trường": "BAV",
+    "Đợt thi": "12/2026",
+    "id": "bav12-writing-task2-1",
+    "skill": "writing",
+    "school": "BAV",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế BAV 05/12/2026",
+    "title": "Task 2.1: Impacts of Work-Related Stress",
+    "content": "Read the following statement:\n\n\"In modern workplaces, an increasing number of employees suffer from serious work-related stress due to heavy workloads and tight deadlines.\"\n\nWrite an essay to an educated reader discussing the impacts of work-related stress on individuals and companies, and suggesting practical solutions. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:20:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Effects–Solutions) + Mini-essay #4 (Workplace Stress & Burnout) + Ruột ĐOẠN 1 + Ruột Solutions + Khung A/B (Companies & Employers)",
+      "intro": {
+        "debai": "work-related stress in modern companies",
+        "ld1": "harm employees' physical and mental health, damage family ties, and lower productivity",
+        "ld2": "better personal work-life boundaries and supportive company policies"
+      },
+      "body1": {
+        "focus": "Impacts (Effects): Ảnh hưởng sức khỏe thể chất & tinh thần, rạn nứt quan hệ gia đình và giảm hiệu suất công ty",
+        "frame": "Mở: First and foremost, work-related stress leads to several serious negative effects on both workers and organizations | Ruột ĐOẠN 1 | Chốt: Clearly, these serious impacts of workplace stress cannot be overlooked.",
+        "point": "A very important point to consider is that constant tight deadlines force employees to skip lunch, work overtime, and check work emails late at night, which harms both physical and mental health. This means that stressed staff suffer from poor sleep, headaches, and burnout, often spending their hard-earned money on hospital bills later. Another point I would like to make is that chronic workplace pressure hurts family happiness and reduces overall company productivity. This is because of the fact that exhausted workers lose concentration, make careless mistakes, and easily bring impatience into family conflicts at home.",
+        "example": "For instance, my brother used to work twelve hours a day at a demanding sales office to meet monthly targets. Therefore, he stopped exercising, rarely ate dinner with his family, and felt irritable every evening. As a result, he finally caught severe exhaustion and had to take two weeks off work."
+      },
+      "body2": {
+        "focus": "Solutions: Nhân viên quản lý thời gian & nghỉ ngơi tập thể dục + công ty giao việc hợp lý và chính sách linh hoạt",
+        "frame": "Mở: In order to resolve such problems, both individuals and companies should take practical measures | Ruột Solutions | Chốt: With steady effort from both sides, work-related stress can be reduced step by step.",
+        "point": "One primary solution would be that employees should manage their daily schedules wisely, take short breaks, exercise regularly, and set clear limits against checking work messages after office hours. In addition, companies and employers need to divide workloads fairly, provide flexible policies and comfortable workspaces, and reward staff without demanding constant overtime. Above all, raising awareness of mental well-being plays a key role in tackling this issue, because healthy and happy employees always produce much better results.",
+        "example": "For example, many modern companies now offer no-email weekends and short afternoon tea breaks so workers can recharge their batteries and return with higher focus."
+      },
+      "conclusion": "In conclusion, work-related stress is closely linked to serious health problems, family strain, and lower work performance, and requires practical steps such as personal time management and fairer company policies. Therefore, both employees and employers need to work together to build healthier, balanced workplaces in the long run.",
+      "reusedVocab": [
+        "bosses often give too many tasks and demand employees to meet tight deadlines",
+        "skip lunch, work overtime, and still check work emails late at night",
+        "spend all that money on hospital bills later",
+        "lose concentration",
+        "reach a healthy balance between work and family time",
+        "companies and employers",
+        "providing flexible policies and comfortable workspaces",
+        "With steady effort from both sides"
+      ],
+      "extraVocab": [
+        "[+] chronic workplace pressure",
+        "[+] monthly targets",
+        "[+] no-email weekends"
+      ]
+    }
+  }
+]
+

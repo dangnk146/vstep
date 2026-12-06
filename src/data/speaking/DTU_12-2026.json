@@ -1,0 +1,272 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "dtu12-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Topic 1: Drinks",
+    "Nội dung chi tiết": "1. What is your favorite drink? Why?\n2. Do you prefer drinking tea, coffee, or fruit juice?\n3. Do you think it is important to drink enough water every day?",
+    "Mã trường": "DTU",
+    "Đợt thi": "12/2026",
+    "id": "dtu12-speaking-part1-1",
+    "skill": "speaking",
+    "school": "DTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
+    "title": "Topic 1: Drinks",
+    "content": "1. What is your favorite drink? Why?\n2. Do you prefer drinking tea, coffee, or fruit juice?\n3. Do you think it is important to drink enough water every day?",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:20:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Drinks",
+      "reusedSource": "Trục Physical health & Mental health + Mẫu A-R-E #1 (Fresh food/Vitamins)",
+      "questions": [
+        {
+          "q": "What is your favorite drink? Why?",
+          "pillar": "Physical health",
+          "answer": "Of course, my favorite drink is fresh orange juice, along with Vietnamese iced milk coffee in the morning.",
+          "reason": "Fresh fruit juice provides natural vitamins, strengthens my immune system, and makes me feel refreshed in hot weather.",
+          "example": "Every afternoon after school, I love buying a cold glass of fresh orange juice from a small stall near my house."
+        },
+        {
+          "q": "Do you prefer drinking tea, coffee, or fruit juice?",
+          "pillar": "Mental health",
+          "answer": "It depends on the time of day, but overall I prefer green tea and fruit juice over strong coffee.",
+          "reason": "Green tea is gentle on my stomach, helps me stay calm and focused while studying, and does not keep me awake at night.",
+          "example": "On weekends, I often make a warm pot of lotus tea to drink with my parents while chatting in the living room."
+        },
+        {
+          "q": "Do you think it is important to drink enough water every day?",
+          "pillar": "Physical health",
+          "answer": "Certainly, drinking around two liters of clean water every day plays an essential role in staying healthy.",
+          "reason": "Water keeps our bodies energetic, improves concentration, prevents headaches, and is much healthier than sugary soft drinks.",
+          "example": "I always carry a reusable water bottle in my backpack so I remember to drink regularly between classes."
+        }
+      ],
+      "reusedVocab": [
+        "provides vitamins & prevents common illnesses",
+        "strengthen my immune system",
+        "feel refreshed",
+        "plays an essential role in",
+        "feel energetic"
+      ],
+      "extraVocab": [
+        "[+] fresh orange juice",
+        "[+] sugary soft drinks",
+        "[+] reusable water bottle"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "dtu12-speaking-part1-2",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Topic 2: Clothes",
+    "Nội dung chi tiết": "1. What kind of clothes do you usually wear every day?\n2. Do you prefer comfortable clothes or fashionable clothes? Why?\n3. Where do you usually buy your clothes?",
+    "Mã trường": "DTU",
+    "Đợt thi": "12/2026",
+    "id": "dtu12-speaking-part1-2",
+    "skill": "speaking",
+    "school": "DTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
+    "title": "Topic 2: Clothes",
+    "content": "1. What kind of clothes do you usually wear every day?\n2. Do you prefer comfortable clothes or fashionable clothes? Why?\n3. Where do you usually buy your clothes?",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:20:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Clothes",
+      "reusedSource": "Cụm đa năng (#21) + Câu luận điểm #10 (Mua sắm online) + Bộ đề 2 (Weather)",
+      "questions": [
+        {
+          "q": "What kind of clothes do you usually wear every day?",
+          "pillar": "Mental health",
+          "answer": "I usually wear simple casual clothes like cotton T-shirts, jeans, and comfortable sneakers.",
+          "reason": "Vietnam is quite hot and humid most of the year, so light cotton outfits keep me cool and let me move around easily at school.",
+          "example": "Only on special occasions like weddings or formal presentations do I wear a neat dress shirt or formal outfit."
+        },
+        {
+          "q": "Do you prefer comfortable clothes or fashionable clothes? Why?",
+          "pillar": "Peace & Privacy",
+          "answer": "I definitely prefer comfortable clothes over overly tight or trendy outfits.",
+          "reason": "Feeling comfortable helps me focus better on studying and working without feeling stiff, and simple classic styles fit comfortably within my budget because they never go out of fashion.",
+          "example": "I always choose soft breathable shirts that I can wear for years instead of buying cheap trendy items once."
+        },
+        {
+          "q": "Where do you usually buy your clothes?",
+          "pillar": "Peace & Privacy",
+          "answer": "I usually buy clothes at local clothing shops or shopping malls rather than ordering online.",
+          "reason": "Shopping on e-commerce apps often tempts buyers to waste money on clothes that look nothing like the advertised photos, whereas in a real store I can check the fabric and try on the right size.",
+          "example": "Last month, I went to a local Vietnamese brand store with my sister and found two durable shirts on sale."
+        }
+      ],
+      "reusedVocab": [
+        "boiling-hot and humid",
+        "fit comfortably within my budget",
+        "Shopping on e-commerce apps often tempts buyers to waste money on cheap items that look nothing like the advertised photos",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] casual clothes",
+        "[+] try on the right size",
+        "[+] breathable shirts"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "dtu12-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Choosing a Method to Prepare for an Important Exam",
+    "Nội dung chi tiết": "Situation: You have an important upcoming exam and want to choose the most effective way to study and improve your skills. There are three options:\n- Joining a study group with friends (tham gia học nhóm cùng bạn bè)\n- Registering for a preparation course at a center (đăng ký một khóa học tại trung tâm)\n- Self-studying at home using online materials (tự học tại nhà qua tài liệu online)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "DTU",
+    "Đợt thi": "12/2026",
+    "id": "dtu12-speaking-part2-1",
+    "skill": "speaking",
+    "school": "DTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
+    "title": "Part 2 - Situation 1: Choosing a Method to Prepare for an Important Exam",
+    "content": "Situation: You have an important upcoming exam and want to choose the most effective way to study and improve your skills. There are three options:\n- Joining a study group with friends (tham gia học nhóm cùng bạn bè)\n- Registering for a preparation course at a center (đăng ký một khóa học tại trung tâm)\n- Self-studying at home using online materials (tự học tại nhà qua tài liệu online)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:20:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I have an important upcoming exam and need to choose the best study method among three options: joining a study group, registering for a course at a center, or self-studying at home online.",
+      "chosen": {
+        "option": "Registering for a preparation course at a center",
+        "khen1Code": "KHEN-4",
+        "khen1Text": "In the first place, it is convenient and suitable because a modern center with air-conditioned classrooms, structured materials, and devoted teachers gives students the best conditions to practice real exam skills.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Taking a structured course provides clear guidance, instant feedback on mistakes, and a steady study timetable to reach my target score fast.",
+          "reason": "Experienced teachers know exact exam formats and common traps, so they help break large lessons into small daily steps and correct my speaking and writing errors right away.",
+          "example": "When I prepared for my English B2 exam, joining a two-month evening course helped me learn clear speaking templates and boosted my confidence dramatically."
+        },
+        "khen3Code": "KHEN-4",
+        "khen3Text": "Finally, it is an inspiring learning environment where I can meet like-minded classmates, stay disciplined, and feel fully confident on exam day."
+      },
+      "rejected": [
+        {
+          "option": "Joining a study group with friends",
+          "cheCode": "CUSTOM",
+          "reason": "Study groups easily lose focus and turn into chatting or eating snacks, and since friends are at the same level, nobody can accurately correct difficult grammar or speaking errors."
+        },
+        {
+          "option": "Self-studying at home using online materials",
+          "cheCode": "DEFAULT",
+          "reason": "Studying completely alone requires high self-control; it is easy to get distracted by social media, feel confused by too many unorganized websites, and give up halfway."
+        }
+      ],
+      "reusedVocab": [
+        "a modern campus with air-conditioned classrooms",
+        "proper guidance",
+        "receive instant feedback on their grammar errors",
+        "daily study timetable",
+        "break large tasks into small daily steps",
+        "an inspiring learning environment",
+        "meet like-minded people",
+        "lack self-control"
+      ],
+      "extraVocab": [
+        "[+] exam formats",
+        "[+] common traps",
+        "[+] structured course"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "dtu12-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Benefits of Travelling",
+    "Nội dung chi tiết": "Topic: Benefits of travelling\nSuggestions:\n- Relieving stress and relaxing (giảm căng thẳng và thư giãn)\n- Broadening knowledge and cultural experience (mở mang kiến thức và trải nghiệm văn hóa)\n- Strengthening relationships (gắn kết các mối quan hệ)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some common challenges people face when travelling?\n2. Do you prefer travelling by yourself or joining a guided tour? Why?\n3. How can tourists travel responsibly to protect local nature and culture?",
+    "Mã trường": "DTU",
+    "Đợt thi": "12/2026",
+    "id": "dtu12-speaking-part3-1",
+    "skill": "speaking",
+    "school": "DTU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
+    "title": "Part 3 - Topic 1: Benefits of Travelling",
+    "content": "Topic: Benefits of travelling\nSuggestions:\n- Relieving stress and relaxing (giảm căng thẳng và thư giãn)\n- Broadening knowledge and cultural experience (mở mang kiến thức và trải nghiệm văn hóa)\n- Strengthening relationships (gắn kết các mối quan hệ)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some common challenges people face when travelling?\n2. Do you prefer travelling by yourself or joining a guided tour? Why?\n3. How can tourists travel responsibly to protect local nature and culture?",
+    "isNew": true,
+    "addedAt": "2026-12-06T20:20:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the benefits of travelling",
+      "mindmapPoints": [
+        {
+          "cue": "Relieving stress and relaxing",
+          "wordForm": "V",
+          "sentence": "Travelling helps people relieve stress and unwind after busy months.",
+          "expand": "because in today's hectic world, visiting beaches or peaceful mountains allows us to forget our worries and recharge our batteries",
+          "impact": "has a positive effect on mental health and daily energy"
+        },
+        {
+          "cue": "Broadening knowledge and cultural experience",
+          "wordForm": "V",
+          "sentence": "Going on trips helps people broaden their horizons and gain cultural knowledge.",
+          "expand": "For example, visitors can taste traditional dishes, visit historic sites, and enjoy meaningful cultural exchanges with local people",
+          "impact": "beneficial to self-discovery and personal growth"
+        },
+        {
+          "cue": "Strengthening relationships",
+          "wordForm": "V",
+          "sentence": "Travelling brings people together and strengthens relationships.",
+          "expand": "This is because spending quality time away from work lets family members and friends talk freely and build happy memories",
+          "impact": "positive effects on family happiness and friendship"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are some common challenges people face when travelling?",
+          "formula": "what",
+          "answer": "There are some common challenges, such as high holiday prices, bad weather, and language barriers.",
+          "reason": "During peak seasons, flight delays, crowded tourist spots, and being overcharged can make travellers feel tired instead of relaxed.",
+          "example": "Once my family booked a beach trip in rainy season and had to stay inside the homestay for an entire day."
+        },
+        {
+          "q": "Do you prefer travelling by yourself or joining a guided tour? Why?",
+          "formula": "do you think",
+          "answer": "I prefer travelling independently with my friends or family rather than joining a fixed tour.",
+          "reason": "Planning our own trip gives us full flexibility to choose where to eat, wake up comfortably, and stay longer at places we love, though a guided tour is convenient for older parents.",
+          "example": "On our self-planned Da Nang trip, we discovered a tiny local noodle shop that tour buses never stop at."
+        },
+        {
+          "q": "How can tourists travel responsibly to protect local nature and culture?",
+          "formula": "should/how",
+          "answer": "I think both tourists and local authorities have a role to play.",
+          "reason": "On a personal level, visitors should reduce plastic use, respect local customs, and never litter in natural habitats. At the same time, local authorities can support green tourism by upgrading trash facilities and applying fair rules.",
+          "example": "Carrying a reusable bottle and buying handmade souvenirs directly from local villagers helps both nature and the local economy."
+        }
+      ],
+      "reusedVocab": [
+        "In today's hectic world, it's important to find ways to unwind and relax",
+        "provides that escape, allowing us to forget our worries",
+        "broaden my horizons",
+        "Tourism brings economic benefits and cultural exchanges",
+        "brings people together and strengthens relationships",
+        "reducing plastic use",
+        "respecting public rules and keeping shared spaces clean"
+      ],
+      "extraVocab": [
+        "[+] peak seasons",
+        "[+] guided tour",
+        "[+] local customs"
+      ]
+    }
+  }
+]
+
