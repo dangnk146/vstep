@@ -16,7 +16,7 @@
     "group": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
     "title": "Topic 1: Drinks",
     "content": "1. What is your favorite drink? Why?\n2. Do you prefer drinking tea, coffee, or fruit juice?\n3. Do you think it is important to drink enough water every day?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-06T20:20:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -76,7 +76,7 @@
     "group": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
     "title": "Topic 2: Clothes",
     "content": "1. What kind of clothes do you usually wear every day?\n2. Do you prefer comfortable clothes or fashionable clothes? Why?\n3. Where do you usually buy your clothes?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-06T20:20:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -135,7 +135,7 @@
     "group": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
     "title": "Part 2 - Situation 1: Choosing a Method to Prepare for an Important Exam",
     "content": "Situation: You have an important upcoming exam and want to choose the most effective way to study and improve your skills. There are three options:\n- Joining a study group with friends (tham gia học nhóm cùng bạn bè)\n- Registering for a preparation course at a center (đăng ký một khóa học tại trung tâm)\n- Self-studying at home using online materials (tự học tại nhà qua tài liệu online)\n\nWhich option do you think is the best choice and why?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-06T20:20:00+07:00",
     "hint": {
       "part": "speaking-part2",
@@ -199,7 +199,7 @@
     "group": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
     "title": "Part 3 - Topic 1: Benefits of Travelling",
     "content": "Topic: Benefits of travelling\nSuggestions:\n- Relieving stress and relaxing (giảm căng thẳng và thư giãn)\n- Broadening knowledge and cultural experience (mở mang kiến thức và trải nghiệm văn hóa)\n- Strengthening relationships (gắn kết các mối quan hệ)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some common challenges people face when travelling?\n2. Do you prefer travelling by yourself or joining a guided tour? Why?\n3. How can tourists travel responsibly to protect local nature and culture?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-06T20:20:00+07:00",
     "hint": {
       "part": "speaking-part3",
@@ -269,4 +269,3 @@
     }
   }
 ]
-

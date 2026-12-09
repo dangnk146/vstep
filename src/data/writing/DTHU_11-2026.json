@@ -524,7 +524,7 @@
     "group": "Đề thi thực tế DTHU 29/11/2026 (Chiều)",
     "title": "Task 1.5: Informal Email Advising a Friend Starting a Job at a Library",
     "content": "You have received an email from your close friend who is about to start a new job at a library and asks for your advice. Read part of the email:\n\n\"I'm super excited yet a bit nervous because I'm starting my new job at a library next week! Since you have worked in a library before, could you give me some tips on how to communicate well with the library manager? Also, how should I organize and arrange the books neatly, and do you have any other advice for my first week?\"\n\nWrite an informal email responding to your friend.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-06T20:20:00+07:00",
     "hint": {
       "part": "writing-task1",
@@ -593,7 +593,7 @@
     "group": "Đề thi thực tế DTHU 29/11/2026 (Chiều)",
     "title": "Task 2.5: Advantages and Disadvantages of Working from Home",
     "content": "Read the following statement:\n\n\"Thanks to modern technology, working from home has become an increasingly popular choice for many employees and companies around the world.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of working from home. Support your arguments with specific reasons and examples.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-06T20:20:00+07:00",
     "hint": {
       "part": "writing-task2",
@@ -632,4 +632,3 @@
     }
   }
 ]
-

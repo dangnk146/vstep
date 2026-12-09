@@ -16,7 +16,7 @@
     "group": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
     "title": "Task 1.1: Informal Email Advising Tom on Planning a Class Party",
     "content": "You have received an email from your English-speaking classmate, Tom, asking for advice on how to plan a class party. Read part of his email:\n\n\"I have been asked to plan an end-of-term party for our class next weekend and I could really use your help! Where do you think we should hold the party? What food, drinks, and fun activities should we prepare? Also, how can we keep the cost reasonable for all students?\"\n\nWrite an informal email responding to Tom.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "writing-task1",
@@ -86,7 +86,7 @@
     "group": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
     "title": "Task 2.1: Causes and Effects of Changing Jobs Frequently",
     "content": "Read the following statement:\n\n\"In recent years, changing jobs frequently—also known as job-hopping—has become increasingly common, especially among young workers.\"\n\nWrite an essay to an educated reader discussing the main causes and effects of changing jobs frequently. Support your arguments with specific reasons and examples.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "writing-task2",
@@ -142,7 +142,7 @@
     "group": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
     "title": "Task 1.2: Informal Email Replying to a Visiting Friend About Hanging Out, Sightseeing, and Weather",
     "content": "You have received an email from your English-speaking friend who is about to visit the city where you live. Read part of the email:\n\n\"I'm coming to visit your city next week and can't wait to see you! Will you have free time to hang out with me? What interesting places or outdoor activities do you recommend? Also, what is the weather like right now—is it too hot to spend time outside?\"\n\nWrite an informal email responding to your friend.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "writing-task1",
@@ -212,7 +212,7 @@
     "group": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
     "title": "Task 2.2: Negative Effects of Working in Modern Office Buildings (Poor Air Quality & Stress)",
     "content": "Read the following statement:\n\n\"Today, millions of employees spend most of their daytime inside closed modern office buildings. Working in such environments can lead to poor indoor air quality and increased workplace stress.\"\n\nWrite an essay to an educated reader discussing the effects of working in modern office buildings and suggesting practical solutions. Support your arguments with specific reasons and examples.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "writing-task2",
@@ -255,4 +255,3 @@
     }
   }
 ]
-

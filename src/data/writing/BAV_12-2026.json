@@ -16,7 +16,7 @@
     "group": "Đề thi thực tế BAV 05/12/2026",
     "title": "Task 1.1: Informal Email Telling a Friend About Festivals in Vietnam and What to Prepare",
     "content": "You have received an email from your English-speaking friend who is planning to visit Vietnam during a traditional festival season. Read part of the email:\n\n\"I would love to experience traditional festivals when I visit Vietnam! Could you tell me about one or two popular festivals in Vietnam and what people usually do? Also, what clothes or items should I prepare and bring along for the trip?\"\n\nWrite an informal email responding to your friend.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-06T20:20:00+07:00",
     "hint": {
       "part": "writing-task1",
@@ -86,7 +86,7 @@
     "group": "Đề thi thực tế BAV 05/12/2026",
     "title": "Task 2.1: Impacts of Work-Related Stress",
     "content": "Read the following statement:\n\n\"In modern workplaces, an increasing number of employees suffer from serious work-related stress due to heavy workloads and tight deadlines.\"\n\nWrite an essay to an educated reader discussing the impacts of work-related stress on individuals and companies, and suggesting practical solutions. Support your arguments with specific reasons and examples.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-06T20:20:00+07:00",
     "hint": {
       "part": "writing-task2",
@@ -128,4 +128,3 @@
     }
   }
 ]
-

@@ -1150,7 +1150,7 @@
     "group": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
     "title": "Topic 7: Favorite Food & Cooking",
     "content": "1. Do you like cooking for yourself? Why or why not?\n2. What is your favorite dish?\n3. How did you learn to cook that dish?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -1211,7 +1211,7 @@
     "group": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
     "title": "Topic 8: Social Events",
     "content": "1. What kinds of social events do you like attending?\n2. Do you prefer small social gatherings or large events? Why?\n3. Have you attended any memorable social event recently?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -1271,7 +1271,7 @@
     "group": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
     "title": "Part 2 - Situation 6: Planning a 3-Day Holiday (Self-Planning, Travel Agent, Asking Friends)",
     "content": "Situation: You have three days off and want to plan a short holiday trip. You are considering three ways to plan your trip:\n- Planning the trip by yourself (tự lên kế hoạch du lịch)\n- Booking through a travel agent (đặt tour qua công ty du lịch)\n- Asking friends who have been there for advice (hỏi kinh nghiệm từ bạn bè)\n\nWhich option do you think is the best choice and why?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "speaking-part2",
@@ -1332,7 +1332,7 @@
     "group": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
     "title": "Part 3 - Topic 6: Benefits of Playing Team Sports",
     "content": "Topic: Benefits of playing team sports\nSuggestions:\n- Making friends (kết bạn)\n- Keeping fit (giữ dáng, rèn luyện sức khỏe)\n- Learning new skills (học các kỹ năng mới)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some popular sports events in your country?\n2. Do you prefer playing team sports or individual sports? Why?\n3. Should schools invest more in sports facilities and competitions for students?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "speaking-part3",
@@ -1402,4 +1402,3 @@
     }
   }
 ]
-

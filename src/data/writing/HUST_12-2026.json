@@ -16,7 +16,7 @@
     "group": "Đề thi thực tế HUST 06/12/2026",
     "title": "Task 1.1: Informal Email Giving Suggestions for a Foreign Friend's Younger Brother's Birthday",
     "content": "You have received an email from your foreign friend asking for ideas to celebrate their younger brother's upcoming birthday. Read part of the email:\n\n\"My younger brother is turning 15 next weekend, and I really want to surprise him with a fun birthday! Do you have any suggestions for where we should hold his party? What kind of activities or food would teenagers enjoy? Also, what meaningful yet affordable birthday gift do you think I should buy for him?\"\n\nWrite an informal email responding to your friend.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "writing-task1",
@@ -86,7 +86,7 @@
     "group": "Đề thi thực tế HUST 06/12/2026",
     "title": "Task 2.1: Advantages and Disadvantages of Using a Fixed Language Textbook",
     "content": "Read the following statement:\n\n\"When teaching or learning a foreign language, many schools and learners rely heavily on a single selected language textbook rather than using varied outside materials.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of using a selected language textbook. Support your arguments with specific reasons and examples.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "writing-task2",
@@ -126,4 +126,3 @@
     }
   }
 ]
-

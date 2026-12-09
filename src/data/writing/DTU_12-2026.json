@@ -16,7 +16,7 @@
     "group": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
     "title": "Task 1.1: Informal Email Replying to a Friend About Your Favorite Magazine",
     "content": "You have received an email from your English-speaking friend asking about magazines. Read part of the email:\n\n\"I'm doing a small survey about reading magazines and would love to know your thoughts! What kind of magazine do you usually read? Do you buy magazines regularly? Also, do you prefer reading magazines online or in print, and why?\"\n\nWrite an informal email responding to your friend.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-06T20:20:00+07:00",
     "hint": {
       "part": "writing-task1",
@@ -87,7 +87,7 @@
     "group": "Đề thi thực tế DTU 05/12/2026 (Chiều)",
     "title": "Task 2.1: Reasons Why Students Use Smartphones in Class",
     "content": "Read the following statement:\n\n\"Nowadays, an increasing number of students bring and use smartphones during school lessons, even when it is discouraged by teachers.\"\n\nWrite an essay to an educated reader discussing the main reasons why students use smartphones in class and suggesting practical ways to manage this habit. Support your arguments with specific reasons and examples.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-06T20:20:00+07:00",
     "hint": {
       "part": "writing-task2",
@@ -128,4 +128,3 @@
     }
   }
 ]
-

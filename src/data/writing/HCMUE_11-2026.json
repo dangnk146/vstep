@@ -650,7 +650,7 @@
     "group": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
     "title": "Task 1.6: Formal Email Replying to a Mother About a Grade 5 School Field Trip",
     "content": "You are a primary school teacher or coordinator organizing an upcoming field trip for Grade 5 students. You have received an email from a student's mother asking for details about the trip. Write a formal email replying to her. In your email, you should:\n- Describe what educational and fun activities students will join during the trip.\n- Explain why meals are not included in the trip fee.\n- Advise what clothes and personal items her daughter should bring along.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "writing-task1",
@@ -720,7 +720,7 @@
     "group": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
     "title": "Task 2.6: Effects and Practical Solutions of Plastic Waste Pollution",
     "content": "Read the following statement:\n\n\"Single-use plastic bags, bottles, and food containers have caused an alarming increase in plastic waste around the world.\"\n\nWrite an essay to an educated reader discussing the negative effects of plastic waste and suggesting practical solutions to tackle this problem. Support your arguments with specific reasons and examples.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "writing-task2",
@@ -760,4 +760,3 @@
     }
   }
 ]
-

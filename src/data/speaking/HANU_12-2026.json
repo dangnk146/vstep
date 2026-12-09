@@ -16,7 +16,7 @@
     "group": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
     "title": "Topic 1: Travel",
     "content": "1. Do you often travel on special occasions or holidays? Why or why not?\n2. What kind of places do you like to visit?\n3. Do you prefer travelling with family or friends?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -76,7 +76,7 @@
     "group": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
     "title": "Topic 2: Sports",
     "content": "1. Do you like playing sports? Why or why not?\n2. What sports are popular in your country?\n3. Do you think children should play sports regularly at school?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -136,7 +136,7 @@
     "group": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
     "title": "Part 2 - Situation 1: Choosing Where to Work After Graduation (Hometown, Abroad, Big City)",
     "content": "Situation: You have just graduated from university and are looking for a job. You are considering three places to work:\n- In your hometown (ở quê hương của bạn)\n- In another country (ở nước ngoài)\n- In a big city (ở một thành phố lớn)\n\nWhich option do you think is the best choice and why?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "speaking-part2",
@@ -197,7 +197,7 @@
     "group": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
     "title": "Part 3 - Topic 1: Benefits of Learning a New Language",
     "content": "Topic: The benefits of learning a new language\nSuggestions:\n- Making new friends (kết bạn mới)\n- Learning a new culture (tìm hiểu nền văn hóa mới)\n- Communicating while travelling (giao tiếp khi đi du lịch)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the biggest difficulties people face when learning a new language?\n2. Do you think everyone should learn English or other foreign languages too? Why?\n3. How can schools make foreign language classes more interesting?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "speaking-part3",
@@ -283,7 +283,7 @@
     "group": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
     "title": "Topic 3: Mobile Phones",
     "content": "1. What brand of mobile phone do you use?\n2. How many times a day do you check or use your mobile phone?\n3. What would you do if you did not have your mobile phone for a day?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -344,7 +344,7 @@
     "group": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
     "title": "Topic 4: Diet & Vegetarian Food",
     "content": "1. What do you think a healthy diet is?\n2. Have you eaten any vegetarian dishes recently?\n3. Do you plan to go on a diet in the future? Why or why not?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -405,7 +405,7 @@
     "group": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
     "title": "Part 2 - Situation 2: Choosing a Sunday Outing for Your 5-Year-Old Niece",
     "content": "Situation: You are taking your 5-year-old niece out for fun this Sunday and need to choose the best place to go. There are three options:\n- A bookstore (nhà sách)\n- A café with an indoor playground (quán cà phê có khu vui chơi trong nhà)\n- The zoo (sở thú)\n\nWhich option do you think is the best choice and why?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "speaking-part2",
@@ -466,7 +466,7 @@
     "group": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
     "title": "Part 3 - Topic 2: Benefits of Being Self-Employed",
     "content": "Topic: Benefits of being self-employed\nSuggestions:\n- Learning new skills (học được nhiều kỹ năng mới)\n- Working flexible time (làm việc thời gian linh hoạt)\n- Earning higher potential income (có tiềm năng thu nhập cao hơn)\n- [Your own ideas]\n\nFollow-up questions:\n1. What problems can employees face when working with a boss?\n2. What kinds of freelancing jobs are popular nowadays?\n3. What important factors should people consider when choosing a job? Why?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "speaking-part3",
@@ -535,4 +535,3 @@
     }
   }
 ]
-

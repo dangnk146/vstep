@@ -16,7 +16,7 @@
     "group": "Đề thi thực tế HUST 06/12/2026",
     "title": "Topic 1: Neighborhood",
     "content": "1. Can you describe the neighborhood where you live?\n2. Do you get on well with your neighbors?\n3. What would you like to improve in your neighborhood?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -76,7 +76,7 @@
     "group": "Đề thi thực tế HUST 06/12/2026",
     "title": "Topic 2: Reading Habits",
     "content": "1. Do you like reading books? Why or why not?\n2. What kind of books do you enjoy reading most?\n3. Do you think children should develop a reading habit early?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -137,7 +137,7 @@
     "group": "Đề thi thực tế HUST 06/12/2026",
     "title": "Part 2 - Situation 1: Suggesting End-of-Year Class Activities as a Parent",
     "content": "Situation: Your child's teacher is planning an end-of-year activity for the class and asks parents for suggestions. There are three options:\n- Going on a park picnic together (đi dã ngoại ở công viên)\n- Organizing a class talent show at school (tổ chức buổi biểu diễn tài năng tại lớp)\n- Taking a trip to a museum (đi tham quan bảo tàng)\n\nWhich option do you think is the best choice and why?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "speaking-part2",
@@ -199,7 +199,7 @@
     "group": "Đề thi thực tế HUST 06/12/2026",
     "title": "Part 3 - Topic 1: Reasons Why Many People Lose Their Jobs",
     "content": "Topic: Reasons why many people lose their jobs nowadays\nSuggestions:\n- Economic downturns and company cuts (khó khăn kinh tế và cắt giảm nhân sự)\n- Automation and AI replacing manual work (tự động hóa và AI thay thế lao động)\n- Poor work attitude and outdated skills (thái độ làm việc kém và kỹ năng lỗi thời)\n- [Your own ideas]\n\nFollow-up questions:\n1. How does losing a job affect a person and their family?\n2. What skills should workers learn to avoid being replaced in the future?\n3. How can governments and companies help unemployed people find new jobs?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-09T20:15:00+07:00",
     "hint": {
       "part": "speaking-part3",
@@ -268,4 +268,3 @@
     }
   }
 ]
-
