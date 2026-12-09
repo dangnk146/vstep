@@ -1,0 +1,538 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "hanu12-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 1: Travel",
+    "Nội dung chi tiết": "1. Do you often travel on special occasions or holidays? Why or why not?\n2. What kind of places do you like to visit?\n3. Do you prefer travelling with family or friends?",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-speaking-part1-1",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
+    "title": "Topic 1: Travel",
+    "content": "1. Do you often travel on special occasions or holidays? Why or why not?\n2. What kind of places do you like to visit?\n3. Do you prefer travelling with family or friends?",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Travel",
+      "reusedSource": "Trục Mental health & Knowledge + Câu luận điểm #16 (Du lịch dịp Tết)",
+      "questions": [
+        {
+          "q": "Do you often travel on special occasions or holidays? Why or why not?",
+          "pillar": "Mental health",
+          "answer": "Sometimes, especially during summer breaks, though on huge national holidays I prefer quieter weekdays if possible.",
+          "reason": "Public holidays often bring crowded beaches and high hotel prices, yet taking a short family trip is still wonderful for recharging our batteries and celebrating together.",
+          "example": "Last Tet holiday, my family spent New Year's Day visiting grandparents and then took a peaceful two-day trip to Ninh Binh."
+        },
+        {
+          "q": "What kind of places do you like to visit?",
+          "pillar": "Knowledge",
+          "answer": "I love visiting peaceful coastal cities and cool mountain towns with rich local cuisine.",
+          "reason": "Natural landscapes make me feel refreshed and peaceful, and trying regional dishes helps me broaden my horizons and understand Vietnamese culture better.",
+          "example": "Da Nang and Da Lat are two places I never get tired of visiting because of their breathtaking scenery and friendly people."
+        },
+        {
+          "q": "Do you prefer travelling with family or friends?",
+          "pillar": "Social",
+          "answer": "I enjoy both, because each brings a different kind of happiness.",
+          "reason": "Travelling with family strengthens family bonds and feels cozy and relaxing, while going with close friends lets us split costs cheaply and try more adventurous outdoor activities.",
+          "example": "Usually I go on relaxing beach holidays with my parents and take budget homestay trips with my university friends."
+        }
+      ],
+      "reusedVocab": [
+        "recharge my batteries",
+        "Taking a family trip during the Tet holiday offers great relaxation as long as we still spend New Year's Day visiting grandparents",
+        "broaden my horizons",
+        "breathtaking",
+        "strengthen bonds within a family",
+        "fit comfortably within my budget"
+      ],
+      "extraVocab": [
+        "[+] national holidays",
+        "[+] regional dishes"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "hanu12-speaking-part1-2",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 2: Sports",
+    "Nội dung chi tiết": "1. Do you like playing sports? Why or why not?\n2. What sports are popular in your country?\n3. Do you think children should play sports regularly at school?",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-speaking-part1-2",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
+    "title": "Topic 2: Sports",
+    "content": "1. Do you like playing sports? Why or why not?\n2. What sports are popular in your country?\n3. Do you think children should play sports regularly at school?",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Sports",
+      "reusedSource": "Trục Physical health + Trục Mental health (Social network)",
+      "questions": [
+        {
+          "q": "Do you like playing sports? Why or why not?",
+          "pillar": "Physical health",
+          "answer": "Of course, I am keen on playing sports like badminton and jogging in my spare time.",
+          "reason": "It is beneficial to my physical health because it helps me keep fit, strengthen my immune system, feel more energetic, and relieve study stress.",
+          "example": "Every Sunday morning, I play badminton with my friends at a local court near my house."
+        },
+        {
+          "q": "What sports are popular in your country?",
+          "pillar": "Social",
+          "answer": "In Vietnam, football is by far the most popular sport, followed by badminton, volleyball, and jogging.",
+          "reason": "These sports are affordable, easy to organize in parks or school yards, and bring people together to build a great social network.",
+          "example": "Whenever the national football team wins an important match, thousands of fans celebrate happily in the streets."
+        },
+        {
+          "q": "Do you think children should play sports regularly at school?",
+          "pillar": "Physical health",
+          "answer": "Certainly, I strongly believe every child should play sports regularly at school.",
+          "reason": "Active play keeps kids away from excessive smartphone screen time, prevents childhood obesity, and teaches valuable teamwork and discipline.",
+          "example": "Playing football or basketball during physical education classes helps students relax between heavy math and science lessons."
+        }
+      ],
+      "reusedVocab": [
+        "I am keen on",
+        "beneficial to my physical health",
+        "keep fit and stay healthy",
+        "strengthen my immune system",
+        "feel more energetic",
+        "brings people together and strengthens relationships"
+      ],
+      "extraVocab": [
+        "[+] childhood obesity",
+        "[+] physical education classes"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "hanu12-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Choosing Where to Work After Graduation (Hometown, Abroad, Big City)",
+    "Nội dung chi tiết": "Situation: You have just graduated from university and are looking for a job. You are considering three places to work:\n- In your hometown (ở quê hương của bạn)\n- In another country (ở nước ngoài)\n- In a big city (ở một thành phố lớn)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-speaking-part2-1",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
+    "title": "Part 2 - Situation 1: Choosing Where to Work After Graduation (Hometown, Abroad, Big City)",
+    "content": "Situation: You have just graduated from university and are looking for a job. You are considering three places to work:\n- In your hometown (ở quê hương của bạn)\n- In another country (ở nước ngoài)\n- In a big city (ở một thành phố lớn)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I have just graduated from university and need to choose where to work among three options: in my hometown, in another country, or in a big city.",
+      "chosen": {
+        "option": "Working in a big city",
+        "khen1Code": "KHEN-3",
+        "khen1Text": "In the first place, it is convenient and suitable because major cities like Hanoi or Ho Chi Minh City offer thousands of job openings, modern offices, and good transport while still being close enough to visit my family on holidays.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Starting my career in a big city gives me faster promotion opportunities, higher income, and a dynamic environment to learn practical professional skills.",
+          "reason": "Working in a bustling economic hub lets fresh graduates meet like-minded professionals, attend useful workshops, and improve their living standard without facing severe culture shock or visa trouble.",
+          "example": "My older cousin moved to Hanoi right after university, joined a leading tech firm, and built strong industry experience within just two years."
+        },
+        "khen3Code": "KHEN-3",
+        "khen3Text": "Finally, it is a practical, inspiring environment to gain real working experience, build confidence, and get ready for a stable long-term career."
+      },
+      "rejected": [
+        {
+          "option": "In another country",
+          "cheCode": "CHÊ-8",
+          "reason": "Living far away in a foreign country costs a great deal of money for visas and housing, can cause severe culture shock and homesickness, and makes it hard to care for aging parents."
+        },
+        {
+          "option": "In my hometown",
+          "cheCode": "CUSTOM",
+          "reason": "Although my hometown is peaceful, small provinces have limited job opportunities in modern industries and lower starting salaries for ambitious young graduates."
+        }
+      ],
+      "reusedVocab": [
+        "a safe and practical environment to gain real working experience, build confidence, and get ready for a stable career",
+        "improve people's living standard",
+        "meet like-minded people",
+        "living far from home can cause severe culture shock",
+        "limited job opportunities"
+      ],
+      "extraVocab": [
+        "[+] economic hub",
+        "[+] visa trouble",
+        "[+] aging parents"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "hanu12-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Benefits of Learning a New Language",
+    "Nội dung chi tiết": "Topic: The benefits of learning a new language\nSuggestions:\n- Making new friends (kết bạn mới)\n- Learning a new culture (tìm hiểu nền văn hóa mới)\n- Communicating while travelling (giao tiếp khi đi du lịch)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the biggest difficulties people face when learning a new language?\n2. Do you think everyone should learn English or other foreign languages too? Why?\n3. How can schools make foreign language classes more interesting?",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-speaking-part3-1",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
+    "title": "Part 3 - Topic 1: Benefits of Learning a New Language",
+    "content": "Topic: The benefits of learning a new language\nSuggestions:\n- Making new friends (kết bạn mới)\n- Learning a new culture (tìm hiểu nền văn hóa mới)\n- Communicating while travelling (giao tiếp khi đi du lịch)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the biggest difficulties people face when learning a new language?\n2. Do you think everyone should learn English or other foreign languages too? Why?\n3. How can schools make foreign language classes more interesting?",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "education",
+      "coreTopic": "the benefits of learning a new language",
+      "mindmapPoints": [
+        {
+          "cue": "Making new friends",
+          "wordForm": "V",
+          "sentence": "Learning a foreign language helps people make many international friends.",
+          "expand": "because being able to chat in a shared language lets us meet like-minded people from different countries in clubs, universities, or online groups",
+          "impact": "good for enriching our social network and confidence"
+        },
+        {
+          "cue": "Learning a new culture",
+          "wordForm": "V",
+          "sentence": "Studying a new language helps learners understand a new culture deeply.",
+          "expand": "For example, watching foreign movies, reading original books, and learning idioms gives us a deeper understanding of local customs and history",
+          "impact": "beneficial to broadening our horizons and perspectives"
+        },
+        {
+          "cue": "Communicating while travelling",
+          "wordForm": "V",
+          "sentence": "Speaking another language makes communicating while travelling much easier and safer.",
+          "expand": "This is because travelers can ask locals for directions, order authentic street food, and solve unexpected problems calmly without relying on translation apps",
+          "impact": "positive effects on enjoying stress-free holidays abroad"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are the biggest difficulties people face when learning a new language?",
+          "formula": "what",
+          "answer": "There are some common difficulties, such as remembering new vocabulary, pronouncing unfamiliar sounds, and feeling shy when speaking.",
+          "reason": "Without regular daily practice, learners quickly forget words and worry too much about making grammar mistakes in front of others.",
+          "example": "Many students read English textbooks well yet freeze when a foreign tourist asks them a simple question."
+        },
+        {
+          "q": "Do you think everyone should learn English or other foreign languages too? Why?",
+          "formula": "do you think",
+          "answer": "Yes, I think English is the most practical first choice, and learning a third language like Chinese, Japanese, or Korean is a huge bonus.",
+          "reason": "Knowing more than one foreign language opens even wider international job opportunities and improves people's living standard.",
+          "example": "In Vietnam today, graduates who know both English and Chinese or Japanese are strongly preferred by global companies."
+        },
+        {
+          "q": "How can schools make foreign language classes more interesting?",
+          "formula": "should/how",
+          "answer": "I think both teachers and schools have a role to play.",
+          "reason": "On a personal level, students should practice speaking daily with friends and AI apps. At the same time, schools can replace boring grammar drills with role-play games, movie clubs, and interactive speaking workshops.",
+          "example": "Inviting foreign exchange students to chat with classes once a month makes language learning exciting and real."
+        }
+      ],
+      "reusedVocab": [
+        "meet like-minded people",
+        "broaden my horizons and perspectives about the world",
+        "gain a deeper understanding of people, culture, and tradition",
+        "solve the problem",
+        "improve people's living standard",
+        "practice English speaking daily",
+        "I think both individuals and schools have a role to play"
+      ],
+      "extraVocab": [
+        "[+] translation apps",
+        "[+] grammar drills",
+        "[+] idioms"
+      ]
+    }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "hanu12-speaking-part1-3",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Topic 3: Mobile Phones",
+    "Nội dung chi tiết": "1. What brand of mobile phone do you use?\n2. How many times a day do you check or use your mobile phone?\n3. What would you do if you did not have your mobile phone for a day?",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-speaking-part1-3",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
+    "title": "Topic 3: Mobile Phones",
+    "content": "1. What brand of mobile phone do you use?\n2. How many times a day do you check or use your mobile phone?\n3. What would you do if you did not have your mobile phone for a day?",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Mobile Phones",
+      "reusedSource": "Cụm đa năng (#18, #21) + Trục Peace & Privacy + Bộ đề 1 (Free time)",
+      "questions": [
+        {
+          "q": "What brand of mobile phone do you use?",
+          "pillar": "Knowledge",
+          "answer": "Currently, I am using a Samsung smartphone that I bought two years ago.",
+          "reason": "It is durable, has a long-lasting battery, takes clear photos, and fits comfortably within my student budget without sacrificing quality.",
+          "example": "I use it every day to look up English vocabulary, scan QR codes, and text my family."
+        },
+        {
+          "q": "How many times a day do you check or use your mobile phone?",
+          "pillar": "Peace & Privacy",
+          "answer": "Honestly, I probably check my phone around twenty to thirty times a day, mostly for quick messages and study reminders.",
+          "reason": "It is fast and convenient for busy students, though I try to limit my daily screen time so I do not lose concentration during class.",
+          "example": "When I study at night, I turn on 'Do Not Disturb' mode so notifications do not distract me."
+        },
+        {
+          "q": "What would you do if you did not have your mobile phone for a day?",
+          "pillar": "Mental health",
+          "answer": "At first I might feel a bit bored, but actually I would enjoy a peaceful offline day reading printed books, playing badminton, and cooking with my family.",
+          "reason": "Taking a break from phone screens is advantageous to my mental health because it lets my mind truly slow down and recharge my batteries.",
+          "example": "Last Sunday when my phone was being repaired, I finished half a novel and had a wonderful long chat with my mom."
+        }
+      ],
+      "reusedVocab": [
+        "fit comfortably within my budget without sacrificing quality",
+        "fast, convenient for busy people",
+        "limiting daily screen time",
+        "lose concentration",
+        "advantageous to my mental health",
+        "recharge my batteries"
+      ],
+      "extraVocab": [
+        "[+] long-lasting battery",
+        "[+] Do Not Disturb mode",
+        "[+] offline day"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "hanu12-speaking-part1-4",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Topic 4: Diet & Vegetarian Food",
+    "Nội dung chi tiết": "1. What do you think a healthy diet is?\n2. Have you eaten any vegetarian dishes recently?\n3. Do you plan to go on a diet in the future? Why or why not?",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-speaking-part1-4",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
+    "title": "Topic 4: Diet & Vegetarian Food",
+    "content": "1. What do you think a healthy diet is?\n2. Have you eaten any vegetarian dishes recently?\n3. Do you plan to go on a diet in the future? Why or why not?",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Diet and Healthy Eating",
+      "reusedSource": "Trục Physical health + Mẫu A-R-E #1 (Fresh food) + Mini-essay #1 (Fast food)",
+      "questions": [
+        {
+          "q": "What do you think a healthy diet is?",
+          "pillar": "Physical health",
+          "answer": "To me, a healthy diet means eating balanced meals with plenty of fresh vegetables, fruits, lean protein, and enough water while limiting fat and sugar.",
+          "reason": "Eating clean food provides essential vitamins, strengthens our immune system, and prevents common illnesses like obesity and heart disease.",
+          "example": "A typical healthy meal at home includes brown rice, steamed fish, boiled green vegetables, and fresh fruit."
+        },
+        {
+          "q": "Have you eaten any vegetarian dishes recently?",
+          "pillar": "Physical health",
+          "answer": "Yes, I actually ate vegetarian noodle soup and fried tofu with mushrooms last week on the full moon day.",
+          "reason": "Vietnamese vegetarian dishes are surprisingly flavorful, light on the stomach, and good for both our health and the environment.",
+          "example": "My mom often cooks vegetarian meals twice a month, and my whole family really loves her braised tofu and vegetable soup."
+        },
+        {
+          "q": "Do you plan to go on a diet in the future? Why or why not?",
+          "pillar": "Physical health",
+          "answer": "I do not plan to follow a strict weight-loss diet, because I prefer keeping a balanced, sustainable eating habit instead.",
+          "reason": "Extreme diets make people feel tired and weak, whereas eating fresh home-cooked meals and exercising regularly helps me stay fit and energetic safely.",
+          "example": "Rather than skipping dinner, I simply cut down on sugary milk tea and fried snacks and jog three mornings a week."
+        }
+      ],
+      "reusedVocab": [
+        "Eating clean food provides vitamins & prevents common illnesses",
+        "too much fat and sugar, which causes serious health problems like obesity and heart disease",
+        "strengthen my immune system",
+        "keep fit and stay healthy",
+        "feel energetic",
+        "diverse, flavorful"
+      ],
+      "extraVocab": [
+        "[+] full moon day",
+        "[+] braised tofu",
+        "[+] strict weight-loss diet"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "hanu12-speaking-part2-2",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Part 2 - Situation 2: Choosing a Sunday Outing for Your 5-Year-Old Niece",
+    "Nội dung chi tiết": "Situation: You are taking your 5-year-old niece out for fun this Sunday and need to choose the best place to go. There are three options:\n- A bookstore (nhà sách)\n- A café with an indoor playground (quán cà phê có khu vui chơi trong nhà)\n- The zoo (sở thú)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-speaking-part2-2",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
+    "title": "Part 2 - Situation 2: Choosing a Sunday Outing for Your 5-Year-Old Niece",
+    "content": "Situation: You are taking your 5-year-old niece out for fun this Sunday and need to choose the best place to go. There are three options:\n- A bookstore (nhà sách)\n- A café with an indoor playground (quán cà phê có khu vui chơi trong nhà)\n- The zoo (sở thú)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I am taking my 5-year-old niece out this Sunday and need to choose among three places: a bookstore, a café with an indoor playground, or the zoo.",
+      "chosen": {
+        "option": "A café with an indoor playground",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable because it is clean, air-conditioned, and safe regardless of sudden rain or hot sun, so both of us can relax comfortably without complicated preparation.",
+        "khen2Pillar": "Physical health",
+        "khen2ARE": {
+          "answer": "An indoor kids' café lets my energetic 5-year-old niece climb, slide, and make new friends safely while I can watch her easily over a drink.",
+          "reason": "At age five, children love active play to stay fit and develop social skills, and padded indoor play zones protect kids from traffic or weather risks while letting adults rest nearby.",
+          "example": "Last month I took my niece to a kids' café near my home; she played happily in the ball pit and colored pictures for two hours while I enjoyed a cold juice and took cute photos of her."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to spend quality family time, keep my niece safe and happy, and take meaningful Sunday photos together."
+      },
+      "rejected": [
+        {
+          "option": "A bookstore",
+          "cheCode": "CUSTOM",
+          "reason": "A quiet bookstore is too strict and boring for a lively 5-year-old who cannot read long books yet, and running around or talking loudly would disturb other shoppers."
+        },
+        {
+          "option": "The zoo",
+          "cheCode": "CHÊ-6",
+          "reason": "Walking around a huge outdoor zoo under hot sun or sudden rain can quickly exhaust a 5-year-old child, and weekend crowds make it tiring and harder to keep a young kid safe."
+        }
+      ],
+      "reusedVocab": [
+        "spend quality time with family",
+        "stay on the safe side",
+        "meet new friends",
+        "forget about work pressure, refresh our minds, and take meaningful photos together",
+        "crowded, noisy public venues"
+      ],
+      "extraVocab": [
+        "[+] indoor playground",
+        "[+] ball pit",
+        "[+] padded play zone"
+      ]
+    }
+  },
+  {
+    "STT": "8",
+    "Mã câu hỏi": "hanu12-speaking-part3-2",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Part 3 - Topic 2: Benefits of Being Self-Employed",
+    "Nội dung chi tiết": "Topic: Benefits of being self-employed\nSuggestions:\n- Learning new skills (học được nhiều kỹ năng mới)\n- Working flexible time (làm việc thời gian linh hoạt)\n- Earning higher potential income (có tiềm năng thu nhập cao hơn)\n- [Your own ideas]\n\nFollow-up questions:\n1. What problems can employees face when working with a boss?\n2. What kinds of freelancing jobs are popular nowadays?\n3. What important factors should people consider when choosing a job? Why?",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-speaking-part3-2",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
+    "title": "Part 3 - Topic 2: Benefits of Being Self-Employed",
+    "content": "Topic: Benefits of being self-employed\nSuggestions:\n- Learning new skills (học được nhiều kỹ năng mới)\n- Working flexible time (làm việc thời gian linh hoạt)\n- Earning higher potential income (có tiềm năng thu nhập cao hơn)\n- [Your own ideas]\n\nFollow-up questions:\n1. What problems can employees face when working with a boss?\n2. What kinds of freelancing jobs are popular nowadays?\n3. What important factors should people consider when choosing a job? Why?",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the benefits of being self-employed",
+      "mindmapPoints": [
+        {
+          "cue": "Learning new skills",
+          "wordForm": "V",
+          "sentence": "Being self-employed helps people learn a wide range of practical new skills.",
+          "expand": "because running your own work means managing marketing, finances, and client communication independently instead of repeating one narrow task",
+          "impact": "good for self-discovery, self-development, and career confidence"
+        },
+        {
+          "cue": "Working flexible time",
+          "wordForm": "V",
+          "sentence": "Working for yourself lets you control your own schedule with great flexibility.",
+          "expand": "For example, freelancers can choose their most productive hours and easily reach a healthy balance between work and family time without a boss watching over them",
+          "impact": "beneficial to reducing commuting stress and improving mental health"
+        },
+        {
+          "cue": "Earning higher potential income",
+          "wordForm": "V",
+          "sentence": "Self-employed people have the chance to earn higher income based on their effort.",
+          "expand": "This is because instead of being stuck with a fixed monthly salary, skilled freelancers who train diligently can take on more clients and keep all their profits",
+          "impact": "positive effects on improving their living standard"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What problems can employees face when working with a boss?",
+          "formula": "what",
+          "answer": "There are some common problems, such as unfair workloads, tight deadlines, and poor communication.",
+          "reason": "Some strict bosses demand overtime without extra pay or criticize staff harshly instead of listening, which causes serious workplace stress and burnout.",
+          "example": "Many office workers quit good jobs simply because their manager constantly sends urgent tasks late at night."
+        },
+        {
+          "q": "What kinds of freelancing jobs are popular nowadays?",
+          "formula": "what",
+          "answer": "There are some very popular freelancing jobs today, such as graphic design, content writing, translation, web programming, and online English tutoring.",
+          "reason": "Thanks to fast internet and digital platforms, skilled young people can work with global clients right from their laptops at home.",
+          "example": "Several of my university friends earn steady extra income by designing social media posters or translating English articles online."
+        },
+        {
+          "q": "What important factors should people consider when choosing a job? Why?",
+          "formula": "what",
+          "answer": "There are three key factors people should consider: fair salary, a supportive working environment, and long-term career growth.",
+          "reason": "A fair salary supports a good living standard, kind colleagues protect our mental health, and clear learning opportunities help us avoid being replaced in the future.",
+          "example": "For a fresh graduate, choosing a friendly company with good training often brings more lasting success than chasing a stressful job just for money."
+        }
+      ],
+      "reusedVocab": [
+        "Working for yourself lets you control your own schedule and follow your true passion without a boss watching over you",
+        "is a gateway to self-discovery and self-development",
+        "reach a healthy balance between work and family time",
+        "improve people's living standard",
+        "bosses often give too many tasks and demand employees to meet tight deadlines",
+        "People who train diligently are more likely to do well in their field"
+      ],
+      "extraVocab": [
+        "[+] freelancing jobs",
+        "[+] graphic design",
+        "[+] global clients"
+      ]
+    }
+  }
+]
+

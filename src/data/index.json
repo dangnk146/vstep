@@ -33,7 +33,7 @@
       "school": "VLU",
       "batch": "12/2026",
       "file": "speaking/VLU_12-2026.json",
-      "count": 61
+      "count": 76
     },
     {
       "school": "DTU",
@@ -46,6 +46,18 @@
       "batch": "12/2026",
       "file": "speaking/BAV_12-2026.json",
       "count": 2
+    },
+    {
+      "school": "HANU",
+      "batch": "12/2026",
+      "file": "speaking/HANU_12-2026.json",
+      "count": 8
+    },
+    {
+      "school": "HUST",
+      "batch": "12/2026",
+      "file": "speaking/HUST_12-2026.json",
+      "count": 4
     },
     {
       "school": "VLU",
@@ -153,7 +165,7 @@
       "school": "HCMUE",
       "batch": "11/2026",
       "file": "speaking/HCMUE_11-2026.json",
-      "count": 16
+      "count": 20
     },
     {
       "school": "HANU",
@@ -215,7 +227,7 @@
       "school": "VLU",
       "batch": "12/2026",
       "file": "writing/VLU_12-2026.json",
-      "count": 33
+      "count": 46
     },
     {
       "school": "DTU",
@@ -227,6 +239,18 @@
       "school": "BAV",
       "batch": "12/2026",
       "file": "writing/BAV_12-2026.json",
+      "count": 2
+    },
+    {
+      "school": "HANU",
+      "batch": "12/2026",
+      "file": "writing/HANU_12-2026.json",
+      "count": 4
+    },
+    {
+      "school": "HUST",
+      "batch": "12/2026",
+      "file": "writing/HUST_12-2026.json",
       "count": 2
     },
     {
@@ -335,7 +359,7 @@
       "school": "HCMUE",
       "batch": "11/2026",
       "file": "writing/HCMUE_11-2026.json",
-      "count": 10
+      "count": 12
     },
     {
       "school": "HANU",

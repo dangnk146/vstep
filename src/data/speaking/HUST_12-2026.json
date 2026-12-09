@@ -1,0 +1,271 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "hust12-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 06/12/2026",
+    "Tiêu đề đề bài": "Topic 1: Neighborhood",
+    "Nội dung chi tiết": "1. Can you describe the neighborhood where you live?\n2. Do you get on well with your neighbors?\n3. What would you like to improve in your neighborhood?",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-speaking-part1-1",
+    "skill": "speaking",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HUST 06/12/2026",
+    "title": "Topic 1: Neighborhood",
+    "content": "1. Can you describe the neighborhood where you live?\n2. Do you get on well with your neighbors?\n3. What would you like to improve in your neighborhood?",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Neighborhood",
+      "reusedSource": "Bộ đề 2 (Hometown) + Trục Peace & Privacy + Cụm đa năng (#23)",
+      "questions": [
+        {
+          "q": "Can you describe the neighborhood where you live?",
+          "pillar": "Peace & Privacy",
+          "answer": "I live in a peaceful, convenient residential neighborhood not too far from the city center.",
+          "reason": "There are small grocery shops, a local market, and a green park nearby, yet the side streets stay quiet enough for studying and resting comfortably.",
+          "example": "Everything I need—from a pharmacy to a cozy noodle shop—is within a five-minute walk from my front gate."
+        },
+        {
+          "q": "Do you get on well with your neighbors?",
+          "pillar": "Social",
+          "answer": "Yes, my family gets on really well with the people living next door.",
+          "reason": "They are very kind, friendly, and helpful, which builds a strong sense of belonging and makes our street feel safe like one big family.",
+          "example": "Whenever my family goes on a weekend trip, our neighbor kindly waters our plants and keeps an eye on our house."
+        },
+        {
+          "q": "What would you like to improve in your neighborhood?",
+          "pillar": "Physical health",
+          "answer": "If I could improve one thing, I would love to see more green trees and a cleaner public playground for local children.",
+          "reason": "Planting more trees helps cool down the streets in summer, keeps the air fresh, and gives neighbors a nicer space to exercise and chat face to face.",
+          "example": "Also, setting clear rules against parking motorbikes on narrow sidewalks would make walking much safer for elderly residents."
+        }
+      ],
+      "reusedVocab": [
+        "kind, helpful, friendly, hospitable",
+        "build a strong sense of belonging",
+        "face-to-face interaction",
+        "Green plants keep air fresh",
+        "respecting public rules and keeping shared spaces clean"
+      ],
+      "extraVocab": [
+        "[+] residential neighborhood",
+        "[+] narrow sidewalks",
+        "[+] keep an eye on"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "hust12-speaking-part1-2",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 06/12/2026",
+    "Tiêu đề đề bài": "Topic 2: Reading Habits",
+    "Nội dung chi tiết": "1. Do you like reading books? Why or why not?\n2. What kind of books do you enjoy reading most?\n3. Do you think children should develop a reading habit early?",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-speaking-part1-2",
+    "skill": "speaking",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HUST 06/12/2026",
+    "title": "Topic 2: Reading Habits",
+    "content": "1. Do you like reading books? Why or why not?\n2. What kind of books do you enjoy reading most?\n3. Do you think children should develop a reading habit early?",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Reading Habits",
+      "reusedSource": "Bộ đề 4 gốc (Reading Books) + Cụm đa năng (#14, #16, #17)",
+      "questions": [
+        {
+          "q": "Do you like reading books? Why or why not?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Of course, I am a big fan of reading books in my spare time.",
+          "reason": "Diving into the world of a book is advantageous to my mental health because it relaxes my mind and reduces stress, while also helping me broaden my horizons and gain richer vocabulary.",
+          "example": "I usually read a paper novel for twenty minutes before sleeping to unwind peacefully."
+        },
+        {
+          "q": "What kind of books do you enjoy reading most?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I enjoy reading mystery novels, comic books, and practical self-improvement books.",
+          "reason": "Novels are exciting and imaginative, while non-fiction books teach me useful study habits and give me a deeper understanding of life and culture.",
+          "example": "Harry Potter was my favorite childhood series and is still a must-read whenever I want to relax."
+        },
+        {
+          "q": "Do you think children should develop a reading habit early?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Certainly, it is extremely important for children to start reading from a young age.",
+          "reason": "Reading allows their brain to exercise, builds better focus and language skills, and keeps kids away from excessive smartphone screen time.",
+          "example": "Parents can encourage this habit by reading colorful picture books with their kids every night and taking them to bookstores on weekends."
+        }
+      ],
+      "reusedVocab": [
+        "dive into the world of a book",
+        "advantageous to my mental health",
+        "relax my mind, reduce stress",
+        "broaden horizons",
+        "allow their brain to exercise",
+        "a must-read",
+        "taking them to bookstores"
+      ],
+      "extraVocab": [
+        "[+] picture books",
+        "[+] mystery novels"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "hust12-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 06/12/2026",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Suggesting End-of-Year Class Activities as a Parent",
+    "Nội dung chi tiết": "Situation: Your child's teacher is planning an end-of-year activity for the class and asks parents for suggestions. There are three options:\n- Going on a park picnic together (đi dã ngoại ở công viên)\n- Organizing a class talent show at school (tổ chức buổi biểu diễn tài năng tại lớp)\n- Taking a trip to a museum (đi tham quan bảo tàng)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-speaking-part2-1",
+    "skill": "speaking",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HUST 06/12/2026",
+    "title": "Part 2 - Situation 1: Suggesting End-of-Year Class Activities as a Parent",
+    "content": "Situation: Your child's teacher is planning an end-of-year activity for the class and asks parents for suggestions. There are three options:\n- Going on a park picnic together (đi dã ngoại ở công viên)\n- Organizing a class talent show at school (tổ chức buổi biểu diễn tài năng tại lớp)\n- Taking a trip to a museum (đi tham quan bảo tàng)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My child's teacher is planning an end-of-year class activity and asks parents to choose among three options: going on a park picnic, organizing a class talent show at school, or taking a trip to a museum.",
+      "chosen": {
+        "option": "Organizing a class talent show at school",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable because holding the event right at school is completely safe, weather-proof, fits every family's budget, and requires no complicated bus transport.",
+        "khen2Pillar": "Social",
+        "khen2ARE": {
+          "answer": "A class talent show lets every child shine, build stage confidence, and celebrate the school year warmly together with parents and teachers.",
+          "reason": "Children can sing, dance, draw, or act in small teams, which strengthens class bonds, encourages teamwork, and allows busy parents to attend easily without worrying about outdoor accidents.",
+          "example": "Each group of kids can perform a short English song or funny skit, followed by sharing snacks and cake in the classroom."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to help all students forget about exam pressure, feel proud of their talents, and take meaningful end-of-year photos together."
+      },
+      "rejected": [
+        {
+          "option": "Going on a park picnic together",
+          "cheCode": "CHÊ-6",
+          "reason": "Taking thirty energetic children to an open outdoor park can be risky and hard to supervise, especially if it suddenly rains heavily or gets boiling hot."
+        },
+        {
+          "option": "Taking a trip to a museum",
+          "cheCode": "CUSTOM",
+          "reason": "A formal museum feels too quiet and serious like another school lesson, so young kids celebrating the end of the year might quickly get bored and cannot play freely."
+        }
+      ],
+      "reusedVocab": [
+        "fit comfortably within my budget",
+        "stay on the safe side",
+        "brings people together and strengthens relationships",
+        "forget about work pressure, refresh our minds, and take meaningful photos together",
+        "boiling-hot",
+        "when it rains heavily"
+      ],
+      "extraVocab": [
+        "[+] talent show",
+        "[+] weather-proof",
+        "[+] stage confidence"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "hust12-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 06/12/2026",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Reasons Why Many People Lose Their Jobs",
+    "Nội dung chi tiết": "Topic: Reasons why many people lose their jobs nowadays\nSuggestions:\n- Economic downturns and company cuts (khó khăn kinh tế và cắt giảm nhân sự)\n- Automation and AI replacing manual work (tự động hóa và AI thay thế lao động)\n- Poor work attitude and outdated skills (thái độ làm việc kém và kỹ năng lỗi thời)\n- [Your own ideas]\n\nFollow-up questions:\n1. How does losing a job affect a person and their family?\n2. What skills should workers learn to avoid being replaced in the future?\n3. How can governments and companies help unemployed people find new jobs?",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-speaking-part3-1",
+    "skill": "speaking",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế HUST 06/12/2026",
+    "title": "Part 3 - Topic 1: Reasons Why Many People Lose Their Jobs",
+    "content": "Topic: Reasons why many people lose their jobs nowadays\nSuggestions:\n- Economic downturns and company cuts (khó khăn kinh tế và cắt giảm nhân sự)\n- Automation and AI replacing manual work (tự động hóa và AI thay thế lao động)\n- Poor work attitude and outdated skills (thái độ làm việc kém và kỹ năng lỗi thời)\n- [Your own ideas]\n\nFollow-up questions:\n1. How does losing a job affect a person and their family?\n2. What skills should workers learn to avoid being replaced in the future?\n3. How can governments and companies help unemployed people find new jobs?",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "reasons why many people lose their jobs",
+      "mindmapPoints": [
+        {
+          "cue": "Economic downturns and company cuts",
+          "wordForm": "N",
+          "sentence": "Economic slowdowns force struggling companies to lay off employees.",
+          "expand": "because when customer orders drop and business costs rise, firms have to reduce staff numbers just to survive",
+          "impact": "has a negative effect on family income and job security"
+        },
+        {
+          "cue": "Automation and AI replacing manual work",
+          "wordForm": "N",
+          "sentence": "Rapid automation and AI tools are replacing many repetitive jobs.",
+          "expand": "For example, factory robots, self-checkout machines, and AI software can complete routine tasks faster and cheaper than human workers",
+          "impact": "harmful to low-skilled workers who do not retrain in time"
+        },
+        {
+          "cue": "Poor work attitude and outdated skills",
+          "wordForm": "Adj+N",
+          "sentence": "Refusing to learn new skills or showing a poor work attitude makes employees easy to replace.",
+          "expand": "This is because modern companies expect staff to keep pace with technology, meet deadlines responsibly, and work well in teams",
+          "impact": "negative effects on career stability during company layoffs"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "How does losing a job affect a person and their family?",
+          "formula": "what",
+          "answer": "There are some serious effects, such as financial worry, low self-confidence, and heavy mental stress.",
+          "reason": "Without a steady monthly income, paying rent, food, and children's tuition becomes difficult, which can easily cause anxiety and family conflicts.",
+          "example": "A parent who suddenly loses their factory job may feel depressed and lose sleep worrying about monthly household bills."
+        },
+        {
+          "q": "What skills should workers learn to avoid being replaced in the future?",
+          "formula": "what",
+          "answer": "There are some essential skills, such as foreign languages, digital and AI literacy, problem-solving, and strong communication.",
+          "reason": "Machines can handle routine data, but creative human skills and the ability to make the most of new technology keep workers valuable in any field.",
+          "example": "An office worker who learns data analysis tools and fluent English is far less likely to lose their job during restructuring."
+        },
+        {
+          "q": "How can governments and companies help unemployed people find new jobs?",
+          "formula": "should/how",
+          "answer": "I think both individuals and governments or companies have a role to play.",
+          "reason": "On a personal level, workers should stay open to lifelong learning and retraining. At the same time, governments and companies should offer free vocational training courses, job fairs, and temporary unemployment support.",
+          "example": "Short government-funded courses in IT, e-commerce, or technical repair help laid-off workers quickly enter growing industries."
+        }
+      ],
+      "reusedVocab": [
+        "Refusing to learn new skills or showing a poor work attitude makes young workers easy to replace during company layoffs",
+        "keep pace with the fast-paced development of modern science",
+        "make the most of new technology to improve productivity",
+        "creating constant financial worry for the whole family",
+        "family conflicts",
+        "I think both individuals and local authorities have a role to play"
+      ],
+      "extraVocab": [
+        "[+] economic slowdowns",
+        "[+] lay off employees",
+        "[+] vocational training"
+      ]
+    }
+  }
+]
+

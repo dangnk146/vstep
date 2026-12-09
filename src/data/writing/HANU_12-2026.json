@@ -1,0 +1,258 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "hanu12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 1.1: Informal Email Advising Tom on Planning a Class Party",
+    "Nội dung chi tiết": "You have received an email from your English-speaking classmate, Tom, asking for advice on how to plan a class party. Read part of his email:\n\n\"I have been asked to plan an end-of-term party for our class next weekend and I could really use your help! Where do you think we should hold the party? What food, drinks, and fun activities should we prepare? Also, how can we keep the cost reasonable for all students?\"\n\nWrite an informal email responding to Tom.",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-writing-task1-1",
+    "skill": "writing",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
+    "title": "Task 1.1: Informal Email Advising Tom on Planning a Class Party",
+    "content": "You have received an email from your English-speaking classmate, Tom, asking for advice on how to plan a class party. Read part of his email:\n\n\"I have been asked to plan an end-of-term party for our class next weekend and I could really use your help! Where do you think we should hold the party? What food, drinks, and fun activities should we prepare? Also, how can we keep the cost reasonable for all students?\"\n\nWrite an informal email responding to Tom.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Suggest Venue + Recommend Food & Games + Advise Keeping Student Budget Reasonable",
+      "opening": {
+        "template": "Informal",
+        "fill": "some practical suggestions for planning our upcoming class party"
+      },
+      "body": [
+        {
+          "requirement": "Suggest where to hold the class party",
+          "frame": "A. Câu dẫn cảm xúc + G. Suggestion",
+          "answer": "I'm happy to hear you are organizing our class party! Why don't we hold it in a cozy private room at a casual restaurant near our university instead of a luxury hotel?",
+          "reason": "A nearby casual spot is easy for everyone to reach, avoids loud crowds, and lets us talk freely and take nice group photos.",
+          "example": "There is a spacious hotpot and BBQ eatery five minutes from campus that offers free projector use for student groups."
+        },
+        {
+          "requirement": "Recommend food, drinks, and fun activities",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make for activities: we can share hotpot, fruit, and iced tea, and then play a funny music quiz and a quick photo slideshow of our semester memories.",
+          "reason": "Shared meals and lively group games bring classmates together, relieve exam stress, and strengthen bonds within our class.",
+          "example": "I can even bring my Bluetooth speaker and help host the quiz so nobody feels shy."
+        },
+        {
+          "requirement": "Advise how to keep the cost reasonable for students",
+          "frame": "G. Suggestion + H. Provide Opinion",
+          "answer": "To make sure everything fits comfortably within a student budget, I believe we should book a fixed group combo set and split the bill equally.",
+          "reason": "Ordering a group combo avoids food waste and lets everyone know the exact affordable price in advance.",
+          "example": "Let's meet after class tomorrow for fifteen minutes so I can help you call the restaurant and finalize the list!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "planning our class party"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "Why don't we",
+        "There are two suggestions that I would like to make",
+        "fit comfortably within my budget",
+        "can relieve stress",
+        "strengthen bonds",
+        "take meaningful photos together"
+      ],
+      "extraVocab": [
+        "[+] photo slideshow",
+        "[+] group combo",
+        "[+] split the bill"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "hanu12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 2.1: Causes and Effects of Changing Jobs Frequently",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In recent years, changing jobs frequently—also known as job-hopping—has become increasingly common, especially among young workers.\"\n\nWrite an essay to an educated reader discussing the main causes and effects of changing jobs frequently. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-writing-task2-1",
+    "skill": "writing",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HANU 08/12/2026 (Sáng)",
+    "title": "Task 2.1: Causes and Effects of Changing Jobs Frequently",
+    "content": "Read the following statement:\n\n\"In recent years, changing jobs frequently—also known as job-hopping—has become increasingly common, especially among young workers.\"\n\nWrite an essay to an educated reader discussing the main causes and effects of changing jobs frequently. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Effects",
+      "reusedSource": "Dạng 4 (Causes–Effects) + Câu luận điểm #3 (Nhảy việc) + Mini-essay #4 (Workplace Stress) + Ruột ĐOẠN 1 & ĐOẠN 2",
+      "intro": {
+        "debai": "employees changing jobs frequently",
+        "ld1": "low salaries, heavy workplace stress, and limited promotion chances",
+        "ld2": "weak employer trust, shallow skills, and high hiring costs for companies"
+      },
+      "body1": {
+        "focus": "Causes: Lương thấp khó theo kịp chi phí sống, áp lực công việc nặng nề và thiếu cơ hội học hỏi/thăng tiến",
+        "frame": "Mở: First and foremost, there are several major causes leading to frequent job changes today | Ruột ĐOẠN 1 | Chốt: Clearly, financial pressure and poor working conditions are the key causes of job-hopping.",
+        "point": "A very important point to consider is that rising living expenses push young employees to leave low-paid positions in search of higher salaries and better living standards. This means that if a company does not offer fair raises or clear career promotion, workers quickly accept better offers elsewhere. Another point I would like to make is that toxic bosses, tight deadlines, and constant overtime cause severe burnout. This is because of the fact that employees want a healthier work-life balance and supportive teammates rather than feeling exhausted every evening.",
+        "example": "For instance, my brother worked at a strict sales firm with unpaid overtime and zero training for eight months. Therefore, he decided to switch to a modern tech office with fairer pay and flexible hours. As a result, he finally felt happier and more energetic at work."
+      },
+      "body2": {
+        "focus": "Effects: Nhà tuyển dụng nghi ngờ lòng trung thành, khó tích lũy kỹ năng chuyên sâu và gây tốn kém chi phí đào tạo cho doanh nghiệp",
+        "frame": "Mở: Secondly, there are many serious effects of changing jobs every few months | Ruột ĐOẠN 2 | Chốt: It is clear that these consequences affect both individual careers and business stability.",
+        "point": "In fact, changing jobs every few months makes employers doubt a candidate's loyalty and stops young workers from mastering deep professional skills. This happens because when employees quit before finishing long-term projects, they only learn surface-level tasks and struggle to qualify for senior management roles. In addition, high staff turnover costs companies a great deal of money, time, and effort to recruit and retrain new replacements repeatedly.",
+        "example": "For example, I noticed a senior friend whose CV listed four different jobs within two years. For this reason, several top companies rejected his interview because they feared he would leave again after six months. If he had stayed longer to build deep experience, he would have landed his dream job much faster."
+      },
+      "conclusion": "In conclusion, frequent job-hopping is closely linked to low pay and workplace stress, and can lead to employer doubt, shallow expertise, and high company training costs. Therefore, workers should choose career moves carefully while companies should offer fair salaries, growth paths, and supportive workplaces.",
+      "reusedVocab": [
+        "Changing jobs every few months makes employers doubt your loyalty and stops you from mastering deep professional skills",
+        "higher living expenses",
+        "improve people's living standard",
+        "tight deadlines",
+        "reach a healthy balance between work and family time",
+        "costs a great deal of money, time, and effort"
+      ],
+      "extraVocab": [
+        "[+] job-hopping",
+        "[+] staff turnover",
+        "[+] surface-level tasks"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "hanu12-writing-task1-2",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 1.2: Informal Email Replying to a Visiting Friend About Hanging Out, Sightseeing, and Weather",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend who is about to visit the city where you live. Read part of the email:\n\n\"I'm coming to visit your city next week and can't wait to see you! Will you have free time to hang out with me? What interesting places or outdoor activities do you recommend? Also, what is the weather like right now—is it too hot to spend time outside?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-writing-task1-2",
+    "skill": "writing",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
+    "title": "Task 1.2: Informal Email Replying to a Visiting Friend About Hanging Out, Sightseeing, and Weather",
+    "content": "You have received an email from your English-speaking friend who is about to visit the city where you live. Read part of the email:\n\n\"I'm coming to visit your city next week and can't wait to see you! Will you have free time to hang out with me? What interesting places or outdoor activities do you recommend? Also, what is the weather like right now—is it too hot to spend time outside?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Confirm Free Time to Hang Out + Suggest Places/Activities + Describe Current Weather",
+      "opening": {
+        "template": "Informal",
+        "fill": "your upcoming visit to my city, our hangout plan, and the current weather"
+      },
+      "body": [
+        {
+          "requirement": "Confirm whether you can hang out with your friend",
+          "frame": "K. Informal Chunks + D. Provide Information",
+          "answer": "I am genuinely thrilled to hear that you are planning to visit my city! I would like to let you know that I am completely free next weekend and on weekday evenings after 5:30 PM, so I would love to be your tour guide.",
+          "reason": "Spending quality time together will be a wonderful chance to catch up and relieve study stress.",
+          "example": "Let me know your flight arrival time so I can pick you up or meet you right at your hotel."
+        },
+        {
+          "requirement": "Suggest interesting places and outdoor activities",
+          "frame": "G. Provide Instruction / Suggestion + K. Informal Chunks",
+          "answer": "There are two suggestions that I would like to make: Why don't we cycle around West Lake in the morning and explore the Old Quarter and local night market in the evening? When it comes to food, you certainly shouldn't miss Pho and egg coffee.",
+          "reason": "These lively spots offer breathtaking views and help you gain a deeper understanding of our local culture and cuisine.",
+          "example": "Walking around the Old Quarter on weekend evenings is especially fun with street music and friendly crowds."
+        },
+        {
+          "requirement": "Describe the weather and answer if it is too hot for outdoor activities",
+          "frame": "D. Provide Information + K. Informal Chunks",
+          "answer": "Good news about the weather—it is not too hot at all right now! In December, the air is cool, dry, and super pleasant, which is ideal for outdoor sightseeing.",
+          "reason": "You will not feel exhausted by boiling-hot sun, though evenings can get a little chilly.",
+          "example": "Don't forget to pack comfortable walking shoes and a light jacket because we will likely do a lot of walking around the town."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your visit to my city"
+      },
+      "reusedVocab": [
+        "I am genuinely thrilled to hear that you are planning to visit",
+        "I would like to let you know that",
+        "There are two suggestions that I would like to make",
+        "When it comes to food, you certainly shouldn't miss Pho",
+        "don't forget to pack ... because we will likely do a lot of walking around the town",
+        "cool, pleasant",
+        "boiling-hot"
+      ],
+      "extraVocab": [
+        "[+] egg coffee",
+        "[+] Old Quarter",
+        "[+] a little chilly"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "hanu12-writing-task2-2",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 2.2: Negative Effects of Working in Modern Office Buildings (Poor Air Quality & Stress)",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Today, millions of employees spend most of their daytime inside closed modern office buildings. Working in such environments can lead to poor indoor air quality and increased workplace stress.\"\n\nWrite an essay to an educated reader discussing the effects of working in modern office buildings and suggesting practical solutions. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-writing-task2-2",
+    "skill": "writing",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HANU 08/12/2026 (Chiều)",
+    "title": "Task 2.2: Negative Effects of Working in Modern Office Buildings (Poor Air Quality & Stress)",
+    "content": "Read the following statement:\n\n\"Today, millions of employees spend most of their daytime inside closed modern office buildings. Working in such environments can lead to poor indoor air quality and increased workplace stress.\"\n\nWrite an essay to an educated reader discussing the effects of working in modern office buildings and suggesting practical solutions. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Effects–Solutions) + Mini-essay #4 (Workplace Stress) + Trục Physical & Mental health + Ruột Solutions + Khung A/B (Companies & Employers)",
+      "intro": {
+        "debai": "working long hours inside closed modern office buildings",
+        "ld1": "poor indoor air quality harming physical health and cramped spaces increasing mental stress",
+        "ld2": "healthier daily breaks by workers and greener, better-ventilated office designs by companies"
+      },
+      "body1": {
+        "focus": "Effects (Đúng 2 ý đề cho): Chất lượng không khí kín kém gây đau đầu/mệt mỏi + áp lực không gian bí bách, tiếng ồn và màn hình làm tăng stress",
+        "frame": "Mở: First and foremost, working in closed modern office buildings leads to several serious negative effects on employees' health | Ruột ĐOẠN 1 | Chốt: Clearly, poor air quality and high stress directly reduce staff well-being and productivity.",
+        "point": "A very important point to consider is that sealed glass offices rely heavily on central air conditioning with very little fresh natural air, leading to poor indoor air quality. This means that workers sitting in dry, stuffy rooms for eight hours a day often suffer from dry eyes, headaches, fatigue, and frequent colds. Another point I would like to make is that crowded open-plan desks, bright artificial lights, and constant tight deadlines sharply increase workplace stress. This is because of the fact that lacking quiet personal space and natural greenery makes employees feel overwhelmed, lose concentration, and feel exhausted every evening.",
+        "example": "For instance, my brother worked on the 15th floor of a sealed city tower where windows could never open. Therefore, whenever one colleague caught the flu, half the department got sick quickly, and he always went home with a heavy headache."
+      },
+      "body2": {
+        "focus": "Solutions: Nhân viên nghỉ giải lao đi bộ hít thở khí trời + công ty lắp máy lọc khí, trồng cây xanh và cho làm việc linh hoạt",
+        "frame": "Mở: In order to resolve such problems, both employees and companies should take practical measures | Ruột Solutions | Chốt: With steady effort from both sides, modern offices can become much healthier and happier places.",
+        "point": "One primary solution would be that workers should take short five-minute stretching breaks every hour, walk outdoors during lunch to breathe fresh air, and keep small green plants on their desks. In addition, companies and employers need to clean air-conditioning filters regularly, install air purifiers, add green break lounges, and offer flexible hybrid work policies. Above all, raising awareness of workplace health plays a key role, because healthy staff are much more creative and productive.",
+        "example": "For example, when my brother's office added green plant walls, clean air filters, and a quiet afternoon coffee corner, employees reported fewer headaches and noticeably higher energy."
+      },
+      "conclusion": "In conclusion, working in closed modern office buildings is closely linked to poor indoor air quality and increased mental stress, and requires practical steps such as outdoor breaks and greener, better-ventilated workspaces. Therefore, both employees and companies should cooperate to protect physical and mental well-being at work.",
+      "reusedVocab": [
+        "suffer from health problems",
+        "tight deadlines",
+        "feel overwhelmed and stressed",
+        "lose concentration",
+        "improve productivity",
+        "Green plants absorb CO2, keep air fresh",
+        "companies and employers",
+        "providing flexible policies and comfortable workspaces",
+        "With steady effort from both sides"
+      ],
+      "extraVocab": [
+        "[+] poor indoor air quality",
+        "[+] sealed glass offices",
+        "[+] air purifiers"
+      ]
+    }
+  }
+]
+

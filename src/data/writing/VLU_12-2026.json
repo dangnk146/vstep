@@ -2092,8 +2092,835 @@
         "[+] student exchanges"
       ]
     }
+  },
+  {
+    "STT": "34",
+    "Mã câu hỏi": "vlu12-writing-task2-18",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 02/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 2.18: The Digital Divide — Causes and Effects on Education, Job Opportunities, and Society",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"The digital divide between people who have easy access to the Internet and digital tools and those who do not has become increasingly noticeable in modern society.\"\n\nWrite an essay to an educated reader discussing the main causes of this digital divide and its effects on education, job opportunities, and society. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-18",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 02/12/2026 (Ca 2)",
+    "title": "Task 2.18: The Digital Divide — Causes and Effects on Education, Job Opportunities, and Society",
+    "content": "Read the following statement:\n\n\"The digital divide between people who have easy access to the Internet and digital tools and those who do not has become increasingly noticeable in modern society.\"\n\nWrite an essay to an educated reader discussing the main causes of this digital divide and its effects on education, job opportunities, and society. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Effects",
+      "reusedSource": "Dạng 4 (Causes–Effects) + Ruột ĐOẠN 1 & ĐOẠN 2 + Cụm đa năng (#4, #6, #8, #20)",
+      "intro": {
+        "debai": "the growing digital divide between people with and without internet access",
+        "ld1": "low family income, poor rural infrastructure, and lack of digital skills",
+        "ld2": "unequal education, fewer job opportunities, and wider social gaps"
+      },
+      "body1": {
+        "focus": "Causes: Chi phí thiết bị/mạng cao ở hộ nghèo, hạ tầng vùng sâu vùng xa yếu và thiếu kỹ năng công nghệ ở người lớn tuổi",
+        "frame": "Mở: First and foremost, there are several major causes leading to the digital divide | Ruột ĐOẠN 1 | Chốt: Clearly, financial limits and uneven infrastructure are the key causes of this gap.",
+        "point": "A very important point to consider is that laptops, smartphones, and stable broadband cost a great deal of money, which many low-income families cannot easily afford. This means that rural areas often lack fast internet cables and state-of-the-art school facilities compared to big cities. Another point I would like to make is that many elderly citizens and rural workers lack proper guidance and basic computer skills. This is because of the fact that technology changes rapidly, making it hard for untrained people to keep pace with modern digital tools.",
+        "example": "For instance, in many remote mountain villages today, students still share one old smartphone among three siblings just to look up school homework. As a result, they fall behind city students who have personal laptops and high-speed Wi-Fi at home."
+      },
+      "body2": {
+        "focus": "Effects: Bất bình đẳng giáo dục, mất cơ hội việc làm lương cao và nới rộng khoảng cách giàu nghèo trong xã hội",
+        "frame": "Mở: Secondly, there are many serious effects of the digital divide on education, employment, and society | Ruột ĐOẠN 2 | Chốt: It is clear that these consequences cannot be overlooked.",
+        "point": "In fact, students without internet access miss out on free online courses, digital libraries, and AI study tools, which hurts their exam results and learning quality. This happens because when young people cannot build computer skills, they have fewer job opportunities and struggle to improve their living standard in a modern economy. In addition, citizens who cannot use online banking or e-government services feel left behind, widening social inequality between urban and rural communities.",
+        "example": "For example, many skilled rural craftsmen fail to sell their products nationwide simply because they do not know how to use e-commerce apps. If this gap is ignored, poor communities will stay stuck in low incomes while connected cities grow faster."
+      },
+      "conclusion": "In conclusion, the digital divide is closely linked to poverty, uneven infrastructure, and low digital literacy, and creates serious effects on education, jobs, and social fairness. Therefore, governments and tech companies should expand affordable rural internet and provide free basic computer training in the long run.",
+      "reusedVocab": [
+        "costs a great deal of money",
+        "keep pace with the fast-paced development of modern science",
+        "improve people's living standard",
+        "lack proper guidance",
+        "state-of-the-art facilities",
+        "make the most of new technology"
+      ],
+      "extraVocab": [
+        "[+] digital divide",
+        "[+] digital literacy",
+        "[+] social inequality"
+      ]
+    }
+  },
+  {
+    "STT": "35",
+    "Mã câu hỏi": "vlu12-writing-task1-17",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 02/12/2026 (Ca 3)",
+    "Tiêu đề đề bài": "Task 1.17: Informal Email Sharing About Trying New Hobbies and Tips for Beginners",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend asking about trying new hobbies. Read part of the email:\n\n\"I feel like my daily routine is getting a bit boring, so I want to try a new hobby! Do you often try new hobbies? What new hobby have you tried recently and why did you like it? Also, could you share some tips for someone who wants to start a new hobby?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-17",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 02/12/2026 (Ca 3)",
+    "title": "Task 1.17: Informal Email Sharing About Trying New Hobbies and Tips for Beginners",
+    "content": "You have received an email from your English-speaking friend asking about trying new hobbies. Read part of the email:\n\n\"I feel like my daily routine is getting a bit boring, so I want to try a new hobby! Do you often try new hobbies? What new hobby have you tried recently and why did you like it? Also, could you share some tips for someone who wants to start a new hobby?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Experience Trying New Hobbies + Describe Recent Hobby + Give Beginner Tips",
+      "opening": {
+        "template": "Informal",
+        "fill": "my experience trying new hobbies and some easy tips to get started"
+      },
+      "body": [
+        {
+          "requirement": "Say whether you try new hobbies and share a recent one",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear you want to refresh your routine! Yes, I love trying new hobbies, and recently I started learning to play the acoustic guitar.",
+          "reason": "Learning guitar allows my brain to exercise creatively, relieves study stress, and makes me feel refreshed and peaceful after hard work.",
+          "example": "Last month, I watched free beginner videos on YouTube and finally played my first full pop song for my family."
+        },
+        {
+          "requirement": "Give practical tips to start a new hobby",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make for beginners. Firstly, why don't you start small with a budget-friendly hobby for just twenty minutes a day instead of buying expensive gear right away?",
+          "reason": "Starting with small daily steps fits comfortably within your budget and daily routine and helps you avoid giving up early.",
+          "example": "For instance, sketching in a simple notebook or jogging in the park costs almost nothing to try."
+        },
+        {
+          "requirement": "Suggest joining a club or doing it with a friend",
+          "frame": "G. Suggestion + H. Provide Opinion",
+          "answer": "Secondly, I believe you should join a local club or invite a close friend to practice with you.",
+          "reason": "It is good for your social network because you can meet like-minded people who share tips and keep you motivated every week.",
+          "example": "Tell me which hobby you pick—maybe we can try it together next weekend!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "trying new hobbies"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "There are two suggestions that I would like to make",
+        "Learning guitar allows your brain to exercise creatively",
+        "can relieve stress",
+        "feel refreshed and peaceful",
+        "fit comfortably within my budget and daily routine",
+        "good for my social network",
+        "meet like-minded people"
+      ],
+      "extraVocab": [
+        "[+] acoustic guitar",
+        "[+] budget-friendly hobby",
+        "[+] give up early"
+      ]
+    }
+  },
+  {
+    "STT": "36",
+    "Mã câu hỏi": "vlu12-writing-task1-18",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 04/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 1.18: Informal Email Advising a Friend on Organizing a Class Party (Guests, Games, Dress Code)",
+    "Nội dung chi tiết": "You have received an email from your classmate asking for advice on organizing an upcoming class party. Read part of the email:\n\n\"I'm in charge of organizing our class party next weekend and really need your ideas! Should we invite only our classmates, or should everyone be allowed to bring an outside friend? What fun games should we organize at the party? Also, what dress code should we ask everyone to wear?\"\n\nWrite an informal email responding to your classmate.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-18",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 04/12/2026 (Ca 2)",
+    "title": "Task 1.18: Informal Email Advising a Friend on Organizing a Class Party (Guests, Games, Dress Code)",
+    "content": "You have received an email from your classmate asking for advice on organizing an upcoming class party. Read part of the email:\n\n\"I'm in charge of organizing our class party next weekend and really need your ideas! Should we invite only our classmates, or should everyone be allowed to bring an outside friend? What fun games should we organize at the party? Also, what dress code should we ask everyone to wear?\"\n\nWrite an informal email responding to your classmate.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Advise Guest List + Suggest Party Games + Recommend Dress Code",
+      "opening": {
+        "template": "Informal",
+        "fill": "my ideas and suggestions for our upcoming class party"
+      },
+      "body": [
+        {
+          "requirement": "Advise whether to invite only classmates or allow outside friends",
+          "frame": "A. Câu dẫn cảm xúc + H. Provide Opinion",
+          "answer": "I'm happy to hear you are planning our class party! From my point of view, I think that we should invite only our classmates and teachers.",
+          "reason": "Keeping it class-only creates a warm, cozy atmosphere, fits our class budget better, and helps everyone talk freely and strengthen bonds without shyness around strangers.",
+          "example": "With about thirty classmates, we can easily book a spacious private room and make sure nobody feels left out."
+        },
+        {
+          "requirement": "Suggest fun games to play at the party",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make for games: Why don't we organize a funny music quiz and a team charades competition?",
+          "reason": "Group games bring people together, make everyone laugh out loud, and help us forget about exam pressure.",
+          "example": "We can prepare small prizes like snacks or cute keychains for the winning team to make it extra exciting."
+        },
+        {
+          "requirement": "Recommend a suitable dress code",
+          "frame": "G. Suggestion",
+          "answer": "For the dress code, I believe we should keep it smart-casual in white and light blue tones.",
+          "reason": "Everyone already owns simple white or blue clothes so nobody has to spend extra money, and matching colors will look amazing in our group photos.",
+          "example": "Comfortable sneakers and light shirts will also make it easy to move around during the games."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "organizing our class party"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "From my point of view, I think that",
+        "There are two suggestions that I would like to make",
+        "strengthen bonds",
+        "fit comfortably within my budget",
+        "forget about work pressure and take meaningful photos together"
+      ],
+      "extraVocab": [
+        "[+] smart-casual",
+        "[+] music quiz",
+        "[+] team charades"
+      ]
+    }
+  },
+  {
+    "STT": "37",
+    "Mã câu hỏi": "vlu12-writing-task2-19",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 04/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 2.19: Causes and Solutions of Fast Fashion",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Fast fashion—the rapid production of cheap, trendy clothing—has grown dramatically in recent years, leading to serious waste and environmental harm.\"\n\nWrite an essay to an educated reader discussing the main causes of the fast fashion trend and suggesting practical solutions to address it. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-19",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 04/12/2026 (Ca 2)",
+    "title": "Task 2.19: Causes and Solutions of Fast Fashion",
+    "content": "Read the following statement:\n\n\"Fast fashion—the rapid production of cheap, trendy clothing—has grown dramatically in recent years, leading to serious waste and environmental harm.\"\n\nWrite an essay to an educated reader discussing the main causes of the fast fashion trend and suggesting practical solutions to address it. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Causes–Solutions) + Ruột ĐOẠN 1 + Ruột Solutions + Mini-essay #3 (Social media/Peer pressure) + Câu luận điểm #10 (Mua sắm online) + Khung B",
+      "intro": {
+        "debai": "the rapid growth of the fast fashion trend",
+        "ld1": "cheap prices, e-commerce flash sales, and social media peer pressure",
+        "ld2": "mindful shopping habits from consumers and greener regulations for clothing brands"
+      },
+      "body1": {
+        "focus": "Causes: Giá rẻ đánh trúng tâm lý thích đồ mới + áp lực chạy theo trend trên TikTok/Instagram và quảng cáo sàn TMĐT",
+        "frame": "Mở: First and foremost, there are several major causes leading to the popularity of fast fashion | Ruột ĐOẠN 1 | Chốt: Clearly, low prices and social media trends are the key causes of fast fashion overconsumption.",
+        "point": "A very important point to consider is that fast fashion brands sell trendy outfits at extremely low prices, making it easy for students and busy shoppers to buy new clothes every month. This means that shopping on e-commerce apps constantly tempts buyers to waste money on cheap items they wear only a few times. Another point I would like to make is that peer pressure on Facebook, TikTok, and Instagram pushes young people to copy influencers' new styles every week. This is because of the fact that many shoppers feel outdated if they wear the same outfit twice in photos.",
+        "example": "For instance, my brother noticed many classmates ordering five or six cheap T-shirts during every monthly online sale, only to throw half of them away when the fabric stretched after two washes."
+      },
+      "body2": {
+        "focus": "Solutions: Cá nhân chọn quần áo bền, mua đồ second-hand/trao đổi + chính phủ và nhãn hàng kiểm soát chất lượng, khuyến khích vật liệu tái chế",
+        "frame": "Mở: In order to resolve such problems, both individuals and organizations should take practical measures | Ruột Solutions | Chốt: With steady effort from both sides, fast fashion waste can be reduced step by step.",
+        "point": "One primary solution would be that individuals should buy fewer, higher-quality clothes, repair small tears, and donate or swap unwanted outfits instead of throwing them away. In addition, governments and clothing brands need to enforce fair environmental rules on factories, label eco-friendly fabrics clearly, and launch clothing recycling programs. Above all, education plays a key role in tackling this issue, because raising public awareness helps buyers make responsible, lasting choices.",
+        "example": "For example, several fashion brands now offer small discount vouchers when customers bring back old clothes for recycling, while youth swap fairs make second-hand style fun and affordable."
+      },
+      "conclusion": "In conclusion, fast fashion is closely linked to low prices, online shopping temptations, and social media peer pressure, and requires practical steps such as mindful buying and stricter green production rules. Therefore, both citizens and local authorities need to take steady, practical actions to protect our environment in the long run.",
+      "reusedVocab": [
+        "Shopping on e-commerce apps often tempts buyers to waste money on cheap items",
+        "peer pressure",
+        "scrolling through Facebook, TikTok, and Instagram",
+        "should be involved in environmental protection",
+        "raise the public's awareness",
+        "With steady effort from both sides"
+      ],
+      "extraVocab": [
+        "[+] fast fashion",
+        "[+] overconsumption",
+        "[+] clothing recycling"
+      ]
+    }
+  },
+  {
+    "STT": "38",
+    "Mã câu hỏi": "vlu12-writing-task1-19",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 04/12/2026 (Ca 3)",
+    "Tiêu đề đề bài": "Task 1.19: Informal Email Sharing About Your Favorite Hobbies",
+    "Nội dung chi tiết": "You have received an email from your English-speaking pen pal asking about your hobbies and free-time activities. Read part of the email:\n\n\"I would love to know more about what you enjoy doing outside of school or work! What is your favorite hobby right now? How often do you do it, and who do you usually do it with? Also, why do you enjoy this hobby so much?\"\n\nWrite an informal email responding to your pen pal.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-19",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 04/12/2026 (Ca 3)",
+    "title": "Task 1.19: Informal Email Sharing About Your Favorite Hobbies",
+    "content": "You have received an email from your English-speaking pen pal asking about your hobbies and free-time activities. Read part of the email:\n\n\"I would love to know more about what you enjoy doing outside of school or work! What is your favorite hobby right now? How often do you do it, and who do you usually do it with? Also, why do you enjoy this hobby so much?\"\n\nWrite an informal email responding to your pen pal.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Favorite Hobby + Frequency & Companions + Reasons You Love It",
+      "opening": {
+        "template": "Informal",
+        "fill": "my favorite hobbies and how I spend my free time"
+      },
+      "body": [
+        {
+          "requirement": "State your favorite hobby right now",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear from you! I would like to let you know that right now my favorite hobbies are playing badminton and reading novels.",
+          "reason": "Having one active outdoor hobby and one quiet indoor hobby keeps my daily life balanced and interesting.",
+          "example": "I love playing badminton when the weather is cool and curling up with a book on rainy evenings."
+        },
+        {
+          "requirement": "Say how often and with whom you do it",
+          "frame": "D. Provide Information",
+          "answer": "I usually play badminton twice a week on Wednesday evenings and Sunday mornings with a small group of close university friends.",
+          "reason": "Playing in a friendly group is good for my social network because I can meet like-minded people and strengthen our friendships.",
+          "example": "After each two-hour match, we often sit together at a nearby drink stall to chat and laugh."
+        },
+        {
+          "requirement": "Explain why you enjoy this hobby so much",
+          "frame": "H. Provide Opinion",
+          "answer": "I enjoy badminton so much because it is beneficial to both my physical health and my mental health.",
+          "reason": "It helps me keep fit, strengthen my immune system, relieve stress, and recharge my batteries after heavy study hours—while fitting comfortably within my student budget.",
+          "example": "Even after a stressful exam week, one lively game immediately lifts my mood and makes me feel energetic again."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "my hobbies"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "beneficial to my physical health",
+        "advantageous to my mental health",
+        "keep fit and stay healthy",
+        "strengthen my immune system",
+        "recharge my batteries",
+        "meet like-minded people"
+      ],
+      "extraVocab": [
+        "[+] indoor hobby",
+        "[+] curling up with a book"
+      ]
+    }
+  },
+  {
+    "STT": "39",
+    "Mã câu hỏi": "vlu12-writing-task2-20",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 04/12/2026 (Ca 3)",
+    "Tiêu đề đề bài": "Task 2.20: Key Factors Affecting People's Job Satisfaction",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Job satisfaction plays an essential role in an employee's happiness and long-term career success, yet many workers today still feel unhappy with their jobs.\"\n\nWrite an essay to an educated reader discussing the main factors that affect people's job satisfaction. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-20",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 04/12/2026 (Ca 3)",
+    "title": "Task 2.20: Key Factors Affecting People's Job Satisfaction",
+    "content": "Read the following statement:\n\n\"Job satisfaction plays an essential role in an employee's happiness and long-term career success, yet many workers today still feel unhappy with their jobs.\"\n\nWrite an essay to an educated reader discussing the main factors that affect people's job satisfaction. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Agree or Disagree",
+      "reusedSource": "Dạng 2 (2 yếu tố chính) + Ruột ĐOẠN 1 & ĐOẠN 2 + Mini-essay #4 (Workplace stress) + Cụm đa năng (#4, #10) + Khung A (Companies & Employers)",
+      "intro": {
+        "debai": "the main factors that affect people's job satisfaction",
+        "ld1": "fair salary, career growth opportunities, and reasonable workloads",
+        "ld2": "a supportive working environment, kind colleagues, and healthy work-life balance"
+      },
+      "body1": {
+        "focus": "Yếu tố 1: Mức lương xứng đáng, cơ hội thăng tiến rõ ràng và khối lượng công việc hợp lý",
+        "frame": "Mở: First and foremost, people should recognize that fair income and career growth play an essential role in job satisfaction | Ruột ĐOẠN 1 | Chốt: Clearly, financial security and career development bring undeniable motivation at work.",
+        "point": "A very important point to consider is that earning a fair salary helps employees cover living expenses, support their families, and improve their living standard without constant financial worry. This means that when hard work is rewarded fairly with bonuses or promotion chances, workers feel respected and loyal to their company. Another point I would like to make is that realistic workloads matter just as much as pay. This is because of the fact that bosses who constantly demand overtime and tight deadlines quickly cause burnout and make staff want to quit.",
+        "example": "For instance, my brother worked at a small firm for three years with very low pay and zero promotion paths. Therefore, he decided to move to a company offering a clear performance bonus and training courses. As a result, he finally felt proud of his effort and worked with much higher productivity. If he had not found fair rewards, he would not have felt satisfied with his career."
+      },
+      "body2": {
+        "focus": "Yếu tố 2: Môi trường làm việc thân thiện, sếp thấu hiểu và sự cân bằng công việc–cuộc sống",
+        "frame": "Mở: Secondly, there are further arguments in support of the idea that workplace relationships and work-life balance strongly influence job satisfaction | Ruột ĐOẠN 2 | Chốt: It is clear that a positive human environment plays an important role in keeping employees happy.",
+        "point": "In fact, working alongside helpful colleagues and an understanding manager builds a strong sense of belonging and makes daily tasks enjoyable. This happens because when a workplace is full of rude criticism or unfair pressure, even a high salary cannot stop workers from feeling stressed and lonely. In addition, flexible policies that allow staff to reach a healthy balance between work and family time keep both mental and physical health strong.",
+        "example": "For example, I was doing a part-time office job where my supervisor always listened patiently and never texted us on Sunday evenings. For this reason, I got to enjoy every shift and learn many useful skills. If I had not had such supportive teammates, I would not have been able to know how deeply workplace culture shapes happiness."
+      },
+      "conclusion": "In conclusion, job satisfaction depends heavily on both fair income with growth opportunities and a friendly, well-balanced working environment. Therefore, both employers and workers should communicate openly to build supportive and rewarding workplaces.",
+      "reusedVocab": [
+        "plays an essential role in",
+        "improve people's living standard",
+        "demand employees to meet tight deadlines",
+        "build a strong sense of belonging",
+        "reach a healthy balance between work and family time",
+        "companies and employers",
+        "providing flexible policies and comfortable workspaces"
+      ],
+      "extraVocab": [
+        "[+] job satisfaction",
+        "[+] performance bonus",
+        "[+] workplace culture"
+      ]
+    }
+  },
+  {
+    "STT": "40",
+    "Mã câu hỏi": "vlu12-writing-task1-20",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 3)",
+    "Tiêu đề đề bài": "Task 1.20: Formal Email as a Seminar Organizer Replying About Date, Preparation, Fee, and Payment",
+    "Nội dung chi tiết": "You are the organizer of an upcoming professional seminar. You have received an email from a participant asking for information about the seminar. Write a formal email replying to them. In your email, you should:\n- State when and where the seminar will be held.\n- Explain what materials and facilities have been prepared for participants.\n- Inform them of the registration fee and whether they can pay online or in cash.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-20",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 3)",
+    "title": "Task 1.20: Formal Email as a Seminar Organizer Replying About Date, Preparation, Fee, and Payment",
+    "content": "You are the organizer of an upcoming professional seminar. You have received an email from a participant asking for information about the seminar. Write a formal email replying to them. In your email, you should:\n- State when and where the seminar will be held.\n- Explain what materials and facilities have been prepared for participants.\n- Inform them of the registration fee and whether they can pay online or in cash.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Formal",
+      "purpose": "Reply to Participant Inquiry (Seminar Time/Venue + Preparation/Facilities + Fee & Payment Methods)",
+      "opening": {
+        "template": "Formal",
+        "fill": "provide complete details regarding the schedule, preparation, and payment options for our upcoming seminar"
+      },
+      "body": [
+        {
+          "requirement": "State when and where the seminar will be held",
+          "frame": "I. [Formal] Thư Trả lời Thông tin",
+          "answer": "First of all, I would like to inform you that the seminar will be held on Saturday, December 20th, from 8:30 AM to 4:30 PM at the Main Conference Hall of our center in District 1.",
+          "reason": "Holding the event on a weekend in a central location is convenient for busy professionals and easy to reach by public transport.",
+          "example": "Registration desks will open at 8:00 AM, so we recommend arriving fifteen minutes early to collect your name badge."
+        },
+        {
+          "requirement": "Explain what has been prepared for participants",
+          "frame": "I. [Formal] Thư Trả lời Thông tin",
+          "answer": "Regarding our preparation, the conference hall is equipped with state-of-the-art facilities, high-speed Wi-Fi, and modern presentation screens, and every participant will receive printed seminar handouts, a notebook, and complimentary tea-break refreshments.",
+          "reason": "These preparations ensure a comfortable, productive environment where attendees can broaden their knowledge and network easily.",
+          "example": "We have also arranged a quiet Q&A lounge where guests can talk directly with our guest speakers during the lunch break."
+        },
+        {
+          "requirement": "State the fee and payment methods (online vs cash)",
+          "frame": "I. [Formal] Thư Trả lời Thông tin + D. Provide Information",
+          "answer": "As to your final question, please be advised that the registration fee is 500,000 VND per person, and you may pay either via online bank transfer before December 18th or in cash directly at the welcome desk.",
+          "reason": "Offering both online transfer and cash payment is fast, flexible, and convenient for every attendee.",
+          "example": "An official e-receipt will be sent to your email address immediately after we confirm your payment."
+        }
+      ],
+      "closing": {
+        "template": "Formal",
+        "topic": "our upcoming seminar"
+      },
+      "reusedVocab": [
+        "First of all, I would like to inform you that",
+        "Regarding",
+        "As to your next concern",
+        "Please be advised that",
+        "be equipped with state-of-the-art facilities",
+        "fast, convenient for busy people",
+        "broaden their mind"
+      ],
+      "extraVocab": [
+        "[+] registration fee",
+        "[+] seminar handouts",
+        "[+] e-receipt"
+      ]
+    }
+  },
+  {
+    "STT": "41",
+    "Mã câu hỏi": "vlu12-writing-task2-21",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 3)",
+    "Tiêu đề đề bài": "Task 2.21: Should High School Students Take a Gap Year After Graduation?",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"High school students should take a gap year after graduation before entering university.\"\n\nTo what extent do you agree or disagree with this statement? Write an essay to an educated reader supporting your opinion with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-21",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 3)",
+    "title": "Task 2.21: Should High School Students Take a Gap Year After Graduation?",
+    "content": "Read the following statement:\n\n\"High school students should take a gap year after graduation before entering university.\"\n\nTo what extent do you agree or disagree with this statement? Write an essay to an educated reader supporting your opinion with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Agree or Disagree",
+      "reusedSource": "Dạng 2 (Agree or Disagree — chọn Partly agree / Agree có điều kiện hoặc Disagree) + Câu luận điểm #6 (Môi trường mới) & #7 (Gap year) + Ruột ĐOẠN 1 & ĐOẠN 2",
+      "intro": {
+        "debai": "high school graduates taking a gap year before university",
+        "ld1": "gain practical life skills, earn money, and choose the right university major",
+        "ld2": "lose study momentum, delay graduation, and waste time without a clear plan"
+      },
+      "body1": {
+        "focus": "Lợi ích (Ủng hộ có mục tiêu): Nghỉ xả hơi sau 12 năm học, trải nghiệm việc làm thực tế, quản lý tài chính và chọn đúng ngành học",
+        "frame": "Mở: First and foremost, people should recognize that a well-planned gap year can bring valuable real-world experience | Ruột ĐOẠN 1 | Chốt: Clearly, gaining maturity and career clarity brings undeniable value for young graduates.",
+        "point": "A very important point to consider is that working part-time or volunteering in a new environment teaches young people to manage their own money and solve daily problems independently. This means that instead of rushing into the wrong university major under peer pressure, students have time to discover their true passion and recharge their batteries after stressful high school exams. Another point I would like to make is that travelling or joining internships broadens their horizons and improves communication skills.",
+        "example": "For instance, my brother felt unsure whether to study business or graphic design after high school. Therefore, he decided to take a structured gap year working as a junior design assistant and studying English. As a result, he finally confirmed his love for design and saved enough money for his first-year laptop. If he had not taken that year, he might have picked the wrong major."
+      },
+      "body2": {
+        "focus": "Rủi ro (Phản biện — không nên bắt buộc mọi học sinh): Mất đà học tập, chậm tốt nghiệp hơn bạn bè và dễ lãng phí thời gian nếu thiếu kế hoạch",
+        "frame": "Mở: Secondly, however, there are strong arguments against the idea that every high school student should take a gap year | Ruột ĐOẠN 2 | Chốt: It is clear that pausing formal study carries real risks without self-discipline.",
+        "point": "In fact, pausing formal study for twelve months can make students forget academic knowledge, lose study habits, and delay graduation behind their peers. This happens because when teenagers lack proper guidance and self-control during a free year, they easily waste months scrolling on smartphones or working dead-end jobs instead of growing. In addition, travelling abroad during a gap year costs a great deal of money that many ordinary families cannot afford.",
+        "example": "For example, I saw a high school classmate take a year off without setting any clear goals. For this reason, he struggled to pass his university math courses when he returned a year later. If he had planned his time carefully or entered university directly, he would not have fallen behind."
+      },
+      "conclusion": "In conclusion, I partly agree that taking a gap year can benefit high school graduates who have a clear plan to gain experience and clarity, but it should not be forced on everyone due to the risk of delaying graduation and losing study focus. Therefore, students and parents should decide carefully based on personal goals and finances.",
+      "reusedVocab": [
+        "Living or working in a new environment teaches young people to manage their own money and solve daily problems independently",
+        "pausing formal study or living far from home can delay graduation behind your peers",
+        "recharge my batteries",
+        "broaden their mind",
+        "lack proper guidance and self-control",
+        "costs a great deal of money"
+      ],
+      "extraVocab": [
+        "[+] gap year",
+        "[+] study momentum",
+        "[+] career clarity"
+      ]
+    }
+  },
+  {
+    "STT": "42",
+    "Mã câu hỏi": "vlu12-writing-task1-21",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 4)",
+    "Tiêu đề đề bài": "Task 1.21: Informal Email Advising a Colleague in Another City on Organizing a Seminar",
+    "Nội dung chi tiết": "You have received an email from a colleague working in another city who is planning to organize a seminar for the first time and asks for your advice. Read part of the email:\n\n\"I've been asked to organize a professional seminar in my city next month, and since you ran a very successful one last year, could you give me some advice? What should I focus on first when planning the venue and schedule? How can I attract more participants and keep them engaged during the seminar?\"\n\nWrite an email responding to your colleague.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-21",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 4)",
+    "title": "Task 1.21: Informal Email Advising a Colleague in Another City on Organizing a Seminar",
+    "content": "You have received an email from a colleague working in another city who is planning to organize a seminar for the first time and asks for your advice. Read part of the email:\n\n\"I've been asked to organize a professional seminar in my city next month, and since you ran a very successful one last year, could you give me some advice? What should I focus on first when planning the venue and schedule? How can I attract more participants and keep them engaged during the seminar?\"\n\nWrite an email responding to your colleague.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Congratulate Colleague + Advise Venue & Schedule Planning + Suggest Promotion & Engagement Tips",
+      "opening": {
+        "template": "Informal",
+        "fill": "some practical advice and checklists for organizing your upcoming seminar smoothly"
+      },
+      "body": [
+        {
+          "requirement": "Advise what to focus on first for venue and schedule",
+          "frame": "K. Informal Chunks + G. Suggestion",
+          "answer": "It sounds like a fantastic opportunity that will bring you a lot of valuable experience! Firstly, why don't you book a central, air-conditioned venue early and create a clear timetable with short coffee breaks?",
+          "reason": "A convenient location with modern sound and projector facilities helps everything stay under control and keeps attendees comfortable and energetic.",
+          "example": "When I organized ours last year, testing the microphones and slides one day ahead helped us stay on the safe side and avoid technical delays."
+        },
+        {
+          "requirement": "Suggest how to attract more participants",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "To attract more guests, I believe you should promote the event on LinkedIn, Facebook, and email newsletters at least three weeks early and highlight your keynote speakers.",
+          "reason": "Online promotion is fast, affordable, and reaches busy professionals who want to broaden their knowledge and meet like-minded people.",
+          "example": "Offering a simple online registration link and early-bird free handouts helped double our sign-ups."
+        },
+        {
+          "requirement": "Suggest how to keep participants engaged during the seminar",
+          "frame": "G. Suggestion + H. Provide Opinion",
+          "answer": "During the seminar, I think that adding short Q&A sessions and small group discussions works much better than long, one-way speeches.",
+          "reason": "Interactive face-to-face activities keep listeners focused and make the seminar truly memorable.",
+          "example": "Feel free to call me anytime if you want me to share my old planning checklist with you!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "organizing your seminar"
+      },
+      "reusedVocab": [
+        "It sounds like a fantastic opportunity that will bring you a lot of valuable experience",
+        "Why don't you",
+        "stay on the safe side",
+        "broaden their mind",
+        "meet like-minded people",
+        "face-to-face interaction",
+        "fast, convenient for busy people"
+      ],
+      "extraVocab": [
+        "[+] planning checklist",
+        "[+] keynote speakers",
+        "[+] Q&A sessions"
+      ]
+    }
+  },
+  {
+    "STT": "43",
+    "Mã câu hỏi": "vlu12-writing-task2-22",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 4)",
+    "Tiêu đề đề bài": "Task 2.22: Modern City Infrastructure vs Warm Neighborhood Connections — Discuss Both Views",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"As cities develop, modern buildings, roads, and bridges make urban life much more convenient. However, many people argue that living in a friendly neighborhood where neighbors know and help each other is far more important for happiness.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-22",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 4)",
+    "title": "Task 2.22: Modern City Infrastructure vs Warm Neighborhood Connections — Discuss Both Views",
+    "content": "Read the following statement:\n\n\"As cities develop, modern buildings, roads, and bridges make urban life much more convenient. However, many people argue that living in a friendly neighborhood where neighbors know and help each other is far more important for happiness.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Discuss both views",
+      "reusedSource": "Dạng 1 (Discuss both views) + Ruột ĐOẠN 1 & ĐOẠN 2 + Cụm đa năng (#4, #5, #20, #23)",
+      "intro": {
+        "debai": "whether modern city infrastructure or warm neighborhood connections matter more",
+        "ld1": "improve people's living standards through fast transport, hospitals, and jobs",
+        "ld2": "build a strong sense of belonging, daily safety, and emotional support"
+      },
+      "body1": {
+        "focus": "Quan điểm 1 (Hạ tầng hiện đại): Cầu đường, bệnh viện, trường học giúp đi lại tiện lợi, nâng cao mức sống và phát triển kinh tế",
+        "frame": "Mở: First and foremost, people should recognize why many support prioritizing modern city buildings, roads, and bridges | Ruột ĐOẠN 1 | Chốt: Clearly, strong urban infrastructure brings practical daily convenience.",
+        "point": "A very important point to consider is that wide roads, modern bridges, and public metro lines save hours of commuting time and boost economic development. This means that residents can reach workplaces, state-of-the-art hospitals, and quality schools easily, which directly improves people's living standard. Another point I would like to make is that clean parks, reliable electricity, and modern housing keep city life safe and efficient for busy families.",
+        "example": "For instance, when a new bridge and metro station opened near my brother's district, his daily travel time dropped by half and local shops attracted many more customers."
+      },
+      "body2": {
+        "focus": "Quan điểm 2 (Tình làng nghĩa xóm — quan điểm ủng hộ): Sự gắn kết, tương trợ lúc khó khăn và cảm giác thuộc về mới tạo nên hạnh phúc thật sự",
+        "frame": "Mở: On the other hand, there are stronger arguments in support of the view that warm neighborhood connections are even more vital for human happiness | Ruột ĐOẠN 2 | Chốt: It is clear that caring neighbors turn concrete buildings into a real home.",
+        "point": "In fact, even the most luxurious high-rise building feels cold and lonely if residents lock their doors and never talk to each other. This happens because humans need regular face-to-face interaction to build a strong sense of belonging, relieve daily stress, and feel safe when emergencies happen. In addition, friendly neighbors watch out for children, look after homes when you travel, and offer immediate help during storms or sudden illness.",
+        "example": "For example, I was living in a simple alley where an elderly neighbor warmly shared home-cooked food and helped collect my parcels whenever it rained. For this reason, I got to feel truly happy and secure there. If I had lived in a luxury tower with zero neighbor contact, I would not have experienced such genuine warmth."
+      },
+      "conclusion": "In conclusion, although modern infrastructure brings undeniable convenience, I believe warm neighborhood connections are even more essential because they create lasting happiness, emotional support, and everyday safety. Therefore, city planners should design modern neighborhoods with shared parks and community spaces that encourage people to meet and help one another.",
+      "reusedVocab": [
+        "boost economic development",
+        "improve people's living standard",
+        "state-of-the-art facilities",
+        "build a strong sense of belonging and help us truly understand each other through face-to-face interaction",
+        "can relieve stress"
+      ],
+      "extraVocab": [
+        "[+] urban infrastructure",
+        "[+] high-rise building",
+        "[+] genuine warmth"
+      ]
+    }
+  },
+  {
+    "STT": "44",
+    "Mã câu hỏi": "vlu12-writing-task1-22",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 5)",
+    "Tiêu đề đề bài": "Task 1.22: Informal Email Replying to a Friend's Invitation to a Sports Center",
+    "Nội dung chi tiết": "You have received an email from your classmate inviting you to go to a newly opened sports center together. Read part of the email:\n\n\"A great new sports center just opened near our school! Would you like to join me there this week? Which sport would you like to play together? Also, where should we meet after school tomorrow to talk and plan our schedule?\"\n\nWrite an informal email responding to your classmate.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-22",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 5)",
+    "title": "Task 1.22: Informal Email Replying to a Friend's Invitation to a Sports Center",
+    "content": "You have received an email from your classmate inviting you to go to a newly opened sports center together. Read part of the email:\n\n\"A great new sports center just opened near our school! Would you like to join me there this week? Which sport would you like to play together? Also, where should we meet after school tomorrow to talk and plan our schedule?\"\n\nWrite an informal email responding to your classmate.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Accept Sports Center Invitation + Choose Sport to Play + Suggest After-School Meeting Spot",
+      "opening": {
+        "template": "Informal",
+        "fill": "joining the new sports center with you and planning our workout schedule"
+      },
+      "body": [
+        {
+          "requirement": "Accept the invitation to go to the sports center",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm so happy to hear about this new sports center, and I would definitely love to go with you this week!",
+          "reason": "Exercising regularly is beneficial to my physical health and helps me relieve stress and recharge my batteries after busy classes.",
+          "example": "Having a workout buddy also keeps me motivated so I won't feel lazy after school."
+        },
+        {
+          "requirement": "Choose which sport you would like to play together",
+          "frame": "H. Provide Opinion + G. Suggestion",
+          "answer": "From my point of view, why don't we play badminton—or try swimming on hot afternoons?",
+          "reason": "Badminton is super easy to start right away, fits comfortably within our student budget, and helps us keep fit and strengthen our immune system.",
+          "example": "I already have two extra rackets at home, so we only need to share the affordable court fee."
+        },
+        {
+          "requirement": "Suggest where to meet after school tomorrow to make a plan",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "I believe we should meet at the quiet milk tea shop right across from our main school gate at 5:00 PM tomorrow.",
+          "reason": "It is close to school, easy to find, and offers a cozy space where we can compare our timetables and choose our workout days.",
+          "example": "Let's also check if the center offers a student discount for monthly memberships!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "our sports center plan"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "From my point of view",
+        "Why don't we",
+        "beneficial to my physical health",
+        "keep fit and stay healthy",
+        "strengthen my immune system",
+        "recharge my batteries",
+        "fit comfortably within my budget"
+      ],
+      "extraVocab": [
+        "[+] workout buddy",
+        "[+] student discount",
+        "[+] monthly membership"
+      ]
+    }
+  },
+  {
+    "STT": "45",
+    "Mã câu hỏi": "vlu12-writing-task2-23",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 5)",
+    "Tiêu đề đề bài": "Task 2.23: Living in an Apartment vs Living in a House — Discuss Both Views",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Some people prefer living in a modern apartment building, whereas others think living in a separate house is much better.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-23",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 5)",
+    "title": "Task 2.23: Living in an Apartment vs Living in a House — Discuss Both Views",
+    "content": "Read the following statement:\n\n\"Some people prefer living in a modern apartment building, whereas others think living in a separate house is much better.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Discuss both views",
+      "reusedSource": "Dạng 1 (Discuss both views) + Ruột ĐOẠN 1 & ĐOẠN 2 + Trục Peace & Privacy + Mẫu A-R-E #1 (Garden) + Cụm đa năng (#18, #20)",
+      "intro": {
+        "debai": "choosing between living in an apartment or a separate house",
+        "ld1": "offer 24/7 security, modern shared facilities, and easy cleaning",
+        "ld2": "provide total personal privacy, a private garden, and full freedom for families"
+      },
+      "body1": {
+        "focus": "Quan điểm 1 (Sống ở chung cư): An ninh 24/7, tiện ích hiện đại ngay dưới nhà (hồ bơi, siêu thị, gym) và dễ dọn dẹp cho người bận rộn",
+        "frame": "Mở: First and foremost, people should recognize why many support living in a modern apartment | Ruột ĐOẠN 1 | Chốt: Clearly, apartments offer great convenience and safety for busy city residents.",
+        "point": "A very important point to consider is that apartment complexes are equipped with modern facilities like supermarkets, gyms, playgrounds, and 24-hour security guards right on site. This means that busy young couples can save travel time, feel safe when going on trips, and clean a single-floor flat easily. Another point I would like to make is that high-floor apartments usually have nice city views, cooler breezes, and fewer street insects or noise.",
+        "example": "For instance, my brother works late every evening and travels often for business. Therefore, he decided to rent a two-bedroom apartment with keycard access and a downstairs supermarket. As a result, he feels completely safe and saves hours on shopping and home maintenance."
+      },
+      "body2": {
+        "focus": "Quan điểm 2 (Sống ở nhà riêng — quan điểm ủng hộ): Riêng tư thoải mái, không chịu phí quản lý/ồn từ hàng xóm, có sân vườn trồng cây nuôi thú cưng",
+        "frame": "Mở: On the other hand, there are stronger arguments in support of living in a separate house | Ruột ĐOẠN 2 | Chốt: It is clear that a private house is a more comfortable long-term choice for families.",
+        "point": "In fact, owning a separate house gives families total personal privacy and freedom to renovate rooms, host warm family dinners, or keep a household pet without strict building rules. This happens because in crowded apartments, thin walls, elevator waiting times, and monthly management fees often annoy residents. In addition, a house with a small yard or rooftop garden lets families grow fresh vegetables and gives children safe outdoor space to play.",
+        "example": "For example, I was visiting my cousin's apartment when we had to wait ten minutes for the lift and keep our voices down during a birthday dinner. For this reason, I got to appreciate our own family house with a little front garden even more. If I had to choose for my future family, I would definitely prefer a separate house."
+      },
+      "conclusion": "In conclusion, although modern apartments are very convenient and secure, I prefer living in a separate house because it offers greater privacy, freedom, and outdoor space for a growing family. Therefore, people should choose the housing type that best matches their budget, family size, and lifestyle.",
+      "reusedVocab": [
+        "be equipped with state-of-the-art facilities",
+        "fast, convenient for busy people in modern-day society",
+        "enjoy total personal privacy",
+        "Keeping a household pet brings warm companionship",
+        "Planting a rooftop garden",
+        "fit comfortably within my budget"
+      ],
+      "extraVocab": [
+        "[+] keycard access",
+        "[+] management fees",
+        "[+] single-floor flat"
+      ]
+    }
+  },
+  {
+    "STT": "46",
+    "Mã câu hỏi": "vlu12-writing-task1-23",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 06/12/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Task 1.23: Formal Email as a Hotel Manager Replying to a Customer Inquiry About Hotel Information",
+    "Nội dung chi tiết": "You are the manager of a hotel. You have received an email from a customer who plans to stay at your hotel next month and asks for details about room types, prices, facilities, and nearby attractions. Write a formal email replying to the customer.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-23",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 06/12/2026 (Chiều - Ca 2)",
+    "title": "Task 1.23: Formal Email as a Hotel Manager Replying to a Customer Inquiry About Hotel Information",
+    "content": "You are the manager of a hotel. You have received an email from a customer who plans to stay at your hotel next month and asks for details about room types, prices, facilities, and nearby attractions. Write a formal email replying to the customer.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Formal",
+      "purpose": "Reply to Hotel Inquiry (Room Types & Prices + Hotel Facilities + Nearby Attractions)",
+      "opening": {
+        "template": "Formal",
+        "fill": "provide detailed information about our room rates, hotel facilities, and local attractions for your upcoming stay"
+      },
+      "body": [
+        {
+          "requirement": "Provide room types and pricing",
+          "frame": "I. [Formal] Thư Trả lời Thông tin",
+          "answer": "First of all, I would like to inform you that we offer Standard Rooms at $45 per night and Deluxe City-View Rooms at $65 per night, both including complimentary daily breakfast.",
+          "reason": "Our transparent rates fit comfortably within different travel budgets while maintaining high cleanliness and comfort.",
+          "example": "Guests who book for three nights or more also receive a 10% early-booking discount and free airport pick-up."
+        },
+        {
+          "requirement": "Describe hotel facilities and services",
+          "frame": "I. [Formal] Thư Trả lời Thông tin",
+          "answer": "Regarding our facilities, the hotel is equipped with state-of-the-art amenities including a rooftop swimming pool, a modern fitness gym, high-speed Wi-Fi, and a quiet restaurant serving both local and international dishes.",
+          "reason": "These services allow guests to relax, stay fit, and enjoy a peaceful, stress-free vacation.",
+          "example": "Our 24-hour front desk staff are always happy to arrange laundry service or private city tours."
+        },
+        {
+          "requirement": "Recommend nearby attractions and activities",
+          "frame": "I. [Formal] Thư Trả lời Thông tin + G. Suggestion",
+          "answer": "As to nearby sightseeing, our hotel is only a ten-minute walk from the historic central museum, the lively night market, and famous local street-food stalls.",
+          "reason": "Staying right in the center helps guests save travel time and experience authentic local culture easily.",
+          "example": "Please let us know your exact arrival date so we can reserve your preferred room right away."
+        }
+      ],
+      "closing": {
+        "template": "Formal",
+        "topic": "your stay at our hotel"
+      },
+      "reusedVocab": [
+        "First of all, I would like to inform you that",
+        "Regarding",
+        "As to your next concern",
+        "be equipped with state-of-the-art facilities",
+        "fit comfortably within my budget",
+        "quiet, cozy environment"
+      ],
+      "extraVocab": [
+        "[+] complimentary daily breakfast",
+        "[+] airport pick-up",
+        "[+] front desk staff"
+      ]
+    }
   }
 ]
+
 
 
 

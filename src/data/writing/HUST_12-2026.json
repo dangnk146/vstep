@@ -1,0 +1,129 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "hust12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 06/12/2026",
+    "Tiêu đề đề bài": "Task 1.1: Informal Email Giving Suggestions for a Foreign Friend's Younger Brother's Birthday",
+    "Nội dung chi tiết": "You have received an email from your foreign friend asking for ideas to celebrate their younger brother's upcoming birthday. Read part of the email:\n\n\"My younger brother is turning 15 next weekend, and I really want to surprise him with a fun birthday! Do you have any suggestions for where we should hold his party? What kind of activities or food would teenagers enjoy? Also, what meaningful yet affordable birthday gift do you think I should buy for him?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-writing-task1-1",
+    "skill": "writing",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HUST 06/12/2026",
+    "title": "Task 1.1: Informal Email Giving Suggestions for a Foreign Friend's Younger Brother's Birthday",
+    "content": "You have received an email from your foreign friend asking for ideas to celebrate their younger brother's upcoming birthday. Read part of the email:\n\n\"My younger brother is turning 15 next weekend, and I really want to surprise him with a fun birthday! Do you have any suggestions for where we should hold his party? What kind of activities or food would teenagers enjoy? Also, what meaningful yet affordable birthday gift do you think I should buy for him?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Suggest Birthday Venue + Recommend Teen Activities & Food + Suggest Affordable Gift",
+      "opening": {
+        "template": "Informal",
+        "fill": "some fun ideas for your younger brother's upcoming birthday celebration"
+      },
+      "body": [
+        {
+          "requirement": "Suggest where to hold the birthday party",
+          "frame": "A. Câu dẫn cảm xúc + G. Suggestion",
+          "answer": "I'm so happy to hear about your brother's birthday! Why don't you throw a cozy backyard or home party instead of booking a formal restaurant?",
+          "reason": "Celebrating at home offers a relaxed space where teenagers can laugh, play games freely, and save a lot of money.",
+          "example": "You can hang simple string lights and balloons to create a cheerful surprise before his friends arrive."
+        },
+        {
+          "requirement": "Recommend food and activities teenagers will enjoy",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make: serve homemade pizza, grilled snacks, and fruit juice, and organize a fun board-game or mini karaoke contest.",
+          "reason": "Teenagers love tasty finger foods and interactive group games that bring everyone together and create unforgettable memories.",
+          "example": "Taking funny group photos with instant props will make him feel over the moon on his special day."
+        },
+        {
+          "requirement": "Suggest a meaningful yet affordable birthday gift",
+          "frame": "G. Suggestion + H. Provide Opinion",
+          "answer": "For his gift, I believe you should buy him a sporty backpack, a good adventure book, or a pair of running shoes.",
+          "reason": "These items are easy to find in local shops, fit comfortably within your budget, and serve as practical daily keepsakes that encourage healthy habits.",
+          "example": "Add a short handwritten birthday card telling him how proud you are of him!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your younger brother's birthday party"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "Why don't you",
+        "There are two suggestions that I would like to make",
+        "easy to find in local shops, fits our budget",
+        "a warm and meaningful keepsake",
+        "feel over the moon",
+        "take meaningful photos together"
+      ],
+      "extraVocab": [
+        "[+] string lights",
+        "[+] finger foods",
+        "[+] handwritten card"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "hust12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 06/12/2026",
+    "Tiêu đề đề bài": "Task 2.1: Advantages and Disadvantages of Using a Fixed Language Textbook",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"When teaching or learning a foreign language, many schools and learners rely heavily on a single selected language textbook rather than using varied outside materials.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of using a selected language textbook. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-writing-task2-1",
+    "skill": "writing",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HUST 06/12/2026",
+    "title": "Task 2.1: Advantages and Disadvantages of Using a Fixed Language Textbook",
+    "content": "Read the following statement:\n\n\"When teaching or learning a foreign language, many schools and learners rely heavily on a single selected language textbook rather than using varied outside materials.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of using a selected language textbook. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + Mini-essay #5 (AI & Language) + Cụm đa năng (#8, #18, #20)",
+      "intro": {
+        "debai": "relying on a selected language textbook in foreign language learning",
+        "ld1": "provide a clear step-by-step structure and save teachers' and learners' preparation time",
+        "ld2": "become outdated quickly and fail to match every student's individual learning needs"
+      },
+      "body1": {
+        "focus": "Advantages: Lộ trình kiến thức bài bản từ dễ đến khó, tiết kiệm thời gian soạn bài/tự học và dễ theo dõi tiến độ thi cử",
+        "frame": "Mở: On the one hand, using a selected language textbook brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, a structured textbook gives both teachers and students a reliable learning roadmap.",
+        "point": "A very important point to consider is that a well-designed textbook organizes grammar, vocabulary, listening, and reading in a logical order from beginner to advanced levels. This means that students can follow small daily steps without feeling confused by random online websites, while teachers save hours of lesson planning. Another point I would like to make is that having one standard textbook makes classroom assessment and self-review much fairer and easier. This is because of the fact that every student studies the same core materials and can check reliable answer keys at home.",
+        "example": "For instance, my brother struggled when trying to learn English from scattered social media clips. Therefore, he decided to follow one standard B2 coursebook chapter by chapter. As a result, he finally fixed his grammar gaps and tracked his weekly progress clearly. If he had not used a structured textbook, he would not have improved so steadily."
+      },
+      "body2": {
+        "focus": "Disadvantages: Nội dung dễ lỗi thời, khô khan thiếu giao tiếp thực tế và không phù hợp với tốc độ học khác nhau của từng học sinh",
+        "frame": "Mở: On the other hand, the disadvantages of depending only on one language textbook are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that rigid textbooks can limit creativity and real communication skills.",
+        "point": "In fact, printed language textbooks often become outdated quickly and focus too much on formal grammar exercises instead of natural daily conversation. This happens because real-life slang, modern tech vocabulary, and cultural topics change every year, so students who only read one book easily feel bored and struggle to speak naturally with foreigners. In addition, one fixed book cannot suit every learner's level—fast students feel held back while weaker learners feel stressed trying to keep pace.",
+        "example": "For example, I was studying from a ten-year-old school textbook that still had dialogues about sending fax messages and visiting phone booths. For this reason, I got to supplement my lessons with modern podcasts, YouTube videos, and AI speaking apps. If I had only studied that textbook, I would not have been able to speak modern everyday English."
+      },
+      "conclusion": "In conclusion, selecting a language textbook brings both pros and cons. While it provides clear structure and saves preparation time, relying on it alone can feel outdated and rigid. Therefore, teachers and students should use a core textbook as a solid base while combining it with authentic videos, real speaking clubs, and modern AI tools.",
+      "reusedVocab": [
+        "break large tasks into small daily steps",
+        "fast, convenient for busy people",
+        "modern teaching tools",
+        "keep pace with",
+        "practice English speaking daily",
+        "receive instant feedback"
+      ],
+      "extraVocab": [
+        "[+] learning roadmap",
+        "[+] outdated dialogues",
+        "[+] authentic videos"
+      ]
+    }
+  }
+]
+

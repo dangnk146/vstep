@@ -632,5 +632,132 @@
         "spending quality time together and building self-discipline"
       ]
     }
+  },
+  {
+    "STT": "11",
+    "Mã câu hỏi": "hcmue11-writing-task1-6",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Task 1.6: Formal Email Replying to a Mother About a Grade 5 School Field Trip",
+    "Nội dung chi tiết": "You are a primary school teacher or coordinator organizing an upcoming field trip for Grade 5 students. You have received an email from a student's mother asking for details about the trip. Write a formal email replying to her. In your email, you should:\n- Describe what educational and fun activities students will join during the trip.\n- Explain why meals are not included in the trip fee.\n- Advise what clothes and personal items her daughter should bring along.",
+    "Mã trường": "HCMUE",
+    "Đợt thi": "11/2026",
+    "id": "hcmue11-writing-task1-6",
+    "skill": "writing",
+    "school": "HCMUE",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
+    "title": "Task 1.6: Formal Email Replying to a Mother About a Grade 5 School Field Trip",
+    "content": "You are a primary school teacher or coordinator organizing an upcoming field trip for Grade 5 students. You have received an email from a student's mother asking for details about the trip. Write a formal email replying to her. In your email, you should:\n- Describe what educational and fun activities students will join during the trip.\n- Explain why meals are not included in the trip fee.\n- Advise what clothes and personal items her daughter should bring along.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Formal",
+      "purpose": "Explain Field Trip Activities + Reason Meals Aren't Included + Advise What Daughter Should Bring",
+      "opening": {
+        "template": "Formal",
+        "fill": "provide detailed information about our upcoming Grade 5 school field trip for your daughter"
+      },
+      "body": [
+        {
+          "requirement": "Describe activities included in the Grade 5 trip",
+          "frame": "I. [Formal] Thư Trả lời Thông tin",
+          "answer": "First of all, I would like to inform you that students will visit the city ecological farm and history museum, where they will join guided plant-growing workshops, pottery painting, and fun outdoor team games.",
+          "reason": "These hands-on activities help children broaden their minds, strengthen friendships, and gain practical knowledge outside the classroom.",
+          "example": "Each group of ten students will be closely supervised by two teachers throughout the entire day."
+        },
+        {
+          "requirement": "Explain why meals are not included in the trip fee",
+          "frame": "I. [Formal] Thư Trả lời Thông tin + F. Explanation",
+          "answer": "Regarding meals, the main reason lunch is not included in the trip package is to keep the fee affordable for all families and to respect every child's individual food allergies or dietary preferences.",
+          "reason": "Allowing parents to prepare familiar home-cooked lunchboxes helps us stay on the safe side and ensures children eat clean food they truly enjoy.",
+          "example": "We have booked a clean, shaded picnic area with fresh drinking water where students can eat lunch together at 11:30 AM."
+        },
+        {
+          "requirement": "Advise what her daughter should bring on the trip",
+          "frame": "I. [Formal] Thư Trả lời Thông tin + G. Suggestion",
+          "answer": "As to what your daughter should bring, please pack a light lunchbox, a reusable water bottle, a sun hat, sunscreen, and a small notebook, and dress her in comfortable school sportswear and sneakers.",
+          "reason": "Students will do a lot of walking and outdoor play, so light clothes and a small backpack will keep her energetic and safe.",
+          "example": "Please avoid letting her bring valuable jewelry or expensive mobile phones to prevent accidental loss."
+        }
+      ],
+      "closing": {
+        "template": "Formal",
+        "topic": "our upcoming Grade 5 school field trip"
+      },
+      "reusedVocab": [
+        "First of all, I would like to inform you that",
+        "Regarding",
+        "The main reason for this is",
+        "As to your next concern",
+        "broaden their mind",
+        "stay on the safe side",
+        "fit comfortably within my budget"
+      ],
+      "extraVocab": [
+        "[+] food allergies",
+        "[+] home-cooked lunchbox",
+        "[+] ecological farm"
+      ]
+    }
+  },
+  {
+    "STT": "12",
+    "Mã câu hỏi": "hcmue11-writing-task2-6",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Task 2.6: Effects and Practical Solutions of Plastic Waste Pollution",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Single-use plastic bags, bottles, and food containers have caused an alarming increase in plastic waste around the world.\"\n\nWrite an essay to an educated reader discussing the negative effects of plastic waste and suggesting practical solutions to tackle this problem. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HCMUE",
+    "Đợt thi": "11/2026",
+    "id": "hcmue11-writing-task2-6",
+    "skill": "writing",
+    "school": "HCMUE",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
+    "title": "Task 2.6: Effects and Practical Solutions of Plastic Waste Pollution",
+    "content": "Read the following statement:\n\n\"Single-use plastic bags, bottles, and food containers have caused an alarming increase in plastic waste around the world.\"\n\nWrite an essay to an educated reader discussing the negative effects of plastic waste and suggesting practical solutions to tackle this problem. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Effects–Solutions) + Ruột ĐOẠN 1 + Ruột Solutions + Khung B (Practical Solution) + Chunks Part 3 (#15, #21, #22) + Cụm đa năng (#11)",
+      "intro": {
+        "debai": "the rapid growth of plastic waste pollution",
+        "ld1": "pollute rivers and oceans, harm wildlife, and threaten human health",
+        "ld2": "daily reusable habits by citizens and strict plastic bans and recycling rules by governments"
+      },
+      "body1": {
+        "focus": "Effects: Hủy hoại sinh vật biển/môi trường sống tự nhiên, tắc cống gây ngập lụt đô thị và hạt vi nhựa đi vào chuỗi thức ăn của con người",
+        "frame": "Mở: First and foremost, plastic waste leads to several serious negative effects on nature and human health | Ruột ĐOẠN 1 | Chốt: Clearly, these environmental and health impacts of plastic waste cannot be overlooked.",
+        "point": "A very important point to consider is that plastic takes hundreds of years to break down, so thrown-away bags and bottles pollute rivers, clog city drains, and damage natural habitats. This means that marine animals like sea turtles and fish often mistake plastic bags for food and die painfully, threatening biodiversity. Another point I would like to make is that tiny plastic pieces enter seafood and drinking water, directly affecting human health. This is because of the fact that burning or dumping plastic releases toxic chemicals into the air, soil, and food chain.",
+        "example": "For instance, in many coastal cities today, heavy storms wash tons of plastic cups and foam boxes back onto once-clean beaches. As a result, local tourism suffers and fishermen catch far fewer healthy fish."
+      },
+      "body2": {
+        "focus": "Solutions: Người dân mang túi vải, bình nước cá nhân, phân loại rác + chính phủ đánh thuế túi nilon, khuyến khích bao bì thân thiện và đẩy mạnh tái chế",
+        "frame": "Mở: In order to resolve such problems, both everyday citizens and governments should take practical measures | Ruột Solutions | Chốt: With steady effort from both sides, plastic waste can be reduced step by step in the long run.",
+        "point": "One primary solution would be that individuals should build simple daily habits such as carrying reusable cloth bags, using personal water bottles, and sorting recyclable waste at home. In addition, local authorities and supermarkets need to charge small fees for single-use plastic bags, support affordable paper or plant-based packaging, and invest in modern recycling centers. Above all, education plays a key role in tackling this issue, because raising public awareness encourages everyone to get involved in environmental protection.",
+        "example": "For example, when several coffee chains in Vietnam started giving a small discount to customers bringing personal tumblers, thousands of young buyers happily stopped using plastic cups every day."
+      },
+      "conclusion": "In conclusion, plastic waste is closely linked to marine destruction and human health risks, and requires practical steps such as reusable everyday habits and stronger government recycling rules. Therefore, both citizens and local authorities need to take steady, practical actions to protect our green planet in the long run.",
+      "reusedVocab": [
+        "should be involved in environmental protection",
+        "While governments play a crucial role, individuals can also make a difference. For example, reducing plastic use and recycling can help combat pollution",
+        "damage natural habitats",
+        "keeping ecosystems healthy",
+        "local authorities and communities",
+        "With steady effort from both sides"
+      ],
+      "extraVocab": [
+        "[+] single-use plastic",
+        "[+] reusable cloth bags",
+        "[+] personal tumblers"
+      ]
+    }
   }
 ]
+

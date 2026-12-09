@@ -1132,5 +1132,274 @@
         "improve productivity"
       ]
     }
+  },
+  {
+    "STT": "17",
+    "Mã câu hỏi": "hcmue11-speaking-part1-7",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Topic 7: Favorite Food & Cooking",
+    "Nội dung chi tiết": "1. Do you like cooking for yourself? Why or why not?\n2. What is your favorite dish?\n3. How did you learn to cook that dish?",
+    "Mã trường": "HCMUE",
+    "Đợt thi": "11/2026",
+    "id": "hcmue11-speaking-part1-7",
+    "skill": "speaking",
+    "school": "HCMUE",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
+    "title": "Topic 7: Favorite Food & Cooking",
+    "content": "1. Do you like cooking for yourself? Why or why not?\n2. What is your favorite dish?\n3. How did you learn to cook that dish?",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Favorite Food and Cooking",
+      "reusedSource": "Trục Physical health + Mẫu A-R-E #1 (Fresh food) + Bộ đề 1 (Mom/Cooking)",
+      "questions": [
+        {
+          "q": "Do you like cooking for yourself? Why or why not?",
+          "pillar": "Physical health",
+          "answer": "Yes, I quite enjoy cooking simple meals for myself whenever I have spare time.",
+          "reason": "Cooking at home lets me choose fresh clean ingredients, save a lot of money, and relieve stress while listening to soft music in the kitchen.",
+          "example": "On weekday evenings, I usually make steamed rice, stir-fried green vegetables, and braised eggs in about twenty minutes."
+        },
+        {
+          "q": "What is your favorite dish?",
+          "pillar": "Bộ đề gốc",
+          "answer": "My favorite dish is definitely Vietnamese beef Pho, along with my mom's caramelized pork with eggs.",
+          "reason": "Pho has a rich, flavorful broth with fresh herbs and tender beef that tastes authentic and gives me plenty of energy.",
+          "example": "Whenever it rains or I feel tired, a hot bowl of Pho immediately lifts my mood."
+        },
+        {
+          "q": "How did you learn to cook that dish?",
+          "pillar": "Social",
+          "answer": "I learned how to cook my favorite home dishes by watching my mom in the kitchen and following short recipe videos on YouTube.",
+          "reason": "Cooking together with my mom strengthened our family bond and taught me important practical life skills before I moved out for university.",
+          "example": "The first time I cooked caramelized pork by myself, I video-called my mom to check the seasoning, and it turned out delicious!"
+        }
+      ],
+      "reusedVocab": [
+        "Eating clean food provides vitamins & prevents common illnesses",
+        "save a lot of money",
+        "can relieve stress",
+        "diverse, flavorful, authentic",
+        "strengthen bonds within a family",
+        "teach me important values & life skills"
+      ],
+      "extraVocab": [
+        "[+] caramelized pork",
+        "[+] flavorful broth",
+        "[+] seasoning"
+      ]
+    }
+  },
+  {
+    "STT": "18",
+    "Mã câu hỏi": "hcmue11-speaking-part1-8",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Topic 8: Social Events",
+    "Nội dung chi tiết": "1. What kinds of social events do you like attending?\n2. Do you prefer small social gatherings or large events? Why?\n3. Have you attended any memorable social event recently?",
+    "Mã trường": "HCMUE",
+    "Đợt thi": "11/2026",
+    "id": "hcmue11-speaking-part1-8",
+    "skill": "speaking",
+    "school": "HCMUE",
+    "batch": "11/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
+    "title": "Topic 8: Social Events",
+    "content": "1. What kinds of social events do you like attending?\n2. Do you prefer small social gatherings or large events? Why?\n3. Have you attended any memorable social event recently?",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Social Events",
+      "reusedSource": "Trục Mental health (Social network) + Trục Peace & Privacy",
+      "questions": [
+        {
+          "q": "What kinds of social events do you like attending?",
+          "pillar": "Social",
+          "answer": "I really enjoy attending friends' birthday parties, family weddings, and university club festivals.",
+          "reason": "These warm events are good for my social network because I can meet like-minded people, share good food, and take meaningful photos together.",
+          "example": "Last month I joined our university's English speaking festival and made three friendly new classmates."
+        },
+        {
+          "q": "Do you prefer small social gatherings or large events? Why?",
+          "pillar": "Peace & Privacy",
+          "answer": "Honestly, I prefer small gatherings with five to ten close friends or family members rather than huge crowded events.",
+          "reason": "Crowded, noisy venues easily make me feel overwhelmed and tired, whereas a small cozy gathering lets everyone sit down, talk deeply, and truly understand each other.",
+          "example": "I always have a much better time eating dinner at a friend's house than shouting over loud music at a massive party."
+        },
+        {
+          "q": "Have you attended any memorable social event recently?",
+          "pillar": "Mental health",
+          "answer": "Yes, I recently attended my older cousin's wedding celebration in our hometown.",
+          "reason": "It was a joyful reunion where relatives I had not seen for years gathered together, sang songs, and strengthened our family bonds.",
+          "example": "I wore traditional Ao Dai, helped welcome guests, and took dozens of happy family photos."
+        }
+      ],
+      "reusedVocab": [
+        "good for my social network",
+        "meet like-minded people",
+        "crowded, noisy public venues easily make people feel overwhelmed and stressed",
+        "quiet, cozy environment",
+        "strengthen bonds within a family",
+        "take meaningful photos together"
+      ],
+      "extraVocab": [
+        "[+] cozy gathering",
+        "[+] joyful reunion"
+      ]
+    }
+  },
+  {
+    "STT": "19",
+    "Mã câu hỏi": "hcmue11-speaking-part2-6",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Part 2 - Situation 6: Planning a 3-Day Holiday (Self-Planning, Travel Agent, Asking Friends)",
+    "Nội dung chi tiết": "Situation: You have three days off and want to plan a short holiday trip. You are considering three ways to plan your trip:\n- Planning the trip by yourself (tự lên kế hoạch du lịch)\n- Booking through a travel agent (đặt tour qua công ty du lịch)\n- Asking friends who have been there for advice (hỏi kinh nghiệm từ bạn bè)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "HCMUE",
+    "Đợt thi": "11/2026",
+    "id": "hcmue11-speaking-part2-6",
+    "skill": "speaking",
+    "school": "HCMUE",
+    "batch": "11/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
+    "title": "Part 2 - Situation 6: Planning a 3-Day Holiday (Self-Planning, Travel Agent, Asking Friends)",
+    "content": "Situation: You have three days off and want to plan a short holiday trip. You are considering three ways to plan your trip:\n- Planning the trip by yourself (tự lên kế hoạch du lịch)\n- Booking through a travel agent (đặt tour qua công ty du lịch)\n- Asking friends who have been there for advice (hỏi kinh nghiệm từ bạn bè)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I have a 3-day holiday and need to decide how to plan my trip among three options: planning by myself, booking through a travel agent, or asking friends for advice.",
+      "chosen": {
+        "option": "Planning the trip by myself",
+        "khen1Code": "KHEN-0",
+        "khen1Text": "In the first place, it is convenient and suitable because with modern travel apps and maps, it is super easy to compare hotel prices, read reviews, and build a custom 3-day schedule right on my phone.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "Planning my own trip gives me complete freedom over my schedule and fits comfortably within my personal budget.",
+          "reason": "I can wake up whenever I want, choose local restaurants I truly love, and spend extra time at peaceful spots instead of rushing after a tour guide, which makes the holiday much more relaxing.",
+          "example": "Last summer, I planned a 3-day trip to Da Lat by myself using online apps, saved 30% compared to agency tours, and discovered a wonderful quiet café in the pine forest."
+        },
+        "khen3Code": "KHEN-0",
+        "khen3Text": "Finally, it is great for reducing travel pressure because everything stays strictly under my control, allowing me to feel confident, independent, and truly refreshed."
+      },
+      "rejected": [
+        {
+          "option": "Booking through a travel agent",
+          "cheCode": "CHÊ-1",
+          "reason": "Agency tour packages cost too much money due to extra service fees, and rigid group timetables often feel rushed and force tourists to stop at boring souvenir shops."
+        },
+        {
+          "option": "Asking friends for advice",
+          "cheCode": "CUSTOM",
+          "reason": "Friends have different tastes and budgets than mine, and their past tips might be outdated—for example, a restaurant or homestay they visited two years ago may have closed or raised prices."
+        }
+      ],
+      "reusedVocab": [
+        "super easy to start right away",
+        "fit comfortably within my budget",
+        "great for reducing mental pressure. This is because everything stays strictly under our control",
+        "costs too much money",
+        "feel refreshed"
+      ],
+      "extraVocab": [
+        "[+] travel apps",
+        "[+] service fees",
+        "[+] rigid timetables"
+      ]
+    }
+  },
+  {
+    "STT": "20",
+    "Mã câu hỏi": "hcmue11-speaking-part3-6",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Part 3 - Topic 6: Benefits of Playing Team Sports",
+    "Nội dung chi tiết": "Topic: Benefits of playing team sports\nSuggestions:\n- Making friends (kết bạn)\n- Keeping fit (giữ dáng, rèn luyện sức khỏe)\n- Learning new skills (học các kỹ năng mới)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some popular sports events in your country?\n2. Do you prefer playing team sports or individual sports? Why?\n3. Should schools invest more in sports facilities and competitions for students?",
+    "Mã trường": "HCMUE",
+    "Đợt thi": "11/2026",
+    "id": "hcmue11-speaking-part3-6",
+    "skill": "speaking",
+    "school": "HCMUE",
+    "batch": "11/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế HCMUE 22/11/2026 (Chiều - Ca 2)",
+    "title": "Part 3 - Topic 6: Benefits of Playing Team Sports",
+    "content": "Topic: Benefits of playing team sports\nSuggestions:\n- Making friends (kết bạn)\n- Keeping fit (giữ dáng, rèn luyện sức khỏe)\n- Learning new skills (học các kỹ năng mới)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some popular sports events in your country?\n2. Do you prefer playing team sports or individual sports? Why?\n3. Should schools invest more in sports facilities and competitions for students?",
+    "isNew": true,
+    "addedAt": "2026-12-09T20:15:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "health",
+      "coreTopic": "the benefits of playing team sports",
+      "mindmapPoints": [
+        {
+          "cue": "Making friends",
+          "wordForm": "V",
+          "sentence": "Playing team sports helps people make many new friends easily.",
+          "expand": "because joining a football, basketball, or volleyball club lets us meet like-minded people who share the same passion and build a strong sense of belonging",
+          "impact": "good for enriching our social life and mental health"
+        },
+        {
+          "cue": "Keeping fit",
+          "wordForm": "V",
+          "sentence": "Team sports help players keep fit and stay healthy.",
+          "expand": "For example, running across a football pitch twice a week strengthens our immune system, helps us get into good shape, and makes us feel more energetic",
+          "impact": "beneficial to physical fitness and preventing obesity"
+        },
+        {
+          "cue": "Learning new skills",
+          "wordForm": "V",
+          "sentence": "Joining team games helps young people learn essential life skills.",
+          "expand": "This is because working toward a shared goal teaches teamwork, leadership, quick problem-solving, and how to handle winning or losing calmly",
+          "impact": "positive effects on personal growth and future career success"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are some popular sports events in your country?",
+          "formula": "what",
+          "answer": "In Vietnam, the most popular sports events are the SEA Games, the AFF Cup football tournament, and city marathons.",
+          "reason": "Football tournaments bring millions of Vietnamese fans together in the streets, creating incredible national pride and joy.",
+          "example": "Whenever our national football team plays in the AFF Cup final, cafés and public squares across the country are packed with cheering crowds."
+        },
+        {
+          "q": "Do you prefer playing team sports or individual sports? Why?",
+          "formula": "do you think",
+          "answer": "I enjoy both, but I prefer team sports like doubles badminton or volleyball on weekends.",
+          "reason": "Playing with teammates keeps me motivated, makes exercise much more fun than jogging alone, and relieves study stress quickly.",
+          "example": "Still, when I only have twenty minutes before class, individual jogging in the park is more flexible."
+        },
+        {
+          "q": "Should schools invest more in sports facilities and competitions for students?",
+          "formula": "should/how",
+          "answer": "Yes, I think both schools and families should strongly support student sports.",
+          "reason": "On a personal level, students should balance study with regular exercise. At the same time, schools and local communities can build affordable sports courts and organize fun annual tournaments to keep youth active and healthy.",
+          "example": "My university's annual student football cup always attracts hundreds of players and cheers up the entire campus."
+        }
+      ],
+      "reusedVocab": [
+        "meet like-minded people who have a lot of things in common with me",
+        "keep fit and stay healthy",
+        "strengthen my immune system and get into good shape",
+        "feel more energetic",
+        "enhance problem-solving skills and teamwork",
+        "building affordable sports spaces",
+        "I think both individuals and schools have a role to play"
+      ],
+      "extraVocab": [
+        "[+] SEA Games",
+        "[+] AFF Cup",
+        "[+] city marathons"
+      ]
+    }
   }
 ]
+
