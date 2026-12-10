@@ -79,18 +79,28 @@ function HintToggle({
     <button
       type="button"
       onClick={onToggle}
-      className={`inline-flex items-center gap-1 rounded-xs border px-2 py-0.5 text-[11px] font-bold transition cursor-pointer shrink-0 ${isOpen
+      className={`inline-flex items-center gap-1 rounded-xs border px-2 py-0.5 text-[11px] font-bold transition whitespace-nowrap cursor-pointer shrink-0 ${isOpen
           ? 'border-amber-400/70 bg-amber-500/15 text-amber-800 dark:text-amber-300'
           : 'border-border bg-background text-muted-foreground hover:text-foreground hover:bg-muted'
         }`}
     >
       {isLoading ? (
-        <LoaderCircle className="h-3 w-3 animate-spin text-amber-500" />
+        <LoaderCircle className="h-3 w-3 animate-spin text-amber-500 shrink-0" />
       ) : (
-        <Lightbulb className="h-3 w-3 text-amber-500" />
+        <Lightbulb className="h-3 w-3 text-amber-500 shrink-0" />
       )}
-      <span>{isOpen ? 'Ẩn gợi ý' : 'Gợi ý B2'}</span>
-      {isOpen ? <ChevronUp className="h-3 w-3" /> : <ChevronDown className="h-3 w-3" />}
+      <span>
+        {isOpen ? (
+          <>
+            Ẩn<span className="hidden sm:inline"> gợi ý</span>
+          </>
+        ) : (
+          <>
+            Gợi ý<span className="hidden sm:inline"> B2</span>
+          </>
+        )}
+      </span>
+      {isOpen ? <ChevronUp className="h-3 w-3 shrink-0" /> : <ChevronDown className="h-3 w-3 shrink-0" />}
     </button>
   );
 }
@@ -196,7 +206,7 @@ function WritingQuickPractice({
   };
 
   return (
-    <div className="mt-2.5 rounded-sm border border-[#245b86]/35 bg-background/80 p-2.5 space-y-1.5">
+    <div className="hidden sm:block mt-2.5 rounded-sm border border-[#245b86]/35 bg-background/80 p-2.5 space-y-1.5">
       <div className="flex items-center justify-between gap-2 text-[11px]">
         <span className="font-bold text-[#245b86] dark:text-sky-400">
           Làm nhanh {task === 'task1' ? 'Task 1' : 'Task 2'} (tự động lưu & đồng bộ tab Writing)
@@ -319,7 +329,7 @@ function SpeakingQuickPractice({
     part === 'part1' ? 'Part 1' : part === 'part2' ? 'Part 2' : 'Part 3';
 
   return (
-    <div className="mt-2.5 rounded-sm border border-emerald-500/35 bg-background/80 p-2.5 space-y-2">
+    <div className="hidden sm:block mt-2.5 rounded-sm border border-emerald-500/35 bg-background/80 p-2.5 space-y-2">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <span className="text-[11px] font-bold text-emerald-700 dark:text-emerald-400">
           Luyện nhanh Speaking {partTitle} (ghi âm đồng bộ tab Speaking)
@@ -452,9 +462,9 @@ export function FullTestDetail({ test }: FullTestDetailProps) {
   const sp1QuickKey = `s1-${test.slug}`;
 
   return (
-    <article className="space-y-4 pb-8">
+    <article className="space-y-3 sm:space-y-4 pb-8">
       {/* Compact Exam Title Header Card */}
-      <header className="rounded-sm border border-border bg-card px-4 sm:px-5 py-3 shadow-xs space-y-1">
+      <header className="rounded-sm border border-border bg-card px-3.5 sm:px-5 py-2.5 sm:py-3 shadow-xs space-y-1">
         <div className="flex items-center gap-2 flex-wrap">
           {test.isNew && (
             <span className="rounded-xs bg-gradient-to-r from-pink-500 to-rose-500 px-1.5 py-0.5 text-[10px] font-black text-white uppercase tracking-wider">
@@ -470,7 +480,7 @@ export function FullTestDetail({ test }: FullTestDetailProps) {
             </span>
           )}
         </div>
-        <h1 className="text-base sm:text-lg font-extrabold text-foreground leading-snug">
+        <h1 className="text-[15px] sm:text-lg font-extrabold text-foreground leading-snug">
           {test.group}
         </h1>
       </header>
@@ -478,14 +488,14 @@ export function FullTestDetail({ test }: FullTestDetailProps) {
       {/* CARD 1: WRITING (Task 1 & Task 2) */}
       {hasWriting && (
         <section className="rounded-sm border border-border bg-card shadow-xs overflow-hidden">
-          <div className="flex items-center gap-2 border-b border-border bg-[#245b86]/8 px-4 sm:px-5 py-2.5">
+          <div className="flex items-center gap-2 border-b border-border bg-[#245b86]/8 px-3.5 sm:px-5 py-2 sm:py-2.5">
             <PenTool className="h-4 w-4 text-[#245b86] dark:text-sky-400" />
             <h2 className="text-xs font-black uppercase tracking-wider text-foreground">
               Writing
             </h2>
           </div>
 
-          <div className="px-4 sm:px-5 py-4 space-y-5 divide-y divide-border/60">
+          <div className="px-3.5 sm:px-5 py-3.5 sm:py-4 space-y-4 sm:space-y-5 divide-y divide-border/60">
             {/* Writing Task 1 */}
             {test.writingTask1.length > 0 ? (
               test.writingTask1.map((prompt) => {
@@ -496,21 +506,16 @@ export function FullTestDetail({ test }: FullTestDetailProps) {
                 const effectiveHint = prompt.hint ?? loadedHints[prompt.id] ?? null;
 
                 return (
-                  <div key={prompt.id} className="space-y-2 first:pt-0">
-                    <div className="flex flex-wrap items-start justify-between gap-2">
-                      <div className="min-w-0 flex-1">
-                        <span className="inline-block text-[11px] font-extrabold uppercase tracking-wider text-[#245b86] dark:text-sky-400">
-                          Writing Task 1
-                        </span>
-                        <h3 className="text-[14px] font-bold text-foreground leading-snug">
-                          {prompt.title}
-                        </h3>
-                      </div>
+                  <div key={prompt.id} className="space-y-1.5 first:pt-0">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-[11px] font-extrabold uppercase tracking-wider text-[#245b86] dark:text-sky-400">
+                        Writing Task 1
+                      </span>
                       <div className="flex items-center gap-1.5 shrink-0">
                         <button
                           type="button"
                           onClick={() => toggleQuickPractice(quickKey)}
-                          className={`inline-flex items-center gap-1 rounded-xs border px-2 py-0.5 text-[11px] font-bold transition cursor-pointer ${isQuickOpen
+                          className={`hidden sm:inline-flex items-center gap-1 rounded-xs border px-2 py-0.5 text-[11px] font-bold transition whitespace-nowrap cursor-pointer ${isQuickOpen
                               ? 'border-[#245b86] bg-[#245b86] text-white'
                               : 'border-[#245b86]/40 bg-[#245b86]/10 text-[#245b86] dark:text-sky-300 hover:bg-[#245b86]/20'
                             }`}
@@ -526,6 +531,10 @@ export function FullTestDetail({ test }: FullTestDetailProps) {
                         />
                       </div>
                     </div>
+
+                    <h3 className="text-[14px] font-bold text-foreground leading-snug">
+                      {prompt.title}
+                    </h3>
 
                     <div className="text-[14px] leading-relaxed text-foreground/95 whitespace-pre-line font-sans">
                       {toReadablePromptText(prompt.content)}
@@ -560,21 +569,16 @@ export function FullTestDetail({ test }: FullTestDetailProps) {
                 const effectiveHint = prompt.hint ?? loadedHints[prompt.id] ?? null;
 
                 return (
-                  <div key={prompt.id} className="pt-4 space-y-2">
-                    <div className="flex flex-wrap items-start justify-between gap-2">
-                      <div className="min-w-0 flex-1">
-                        <span className="inline-block text-[11px] font-extrabold uppercase tracking-wider text-[#245b86] dark:text-sky-400">
-                          Writing Task 2
-                        </span>
-                        <h3 className="text-[14px] font-bold text-foreground leading-snug">
-                          {prompt.title}
-                        </h3>
-                      </div>
+                  <div key={prompt.id} className="pt-4 space-y-1.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-[11px] font-extrabold uppercase tracking-wider text-[#245b86] dark:text-sky-400">
+                        Writing Task 2
+                      </span>
                       <div className="flex items-center gap-1.5 shrink-0">
                         <button
                           type="button"
                           onClick={() => toggleQuickPractice(quickKey)}
-                          className={`inline-flex items-center gap-1 rounded-xs border px-2 py-0.5 text-[11px] font-bold transition cursor-pointer ${isQuickOpen
+                          className={`hidden sm:inline-flex items-center gap-1 rounded-xs border px-2 py-0.5 text-[11px] font-bold transition whitespace-nowrap cursor-pointer ${isQuickOpen
                               ? 'border-[#245b86] bg-[#245b86] text-white'
                               : 'border-[#245b86]/40 bg-[#245b86]/10 text-[#245b86] dark:text-sky-300 hover:bg-[#245b86]/20'
                             }`}
@@ -590,6 +594,10 @@ export function FullTestDetail({ test }: FullTestDetailProps) {
                         />
                       </div>
                     </div>
+
+                    <h3 className="text-[14px] font-bold text-foreground leading-snug">
+                      {prompt.title}
+                    </h3>
 
                     <div className="text-[14px] leading-relaxed text-foreground/95 whitespace-pre-line font-sans">
                       {toReadablePromptText(prompt.content)}
@@ -620,14 +628,14 @@ export function FullTestDetail({ test }: FullTestDetailProps) {
       {/* CARD 2: SPEAKING (separated by background gap; Part 1 & Part 2 grouped closely, then Part 3) */}
       {hasSpeaking && (
         <section className="rounded-sm border border-border bg-card shadow-xs overflow-hidden">
-          <div className="flex items-center gap-2 border-b border-border bg-emerald-600/10 px-4 sm:px-5 py-2.5">
+          <div className="flex items-center gap-2 border-b border-border bg-emerald-600/10 px-3.5 sm:px-5 py-2 sm:py-2.5">
             <Mic className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
             <h2 className="text-xs font-black uppercase tracking-wider text-foreground">
               Speaking
             </h2>
           </div>
 
-          <div className="px-4 sm:px-5 py-4 space-y-5 divide-y divide-border/60">
+          <div className="px-3.5 sm:px-5 py-3.5 sm:py-4 space-y-4 sm:space-y-5 divide-y divide-border/60">
             {/* Speaking Part 1 & Part 2 combined closely */}
             {hasSpeakingP1P2 && (
               <div className="space-y-4">
@@ -640,7 +648,7 @@ export function FullTestDetail({ test }: FullTestDetailProps) {
                       <button
                         type="button"
                         onClick={() => toggleQuickPractice(sp1QuickKey)}
-                        className={`inline-flex items-center gap-1 rounded-xs border px-2 py-0.5 text-[11px] font-bold transition cursor-pointer ${openQuickKeys[sp1QuickKey]
+                        className={`hidden sm:inline-flex items-center gap-1 rounded-xs border px-2 py-0.5 text-[11px] font-bold transition whitespace-nowrap cursor-pointer ${openQuickKeys[sp1QuickKey]
                             ? 'border-emerald-600 bg-emerald-600 text-white'
                             : 'border-emerald-600/40 bg-emerald-600/10 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-600/20'
                           }`}
@@ -657,8 +665,8 @@ export function FullTestDetail({ test }: FullTestDetailProps) {
                         const isLoading = Boolean(loadingHintIds[prompt.id]);
                         return (
                           <div key={prompt.id} className="space-y-1">
-                            <div className="flex flex-wrap items-center justify-between gap-2">
-                              <h3 className="text-[14px] font-bold text-foreground">
+                            <div className="flex items-start justify-between gap-2">
+                              <h3 className="min-w-0 flex-1 text-[14px] font-bold text-foreground leading-snug">
                                 {test.speakingPart1.length > 1
                                   ? `${idx + 1}. ${prompt.title}`
                                   : prompt.title}
@@ -702,21 +710,16 @@ export function FullTestDetail({ test }: FullTestDetailProps) {
                       const effectiveHint = prompt.hint ?? loadedHints[prompt.id] ?? null;
 
                       return (
-                        <div key={prompt.id} className="space-y-2">
-                          <div className="flex flex-wrap items-start justify-between gap-2">
-                            <div className="min-w-0 flex-1">
-                              <span className="inline-block text-[11px] font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
-                                Speaking Part 2
-                              </span>
-                              <h3 className="text-[14px] font-bold text-foreground leading-snug">
-                                {prompt.title}
-                              </h3>
-                            </div>
+                        <div key={prompt.id} className="space-y-1.5">
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="text-[11px] font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
+                              Speaking Part 2
+                            </span>
                             <div className="flex items-center gap-1.5 shrink-0">
                               <button
                                 type="button"
                                 onClick={() => toggleQuickPractice(quickKey)}
-                                className={`inline-flex items-center gap-1 rounded-xs border px-2 py-0.5 text-[11px] font-bold transition cursor-pointer ${isQuickOpen
+                                className={`hidden sm:inline-flex items-center gap-1 rounded-xs border px-2 py-0.5 text-[11px] font-bold transition whitespace-nowrap cursor-pointer ${isQuickOpen
                                     ? 'border-emerald-600 bg-emerald-600 text-white'
                                     : 'border-emerald-600/40 bg-emerald-600/10 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-600/20'
                                   }`}
@@ -732,6 +735,10 @@ export function FullTestDetail({ test }: FullTestDetailProps) {
                               />
                             </div>
                           </div>
+
+                          <h3 className="text-[14px] font-bold text-foreground leading-snug">
+                            {prompt.title}
+                          </h3>
 
                           <div className="text-[14px] leading-relaxed text-foreground/95 whitespace-pre-line font-sans">
                             {toReadablePromptText(prompt.content)}
@@ -767,21 +774,16 @@ export function FullTestDetail({ test }: FullTestDetailProps) {
                   const effectiveHint = prompt.hint ?? loadedHints[prompt.id] ?? null;
 
                   return (
-                    <div key={prompt.id} className="space-y-2">
-                      <div className="flex flex-wrap items-start justify-between gap-2">
-                        <div className="min-w-0 flex-1">
-                          <span className="inline-block text-[11px] font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
-                            Speaking Part 3
-                          </span>
-                          <h3 className="text-[14px] font-bold text-foreground leading-snug">
-                            {prompt.title}
-                          </h3>
-                        </div>
+                    <div key={prompt.id} className="space-y-1.5">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="text-[11px] font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
+                          Speaking Part 3
+                        </span>
                         <div className="flex items-center gap-1.5 shrink-0">
                           <button
                             type="button"
                             onClick={() => toggleQuickPractice(quickKey)}
-                            className={`inline-flex items-center gap-1 rounded-xs border px-2 py-0.5 text-[11px] font-bold transition cursor-pointer ${isQuickOpen
+                            className={`hidden sm:inline-flex items-center gap-1 rounded-xs border px-2 py-0.5 text-[11px] font-bold transition whitespace-nowrap cursor-pointer ${isQuickOpen
                                 ? 'border-emerald-600 bg-emerald-600 text-white'
                                 : 'border-emerald-600/40 bg-emerald-600/10 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-600/20'
                               }`}
@@ -797,6 +799,10 @@ export function FullTestDetail({ test }: FullTestDetailProps) {
                           />
                         </div>
                       </div>
+
+                      <h3 className="text-[14px] font-bold text-foreground leading-snug">
+                        {prompt.title}
+                      </h3>
 
                       <div className="text-[14px] leading-relaxed text-foreground/95 whitespace-pre-line font-sans">
                         {toReadablePromptText(prompt.content)}
