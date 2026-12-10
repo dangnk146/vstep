@@ -32,6 +32,7 @@ export type ExamPrompt = ExamQuestion & {
   isNew?: boolean;
   addedAt?: string;
   hint?: ExamHint;
+  hasHint?: boolean;
 };
 
 export function getExamCategory(category: ExamCategory) {
@@ -82,6 +83,7 @@ export function toExamPrompt(record: {
   isNew?: boolean;
   addedAt?: string;
   hint?: unknown;
+  hasHint?: boolean;
 }): ExamPrompt | null {
   const part = record.part.toLowerCase().replace(/\s+/g, '');
   let category: ExamCategory;
@@ -107,6 +109,7 @@ export function toExamPrompt(record: {
     isNew: Boolean(record.isNew),
     addedAt: typeof record.addedAt === 'string' ? record.addedAt : undefined,
     hint: isExamHint(record.hint) ? record.hint : undefined,
+    hasHint: Boolean(record.hasHint) || isExamHint(record.hint),
   };
 }
 

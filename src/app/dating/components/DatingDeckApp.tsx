@@ -1,9 +1,11 @@
 'use client';
 
-import React, { useCallback } from 'react';
+import React, { useCallback, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Lightbulb } from 'lucide-react';
 import type { ExamPrompt } from '@/utils/examPrompts';
+import type { ExamHint } from '@/types/examHint';
+import { fetchExamHintById } from '@/lib/examApi';
 import type { PartFilter, SkillFilter } from '@/app/prompts/types';
 import { ExamHintDrawer } from '@/components/ExamHintDrawer';
 import { useHintOpen } from '@/hooks/useHintOpen';
@@ -40,6 +42,20 @@ function orderPromptsRandomly(list: ExamPrompt[], avoidFirstId?: string | null):
 export function DatingDeckApp({ prompts, backHref }: DatingDeckAppProps) {
   const router = useRouter();
   const [isHintOpen, setIsHintOpen] = useHintOpen();
+  const [loadedHints, setLoadedHints] = useState<Record<string, ExamHint | null>>({});
+  const inFlightHintIdsRef = useRef<Set<string>>(new Set());
+
+  const ensureHintLoaded = useCallback((prompt: ExamPrompt | null | undefined) => {
+    if (!prompt || prompt.hint || !prompt.hasHint) return;
+    if (inFlightHintIdsRef.current.has(prompt.id)) return;
+    inFlightHintIdsRef.current.add(prompt.id);
+    fetchExamHintById(prompt.id).then((hint) => {
+      setLoadedHints((prev) => ({ ...prev, [prompt.id]: hint }));
+    });
+  }, []);
+
+  const getEffectiveHint = (prompt: ExamPrompt): ExamHint | undefined =>
+    prompt.hint ?? loadedHints[prompt.id] ?? undefined;
 
   const handleExit = useCallback(() => {
     router.push(backHref);
@@ -105,61 +121,67 @@ export function DatingDeckApp({ prompts, backHref }: DatingDeckAppProps) {
               className={`h-3.5 w-3.5 shrink-0 ${
                 isHintOpen
                   ? 'text-white'
-                  : active.item.hint
+                  : active.item.hint || active.item.hasHint
                     ? 'text-primary'
                     : 'text-muted-foreground'
               }`}
             />
             <span>Gợi ý</span>
-            {active.item.hint && !isHintOpen && (
+            {(active.item.hint || active.item.hasHint) && !isHintOpen && (
               <span className="h-1.5 w-1.5 rounded-full bg-primary shrink-0" />
             )}
           </button>
         ) : null
       }
-      renderCard={({ active }) => (
-        <>
-          <DatingPromptContent
-            prompt={active.item}
-            reviewCount={active.isReview ? active.lapses : 0}
-          />
-
-          {/* Mobile (< md): smoothly unfolding inline hint dropdown at the end of the prompt */}
-          <div className={`md:hidden ${isHintOpen ? 'mt-4 pt-1' : ''}`}>
-            <ExamHintDrawer
-              mode="inline"
-              isOpen={isHintOpen}
-              onClose={() => setIsHintOpen(false)}
-              items={[
-                {
-                  id: active.item.id,
-                  title: active.item.title,
-                  hint: active.item.hint,
-                },
-              ]}
+      renderCard={({ active }) => {
+        if (isHintOpen) ensureHintLoaded(active.item);
+        return (
+          <>
+            <DatingPromptContent
+              prompt={active.item}
+              reviewCount={active.isReview ? active.lapses : 0}
             />
-          </div>
-        </>
-      )}
-      sidePane={({ active }) => (
-        <ExamHintDrawer
-          mode="desktop"
-          desktopLayout="flex-pane"
-          isOpen={isHintOpen && Boolean(active)}
-          onClose={() => setIsHintOpen(false)}
-          items={
-            active
-              ? [
+
+            {/* Mobile (< md): smoothly unfolding inline hint dropdown at the end of the prompt */}
+            <div className={`md:hidden ${isHintOpen ? 'mt-4 pt-1' : ''}`}>
+              <ExamHintDrawer
+                mode="inline"
+                isOpen={isHintOpen}
+                onClose={() => setIsHintOpen(false)}
+                items={[
                   {
                     id: active.item.id,
                     title: active.item.title,
-                    hint: active.item.hint,
+                    hint: getEffectiveHint(active.item),
                   },
-                ]
-              : []
-          }
-        />
-      )}
+                ]}
+              />
+            </div>
+          </>
+        );
+      }}
+      sidePane={({ active }) => {
+        if (isHintOpen && active) ensureHintLoaded(active.item);
+        return (
+          <ExamHintDrawer
+            mode="desktop"
+            desktopLayout="flex-pane"
+            isOpen={isHintOpen && Boolean(active)}
+            onClose={() => setIsHintOpen(false)}
+            items={
+              active
+                ? [
+                    {
+                      id: active.item.id,
+                      title: active.item.title,
+                      hint: getEffectiveHint(active.item),
+                    },
+                  ]
+                : []
+            }
+          />
+        );
+      }}
     />
   );
 }

@@ -2,10 +2,12 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Database, FileDown, Heart } from 'lucide-react';
+import { Database, FileDown, FileStack, Heart } from 'lucide-react';
 import { TopHeader } from '@/components/TopHeader';
 
 interface PromptHeaderProps {
+  mode?: 'single' | 'fulltest';
+  onSwitchMode?: (mode: 'single' | 'fulltest') => void;
   totalCount: number;
   filteredCount: number;
   datingHref: string;
@@ -17,6 +19,8 @@ interface PromptHeaderProps {
 }
 
 export function PromptHeader({
+  mode = 'single',
+  onSwitchMode,
   totalCount,
   filteredCount,
   datingHref,
@@ -27,6 +31,7 @@ export function PromptHeader({
   onRandomPrompt,
 }: PromptHeaderProps) {
   const isDatingDisabled = isLoading || filteredCount === 0;
+  const isFullTest = mode === 'fulltest';
 
   return (
     <TopHeader
@@ -37,6 +42,90 @@ export function PromptHeader({
       onRandom={onRandomPrompt}
       isLoadingRandom={isLoading || totalCount === 0}
     >
+      <div
+        className="flex items-center rounded-xs border border-border bg-muted/60 p-0.5 text-[11px] font-bold shrink-0"
+        role="tablist"
+        aria-label="Chế độ xem ngân hàng đề"
+      >
+        {onSwitchMode ? (
+          <>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={!isFullTest}
+              onClick={() => onSwitchMode('single')}
+              className={`flex items-center gap-1 rounded-xs px-2 py-1 transition cursor-pointer ${
+                !isFullTest
+                  ? 'bg-[#245b86] text-white shadow-2xs'
+                  : 'text-muted-foreground hover:text-foreground'
+              }`}
+            >
+              <Database className="h-3 w-3 shrink-0" />
+              <span className="hidden sm:inline">Đề lẻ</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={isFullTest}
+              onClick={() => onSwitchMode('fulltest')}
+              title="Xem trọn bộ đề theo từng ngày thi (Writing + Speaking)"
+              className={`flex items-center gap-1 rounded-xs px-2 py-1 transition cursor-pointer ${
+                isFullTest
+                  ? 'bg-[#245b86] text-white shadow-2xs'
+                  : 'text-muted-foreground hover:text-foreground'
+              }`}
+            >
+              <FileStack className="h-3 w-3 shrink-0" />
+              <span className="hidden sm:inline">Full Test</span>
+            </button>
+          </>
+        ) : (
+          <>
+            {isFullTest ? (
+              <Link
+                href="/prompts"
+                role="tab"
+                aria-selected={false}
+                className="flex items-center gap-1 rounded-xs px-2 py-1 text-muted-foreground transition hover:text-foreground"
+              >
+                <Database className="h-3 w-3 shrink-0" />
+                <span className="hidden sm:inline">Đề lẻ</span>
+              </Link>
+            ) : (
+              <span
+                role="tab"
+                aria-selected={true}
+                className="flex items-center gap-1 rounded-xs bg-[#245b86] px-2 py-1 text-white shadow-2xs"
+              >
+                <Database className="h-3 w-3 shrink-0" />
+                <span className="hidden sm:inline">Đề lẻ</span>
+              </span>
+            )}
+            {isFullTest ? (
+              <span
+                role="tab"
+                aria-selected={true}
+                className="flex items-center gap-1 rounded-xs bg-[#245b86] px-2 py-1 text-white shadow-2xs"
+              >
+                <FileStack className="h-3 w-3 shrink-0" />
+                <span className="hidden sm:inline">Full Test</span>
+              </span>
+            ) : (
+              <Link
+                href="/prompts/fulltest"
+                role="tab"
+                aria-selected={false}
+                title="Xem trọn bộ đề theo từng ngày thi (Writing + Speaking)"
+                className="flex items-center gap-1 rounded-xs px-2 py-1 text-muted-foreground transition hover:text-foreground"
+              >
+                <FileStack className="h-3 w-3 shrink-0" />
+                <span className="hidden sm:inline">Full Test</span>
+              </Link>
+            )}
+          </>
+        )}
+      </div>
+
       {isDatingDisabled ? (
         <span
           aria-disabled="true"

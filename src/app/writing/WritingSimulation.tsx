@@ -415,6 +415,9 @@ export default function WritingPage() {
     setActiveTyped(value);
     try {
       localStorage.setItem(`vstep_writing_draft_${activeTask}`, value);
+      if (bankPrompt?.id && (activeTask === 'task1' || activeTask === 'task2')) {
+        localStorage.setItem(`vstep_writing_draft_by_id_${bankPrompt.id}`, value);
+      }
     } catch {}
     if (!activeTimer.isRunning && value.length === 1 && activeTimer.timeLeft === activeTimeLimit) {
       activeTimer.start();
@@ -425,6 +428,9 @@ export default function WritingPage() {
     setActiveTyped('');
     try {
       localStorage.removeItem(`vstep_writing_draft_${activeTask}`);
+      if (bankPrompt?.id && (activeTask === 'task1' || activeTask === 'task2')) {
+        localStorage.removeItem(`vstep_writing_draft_by_id_${bankPrompt.id}`);
+      }
     } catch {}
     setActiveDiffResult(null);
   };

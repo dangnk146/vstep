@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useSearchParams } from 'next/navigation';
 import {
@@ -36,6 +36,34 @@ export default function Sidebar() {
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const { toggleTheme } = useTheme();
+  const [promptsHref, setPromptsHref] = useState('/prompts');
+
+  // Remember whether the user was last viewing Đề lẻ (/prompts) or Full Test (/prompts/fulltest)
+  useEffect(() => {
+    const syncPromptsHref = () => {
+      try {
+        const lastMode = localStorage.getItem('vstep_prompts_last_mode');
+        if (lastMode === 'fulltest') {
+          const lastSlug = localStorage.getItem('vstep_prompts_last_fulltest_slug');
+          setPromptsHref(
+            lastSlug
+              ? `/prompts/fulltest?test=${encodeURIComponent(lastSlug)}`
+              : '/prompts/fulltest',
+          );
+        } else {
+          setPromptsHref('/prompts');
+        }
+      } catch {}
+    };
+
+    syncPromptsHref();
+    window.addEventListener('vstep:prompts-mode-change', syncPromptsHref);
+    window.addEventListener('storage', syncPromptsHref);
+    return () => {
+      window.removeEventListener('vstep:prompts-mode-change', syncPromptsHref);
+      window.removeEventListener('storage', syncPromptsHref);
+    };
+  }, [pathname]);
 
   // Always reset inner <main> and outer viewport scroll to top when switching routes/tabs on mobile & desktop
   useEffect(() => {
@@ -157,14 +185,12 @@ export default function Sidebar() {
             <span className="hidden xl:inline">VSTEP Prep</span>
           </Link>
           {[
-            { name: 'Ngân hàng đề', href: '/prompts', icon: Sparkles },
+            { name: 'Ngân hàng đề', href: promptsHref, icon: Sparkles },
           ].map(({ name, href, icon: Icon }) => {
-            const active = href === '/'
-              ? pathname === '/'
-              : pathname === href;
+            const active = pathname === '/prompts' || pathname.startsWith('/prompts/');
             return (
               <Link
-                key={href}
+                key="prompts-nav"
                 href={href}
                 aria-current={active ? 'page' : undefined}
                 className={`flex h-8 shrink-0 items-center gap-1 rounded-lg px-1.5 text-[9px] font-bold transition-colors sm:h-9 sm:gap-1.5 sm:px-2 sm:text-[10px] ${

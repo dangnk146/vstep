@@ -2,51 +2,29 @@ import { NextResponse } from 'next/server';
 import crypto from 'crypto';
 import fs from 'fs/promises';
 import path from 'path';
+import {
+  getServerAllRawExams,
+  getServerExamHintById,
+  getServerExamHintsByIds,
+  getServerExamIndex,
+  type CompactRawExam,
+} from '@/lib/serverExamData';
 
 export const dynamic = 'force-dynamic';
 
-type ExamFileEntry = {
-  school: string;
-  batch: string;
-  file: string;
-  count: number;
-};
-
-type ExamIndex = {
-  schools: string[];
-  batches: string[];
-  speaking: ExamFileEntry[];
-  writing: ExamFileEntry[];
-  listening: { file: string; totalVideos?: number };
-  reading: { file: string; totalTests?: number };
-};
-
-type RawExamItem = {
-  id: string;
-  skill: 'speaking' | 'writing' | 'listening';
-  part: string;
-  title: string;
-  content: string;
-  group?: string;
-  school?: string;
-  batch?: string;
-  videoId?: string;
-  [key: string]: unknown;
-};
-
 const DATA_DIR = path.join(process.cwd(), 'src', 'data');
-const fileCache = new Map<string, unknown>();
+const staticFileCache = new Map<string, unknown>();
 
-async function readJsonFile<T>(relativePath: string): Promise<T> {
+async function readStaticJsonFile<T>(relativePath: string): Promise<T> {
   const useCache = process.env.NODE_ENV === 'production';
-  if (useCache && fileCache.has(relativePath)) {
-    return fileCache.get(relativePath) as T;
+  if (useCache && staticFileCache.has(relativePath)) {
+    return staticFileCache.get(relativePath) as T;
   }
   const fullPath = path.join(DATA_DIR, relativePath);
   const raw = await fs.readFile(fullPath, 'utf8');
   const parsed = JSON.parse(raw) as T;
   if (useCache) {
-    fileCache.set(relativePath, parsed);
+    staticFileCache.set(relativePath, parsed);
   }
   return parsed;
 }
@@ -76,10 +54,6 @@ function fisherYatesShuffle<T>(input: T[]): T[] {
   return arr;
 }
 
-async function getIndex(): Promise<ExamIndex> {
-  return readJsonFile<ExamIndex>('index.json');
-}
-
 export async function GET(request: Request) {
   try {
     const { searchParams } = new URL(request.url);
@@ -107,77 +81,64 @@ export async function GET(request: Request) {
         .filter(Boolean),
     );
 
-    const index = await getIndex();
+    const index = getServerExamIndex();
 
     // 1. Action: options -> return available schools and batches
     if (action === 'options') {
-      return NextResponse.json({
-        ok: true,
-        schools: index.schools || [],
-        batches: index.batches || [],
-      });
+      return NextResponse.json(
+        {
+          ok: true,
+          schools: index.schools || [],
+          batches: index.batches || [],
+        },
+        {
+          headers: { 'Cache-Control': 'public, max-age=300, stale-while-revalidate=600' },
+        },
+      );
     }
 
-    // 2. Action: listening -> return listening.json
+    // 2. Action: hint -> fast single/multi hint lookup by ID(s)
+    if (action === 'hint') {
+      if (!id) {
+        return NextResponse.json({ ok: false, error: 'Missing exam id' }, { status: 400 });
+      }
+      const requestedIds = id.split(/[+,]/).map((s) => s.trim()).filter(Boolean);
+      if (requestedIds.length === 1) {
+        const hint = getServerExamHintById(requestedIds[0]);
+        return NextResponse.json(
+          { ok: true, hint },
+          { headers: { 'Cache-Control': 'public, max-age=3600, stale-while-revalidate=86400' } },
+        );
+      }
+      const hints = getServerExamHintsByIds(requestedIds);
+      return NextResponse.json(
+        { ok: true, hints },
+        { headers: { 'Cache-Control': 'public, max-age=3600, stale-while-revalidate=86400' } },
+      );
+    }
+
+    // 3. Action: listening -> return listening.json
     if (action === 'listening' || skill === 'listening') {
-      const listeningData = await readJsonFile<unknown>(index.listening?.file || 'listening.json');
+      const listeningData = await readStaticJsonFile<unknown>(index.listening?.file || 'listening.json');
       return NextResponse.json({ ok: true, data: listeningData });
     }
 
-    // 3. Action: reading -> return reading.json
+    // 4. Action: reading -> return reading.json
     if (action === 'reading' || skill === 'reading') {
-      const readingData = await readJsonFile<unknown>(index.reading?.file || 'reading.json');
+      const readingData = await readStaticJsonFile<unknown>(index.reading?.file || 'reading.json');
       return NextResponse.json({ ok: true, data: readingData });
     }
 
-    // 4. Determine matching data files (supports comma-separated multi-select schools & batches)
-    const filterMatches = (entry: ExamFileEntry) => {
-      // If a specific exam id is requested, search all files for the skill so it can always be found
-      if (id) return true;
-      if (requestedSchools.length > 0) {
-        const entrySchool = entry.school.toLowerCase().trim();
-        if (!requestedSchools.includes(entrySchool)) {
-          return false;
-        }
-      }
-      if (requestedBatches.length > 0) {
-        const cleanEntryBatch = entry.batch.replace(/[\/-]/g, '').toLowerCase().trim();
-        if (!requestedBatches.includes(cleanEntryBatch)) {
-          return false;
-        }
-      }
-      return true;
-    };
-
-    const targetFiles: string[] = [];
-    const includeSpeaking = !skill || skill === 'speaking' || skill === 'all';
-    const includeWriting = !skill || skill === 'writing' || skill === 'all';
-
-    if (includeSpeaking && Array.isArray(index.speaking)) {
-      for (const entry of index.speaking) {
-        if (filterMatches(entry)) targetFiles.push(entry.file);
-      }
-    }
-
-    if (includeWriting && Array.isArray(index.writing)) {
-      for (const entry of index.writing) {
-        if (filterMatches(entry)) targetFiles.push(entry.file);
-      }
-    }
-
-    // Read items from target files
-    const itemArrays = await Promise.all(
-      targetFiles.map((file) => readJsonFile<RawExamItem[]>(file)),
-    );
-    let items = itemArrays.flat();
+    // 5. Filter cached compact speaking/writing items in memory (< 1ms)
+    const allItems = getServerAllRawExams();
 
     // Filter by id if requested (strictly preserving the exact order in requestedIds)
     if (id) {
       const requestedIds = id.split('+').map((s) => s.trim()).filter(Boolean);
-      const itemMap = new Map(items.map((item) => [item.id, item]));
+      const itemMap = new Map(allItems.map((item) => [item.id, item]));
       const found = requestedIds
         .map((reqId) => itemMap.get(reqId))
-        .filter((item): item is RawExamItem => Boolean(item));
+        .filter((item): item is CompactRawExam => Boolean(item));
       return NextResponse.json({
         ok: true,
         item: found[0] || null,
@@ -185,19 +146,36 @@ export async function GET(request: Request) {
       });
     }
 
-    // Filter by part if requested (handles part1, task1, 1 interchangeably)
-    if (part) {
-      items = items.filter((item) => {
-        const itemPart = String(item.part || '').toLowerCase().replace(/\s+/g, '');
-        if (itemPart === part) return true;
-        const itemNum = itemPart.replace(/^(?:part|task)/, '');
-        const reqNum = part.replace(/^(?:part|task)/, '');
-        if (itemNum && reqNum && itemNum === reqNum) return true;
-        return false;
-      });
-    }
+    const includeSpeaking = !skill || skill === 'speaking' || skill === 'all';
+    const includeWriting = !skill || skill === 'writing' || skill === 'all';
 
-    // 5. Action: random -> true Fisher-Yates shuffle, prioritizing unseen items and avoiding repeats
+    let items = allItems.filter((item) => {
+      if (item.skill === 'speaking' && !includeSpeaking) return false;
+      if (item.skill === 'writing' && !includeWriting) return false;
+
+      if (requestedSchools.length > 0) {
+        const itemSchool = (item.school || '').toLowerCase().trim();
+        if (!requestedSchools.includes(itemSchool)) return false;
+      }
+
+      if (requestedBatches.length > 0) {
+        const cleanItemBatch = (item.batch || '').replace(/[\/-]/g, '').toLowerCase().trim();
+        if (!requestedBatches.includes(cleanItemBatch)) return false;
+      }
+
+      if (part) {
+        const itemPart = String(item.part || '').toLowerCase().replace(/\s+/g, '');
+        if (itemPart !== part) {
+          const itemNum = itemPart.replace(/^(?:part|task)/, '');
+          const reqNum = part.replace(/^(?:part|task)/, '');
+          if (!itemNum || !reqNum || itemNum !== reqNum) return false;
+        }
+      }
+
+      return true;
+    });
+
+    // 6. Action: random -> true Fisher-Yates shuffle, prioritizing unseen items and avoiding repeats
     if (action === 'random') {
       if (items.length === 0) {
         return NextResponse.json(
@@ -213,13 +191,12 @@ export async function GET(request: Request) {
       const allExcluded = new Set<string>([...excludeIds, ...currentIds]);
       const unseen = items.filter((item) => !allExcluded.has(item.id));
 
-      let selected: RawExamItem[] = [];
+      let selected: CompactRawExam[] = [];
       let cycleReset = false;
 
       if (unseen.length >= targetCount) {
         selected = fisherYatesShuffle(unseen).slice(0, targetCount);
       } else {
-        // Pool exhausted -> take any remaining unseen first, then start a fresh cycle avoiding currentIds
         cycleReset = true;
         const pickedUnseen = fisherYatesShuffle(unseen);
         const pickedIds = new Set(pickedUnseen.map((item) => item.id));
@@ -255,12 +232,19 @@ export async function GET(request: Request) {
       );
     }
 
-    // 6. Default action: data -> return items
-    return NextResponse.json({
-      ok: true,
-      total: items.length,
-      items,
-    });
+    // 7. Default action: data -> return compact items
+    return NextResponse.json(
+      {
+        ok: true,
+        total: items.length,
+        items,
+      },
+      {
+        headers: {
+          'Cache-Control': 'public, max-age=300, stale-while-revalidate=600',
+        },
+      },
+    );
   } catch (error) {
     console.error('API /api/exams error:', error);
     return NextResponse.json(

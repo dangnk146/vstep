@@ -19,7 +19,7 @@ import {
 import type { SkillFilter, PartFilter } from '../types';
 import { SCHOOL_DISPLAY_NAMES } from '../types';
 
-interface MultiTagSelectOption {
+export interface MultiTagSelectOption {
   value: string;
   label: string;
   shortLabel?: string;
@@ -35,7 +35,7 @@ interface MultiTagSelectProps {
   accent?: 'amber' | 'default';
 }
 
-function MultiTagSelect({
+export function MultiTagSelect({
   label,
   placeholder,
   options,
@@ -327,7 +327,7 @@ export function PromptSidebar({
   );
 
   return (
-    <aside className="w-full md:w-64 lg:w-72 xl:w-80 shrink-0 space-y-2.5">
+    <aside className="w-full md:w-64 lg:w-64 xl:w-72 shrink-0 space-y-2.5">
       {/* 1. Search Box */}
       <div className="rounded-sm border border-border bg-card p-2.5 shadow-xs">
         <label className="block text-[11px] font-bold uppercase tracking-wider text-muted-foreground mb-1.5 flex items-center gap-1">

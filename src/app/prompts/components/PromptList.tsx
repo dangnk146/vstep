@@ -61,6 +61,8 @@ type CategoryStyle = {
   jumpPill: string;
 };
 
+const INITIAL_VISIBLE_PER_PART = 20;
+
 const CATEGORY_ORDER: ExamCategory[] = [
   'speaking-part1',
   'speaking-part2',
@@ -191,6 +193,8 @@ export function PromptList({
 }: PromptListProps) {
   const [groupByPart, setGroupByPart] = useState(true);
   const [collapsedSections, setCollapsedSections] = useState<Partial<Record<ExamCategory, boolean>>>({});
+  const [expandedSections, setExpandedSections] = useState<Partial<Record<ExamCategory, boolean>>>({});
+  const [expandedFlat, setExpandedFlat] = useState(false);
 
   const groupedSections = useMemo(() => {
     const map = new Map<ExamCategory, ExamPrompt[]>();
@@ -521,22 +525,67 @@ export function PromptList({
                     </div>
                   </button>
 
-                  {/* Cards inside this Part (no redundant Part badge repeated on every card) */}
-                  {!isCollapsed && (
-                    <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
-                      {items.map((prompt) => renderCard(prompt, false))}
-                    </div>
-                  )}
+                  {/* Cards inside this Part (20 newest by default + Xem thêm) */}
+                  {!isCollapsed && (() => {
+                    const isExpanded = Boolean(expandedSections[meta.id]);
+                    const visibleItems = isExpanded
+                      ? items
+                      : items.slice(0, INITIAL_VISIBLE_PER_PART);
+                    const remaining = items.length - visibleItems.length;
+
+                    return (
+                      <div className="space-y-2.5">
+                        <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
+                          {visibleItems.map((prompt) => renderCard(prompt, false))}
+                        </div>
+                        {remaining > 0 && (
+                          <div className="flex justify-center pt-1">
+                            <button
+                              type="button"
+                              onClick={() =>
+                                setExpandedSections((prev) => ({ ...prev, [meta.id]: true }))
+                              }
+                              className="inline-flex items-center gap-1.5 rounded-xs border border-border bg-card px-4 py-1.5 text-xs font-bold text-foreground transition hover:border-primary/50 hover:bg-muted cursor-pointer"
+                            >
+                              <ChevronDown className="h-3.5 w-3.5" />
+                              <span>Xem thêm {remaining} đề {meta.label}</span>
+                            </button>
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })()}
                 </div>
               );
             })}
           </div>
-        ) : (
-          /* SINGLE-PART OR FLAT MIXED GRID */
-          <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
-            {prompts.map((prompt) => renderCard(prompt, hasMultipleParts))}
-          </div>
-        )
+        ) : (() => {
+          /* SINGLE-PART OR FLAT MIXED GRID (20 newest by default + Xem thêm) */
+          const visiblePrompts = expandedFlat
+            ? prompts
+            : prompts.slice(0, INITIAL_VISIBLE_PER_PART);
+          const remaining = prompts.length - visiblePrompts.length;
+
+          return (
+            <div className="space-y-3">
+              <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
+                {visiblePrompts.map((prompt) => renderCard(prompt, hasMultipleParts))}
+              </div>
+              {remaining > 0 && (
+                <div className="flex justify-center pt-1">
+                  <button
+                    type="button"
+                    onClick={() => setExpandedFlat(true)}
+                    className="inline-flex items-center gap-1.5 rounded-xs border border-border bg-card px-4 py-1.5 text-xs font-bold text-foreground transition hover:border-primary/50 hover:bg-muted cursor-pointer"
+                  >
+                    <ChevronDown className="h-3.5 w-3.5" />
+                    <span>Xem thêm {remaining} đề</span>
+                  </button>
+                </div>
+              )}
+            </div>
+          );
+        })()
       ) : (
         <div className="rounded-sm border border-dashed border-border bg-card p-8 text-center">
           <p className="text-sm font-bold text-foreground">Không tìm thấy đề thi phù hợp</p>

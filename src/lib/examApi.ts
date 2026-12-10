@@ -1,4 +1,5 @@
 import { toExamPrompt, type ExamPrompt } from '@/utils/examPrompts';
+import { isExamHint, type ExamHint } from '@/types/examHint';
 
 export type ExamSkill = 'speaking' | 'writing' | 'listening' | 'reading';
 
@@ -346,6 +347,32 @@ export async function fetchExamPromptsByIds(
     console.error('fetchExamPromptsByIds error:', error);
     return [];
   }
+}
+
+/**
+ * Fetch a specific prompt's structured B2 hint by ID on demand (cached in memory).
+ */
+const hintCache = new Map<string, Promise<ExamHint | null>>();
+
+export function fetchExamHintById(id: string): Promise<ExamHint | null> {
+  const cleanId = id.trim();
+  if (!cleanId) return Promise.resolve(null);
+  const cached = hintCache.get(cleanId);
+  if (cached) return cached;
+
+  const promise = fetch(`/api/exams?action=hint&id=${encodeURIComponent(cleanId)}`)
+    .then(async (res) => {
+      if (!res.ok) return null;
+      const json = (await res.json()) as { ok?: boolean; hint?: unknown };
+      return json.ok && isExamHint(json.hint) ? json.hint : null;
+    })
+    .catch(() => {
+      hintCache.delete(cleanId);
+      return null;
+    });
+
+  hintCache.set(cleanId, promise);
+  return promise;
 }
 
 /**
