@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T13:20:00.904Z",
-  "totalSpeakingQuestions": 512,
+  "generatedAt": "2026-12-10T10:13:06.626Z",
+  "totalSpeakingQuestions": 526,
   "hubCount": 5,
   "hubs": {
     "education": {
@@ -32,10 +32,10 @@
         "Foster interpersonal communication & teamwork abilities (Rèn luyện giao tiếp xã hội và khả năng làm việc nhóm)"
       ],
       "stats": {
-        "total": 85,
+        "total": 88,
         "part1": 17,
-        "part2": 40,
-        "part3": 28
+        "part2": 42,
+        "part3": 29
       },
       "questions": {
         "part1": [
@@ -256,6 +256,24 @@
             "title": "Choosing a Method to Prepare for an Important Exam",
             "rawTitle": "Part 2 - Situation 1: Choosing a Method to Prepare for an Important Exam",
             "content": "Situation: You have an important upcoming exam and want to choose the most effective way to study and improve your skills. There are three options:\n- Joining a study group with friends (tham gia học nhóm cùng bạn bè)\n- Registering for a preparation course at a center (đăng ký một khóa học tại trung tâm)\n- Self-studying at home using online materials (tự học tại nhà qua tài liệu online)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
+            "id": "hanu12-speaking-part2-3",
+            "school": "HANU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Choosing a University Based on Key Criteria (Distance, Tuition, Reputation)",
+            "rawTitle": "Part 2 - Situation 3: Choosing a University Based on Key Criteria (Distance, Tuition, Reputation)",
+            "content": "Situation: Your younger sibling or cousin is about to apply to university and asks for your advice on the most important factor to consider when choosing a university. There are three options:\n- Distance from home (khoảng cách từ nhà)\n- Tuition fees (học phí)\n- University reputation (danh tiếng của ngôi trường)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
+            "id": "hanu12-speaking-part2-4",
+            "school": "HANU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Helping a Friend Improve Their English Speaking Skills",
+            "rawTitle": "Part 2 - Situation 4: Helping a Friend Improve Their English Speaking Skills",
+            "content": "Situation: Your friend wants to improve their English speaking skills and asks for your advice on the best way to practice. There are three options:\n- Joining an English speaking course at a center (tham gia khóa học tại trung tâm)\n- Practicing with foreign friends (luyện tập với bạn nước ngoài)\n- Joining an English speaking club (tham gia câu lạc bộ tiếng Anh)\n\nWhich option do you think is the best choice and why?"
           },
           {
             "id": "vlu11-speaking-part2-3",
@@ -602,6 +620,15 @@
             "content": "Topic: Factors influencing student misbehaviour\nSuggestions:\n- School discipline (kỷ luật nhà trường)\n- Family (gia đình)\n- Internet influence (ảnh hưởng của Internet)\n- [Your own ideas]\n\nFollow-up questions:\n1. Who plays the biggest role in shaping a child's behavior—parents or teachers? Why?\n2. How does violent or harmful content on the internet affect teenagers?\n3. What should schools and families do to reduce student misbehaviour?"
           },
           {
+            "id": "hanu12-speaking-part3-3",
+            "school": "HANU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 3: The Importance of Music in Schools",
+            "rawTitle": "Part 3 - Topic 3: The Importance of Music in Schools",
+            "content": "Topic: The importance of music education in schools\nSuggestions:\n- Memory development (phát triển trí nhớ)\n- Language development (phát triển ngôn ngữ)\n- Emotional development (phát triển cảm xúc)\n- [Your own ideas]\n\nFollow-up questions:\n1. Should music be a compulsory subject or an optional subject at school? Why?\n2. Do you think learning a musical instrument helps children in other academic subjects?\n3. How can schools make music classes more engaging for students?"
+          },
+          {
             "id": "vlu11-speaking-part3-2",
             "school": "VLU",
             "batch": "11/2026",
@@ -840,8 +867,8 @@
         "Establish discipline & sustain prolonged vitality (Xây dựng lối sống kỷ luật và duy trì sự dẻo dai)"
       ],
       "stats": {
-        "total": 77,
-        "part1": 47,
+        "total": 79,
+        "part1": 49,
         "part2": 5,
         "part3": 25
       },
@@ -902,6 +929,15 @@
             "content": "1. Do you often get sick?\n2. Do you regularly go for health check-ups? Why or why not?\n3. What do you do to maintain good health?"
           },
           {
+            "id": "vlu12-speaking-part1-38",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Breakfast",
+            "rawTitle": "Topic 38: Breakfast",
+            "content": "1. Do you often eat breakfast?\n2. Do you usually eat breakfast at home or eat out?\n3. Do you think breakfast is important? Why or why not?"
+          },
+          {
             "id": "dtu12-speaking-part1-1",
             "school": "DTU",
             "batch": "12/2026",
@@ -927,6 +963,15 @@
             "title": "Diet & Vegetarian Food",
             "rawTitle": "Topic 4: Diet & Vegetarian Food",
             "content": "1. What do you think a healthy diet is?\n2. Have you eaten any vegetarian dishes recently?\n3. Do you plan to go on a diet in the future? Why or why not?"
+          },
+          {
+            "id": "hanu12-speaking-part1-5",
+            "school": "HANU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Happiness",
+            "rawTitle": "Topic 5: Happiness",
+            "content": "1. What makes you feel happy in daily life?\n2. What activities do you usually do when you want to feel happy?\n3. Which season makes you feel the happiest? Why?"
           },
           {
             "id": "vlu11-speaking-part1-8",
@@ -1576,10 +1621,10 @@
         "Mitigate risks of sedentary isolation & superficial virtual relationships (Cảnh báo nguy cơ phụ thuộc công nghệ và mất kết nối thực tế)"
       ],
       "stats": {
-        "total": 41,
-        "part1": 18,
+        "total": 43,
+        "part1": 19,
         "part2": 2,
-        "part3": 21
+        "part3": 22
       },
       "questions": {
         "part1": [
@@ -1609,6 +1654,15 @@
             "title": "Using the Internet",
             "rawTitle": "Topic 30: Using the Internet",
             "content": "1. Do you often use the internet?\n2. What do you mainly use the internet for?\n3. How does using the internet affect your daily life?"
+          },
+          {
+            "id": "vlu12-speaking-part1-39",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Mobile Phones (Calling vs Texting)",
+            "rawTitle": "Topic 39: Mobile Phones (Calling vs Texting)",
+            "content": "1. Do you often use a mobile phone?\n2. What do you mainly use your mobile phone for?\n3. Do you prefer calling or texting on your phone? Why?"
           },
           {
             "id": "hanu12-speaking-part1-3",
@@ -1804,6 +1858,15 @@
             "content": "Topic: Negative effects of modern technology on daily life\nSuggestions:\n- Health problems (các vấn đề về sức khỏe)\n- Reduced face-to-face communication (giảm giao tiếp trực tiếp)\n- Privacy and cybersecurity risks (rủi ro quyền riêng tư và an ninh mạng)\n- [Your own ideas]\n\nFollow-up questions:\n1. How does overuse of smartphones affect young children and teenagers?\n2. Do you think modern technology causes people to lose jobs? Why?\n3. What should people do to use technology in a balanced and healthy way?"
           },
           {
+            "id": "vlu12-speaking-part3-21",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 21: Impacts of Social Media on Modern Life",
+            "rawTitle": "Part 3 - Topic 21: Impacts of Social Media on Modern Life",
+            "content": "Topic: The impacts of social media on modern life\nSuggestions:\n- Fast communication and networking (giao tiếp và kết nối nhanh chóng)\n- Sharing knowledge and daily news (chia sẻ kiến thức và tin tức nhanh)\n- Entertainment and business opportunities (giải trí và cơ hội kinh doanh)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the negative impacts of spending too much time on social media?\n2. Do you think social media has replaced traditional newspapers and TV? Why?\n3. How can young people use social media responsibly?"
+          },
+          {
             "id": "bav12-speaking-part3-1",
             "school": "BAV",
             "batch": "12/2026",
@@ -1988,9 +2051,9 @@
         "Harness personal strengths to contribute meaningfully to organization (Phát huy sở trường và cống hiến cho tổ chức)"
       ],
       "stats": {
-        "total": 43,
-        "part1": 10,
-        "part2": 16,
+        "total": 45,
+        "part1": 11,
+        "part2": 17,
         "part3": 17
       },
       "questions": {
@@ -2030,6 +2093,15 @@
             "title": "Paid Jobs & Work Experience",
             "rawTitle": "Topic 33: Paid Jobs & Work Experience",
             "content": "1. Did you ever do a paid job when you were younger?\n2. What kind of paid job would you like to do at the moment?\n3. What skills can students learn from doing a part-time paid job?"
+          },
+          {
+            "id": "hanu12-speaking-part1-7",
+            "school": "HANU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Jobs & Career Choices",
+            "rawTitle": "Topic 7: Jobs & Career Choices",
+            "content": "1. What job do you find easy and what job do you find difficult? Why?\n2. What job would you like to do in the future?\n3. What jobs do young people in your city usually do?"
           },
           {
             "id": "vlu11-speaking-part1-36",
@@ -2095,6 +2167,15 @@
             "title": "Choosing a Job Based on Key Criteria (Salary, Timetable, Promotion)",
             "rawTitle": "Part 2 - Situation 18: Choosing a Job Based on Key Criteria (Salary, Timetable, Promotion)",
             "content": "Situation: You are choosing among three job offers, each highlighting one main advantage. You need to decide which factor is most important to you:\n- A better salary (mức lương cao hơn)\n- A flexible timetable (lịch làm việc linh hoạt)\n- Good promotion opportunities (cơ hội thăng tiến tốt)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
+            "id": "vlu12-speaking-part2-21",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Choosing a Destination for a Company Trip (Vung Tau, Da Lat, Can Tho)",
+            "rawTitle": "Part 2 - Situation 21: Choosing a Destination for a Company Trip (Vung Tau, Da Lat, Can Tho)",
+            "content": "Situation: Your company is planning a weekend team-building trip for all employees and is choosing among three destinations:\n- Vung Tau Beach (biển Vũng Tàu)\n- Da Lat Mountains (núi Đà Lạt)\n- Can Tho (Cần Thơ)\n\nWhich option do you think is the best choice and why?"
           },
           {
             "id": "vlu11-speaking-part2-9",
@@ -2418,10 +2499,10 @@
         "Preserve cultural identity & strengthen familial and societal bonds (Gìn giữ bản sắc truyền thống và thắt chặt tình cảm gắn kết xã hội)"
       ],
       "stats": {
-        "total": 266,
-        "part1": 134,
-        "part2": 70,
-        "part3": 62
+        "total": 271,
+        "part1": 136,
+        "part2": 71,
+        "part3": 64
       },
       "questions": {
         "part1": [
@@ -2624,6 +2705,15 @@
             "content": "1. What kind of clothes do you like wearing?\n2. Do you care about fashion trends or brands? Why?\n3. Do you wear different clothes at weekends compared to weekdays?"
           },
           {
+            "id": "vlu12-speaking-part1-37",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Cartoons",
+            "rawTitle": "Topic 37: Cartoons",
+            "content": "1. Do you like watching cartoons? Why or why not?\n2. What types of cartoons do you know?\n3. Why do children like watching cartoons so much?"
+          },
+          {
             "id": "dtu12-speaking-part1-2",
             "school": "DTU",
             "batch": "12/2026",
@@ -2640,6 +2730,15 @@
             "title": "Travel",
             "rawTitle": "Topic 1: Travel",
             "content": "1. Do you often travel on special occasions or holidays? Why or why not?\n2. What kind of places do you like to visit?\n3. Do you prefer travelling with family or friends?"
+          },
+          {
+            "id": "hanu12-speaking-part1-6",
+            "school": "HANU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Travel",
+            "rawTitle": "Topic 6: Travel",
+            "content": "1. Do you like travelling? Why or why not?\n2. What kind of places do you enjoy visiting most?\n3. Would you like to travel abroad in the future? Where?"
           },
           {
             "id": "hust12-speaking-part1-1",
@@ -3751,6 +3850,15 @@
             "content": "Situation: You and a group of friends are planning to go to the cinema this weekend and are deciding which kind of film to watch together. There are three options:\n- A comedy film (phim hài)\n- An action or horror film (phim hành động hoặc kinh dị)\n- A documentary film (phim tài liệu)\n\nWhich option do you think is the best choice and why?"
           },
           {
+            "id": "vlu12-speaking-part2-22",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Planning a Weekend Trip with Friends (Spa, Museum/Park, Hiking)",
+            "rawTitle": "Part 2 - Situation 22: Planning a Weekend Trip with Friends (Spa, Museum/Park, Hiking)",
+            "content": "Situation: You want to plan a relaxing weekend outing with a group of close friends. There are three options:\n- Going to a spa (đi spa thư giãn)\n- Visiting a museum and park (tham quan bảo tàng và công viên)\n- Going hiking (đi leo núi / đi bộ đường dài)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
             "id": "bav12-speaking-part2-1",
             "school": "BAV",
             "batch": "12/2026",
@@ -4356,6 +4464,15 @@
             "content": "Topic: The importance of traditional festivals in modern society\nSuggestions:\n- Preserving cultural heritage and identity (gìn giữ di sản và bản sắc văn hóa)\n- Strengthening family and community bonds (gắn kết gia đình và cộng đồng)\n- Boosting local tourism and economy (thúc đẩy du lịch và kinh tế địa phương)\n- [Your own ideas]\n\nFollow-up questions:\n1. What is the most important traditional festival in your country?\n2. Do you think young people today care less about traditional festivals than before? Why?\n3. How can we preserve traditional festivals in the modern world?"
           },
           {
+            "id": "vlu12-speaking-part3-22",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 22: Benefits of Volunteering",
+            "rawTitle": "Part 3 - Topic 22: Benefits of Volunteering",
+            "content": "Topic: Benefits of doing volunteer work\nSuggestions:\n- Helping people in need (giúp đỡ những người khó khăn)\n- Developing teamwork and practical skills (phát triển kỹ năng làm việc nhóm và thực tế)\n- Expanding social networks (mở rộng mối quan hệ xã hội)\n- [Your own ideas]\n\nFollow-up questions:\n1. Have you ever taken part in any volunteer activities? Tell me about it.\n2. What difficulties or challenges do volunteers often face?\n3. How can schools encourage more young people to do volunteer work?"
+          },
+          {
             "id": "dtu12-speaking-part3-1",
             "school": "DTU",
             "batch": "12/2026",
@@ -4372,6 +4489,15 @@
             "title": "Part 3 - Topic 1: Benefits of Learning a New Language",
             "rawTitle": "Part 3 - Topic 1: Benefits of Learning a New Language",
             "content": "Topic: The benefits of learning a new language\nSuggestions:\n- Making new friends (kết bạn mới)\n- Learning a new culture (tìm hiểu nền văn hóa mới)\n- Communicating while travelling (giao tiếp khi đi du lịch)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the biggest difficulties people face when learning a new language?\n2. Do you think everyone should learn English or other foreign languages too? Why?\n3. How can schools make foreign language classes more interesting?"
+          },
+          {
+            "id": "hanu12-speaking-part3-4",
+            "school": "HANU",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 4: Benefits of Keeping Pets",
+            "rawTitle": "Part 3 - Topic 4: Benefits of Keeping Pets",
+            "content": "Topic: Benefits of keeping pets\nSuggestions:\n- Relieving stress and loneliness (giảm căng thẳng và cô đơn)\n- Encouraging physical exercise (khuyến khích vận động thể chất)\n- Teaching responsibility and empathy (dạy tính trách nhiệm và lòng yêu thương)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the disadvantages or challenges of keeping a pet in a big city?\n2. Do you think children should grow up with a household pet? Why?\n3. What responsibilities should pet owners have in public places?"
           },
           {
             "id": "vlu11-speaking-part3-5",

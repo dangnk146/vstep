@@ -33,7 +33,7 @@
       "school": "VLU",
       "batch": "12/2026",
       "file": "speaking/VLU_12-2026.json",
-      "count": 76
+      "count": 83
     },
     {
       "school": "DTU",
@@ -51,7 +51,7 @@
       "school": "HANU",
       "batch": "12/2026",
       "file": "speaking/HANU_12-2026.json",
-      "count": 8
+      "count": 15
     },
     {
       "school": "HUST",
@@ -227,7 +227,7 @@
       "school": "VLU",
       "batch": "12/2026",
       "file": "writing/VLU_12-2026.json",
-      "count": 46
+      "count": 50
     },
     {
       "school": "DTU",
@@ -245,7 +245,7 @@
       "school": "HANU",
       "batch": "12/2026",
       "file": "writing/HANU_12-2026.json",
-      "count": 4
+      "count": 8
     },
     {
       "school": "HUST",

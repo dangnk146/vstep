@@ -2918,5 +2918,259 @@
         "[+] front desk staff"
       ]
     }
+  },
+  {
+    "STT": "47",
+    "Mã câu hỏi": "vlu12-writing-task1-24",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 06/12/2026 (Chiều - Ca 3)",
+    "Tiêu đề đề bài": "Task 1.24: Informal Email Replying to Alex About Hotels, Short Film, and Street Food in Your City",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend, Alex, who wants to visit the city center near where you live. Read part of his email:\n\n\"I'm planning to visit the city center near your area next month! Could you tell me if there is a nice hotel nearby that is not too expensive? Also, is there any short film or documentary about your city that I can watch before coming? Finally, I heard your city has amazing street food—what dishes should I try, and would you like to try street food with me?\"\n\nWrite an informal email responding to Alex.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-24",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 06/12/2026 (Chiều - Ca 3)",
+    "title": "Task 1.24: Informal Email Replying to Alex About Hotels, Short Film, and Street Food in Your City",
+    "content": "You have received an email from your English-speaking friend, Alex, who wants to visit the city center near where you live. Read part of his email:\n\n\"I'm planning to visit the city center near your area next month! Could you tell me if there is a nice hotel nearby that is not too expensive? Also, is there any short film or documentary about your city that I can watch before coming? Finally, I heard your city has amazing street food—what dishes should I try, and would you like to try street food with me?\"\n\nWrite an informal email responding to Alex.",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Recommend Affordable Nearby Hotel + Suggest Short Film About City + Street Food & Meetup",
+      "opening": {
+        "template": "Informal",
+        "fill": "your upcoming trip to my city center, affordable hotels, a short film, and our street food tour"
+      },
+      "body": [
+        {
+          "requirement": "Recommend a nearby hotel that is not too expensive",
+          "frame": "K. Informal Chunks + G. Suggestion",
+          "answer": "I am genuinely thrilled to hear that you are planning to visit my city! For accommodation, why don't you stay at Lotus Boutique Hotel on Le Loi Street?",
+          "reason": "It is clean, safe, right in the city center, and fits comfortably within a student or budget traveler's wallet without sacrificing quality.",
+          "example": "A cozy single room costs around $25 a night, and it is only five minutes on foot from the main walking street."
+        },
+        {
+          "requirement": "Recommend a short film about your city",
+          "frame": "D. Provide Information + G. Suggestion",
+          "answer": "Regarding a short film, I believe you should watch a 15-minute travel documentary on YouTube called 'Saigon in a Day'.",
+          "reason": "It shows breathtaking scenes of morning markets, historic landmarks, and friendly local people, helping you gain a deeper understanding of our culture before arriving.",
+          "example": "It also has English subtitles so you can easily learn a few fun facts about our daily life."
+        },
+        {
+          "requirement": "Recommend street food and agree to try it together",
+          "frame": "K. Informal Chunks + D. Provide Information",
+          "answer": "When it comes to street food, you certainly shouldn't miss Pho, crispy Banh Mi, and broken rice because the flavors are absolutely authentic—and I would love to go on a street-food tour with you!",
+          "reason": "Sharing local food together is a fun, affordable way to catch up and take great memories.",
+          "example": "I know a famous night food street near my house, so let's meet at 6:30 PM on your first evening!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your visit to my city"
+      },
+      "reusedVocab": [
+        "I am genuinely thrilled to hear that you are planning to visit",
+        "Why don't you",
+        "fit comfortably within my budget without sacrificing quality",
+        "breathtaking",
+        "gain a deeper understanding of people, culture, and tradition",
+        "When it comes to food, you certainly shouldn't miss Pho"
+      ],
+      "extraVocab": [
+        "[+] travel documentary",
+        "[+] English subtitles",
+        "[+] street-food tour"
+      ]
+    }
+  },
+  {
+    "STT": "48",
+    "Mã câu hỏi": "vlu12-writing-task2-24",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 06/12/2026 (Chiều - Ca 3)",
+    "Tiêu đề đề bài": "Task 2.24: Advantages and Disadvantages of Elderly People Using Technology (Phones & Internet)",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Nowadays, more and more elderly people are learning to use modern technology such as smartphones and the Internet in their daily lives.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of elderly people using mobile phones and the Internet. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-24",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 06/12/2026 (Chiều - Ca 3)",
+    "title": "Task 2.24: Advantages and Disadvantages of Elderly People Using Technology (Phones & Internet)",
+    "content": "Read the following statement:\n\n\"Nowadays, more and more elderly people are learning to use modern technology such as smartphones and the Internet in their daily lives.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of elderly people using mobile phones and the Internet. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + Câu luận điểm #11 (An ninh mạng) + Cụm đa năng (#17, #18, #19)",
+      "intro": {
+        "debai": "elderly people using mobile phones and the Internet",
+        "ld1": "stay connected with family, exercise their brains, and access health information easily",
+        "ld2": "face online scams, health misinformation, and eye or sleep strain"
+      },
+      "body1": {
+        "focus": "Advantages: Gọi video với con cháu giảm cô đơn, giải trí rèn trí não và tra cứu tin tức/đặt lịch khám bệnh tiện lợi",
+        "frame": "Mở: On the one hand, using smartphones and the Internet brings a lot of advantages to older adults in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, modern technology helps seniors stay connected, active, and independent.",
+        "point": "A very important point to consider is that video-calling apps allow elderly parents to see and talk to children and grandchildren living far away every day, which reduces loneliness and improves mental health. This means that seniors can also join online hobby groups, watch music videos, and allow their brains to exercise happily. Another point I would like to make is that the Internet is fast and convenient for checking daily news, reading healthy lifestyle tips, and booking medical appointments without waiting in long hospital queues.",
+        "example": "For instance, my grandfather felt very lonely after retiring because my brother worked in another city. Therefore, we bought him a simple smartphone and taught him how to use Zalo video calls. As a result, he now chats with us every evening and watches gardening clips happily. If he had not learned to use a smartphone, he would not have felt so cheerful and connected."
+      },
+      "body2": {
+        "focus": "Disadvantages: Dễ bị lừa đảo qua mạng/link lạ, tin giả về thuốc chữa bệnh và đau mắt/ít vận động ngoài trời",
+        "frame": "Mở: On the other hand, the disadvantages of elderly people using technology are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that online scams and health risks can create serious trouble without family guidance.",
+        "point": "In fact, many older users lack experience with digital safety, so sharing private details or clicking strange links allows cyber criminals to steal bank accounts and life savings easily. This happens because scammers often send fake messages or sell fake miracle medicines online, putting seniors' finances and health in real danger. In addition, staring at small bright screens for hours causes blue-light eye strain, poor sleep, and less outdoor exercise.",
+        "example": "For example, I was visiting my aunt when she almost clicked a fake bank link sent by text message. For this reason, I got to show her how to block strange numbers and always verify messages with family first. If younger family members do not guide seniors patiently, older people can easily become targets of online fraud."
+      },
+      "conclusion": "In conclusion, elderly people using phones and the Internet brings both pros and cons. While technology reduces loneliness and brings daily convenience, it also exposes seniors to online scams and screen strain. Therefore, children and communities should patiently guide elderly users to stay safe and keep healthy screen limits.",
+      "reusedVocab": [
+        "advantageous to my mental health",
+        "allow their brain to exercise",
+        "fast, convenient for busy people",
+        "raise public awareness of healthy lifestyle and diseases",
+        "Sharing private details online or clicking strange links allows cyber criminals to steal bank accounts and personal identities easily",
+        "protect our eyes from blue-light strain"
+      ],
+      "extraVocab": [
+        "[+] video calls",
+        "[+] fake miracle medicines",
+        "[+] life savings"
+      ]
+    }
+  },
+  {
+    "STT": "49",
+    "Mã câu hỏi": "vlu12-writing-task1-25",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 6)",
+    "Tiêu đề đề bài": "Task 1.25: Informal Email to a Friend Who Spends Too Much Time on Social Media",
+    "Nội dung chi tiết": "You have received an email from a close friend who admits they have recently been spending too much time on social media. Read part of the email:\n\n\"I feel like I'm glued to my phone every evening lately! Do you often use social media? Which platforms do you usually use? What do you think are the main effects of social media on our daily lives, and how can I manage my screen time better?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-25",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 6)",
+    "title": "Task 1.25: Informal Email to a Friend Who Spends Too Much Time on Social Media",
+    "content": "You have received an email from a close friend who admits they have recently been spending too much time on social media. Read part of the email:\n\n\"I feel like I'm glued to my phone every evening lately! Do you often use social media? Which platforms do you usually use? What do you think are the main effects of social media on our daily lives, and how can I manage my screen time better?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Your Social Media Habit & Platforms + Explain Its Effects + Suggest Screen-Time Tips",
+      "opening": {
+        "template": "Informal",
+        "fill": "my own social media habits, its effects on daily life, and tips to cut down screen time"
+      },
+      "body": [
+        {
+          "requirement": "Say whether you often use social media and which platforms you use",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear from you, and I totally understand how easy it is to lose track of time online! I use social media every day too, mainly Facebook for class news and YouTube for English lessons and relaxing music.",
+          "reason": "Using these platforms for about an hour a day is fast, convenient, and helps me stay updated without disturbing my study timetable.",
+          "example": "I usually check messages during lunch and watch one short educational video in the evening."
+        },
+        {
+          "requirement": "Explain the effects of social media on daily life",
+          "frame": "H. Provide Opinion",
+          "answer": "From my point of view, social media has both positive and negative effects. While it helps us stay connected and broaden our minds, spending too many hours scrolling through Facebook, TikTok, and Instagram creates peer pressure, wastes study time, and reduces face-to-face interaction.",
+          "reason": "Looking at bright screens late at night also harms our eyes and makes us feel tired and unfocused the next morning.",
+          "example": "Last semester, staying up late watching short clips made me feel sleepy in my 7:30 AM lectures."
+        },
+        {
+          "requirement": "Give a quick friendly tip to manage screen time",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "Why don't you set a one-hour daily app timer and replace evening scrolling with jogging or reading a printed book?",
+          "reason": "Outdoor exercise and paper books help you recharge your batteries and sleep much better.",
+          "example": "Let's meet for badminton this Sunday so we can both enjoy a fun phone-free morning!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "managing social media habits"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "From my point of view",
+        "Why don't you",
+        "scrolling through Facebook, TikTok, and Instagram",
+        "peer pressure",
+        "reduce face-to-face interaction",
+        "limiting daily screen time",
+        "recharge my batteries"
+      ],
+      "extraVocab": [
+        "[+] app timer",
+        "[+] lose track of time",
+        "[+] phone-free morning"
+      ]
+    }
+  },
+  {
+    "STT": "50",
+    "Mã câu hỏi": "vlu12-writing-task2-25",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 6)",
+    "Tiêu đề đề bài": "Task 2.25: Should Children Use Smartphones? — Discuss Both Views",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Some people believe that children should be allowed to use smartphones for learning and safety, whereas others argue that smartphone use brings more harm than good to young children.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-25",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 6)",
+    "title": "Task 2.25: Should Children Use Smartphones? — Discuss Both Views",
+    "content": "Read the following statement:\n\n\"Some people believe that children should be allowed to use smartphones for learning and safety, whereas others argue that smartphone use brings more harm than good to young children.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Discuss both views",
+      "reusedSource": "Dạng 1 (Discuss both views) + Ruột ĐOẠN 1 & ĐOẠN 2 + Mini-essay #2 (Student Misbehaviour) + Chunk Part 3 #9 (Screen time) + Cụm đa năng (#22)",
+      "intro": {
+        "debai": "whether young children should be allowed to use smartphones",
+        "ld1": "support quick communication with parents and access to educational apps",
+        "ld2": "harm eyesight, reduce outdoor play, and expose kids to harmful online content"
+      },
+      "body1": {
+        "focus": "Quan điểm 1 (Ủng hộ trẻ dùng smartphone): Giữ liên lạc an toàn với cha mẹ và tận dụng ứng dụng học tiếng Anh/kiến thức sinh động",
+        "frame": "Mở: First and foremost, people should recognize why some parents support letting children use smartphones | Ruột ĐOẠN 1 | Chốt: Clearly, controlled smartphone access can offer real safety and learning convenience.",
+        "point": "A very important point to consider is that a mobile phone lets busy parents call or check their child's location right after school to stay on the safe side. This means that in an emergency or late pick-up, children can reach their family immediately instead of waiting anxiously alone. Another point I would like to make is that interactive educational apps, digital dictionaries, and English cartoons help kids broaden their minds and learn vocabulary playfully.",
+        "example": "For instance, my uncle lets his 10-year-old son use a smartphone for thirty minutes after homework to practice English pronunciation apps. As a result, the boy improved his speaking confidence quickly while staying easy to contact after football club."
+      },
+      "body2": {
+        "focus": "Quan điểm 2 (Lo ngại tác hại nhiều hơn lợi ích — quan điểm ủng hộ): Hại mắt, ít vận động gây béo phì và thiếu tự kiểm soát dễ nhiễm thói hư trên mạng",
+        "frame": "Mở: On the other hand, there are stronger arguments in support of the view that unrestricted smartphone use brings more harm than good to children | Ruột ĐOẠN 2 | Chốt: It is clear that early heavy smartphone use poses serious health and behavioral risks.",
+        "point": "In fact, young children lack proper guidance and self-control, so spending hours watching violent videos or playing games easily leads to bad behaviors, poor school focus, and widens the generation gap. This happens because excessive screen time causes blue-light eye strain and contributes to reduced outdoor activities, which harms physical fitness and sleep quality. In addition, children can accidentally click unsafe links or meet strangers online.",
+        "example": "For example, I was visiting a relative whose 8-year-old child stared at a phone during the entire family dinner and shouted angrily when asked to put it down. For this reason, I got to see how quickly smartphones can replace healthy play and warm family conversation."
+      },
+      "conclusion": "In conclusion, although smartphones offer useful safety and study tools, I believe unrestricted use brings more harm than good to young children due to health risks and weak self-control. Therefore, parents should delay giving personal smartphones until children are older and strictly limit daily screen time with clear supervision.",
+      "reusedVocab": [
+        "stay on the safe side",
+        "broaden their mind",
+        "lack proper guidance and self-control, which easily leads to bad behaviors and widens the generation gap",
+        "children spend hours on their smartphones, watching violent videos and copying bad habits from the internet",
+        "screen time can affect health and social development",
+        "reduced outdoor activities",
+        "limiting daily screen time"
+      ],
+      "extraVocab": [
+        "[+] unrestricted use",
+        "[+] educational apps",
+        "[+] clear supervision"
+      ]
+    }
   }
 ]
+

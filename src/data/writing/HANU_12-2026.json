@@ -253,5 +253,260 @@
         "[+] air purifiers"
       ]
     }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "hanu12-writing-task1-3",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Task 1.3: Formal Email Replying to a Travel Blogger Invited to a School Cultural Festival",
+    "Nội dung chi tiết": "Your school is organizing an upcoming cultural festival and has invited a well-known travel blogger to give a guest talk. You have received an email from the travel blogger asking for details before the event. Write a formal email replying to them. In your email, you should:\n- Recommend a suitable topic for their talk at the cultural festival.\n- Describe the student audience (age, interests, and English level).\n- Explain what materials or equipment they should prepare and what the school will provide.",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-writing-task1-3",
+    "skill": "writing",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
+    "title": "Task 1.3: Formal Email Replying to a Travel Blogger Invited to a School Cultural Festival",
+    "content": "Your school is organizing an upcoming cultural festival and has invited a well-known travel blogger to give a guest talk. You have received an email from the travel blogger asking for details before the event. Write a formal email replying to them. In your email, you should:\n- Recommend a suitable topic for their talk at the cultural festival.\n- Describe the student audience (age, interests, and English level).\n- Explain what materials or equipment they should prepare and what the school will provide.",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Formal",
+      "purpose": "Recommend Talk Topic + Describe Student Audience + Explain Preparation & School Equipment",
+      "opening": {
+        "template": "Formal",
+        "fill": "provide details regarding your guest talk at our upcoming school cultural festival"
+      },
+      "body": [
+        {
+          "requirement": "Recommend a suitable topic for the travel blogger's talk",
+          "frame": "I. [Formal] Thư Trả lời Thông tin + G. Suggestion",
+          "answer": "First of all, we would be honored if you could speak on the topic 'Discovering Local Cultures and Budget Travel Tips for Young People'.",
+          "reason": "This theme matches our cultural festival perfectly and will help students broaden their horizons and gain a deeper understanding of diverse traditions around the world.",
+          "example": "Sharing two or three real stories about trying local street food or overcoming language barriers abroad will surely inspire the whole hall."
+        },
+        {
+          "requirement": "Describe the student audience",
+          "frame": "I. [Formal] Thư Trả lời Thông tin",
+          "answer": "Regarding the audience, there will be approximately 150 university students aged 18 to 22 who are passionate about travelling, foreign languages, and photography.",
+          "reason": "Most of them have an intermediate English level and love lively Q&A discussions rather than overly formal lectures.",
+          "example": "Many attendees are also members of our campus English and Travel Clubs, so they will be very eager to ask questions."
+        },
+        {
+          "requirement": "Explain what to prepare and what the school provides",
+          "frame": "I. [Formal] Thư Trả lời Thông tin + D. Provide Information",
+          "answer": "As to your preparation, you only need to bring a short slide presentation or travel video clips on a USB drive, as our main hall is already equipped with state-of-the-art sound systems, microphones, and a large projector.",
+          "reason": "Sending your slides one day in advance will help our technical team test everything smoothly and stay on the safe side.",
+          "example": "Our student volunteers will welcome you at the main gate at 8:30 AM and prepare light refreshments before your 45-minute session."
+        }
+      ],
+      "closing": {
+        "template": "Formal",
+        "topic": "our school cultural festival"
+      },
+      "reusedVocab": [
+        "First of all, I would like to inform you that",
+        "Regarding",
+        "As to your next concern",
+        "broaden my horizons",
+        "gain a deeper understanding of people, culture, and tradition",
+        "be equipped with state-of-the-art facilities",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] travel blogger",
+        "[+] guest talk",
+        "[+] slide presentation"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "hanu12-writing-task2-3",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Task 2.3: Effects of Work-Related Stress",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Work-related stress has become a widespread problem in modern society, affecting millions of employees across different industries.\"\n\nWrite an essay to an educated reader discussing the main effects of work-related stress on individuals and organizations, and suggesting practical solutions. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-writing-task2-3",
+    "skill": "writing",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
+    "title": "Task 2.3: Effects of Work-Related Stress",
+    "content": "Read the following statement:\n\n\"Work-related stress has become a widespread problem in modern society, affecting millions of employees across different industries.\"\n\nWrite an essay to an educated reader discussing the main effects of work-related stress on individuals and organizations, and suggesting practical solutions. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Effects–Solutions) + Mini-essay #4 (Workplace Stress & Burnout) + Ruột ĐOẠN 1 + Ruột Solutions + Khung A/B",
+      "intro": {
+        "debai": "work-related stress among modern employees",
+        "ld1": "damage physical and mental health, strain family ties, and reduce company productivity",
+        "ld2": "healthier personal habits and fairer, more flexible company policies"
+      },
+      "body1": {
+        "focus": "Effects: Hại sức khỏe thể chất & tinh thần (mất ngủ, kiệt sức), gây xung đột gia đình và giảm hiệu suất doanh nghiệp",
+        "frame": "Mở: First and foremost, work-related stress leads to several serious negative effects on both workers and companies | Ruột ĐOẠN 1 | Chốt: Clearly, these consequences cannot be overlooked.",
+        "point": "A very important point to consider is that meeting constant tight deadlines forces staff to skip lunch, work overtime, and check work emails late at night, which harms both physical and mental health. This means that exhausted workers suffer from headaches, poor sleep, and burnout, ending up spending hard-earned money on hospital bills later. Another point I would like to make is that high stress reduces work concentration, increases careless errors, and hurts family harmony. This is because of the fact that tired employees often bring workplace impatience home, leading to unnecessary family conflicts.",
+        "example": "For instance, my brother worked ten-hour days for months to hit strict company targets. Therefore, he stopped exercising and felt angry and exhausted every evening. As a result, he suffered severe stomach pain and missed two weeks of work."
+      },
+      "body2": {
+        "focus": "Solutions: Nhân viên quản lý thời gian, nghỉ giải lao, tập thể dục + công ty chia việc hợp lý và hỗ trợ chính sách linh hoạt",
+        "frame": "Mở: In order to resolve such problems, both individuals and companies should take practical measures | Ruột Solutions | Chốt: With steady effort from both sides, work-related stress can be reduced step by step.",
+        "point": "One primary solution would be that employees should organize daily priorities carefully, take regular short breaks, exercise after work, and avoid checking office messages on weekends. In addition, companies and employers need to set realistic workloads, offer flexible working hours, and build supportive, respectful team cultures. Above all, raising awareness of mental well-being plays a key role, because healthy workers are far more loyal and productive.",
+        "example": "For example, companies that encourage staff to take full lunch breaks and organize fun monthly sports activities often see lower staff turnover and higher daily performance."
+      },
+      "conclusion": "In conclusion, work-related stress is closely linked to health problems, family strain, and lower productivity, and requires practical steps such as smart personal boundaries and fairer workplace policies. Therefore, both employees and employers should cooperate to create healthier work environments in the long run.",
+      "reusedVocab": [
+        "bosses often give too many tasks and demand employees to meet tight deadlines",
+        "skip lunch, work overtime, and still check work emails late at night",
+        "spend all that money on hospital bills later",
+        "lose concentration",
+        "family conflicts",
+        "companies and employers",
+        "providing flexible policies and comfortable workspaces",
+        "With steady effort from both sides"
+      ],
+      "extraVocab": [
+        "[+] burnout",
+        "[+] realistic workloads",
+        "[+] staff turnover"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "hanu12-writing-task1-4",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 09/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 1.4: Informal Email Advising a Friend Who Just Bought a House (Moving Tips, Moving Company, Offering Help)",
+    "Nội dung chi tiết": "You have received an email from your close friend who has just bought a new house and is preparing to move in soon. Read part of the email:\n\n\"I finally bought my new house and will move in next weekend! Since you moved house last year, do you have any tips on how to make the moving process go smoothly? Could you recommend a reliable moving company? Also, if you are free next Sunday, could you come over and give me a hand?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-writing-task1-4",
+    "skill": "writing",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HANU 09/12/2026 (Ca 2)",
+    "title": "Task 1.4: Informal Email Advising a Friend Who Just Bought a House (Moving Tips, Moving Company, Offering Help)",
+    "content": "You have received an email from your close friend who has just bought a new house and is preparing to move in soon. Read part of the email:\n\n\"I finally bought my new house and will move in next weekend! Since you moved house last year, do you have any tips on how to make the moving process go smoothly? Could you recommend a reliable moving company? Also, if you are free next Sunday, could you come over and give me a hand?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Congratulate + Share Moving Tips + Recommend Moving Company + Offer to Come Help",
+      "opening": {
+        "template": "Informal",
+        "fill": "congratulating you on your new house, moving tips, a reliable moving service, and coming to help you"
+      },
+      "body": [
+        {
+          "requirement": "Congratulate and share tips to make moving go smoothly",
+          "frame": "A. Câu dẫn cảm xúc + K. Informal Chunks + G. Suggestion",
+          "answer": "I'm so happy to hear this wonderful news—warmest congratulations on your new home! Life can be quite hectic at first, so why don't you start packing non-essential items early and label every box clearly by room?",
+          "reason": "Breaking the packing into small daily steps prevents last-minute stress and makes unpacking in your new rooms much faster.",
+          "example": "Also, keep important papers, chargers, and one change of clothes in a personal backpack so you stay on the safe side."
+        },
+        {
+          "requirement": "Recommend a reliable moving company",
+          "frame": "G. Provide Instruction / Suggestion + D. Provide Information",
+          "answer": "For transport, I believe you should book Thanh Hung Moving Service—the exact team I used last year.",
+          "reason": "Their staff are fast, careful with heavy furniture, and charge clear, honest prices that fit comfortably within a normal budget.",
+          "example": "I will send you their hotline number right after this email so you can book a small truck early."
+        },
+        {
+          "requirement": "Confirm whether you can come help next Sunday",
+          "frame": "D. Provide Information",
+          "answer": "Of course! I am completely free next Sunday morning, so I would love to come over at 8:00 AM to help you carry boxes and arrange the living room.",
+          "reason": "Helping each other is what close friends are for, and we can celebrate with hot pizza once everything is settled!",
+          "example": "Just text me your new address pin on Saturday evening."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "moving into your new house"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "Life can be quite hectic at first, but things always get smoother with time",
+        "Why don't you",
+        "break large tasks into small daily steps",
+        "stay on the safe side",
+        "fit comfortably within my budget"
+      ],
+      "extraVocab": [
+        "[+] label every box",
+        "[+] moving company",
+        "[+] non-essential items"
+      ]
+    }
+  },
+  {
+    "STT": "8",
+    "Mã câu hỏi": "hanu12-writing-task2-4",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 09/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 2.4: Causes and Solutions of Children's Unhealthy Eating Habits",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Nowadays, an increasing number of children eat too much fast food, sugary snacks, and soft drinks instead of healthy home-cooked meals.\"\n\nWrite an essay to an educated reader discussing the main causes of children's unhealthy eating habits and suggesting practical solutions to this problem. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-writing-task2-4",
+    "skill": "writing",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HANU 09/12/2026 (Ca 2)",
+    "title": "Task 2.4: Causes and Solutions of Children's Unhealthy Eating Habits",
+    "content": "Read the following statement:\n\n\"Nowadays, an increasing number of children eat too much fast food, sugary snacks, and soft drinks instead of healthy home-cooked meals.\"\n\nWrite an essay to an educated reader discussing the main causes of children's unhealthy eating habits and suggesting practical solutions to this problem. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Causes–Solutions) + Mini-essay #1 (Fast food & Sức khỏe) + Ruột ĐOẠN 1 + Ruột Solutions + Khung B (Practical Solution) + Mẫu A-R-E #1",
+      "intro": {
+        "debai": "unhealthy eating habits among young children",
+        "ld1": "busy parents lacking cooking time and colorful junk-food advertisements targeting kids",
+        "ld2": "nutritious home-cooked family meals and healthier school canteens with nutrition education"
+      },
+      "body1": {
+        "focus": "Causes: Cha mẹ bận rộn ít nấu ăn cho con ăn đồ ăn nhanh + quảng cáo bánh kẹo/gà rán hấp dẫn và thói quen ăn vặt trước cổng trường",
+        "frame": "Mở: First and foremost, there are several major causes leading to children's unhealthy eating habits | Ruột ĐOẠN 1 | Chốt: Clearly, busy modern lifestyles and persuasive junk-food marketing are the key causes of this issue.",
+        "point": "A very important point to consider is that many parents today are extremely busy with full-time jobs and do not have enough time to cook at home. This means that they often buy fast food like fried chicken, burgers, or instant noodles for their children because it is fast and convenient, even though it contains too much fat and sugar. Another point I would like to make is that colorful TV and YouTube commercials constantly promote sweet snacks and fizzy drinks directly to young kids. This is because of the fact that children lack self-control and naturally prefer tasty fried or sugary snacks over boiled green vegetables.",
+        "example": "For instance, my brother noticed dozens of primary students buying fried snacks and sugary milk tea right outside the school gate every afternoon while waiting for their busy parents."
+      },
+      "body2": {
+        "focus": "Solutions: Cha mẹ ưu tiên bữa cơm nhà tươi sạch, cho con cùng nấu ăn + nhà trường cải thiện căn-tin và giáo dục dinh dưỡng",
+        "frame": "Mở: In order to resolve such problems, both families and schools should take practical measures | Ruột Solutions | Chốt: With steady effort from both sides, children's diets can become much healthier step by step.",
+        "point": "One primary solution would be that parents should plan simple, fresh home-cooked meals, replace sugary snacks with sweet seasonal fruits, and let children help wash vegetables so healthy eating feels fun. In addition, schools and local authorities need to ban unhealthy junk food in school canteens, serve balanced school lunches, and limit junk-food ads aimed at kids. Above all, health education plays a key role in tackling this issue, because raising awareness of a healthy lifestyle helps children understand how clean food prevents obesity and illnesses.",
+        "example": "For example, when my cousin's primary school replaced soda vending machines with fresh fruit cups and milk, students quickly got used to healthier afternoon snacks."
+      },
+      "conclusion": "In conclusion, children's unhealthy eating habits are closely linked to busy family schedules and junk-food advertising, and require practical steps such as home-cooked meals and healthier school canteens. Therefore, both parents and schools need to work together to build lifelong healthy eating habits for children.",
+      "reusedVocab": [
+        "Nowadays, many people are extremely busy with their jobs and studies, so they do not have enough time to cook at home",
+        "fast food like fried chicken, burgers, or instant noodles because it is fast and convenient",
+        "too much fat and sugar, which causes serious health problems like obesity and heart disease",
+        "Eating clean food provides vitamins & prevents common illnesses",
+        "raise public awareness of healthy lifestyle and diseases",
+        "schools and families",
+        "With steady effort from both sides"
+      ],
+      "extraVocab": [
+        "[+] school canteens",
+        "[+] fizzy drinks",
+        "[+] junk-food advertising"
+      ]
+    }
   }
 ]
+

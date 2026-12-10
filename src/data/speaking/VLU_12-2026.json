@@ -5094,5 +5094,479 @@
         "[+] phone-free meals"
       ]
     }
+  },
+  {
+    "STT": "77",
+    "Mã câu hỏi": "vlu12-speaking-part1-37",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 06/12/2026 (Chiều - Ca 3)",
+    "Tiêu đề đề bài": "Topic 37: Cartoons",
+    "Nội dung chi tiết": "1. Do you like watching cartoons? Why or why not?\n2. What types of cartoons do you know?\n3. Why do children like watching cartoons so much?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-37",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 06/12/2026 (Chiều - Ca 3)",
+    "title": "Topic 37: Cartoons",
+    "content": "1. Do you like watching cartoons? Why or why not?\n2. What types of cartoons do you know?\n3. Why do children like watching cartoons so much?",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Cartoons",
+      "reusedSource": "Bộ đề 4 (Watching Movies) + Trục Mental health + Chunk Part 3 #9 (Educational & entertaining)",
+      "questions": [
+        {
+          "q": "Do you like watching cartoons? Why or why not?",
+          "pillar": "Mental health",
+          "answer": "Of course, even as a university student, I am still a big fan of watching animated cartoons in my spare time.",
+          "reason": "Cartoons are fun, colorful, and advantageous to my mental health because they make me laugh, relieve study stress, and bring back happy childhood memories.",
+          "example": "On lazy Sunday afternoons, I still love rewatching classic episodes of Doraemon or Pixar animated movies with snacks."
+        },
+        {
+          "q": "What types of cartoons do you know?",
+          "pillar": "Knowledge",
+          "answer": "I know several popular types, such as Japanese anime, American 3D Disney and Pixar films, classic comedy shorts like Tom and Jerry, and educational cartoons for toddlers.",
+          "reason": "Each genre offers something different—comedy shorts are light and relaxing, while 3D animated films often carry meaningful life lessons for both kids and adults.",
+          "example": "Movies like Inside Out or Coco are loved by my whole family because they are touching and thoughtful."
+        },
+        {
+          "q": "Why do children like watching cartoons so much?",
+          "pillar": "Knowledge",
+          "answer": "Children love cartoons because of their bright colors, cute characters, catchy songs, and imaginative stories.",
+          "reason": "Cartoons can be educational and entertaining for children, helping them learn simple words and kindness easily—as long as parents limit daily screen time.",
+          "example": "My little cousin laughs nonstop watching Tom and Jerry and even picks up simple English greetings from cartoon shows."
+        }
+      ],
+      "reusedVocab": [
+        "I am a big fan of",
+        "advantageous to my mental health",
+        "make me laugh",
+        "can relieve stress",
+        "can be educational and entertaining for children",
+        "limiting daily screen time"
+      ],
+      "extraVocab": [
+        "[+] animated movies",
+        "[+] childhood memories",
+        "[+] catchy songs"
+      ]
+    }
+  },
+  {
+    "STT": "78",
+    "Mã câu hỏi": "vlu12-speaking-part2-21",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 06/12/2026 (Chiều - Ca 3)",
+    "Tiêu đề đề bài": "Part 2 - Situation 21: Choosing a Destination for a Company Trip (Vung Tau, Da Lat, Can Tho)",
+    "Nội dung chi tiết": "Situation: Your company is planning a weekend team-building trip for all employees and is choosing among three destinations:\n- Vung Tau Beach (biển Vũng Tàu)\n- Da Lat Mountains (núi Đà Lạt)\n- Can Tho (Cần Thơ)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part2-21",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 06/12/2026 (Chiều - Ca 3)",
+    "title": "Part 2 - Situation 21: Choosing a Destination for a Company Trip (Vung Tau, Da Lat, Can Tho)",
+    "content": "Situation: Your company is planning a weekend team-building trip for all employees and is choosing among three destinations:\n- Vung Tau Beach (biển Vũng Tàu)\n- Da Lat Mountains (núi Đà Lạt)\n- Can Tho (Cần Thơ)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My company is planning a weekend trip for all staff and needs to choose among three destinations: Vung Tau Beach, Da Lat Mountains, or Can Tho.",
+      "chosen": {
+        "option": "Vung Tau Beach",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable because Vung Tau is only two hours away by highway, so everyone can travel easily without getting tired, share fresh seafood, and start team activities right away.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "A beach trip to Vung Tau is ideal for lively outdoor team-building games, fits comfortably within the company's budget, and refreshes everyone's mood.",
+          "reason": "Wide sandy beaches are perfect for group games like beach volleyball and tug-of-war, which strengthen bonds among colleagues and help everyone relieve workplace stress and recharge their batteries.",
+          "example": "On our previous company trip to Vung Tau, forty coworkers played team games by the sea in the afternoon and enjoyed a cheerful seafood BBQ gala together in the evening."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to help all of us forget about work pressure, refresh our minds, and take meaningful group photos by the ocean."
+      },
+      "rejected": [
+        {
+          "option": "Da Lat Mountains",
+          "cheCode": "CHÊ-8",
+          "reason": "Travelling six to eight hours by bus on winding mountain roads is very tiring for a short weekend trip, and cold night temperatures or sudden mountain rain can ruin outdoor team games."
+        },
+        {
+          "option": "Can Tho",
+          "cheCode": "CUSTOM",
+          "reason": "Although Can Tho has nice floating markets and orchards, visiting mainly by small boats is less suitable for large-group team-building games and can feel hot and tiring for big office teams."
+        }
+      ],
+      "reusedVocab": [
+        "easy to meet up, share good food, and chat comfortably",
+        "fit comfortably within my budget",
+        "can relieve stress",
+        "recharge my batteries",
+        "forget about work pressure, refresh our minds, and take meaningful photos together",
+        "when it rains heavily or the temperature drops at night"
+      ],
+      "extraVocab": [
+        "[+] team-building games",
+        "[+] winding mountain roads",
+        "[+] floating markets"
+      ]
+    }
+  },
+  {
+    "STT": "79",
+    "Mã câu hỏi": "vlu12-speaking-part3-21",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 06/12/2026 (Chiều - Ca 3)",
+    "Tiêu đề đề bài": "Part 3 - Topic 21: Impacts of Social Media on Modern Life",
+    "Nội dung chi tiết": "Topic: The impacts of social media on modern life\nSuggestions:\n- Fast communication and networking (giao tiếp và kết nối nhanh chóng)\n- Sharing knowledge and daily news (chia sẻ kiến thức và tin tức nhanh)\n- Entertainment and business opportunities (giải trí và cơ hội kinh doanh)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the negative impacts of spending too much time on social media?\n2. Do you think social media has replaced traditional newspapers and TV? Why?\n3. How can young people use social media responsibly?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-21",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 06/12/2026 (Chiều - Ca 3)",
+    "title": "Part 3 - Topic 21: Impacts of Social Media on Modern Life",
+    "content": "Topic: The impacts of social media on modern life\nSuggestions:\n- Fast communication and networking (giao tiếp và kết nối nhanh chóng)\n- Sharing knowledge and daily news (chia sẻ kiến thức và tin tức nhanh)\n- Entertainment and business opportunities (giải trí và cơ hội kinh doanh)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the negative impacts of spending too much time on social media?\n2. Do you think social media has replaced traditional newspapers and TV? Why?\n3. How can young people use social media responsibly?",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "technology",
+      "coreTopic": "the impacts of social media on modern life",
+      "mindmapPoints": [
+        {
+          "cue": "Fast communication and networking",
+          "wordForm": "N",
+          "sentence": "Social media enables fast communication and wide social networking.",
+          "expand": "because free messaging and video calls help busy people stay in touch with relatives abroad and meet like-minded people worldwide",
+          "impact": "good for keeping relationships close across long distances"
+        },
+        {
+          "cue": "Sharing knowledge and daily news",
+          "wordForm": "V",
+          "sentence": "Social platforms make sharing knowledge and breaking news super quick.",
+          "expand": "For example, students can follow free English channels, science pages, and university announcements right on their phones",
+          "impact": "beneficial to broadening our horizons every day"
+        },
+        {
+          "cue": "Entertainment and business opportunities",
+          "wordForm": "N",
+          "sentence": "Social media provides both easy relaxation and great business opportunities.",
+          "expand": "This is because users can watch funny clips to unwind while small shops advertise and sell products online at low cost",
+          "impact": "positive effects on mental relaxation and economic development"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are the negative impacts of spending too much time on social media?",
+          "formula": "what",
+          "answer": "There are some serious negative impacts, such as peer pressure, fake news, and reduced face-to-face communication.",
+          "reason": "Comparing ourselves to luxury posts online causes stress and loneliness, while clicking strange links risks online scams and wastes precious study hours.",
+          "example": "Many teenagers stay up past midnight scrolling TikTok and wake up exhausted for morning classes."
+        },
+        {
+          "q": "Do you think social media has replaced traditional newspapers and TV? Why?",
+          "formula": "do you think",
+          "answer": "Not completely, though social media is much faster and more popular among young people.",
+          "reason": "Social media updates in seconds, but official newspapers and TV channels are still much more reliable because they verify facts and reduce fake news.",
+          "example": "When I see shocking news on Facebook, I always double-check it on official national news websites."
+        },
+        {
+          "q": "How can young people use social media responsibly?",
+          "formula": "should/how",
+          "answer": "I think both individuals and tech platforms have a role to play.",
+          "reason": "On a personal level, young users should limit daily screen time, check trusted sources, and protect personal information. At the same time, platforms should remove fake news and improve online safety.",
+          "example": "Following useful study pages instead of toxic drama accounts turns social media into a helpful daily tool."
+        }
+      ],
+      "reusedVocab": [
+        "meet like-minded people",
+        "broaden my horizons",
+        "boost economic development",
+        "peer pressure",
+        "reduce face-to-face interaction",
+        "limiting daily screen time and checking trusted sources",
+        "tech companies and platforms"
+      ],
+      "extraVocab": [
+        "[+] breaking news",
+        "[+] fake news",
+        "[+] verify facts"
+      ]
+    }
+  },
+  {
+    "STT": "80",
+    "Mã câu hỏi": "vlu12-speaking-part1-38",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 6)",
+    "Tiêu đề đề bài": "Topic 38: Breakfast",
+    "Nội dung chi tiết": "1. Do you often eat breakfast?\n2. Do you usually eat breakfast at home or eat out?\n3. Do you think breakfast is important? Why or why not?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-38",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 6)",
+    "title": "Topic 38: Breakfast",
+    "content": "1. Do you often eat breakfast?\n2. Do you usually eat breakfast at home or eat out?\n3. Do you think breakfast is important? Why or why not?",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Breakfast",
+      "reusedSource": "Trục Physical health + Mẫu A-R-E #1 (Fresh food) + Cụm đa năng (#18)",
+      "questions": [
+        {
+          "q": "Do you often eat breakfast?",
+          "pillar": "Physical health",
+          "answer": "Of course, I make sure to eat breakfast almost every single morning.",
+          "reason": "Eating in the morning is beneficial to my physical health because it gives me energy to stay focused in class and prevents stomach pain.",
+          "example": "Even on rushed mornings, I grab a quick Banh Mi and a glass of warm milk before heading to school."
+        },
+        {
+          "q": "Do you usually eat breakfast at home or eat out?",
+          "pillar": "Physical health",
+          "answer": "I usually eat a quick breakfast at home on weekdays, and eat out with my family on Sundays.",
+          "reason": "Preparing eggs, bread, or fruit at home is clean, fast, and fits comfortably within my budget, while eating hot Pho outside on weekends is a fun treat.",
+          "example": "Every Sunday morning, my parents and I walk to our favorite local Pho shop near the park."
+        },
+        {
+          "q": "Do you think breakfast is important? Why or why not?",
+          "pillar": "Physical health",
+          "answer": "Yes, I strongly believe breakfast is the most important meal of the day.",
+          "reason": "After eight hours of sleep, our brain and body need fresh fuel to concentrate well, stay energetic, and avoid overeating unhealthy fast food at lunch.",
+          "example": "Whenever I skipped breakfast before a morning exam, I felt tired, hungry, and could not think clearly."
+        }
+      ],
+      "reusedVocab": [
+        "beneficial to my physical health",
+        "feel energetic",
+        "fit comfortably within my budget",
+        "Eating clean food provides vitamins & prevents common illnesses"
+      ],
+      "extraVocab": [
+        "[+] rushed mornings",
+        "[+] stomach pain"
+      ]
+    }
+  },
+  {
+    "STT": "81",
+    "Mã câu hỏi": "vlu12-speaking-part1-39",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 6)",
+    "Tiêu đề đề bài": "Topic 39: Mobile Phones (Calling vs Texting)",
+    "Nội dung chi tiết": "1. Do you often use a mobile phone?\n2. What do you mainly use your mobile phone for?\n3. Do you prefer calling or texting on your phone? Why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-39",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 6)",
+    "title": "Topic 39: Mobile Phones (Calling vs Texting)",
+    "content": "1. Do you often use a mobile phone?\n2. What do you mainly use your mobile phone for?\n3. Do you prefer calling or texting on your phone? Why?",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Mobile Phones",
+      "reusedSource": "Cụm đa năng (#18) + Trục Peace & Privacy + Trục Knowledge",
+      "questions": [
+        {
+          "q": "Do you often use a mobile phone?",
+          "pillar": "Knowledge",
+          "answer": "Certainly, I use my smartphone every day, though I try to limit my screen time before bed.",
+          "reason": "It is fast and convenient for busy students to check class schedules, pay bills by QR code, and stay connected with family.",
+          "example": "I always carry it in my bag for maps, English dictionary apps, and quick group messages."
+        },
+        {
+          "q": "What do you mainly use your mobile phone for?",
+          "pillar": "Knowledge",
+          "answer": "I mainly use it for messaging friends, studying English online, listening to music on Spotify, and mobile banking.",
+          "reason": "Having all these practical tools in one small device saves me a great deal of time and effort every day.",
+          "example": "During my bus ride to school, I often review vocabulary flashcards and listen to English podcasts on my phone."
+        },
+        {
+          "q": "Do you prefer calling or texting on your phone? Why?",
+          "pillar": "Peace & Privacy",
+          "answer": "For everyday chats, I prefer texting, though I definitely call when something is urgent.",
+          "reason": "Texting is quiet, polite in public places, and lets busy people reply whenever they are free without interrupting their work or study.",
+          "example": "I text my classmates about homework deadlines, but I always video-call my mom on weekends to hear her voice."
+        }
+      ],
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "limiting daily screen time",
+        "saves a great deal of time and effort",
+        "quiet, cozy environment"
+      ],
+      "extraVocab": [
+        "[+] vocabulary flashcards",
+        "[+] urgent matters"
+      ]
+    }
+  },
+  {
+    "STT": "82",
+    "Mã câu hỏi": "vlu12-speaking-part2-22",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 6)",
+    "Tiêu đề đề bài": "Part 2 - Situation 22: Planning a Weekend Trip with Friends (Spa, Museum/Park, Hiking)",
+    "Nội dung chi tiết": "Situation: You want to plan a relaxing weekend outing with a group of close friends. There are three options:\n- Going to a spa (đi spa thư giãn)\n- Visiting a museum and park (tham quan bảo tàng và công viên)\n- Going hiking (đi leo núi / đi bộ đường dài)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part2-22",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 6)",
+    "title": "Part 2 - Situation 22: Planning a Weekend Trip with Friends (Spa, Museum/Park, Hiking)",
+    "content": "Situation: You want to plan a relaxing weekend outing with a group of close friends. There are three options:\n- Going to a spa (đi spa thư giãn)\n- Visiting a museum and park (tham quan bảo tàng và công viên)\n- Going hiking (đi leo núi / đi bộ đường dài)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I am planning a weekend outing with my close friends and need to choose among three options: going to a spa, visiting a museum and park, or going hiking.",
+      "chosen": {
+        "option": "Visiting a museum and park",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable because a city museum and nearby green park are easy to meet up at, super affordable for students, and require no complicated preparation.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Combining a museum visit with a relaxing picnic in the park gives us both cultural knowledge and peaceful outdoor relaxation.",
+          "reason": "Walking through a museum helps us broaden our horizons and gain a deeper understanding of local history, and afterwards sitting under shady park trees lets everyone chat freely, share snacks, and recharge our batteries.",
+          "example": "Last Sunday, my friends and I visited the History Museum in the morning and then had sandwiches and iced tea in Tao Dan Park while taking lots of fun photos."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to help all of us forget about study pressure, refresh our minds, and enjoy a safe, memorable weekend together."
+      },
+      "rejected": [
+        {
+          "option": "Going to a spa",
+          "cheCode": "CHÊ-1",
+          "reason": "Booking spa packages for a group of friends costs too much money for students, and quiet massage rooms do not let friends talk, laugh, or hang out together freely."
+        },
+        {
+          "option": "Going hiking",
+          "cheCode": "CHÊ-6",
+          "reason": "Hiking on steep mountain trails can be exhausting and dangerous, especially if it rains heavily, trails get slippery, or some friends are not physically fit enough."
+        }
+      ],
+      "reusedVocab": [
+        "easy to meet up, share good food, and chat comfortably without any complicated preparation",
+        "broaden my horizons",
+        "gain a deeper understanding of people, culture, and tradition",
+        "recharge my batteries",
+        "forget about work pressure, refresh our minds, and take meaningful photos together",
+        "costs too much money",
+        "is dangerous, especially when it rains heavily"
+      ],
+      "extraVocab": [
+        "[+] steep mountain trails",
+        "[+] spa packages",
+        "[+] shady park trees"
+      ]
+    }
+  },
+  {
+    "STT": "83",
+    "Mã câu hỏi": "vlu12-speaking-part3-22",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 6)",
+    "Tiêu đề đề bài": "Part 3 - Topic 22: Benefits of Volunteering",
+    "Nội dung chi tiết": "Topic: Benefits of doing volunteer work\nSuggestions:\n- Helping people in need (giúp đỡ những người khó khăn)\n- Developing teamwork and practical skills (phát triển kỹ năng làm việc nhóm và thực tế)\n- Expanding social networks (mở rộng mối quan hệ xã hội)\n- [Your own ideas]\n\nFollow-up questions:\n1. Have you ever taken part in any volunteer activities? Tell me about it.\n2. What difficulties or challenges do volunteers often face?\n3. How can schools encourage more young people to do volunteer work?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-22",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 6)",
+    "title": "Part 3 - Topic 22: Benefits of Volunteering",
+    "content": "Topic: Benefits of doing volunteer work\nSuggestions:\n- Helping people in need (giúp đỡ những người khó khăn)\n- Developing teamwork and practical skills (phát triển kỹ năng làm việc nhóm và thực tế)\n- Expanding social networks (mở rộng mối quan hệ xã hội)\n- [Your own ideas]\n\nFollow-up questions:\n1. Have you ever taken part in any volunteer activities? Tell me about it.\n2. What difficulties or challenges do volunteers often face?\n3. How can schools encourage more young people to do volunteer work?",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the benefits of volunteering",
+      "mindmapPoints": [
+        {
+          "cue": "Helping people in need",
+          "wordForm": "V",
+          "sentence": "Volunteering directly helps poor and disadvantaged people in our community.",
+          "expand": "because volunteers donate time, food, books, and care to support orphans, elderly residents, and flood victims",
+          "impact": "good for making a real contribution to society"
+        },
+        {
+          "cue": "Developing teamwork and practical skills",
+          "wordForm": "V",
+          "sentence": "Joining volunteer campaigns helps young people develop teamwork and problem-solving skills.",
+          "expand": "For example, organizing a charity fair teaches students time management, communication, and leadership, which is a gateway to self-development",
+          "impact": "beneficial to personal growth and future job applications"
+        },
+        {
+          "cue": "Expanding social networks",
+          "wordForm": "V",
+          "sentence": "Doing volunteer work helps people expand their social network.",
+          "expand": "This is because volunteers meet like-minded, kind-hearted people from different schools and backgrounds who share the same wish to help others",
+          "impact": "positive effects on friendships and mental health"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Have you ever taken part in any volunteer activities? Tell me about it.",
+          "formula": "do you think",
+          "answer": "Yes, I joined a weekend clean-up and book-donation campaign with my university club last summer.",
+          "reason": "Working together to collect trash in a public park and pack storybooks for rural kids made me feel over the moon and proud to contribute.",
+          "example": "We collected over two hundred books in one weekend and sent them to a small primary school in the highlands."
+        },
+        {
+          "q": "What difficulties or challenges do volunteers often face?",
+          "formula": "what",
+          "answer": "There are some real challenges, such as limited funding, tiring physical work, bad weather, and balancing volunteer time with busy studies.",
+          "reason": "Travelling to remote areas often involves muddy roads or hot sun, and without careful planning, volunteers can feel exhausted.",
+          "example": "During a rainy summer campaign, outdoor teams have to work extra carefully to stay safe and keep donated books dry."
+        },
+        {
+          "q": "How can schools encourage more young people to do volunteer work?",
+          "formula": "should/how",
+          "answer": "I think both students and schools have a role to play.",
+          "reason": "On a personal level, students should start with simple local weekend projects that fit their timetable. At the same time, schools can support them by creating active volunteer clubs, recognizing student effort with certificates, and covering basic travel costs.",
+          "example": "Adding small community service credits each semester motivates freshmen to try volunteering and discover how rewarding it feels."
+        }
+      ],
+      "reusedVocab": [
+        "make a contribution to",
+        "is a gateway to self-discovery and self-development",
+        "enhance problem-solving skills and teamwork",
+        "meet like-minded people",
+        "feel over the moon",
+        "I think both individuals and schools have a role to play"
+      ],
+      "extraVocab": [
+        "[+] kind-hearted",
+        "[+] community service credits",
+        "[+] book-donation campaign"
+      ]
+    }
   }
 ]
+

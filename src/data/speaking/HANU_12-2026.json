@@ -533,5 +533,477 @@
         "[+] global clients"
       ]
     }
+  },
+  {
+    "STT": "9",
+    "Mã câu hỏi": "hanu12-speaking-part1-5",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Topic 5: Happiness",
+    "Nội dung chi tiết": "1. What makes you feel happy in daily life?\n2. What activities do you usually do when you want to feel happy?\n3. Which season makes you feel the happiest? Why?",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-speaking-part1-5",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
+    "title": "Topic 5: Happiness",
+    "content": "1. What makes you feel happy in daily life?\n2. What activities do you usually do when you want to feel happy?\n3. Which season makes you feel the happiest? Why?",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Happiness",
+      "reusedSource": "Bộ đề 1 (Family/Free time) + Bộ đề 2 (Favorite season) + Trục Mental health",
+      "questions": [
+        {
+          "q": "What makes you feel happy in daily life?",
+          "pillar": "Mental health",
+          "answer": "Simple everyday things make me feel truly happy, like eating dinner with my family, passing an exam, or hanging out with close friends.",
+          "reason": "My family means the world to me, and spending quality time with people who love and support me gives me a genuine sense of inner peace.",
+          "example": "Last week, finishing my presentation early and sharing a warm meal with my parents made me feel over the moon."
+        },
+        {
+          "q": "What activities do you usually do when you want to feel happy?",
+          "pillar": "Mental health",
+          "answer": "Whenever I want to lift my mood, I listen to upbeat pop music, play badminton with friends, or read a light comic book.",
+          "reason": "These simple hobbies are advantageous to my mental health because they help me relieve stress, kick back, and recharge my batteries quickly.",
+          "example": "On stressful evenings, putting on my headphones and going for a short walk in the park immediately cheers me up."
+        },
+        {
+          "q": "Which season makes you feel the happiest? Why?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Spring definitely makes me feel the happiest, although cool autumn is also lovely.",
+          "reason": "Spring weather is warm and pleasant, flowers are in blossom everywhere, and it brings the Tet holiday—our biggest family reunion of the year.",
+          "example": "Every spring, I love shopping at colorful flower markets with my mom and receiving warm New Year wishes from relatives."
+        }
+      ],
+      "reusedVocab": [
+        "My family means the world to me",
+        "spend quality time",
+        "feel over the moon and peaceful",
+        "advantageous to my mental health",
+        "recharge my batteries",
+        "Tet holiday (biggest public holiday, family reunion); enjoy flowers in blossom"
+      ],
+      "extraVocab": [
+        "[+] upbeat pop music",
+        "[+] flower markets"
+      ]
+    }
+  },
+  {
+    "STT": "10",
+    "Mã câu hỏi": "hanu12-speaking-part1-6",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Topic 6: Travel",
+    "Nội dung chi tiết": "1. Do you like travelling? Why or why not?\n2. What kind of places do you enjoy visiting most?\n3. Would you like to travel abroad in the future? Where?",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-speaking-part1-6",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
+    "title": "Topic 6: Travel",
+    "content": "1. Do you like travelling? Why or why not?\n2. What kind of places do you enjoy visiting most?\n3. Would you like to travel abroad in the future? Where?",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Travel",
+      "reusedSource": "Trục Mental health & Knowledge + Bộ đề 2 (Natural beauty/Cuisine)",
+      "questions": [
+        {
+          "q": "Do you like travelling? Why or why not?",
+          "pillar": "Mental health",
+          "answer": "Of course, I am passionate about travelling whenever I have free time after exams.",
+          "reason": "It is advantageous to my mental health because it helps me unwind, forget my worries, and broaden my horizons about different cultures.",
+          "example": "Even a short two-day weekend trip to a nearby mountain town leaves me feeling refreshed and energetic."
+        },
+        {
+          "q": "What kind of places do you enjoy visiting most?",
+          "pillar": "Knowledge",
+          "answer": "I love visiting peaceful coastal cities and historic old towns with rich local cuisine.",
+          "reason": "Breathtaking natural landscapes calm my mind, and trying authentic local dishes gives me a deeper understanding of regional traditions.",
+          "example": "Hoi An and Da Nang are my favorite destinations because I can enjoy both the beach and lantern-lit historic streets."
+        },
+        {
+          "q": "Would you like to travel abroad in the future? Where?",
+          "pillar": "Knowledge",
+          "answer": "Certainly, I would love to visit Japan in the future, especially in spring or autumn.",
+          "reason": "Japan is famous for its clean cities, polite people, breathtaking cherry blossoms, and delicious healthy food, which would be an amazing cultural experience.",
+          "example": "I am saving part of my allowance every month so I can afford a one-week trip to Tokyo and Kyoto after graduation."
+        }
+      ],
+      "reusedVocab": [
+        "passionate about",
+        "advantageous to my mental health",
+        "broaden my horizons",
+        "breathtaking",
+        "gain a deeper understanding of people, culture, and tradition"
+      ],
+      "extraVocab": [
+        "[+] cherry blossoms",
+        "[+] lantern-lit streets"
+      ]
+    }
+  },
+  {
+    "STT": "11",
+    "Mã câu hỏi": "hanu12-speaking-part2-3",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Part 2 - Situation 3: Choosing a University Based on Key Criteria (Distance, Tuition, Reputation)",
+    "Nội dung chi tiết": "Situation: Your younger sibling or cousin is about to apply to university and asks for your advice on the most important factor to consider when choosing a university. There are three options:\n- Distance from home (khoảng cách từ nhà)\n- Tuition fees (học phí)\n- University reputation (danh tiếng của ngôi trường)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-speaking-part2-3",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
+    "title": "Part 2 - Situation 3: Choosing a University Based on Key Criteria (Distance, Tuition, Reputation)",
+    "content": "Situation: Your younger sibling or cousin is about to apply to university and asks for your advice on the most important factor to consider when choosing a university. There are three options:\n- Distance from home (khoảng cách từ nhà)\n- Tuition fees (học phí)\n- University reputation (danh tiếng của ngôi trường)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My younger cousin is choosing a university and needs to decide which factor matters most among three options: distance from home, tuition fees, or university reputation.",
+      "chosen": {
+        "option": "University reputation",
+        "khen1Code": "KHEN-4",
+        "khen1Text": "In the first place, it is convenient and suitable because a reputable university usually offers a modern campus with air-conditioned classrooms, high-tech labs, and experienced lecturers who give students the best conditions to learn hands-on skills.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Graduating from a well-respected university opens far better job opportunities, stronger alumni networks, and higher starting salaries.",
+          "reason": "Employers strongly trust the teaching quality of reputable schools, and studying alongside ambitious, like-minded classmates pushes students to train diligently and grow faster.",
+          "example": "My older sister graduated from a top public university in Hanoi and received two good job offers from international companies even before her graduation ceremony."
+        },
+        "khen3Code": "KHEN-4",
+        "khen3Text": "Finally, it is an inspiring learning environment where my cousin will feel proud of their university and feel fully confident when applying for jobs."
+      },
+      "rejected": [
+        {
+          "option": "Tuition fees",
+          "cheCode": "CHÊ-4",
+          "reason": "Choosing a university just because it is cheap is not wise, because my cousin might have to study a major they dislike, and classes with low tuition are often too crowded for students to ask teachers questions."
+        },
+        {
+          "option": "Distance from home",
+          "cheCode": "CUSTOM",
+          "reason": "Picking a school only because it is close to home may limit major choices and stop young people from living in a new environment to become independent."
+        }
+      ],
+      "reusedVocab": [
+        "a modern campus with air-conditioned classrooms, high-tech labs, and quiet study areas gives students the best conditions to practice hands-on skills",
+        "an inspiring learning environment where students feel proud of their university and feel fully confident when applying for jobs",
+        "choosing a university just because it is cheap is not wise, because my cousin might have to study a major he dislikes, and classes with low tuition are often too crowded for students to ask teachers questions",
+        "meet like-minded people",
+        "People who train diligently are more likely to do well in their field"
+      ],
+      "extraVocab": [
+        "[+] alumni networks",
+        "[+] starting salaries",
+        "[+] reputable university"
+      ]
+    }
+  },
+  {
+    "STT": "12",
+    "Mã câu hỏi": "hanu12-speaking-part3-3",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Part 3 - Topic 3: The Importance of Music in Schools",
+    "Nội dung chi tiết": "Topic: The importance of music education in schools\nSuggestions:\n- Memory development (phát triển trí nhớ)\n- Language development (phát triển ngôn ngữ)\n- Emotional development (phát triển cảm xúc)\n- [Your own ideas]\n\nFollow-up questions:\n1. Should music be a compulsory subject or an optional subject at school? Why?\n2. Do you think learning a musical instrument helps children in other academic subjects?\n3. How can schools make music classes more engaging for students?",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-speaking-part3-3",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
+    "title": "Part 3 - Topic 3: The Importance of Music in Schools",
+    "content": "Topic: The importance of music education in schools\nSuggestions:\n- Memory development (phát triển trí nhớ)\n- Language development (phát triển ngôn ngữ)\n- Emotional development (phát triển cảm xúc)\n- [Your own ideas]\n\nFollow-up questions:\n1. Should music be a compulsory subject or an optional subject at school? Why?\n2. Do you think learning a musical instrument helps children in other academic subjects?\n3. How can schools make music classes more engaging for students?",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "education",
+      "coreTopic": "the importance of music in schools",
+      "mindmapPoints": [
+        {
+          "cue": "Memory development",
+          "wordForm": "N",
+          "sentence": "Learning music plays an essential role in students' memory development.",
+          "expand": "because memorizing song lyrics, rhythms, and musical notes allows children's brains to exercise creatively and improves long-term focus",
+          "impact": "good for remembering lessons across all school subjects"
+        },
+        {
+          "cue": "Language development",
+          "wordForm": "N",
+          "sentence": "Music classes strongly support children's language development.",
+          "expand": "For example, singing English or Vietnamese songs helps kids hear clear pronunciation, learn richer vocabulary, and speak with natural rhythm",
+          "impact": "beneficial to reading, listening, and communication skills"
+        },
+        {
+          "cue": "Emotional development",
+          "wordForm": "N",
+          "sentence": "Music contributes greatly to students' emotional development and mental health.",
+          "expand": "This is because gentle melodies and meaningful lyrics help young learners relieve study stress, express feelings openly, and feel calmer and happier",
+          "impact": "positive effects on confidence, empathy, and inner peace"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Should music be a compulsory subject or an optional subject at school? Why?",
+          "formula": "do you think",
+          "answer": "I think music should be compulsory in primary school and optional in high school.",
+          "reason": "Young kids benefit hugely from early rhythm and stress-free creativity, while older students facing heavy university entrance exams should choose subjects matching their career goals.",
+          "example": "High schools can still offer fun afternoon guitar or choir clubs for students who love music."
+        },
+        {
+          "q": "Do you think learning a musical instrument helps children in other academic subjects?",
+          "formula": "do you think",
+          "answer": "Yes, I strongly think playing an instrument improves performance in math, reading, and time management.",
+          "reason": "Practicing guitar or piano for thirty minutes daily builds patience, concentration, and strong self-discipline that carry directly into homework.",
+          "example": "My cousin who learned piano since age eight always plans her study timetable neatly and gets top grades in math."
+        },
+        {
+          "q": "How can schools make music classes more engaging for students?",
+          "formula": "should/how",
+          "answer": "I think both teachers and schools have a role to play.",
+          "reason": "On a personal level, teachers should mix modern pop songs with folk music and encourage group singing instead of dry music theory. At the same time, schools can invest in basic instruments like guitars and keyboards and host fun annual talent shows.",
+          "example": "Letting students form small bands to perform at school festivals makes everyone excited for music class."
+        }
+      ],
+      "reusedVocab": [
+        "Learning guitar allows your brain to exercise creatively. Playing instruments improves focus and memory",
+        "plays an essential role in",
+        "can relieve stress",
+        "soft, gentle, soothing melody",
+        "convey meaningful/inspiring/touching message",
+        "I think both individuals and schools have a role to play"
+      ],
+      "extraVocab": [
+        "[+] musical notes",
+        "[+] choir clubs",
+        "[+] dry music theory"
+      ]
+    }
+  },
+  {
+    "STT": "13",
+    "Mã câu hỏi": "hanu12-speaking-part1-7",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 09/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Topic 7: Jobs & Career Choices",
+    "Nội dung chi tiết": "1. What job do you find easy and what job do you find difficult? Why?\n2. What job would you like to do in the future?\n3. What jobs do young people in your city usually do?",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-speaking-part1-7",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HANU 09/12/2026 (Ca 2)",
+    "title": "Topic 7: Jobs & Career Choices",
+    "content": "1. What job do you find easy and what job do you find difficult? Why?\n2. What job would you like to do in the future?\n3. What jobs do young people in your city usually do?",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Jobs and Work",
+      "reusedSource": "Cụm đa năng (#2, #4, #8) + Chunk Part 3 #7 (Hard work) + Câu luận điểm #1",
+      "questions": [
+        {
+          "q": "What job do you find easy and what job do you find difficult? Why?",
+          "pillar": "Knowledge",
+          "answer": "I think simple routine jobs like basic data entry are easier to learn, whereas being a doctor or surgeon is extremely difficult.",
+          "reason": "Doctors have to study for many years, work long night shifts under heavy pressure, and take responsibility for saving human lives every day.",
+          "example": "Even though being a doctor is very stressful, I deeply respect them for making such a huge contribution to public health."
+        },
+        {
+          "q": "What job would you like to do in the future?",
+          "pillar": "Knowledge",
+          "answer": "In the future, I would like to work as a software developer or digital marketing specialist at an international company.",
+          "reason": "This career lets me make the most of modern technology, earn a stable income to improve my living standard, and keep learning new skills every day.",
+          "example": "Right now, I am studying hard for my English B2 certificate and joining practical workshops to prepare for my dream job."
+        },
+        {
+          "q": "What jobs do young people in your city usually do?",
+          "pillar": "Social",
+          "answer": "In my city, many young people work in IT, digital marketing, banking, teaching English, or online e-commerce and freelancing.",
+          "reason": "Big cities have booming technology and service industries that offer flexible working environments and fast career growth for energetic graduates.",
+          "example": "Many university students also start with part-time jobs at coffee shops or as online tutors to earn pocket money and gain experience."
+        }
+      ],
+      "reusedVocab": [
+        "make a contribution to",
+        "make the most of new technology to improve productivity",
+        "improve people's living standard",
+        "gain real working experience",
+        "feel energetic"
+      ],
+      "extraVocab": [
+        "[+] data entry",
+        "[+] night shifts",
+        "[+] digital marketing"
+      ]
+    }
+  },
+  {
+    "STT": "14",
+    "Mã câu hỏi": "hanu12-speaking-part2-4",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 09/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Part 2 - Situation 4: Helping a Friend Improve Their English Speaking Skills",
+    "Nội dung chi tiết": "Situation: Your friend wants to improve their English speaking skills and asks for your advice on the best way to practice. There are three options:\n- Joining an English speaking course at a center (tham gia khóa học tại trung tâm)\n- Practicing with foreign friends (luyện tập với bạn nước ngoài)\n- Joining an English speaking club (tham gia câu lạc bộ tiếng Anh)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-speaking-part2-4",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HANU 09/12/2026 (Ca 2)",
+    "title": "Part 2 - Situation 4: Helping a Friend Improve Their English Speaking Skills",
+    "content": "Situation: Your friend wants to improve their English speaking skills and asks for your advice on the best way to practice. There are three options:\n- Joining an English speaking course at a center (tham gia khóa học tại trung tâm)\n- Practicing with foreign friends (luyện tập với bạn nước ngoài)\n- Joining an English speaking club (tham gia câu lạc bộ tiếng Anh)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My friend wants to improve their English speaking skills and needs to choose among three options: joining a course at a center, practicing with foreign friends, or joining an English speaking club.",
+      "chosen": {
+        "option": "Joining an English speaking club",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable because a local or university English club is free or super affordable, easy to join right away, and lets my friend chat comfortably without exam pressure.",
+        "khen2Pillar": "Social",
+        "khen2ARE": {
+          "answer": "Joining an English club is great for my friend's social network and builds real speaking confidence through fun weekly discussions.",
+          "reason": "In a friendly club, my friend can meet like-minded learners who share the same goal, discuss interesting real-life topics, and practice speaking regularly without feeling embarrassed about small grammar mistakes.",
+          "example": "When I joined my university English club last year, playing debate games every Sunday morning helped me speak much more fluently in just three months."
+        },
+        "khen3Code": "KHEN-4",
+        "khen3Text": "Finally, it is an inspiring, supportive environment where my friend can make new friends, enjoy learning, and feel fully confident speaking English."
+      },
+      "rejected": [
+        {
+          "option": "Joining an English speaking course at a center",
+          "cheCode": "CHÊ-3",
+          "reason": "Good speaking courses at language centers often charge high tuition fees that can burden a student's budget, and crowded classes sometimes give each learner very few minutes to talk."
+        },
+        {
+          "option": "Practicing with foreign friends",
+          "cheCode": "CUSTOM",
+          "reason": "It is not easy to find reliable foreign friends who have free time every week, and shy beginners may feel nervous talking one-on-one with native speakers who speak very fast."
+        }
+      ],
+      "reusedVocab": [
+        "super easy to start right away",
+        "good for my social network",
+        "meet like-minded people who have a lot of things in common with me",
+        "an inspiring learning environment",
+        "high tuition fees",
+        "classes are often too crowded"
+      ],
+      "extraVocab": [
+        "[+] debate games",
+        "[+] one-on-one",
+        "[+] speak fluently"
+      ]
+    }
+  },
+  {
+    "STT": "15",
+    "Mã câu hỏi": "hanu12-speaking-part3-4",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HANU 09/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Part 3 - Topic 4: Benefits of Keeping Pets",
+    "Nội dung chi tiết": "Topic: Benefits of keeping pets\nSuggestions:\n- Relieving stress and loneliness (giảm căng thẳng và cô đơn)\n- Encouraging physical exercise (khuyến khích vận động thể chất)\n- Teaching responsibility and empathy (dạy tính trách nhiệm và lòng yêu thương)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the disadvantages or challenges of keeping a pet in a big city?\n2. Do you think children should grow up with a household pet? Why?\n3. What responsibilities should pet owners have in public places?",
+    "Mã trường": "HANU",
+    "Đợt thi": "12/2026",
+    "id": "hanu12-speaking-part3-4",
+    "skill": "speaking",
+    "school": "HANU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế HANU 09/12/2026 (Ca 2)",
+    "title": "Part 3 - Topic 4: Benefits of Keeping Pets",
+    "content": "Topic: Benefits of keeping pets\nSuggestions:\n- Relieving stress and loneliness (giảm căng thẳng và cô đơn)\n- Encouraging physical exercise (khuyến khích vận động thể chất)\n- Teaching responsibility and empathy (dạy tính trách nhiệm và lòng yêu thương)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the disadvantages or challenges of keeping a pet in a big city?\n2. Do you think children should grow up with a household pet? Why?\n3. What responsibilities should pet owners have in public places?",
+    "isNew": true,
+    "addedAt": "2026-12-10T17:10:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "health",
+      "coreTopic": "the benefits of keeping pets",
+      "mindmapPoints": [
+        {
+          "cue": "Relieving stress and loneliness",
+          "wordForm": "V",
+          "sentence": "Keeping a household pet brings warm companionship and helps relieve daily stress.",
+          "expand": "because playing with a friendly dog or cat after a day of hard work makes owners feel loved, peaceful, and much less lonely—especially for elderly people",
+          "impact": "has a positive effect on mental health and happiness"
+        },
+        {
+          "cue": "Encouraging physical exercise",
+          "wordForm": "V",
+          "sentence": "Owning a pet encourages people to exercise regularly outdoors.",
+          "expand": "For example, walking a dog in the local park every morning helps owners keep fit, breathe fresh air, and meet friendly neighbors",
+          "impact": "beneficial to physical fitness and social life"
+        },
+        {
+          "cue": "Teaching responsibility and empathy",
+          "wordForm": "V",
+          "sentence": "Taking care of an animal teaches children responsibility and kindness.",
+          "expand": "This is because feeding, bathing, and looking after a pet every day helps young people build daily discipline and care deeply about other living creatures",
+          "impact": "positive effects on character and personal maturity"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are the disadvantages or challenges of keeping a pet in a big city?",
+          "formula": "what",
+          "answer": "There are some clear challenges, such as high vet and food costs, small apartment spaces, and barking noise.",
+          "reason": "Many city apartments ban pets, and busy workers may not have enough time to walk or clean up after their animals properly.",
+          "example": "If a dog falls sick, paying for animal hospital bills can cost a great deal of money."
+        },
+        {
+          "q": "Do you think children should grow up with a household pet? Why?",
+          "formula": "do you think",
+          "answer": "Yes, I think growing up with a gentle pet is wonderful for children as long as parents supervise them.",
+          "reason": "Kids spend more time playing actively with their pet instead of staring at smartphone screens, and they naturally learn empathy and daily responsibility.",
+          "example": "My little cousin feeds his family's puppy every morning before school and feels super proud of his job."
+        },
+        {
+          "q": "What responsibilities should pet owners have in public places?",
+          "formula": "should/how",
+          "answer": "I think pet owners must follow strict public rules to respect everyone around them.",
+          "reason": "Owners should always use a leash, put muzzles on large dogs, vaccinate their pets regularly, and clean up after their animals in public parks and streets.",
+          "example": "Carrying small waste bags when walking a dog keeps shared sidewalks clean and prevents conflicts with neighbors."
+        }
+      ],
+      "reusedVocab": [
+        "Keeping a household pet brings warm companionship every day provided that owners clean up after their animals in public areas",
+        "can relieve stress",
+        "keep fit and stay healthy",
+        "respecting public rules and keeping shared spaces clean",
+        "costs a great deal of money"
+      ],
+      "extraVocab": [
+        "[+] use a leash",
+        "[+] vaccinate pets",
+        "[+] vet bills"
+      ]
+    }
   }
 ]
+
