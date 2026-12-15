@@ -65,8 +65,8 @@ export interface TrendFilterState {
   includeSeptBaseline: boolean;
   hubFilter: string; // 'all' or specific hubId
   /**
-   * 'combined-latest' (default when >=3 batches): combines the 2 newest batches (e.g. 11+12/2026) vs preceding batch (10/2026).
-   * 'latest-only': compares only the newest batch (12/2026) vs previous batch (11/2026).
+   * 'latest-only' (default): compares only the newest batch (e.g. 12/2026) vs all prior batches (or vs preceding batch when includeSeptBaseline is false).
+   * 'combined-latest': combines the 2 newest batches (e.g. 11+12/2026) vs preceding batch (10/2026).
    */
   comparisonMode?: TrendComparisonMode;
 }
@@ -401,8 +401,7 @@ export function computeTrendReport(
 ): TrendReport {
   const sortedBatches = sortBatchesChronologically(batchesRaw);
   const effectiveMode: TrendComparisonMode =
-    filters.comparisonMode ||
-    (sortedBatches.length >= 3 ? 'combined-latest' : 'latest-only');
+    filters.comparisonMode || 'latest-only';
 
   let latestBatches: string[];
   let priorBatches: string[];

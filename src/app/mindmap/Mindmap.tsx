@@ -1359,7 +1359,7 @@ export default function Mindmap() {
       trendsDataset.subtopics,
       trendsDataset.batches,
       trendsDataset.latestExamDate,
-      { skill: 'all', school: 'all', includeSeptBaseline: false, hubFilter: 'all' }
+      { skill: 'all', school: 'all', includeSeptBaseline: true, hubFilter: 'all', comparisonMode: 'latest-only' }
     );
     return {
       subtopicMap: report.subtopicMap,

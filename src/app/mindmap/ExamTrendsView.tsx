@@ -144,12 +144,12 @@ export function ExamTrendsView({
   const [filters, setFilters] = useState<TrendFilterState>(() => ({
     skill: initialTargetSub?.hubId === 'letters' ? 'writing-task1' : 'all',
     school: 'all',
-    includeSeptBaseline: false,
+    includeSeptBaseline: true,
     hubFilter:
       initialTargetSub && initialTargetSub.hubId !== 'letters'
         ? initialTargetSub.hubId
         : 'all',
-    comparisonMode: 'combined-latest',
+    comparisonMode: 'latest-only',
   }));
   const [rankingTab, setRankingTab] = useState<RankingTab>(() =>
     initialFocusSubtopicId ? 'all' : 'multi-school'
@@ -358,26 +358,9 @@ export function ExamTrendsView({
               </select>
             </div>
 
-            {/* Chọn chế độ so sánh đợt (Mặc định gộp 2 đợt cuối vs đợt trước để đủ mẫu liên trường) */}
+            {/* Chọn chế độ so sánh đợt (Mặc định tách riêng đợt mới nhất 12/2026 vs các tháng còn lại) */}
             {canCombineLatest && (
               <div className="flex items-center rounded-xs border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 p-0.5">
-                <button
-                  type="button"
-                  onClick={() =>
-                    setFilters((prev) => ({
-                      ...prev,
-                      comparisonMode: 'combined-latest',
-                    }))
-                  }
-                  title={`Gộp đợt ${prevBatch} + ${newestBatch} làm kỳ hiện tại so với ${prev2Batch} để đủ mẫu liên trường`}
-                  className={`h-6 rounded-2xs px-2 text-[11px] font-bold transition cursor-pointer ${
-                    activeComparisonMode === 'combined-latest'
-                      ? 'bg-[#245b86] text-white shadow-2xs'
-                      : 'text-slate-600 dark:text-slate-300 hover:text-foreground'
-                  }`}
-                >
-                  Gộp {prevBatch.split('/')[0]}+{newestBatch.split('/')[0]} vs {prev2Batch.split('/')[0]}
-                </button>
                 <button
                   type="button"
                   onClick={() =>
@@ -386,19 +369,36 @@ export function ExamTrendsView({
                       comparisonMode: 'latest-only',
                     }))
                   }
-                  title={`So riêng đợt mới nhất (${newestBatch}) với đợt liền trước (${prevBatch})`}
+                  title={`Tách riêng đợt mới nhất (${newestBatch}) so với các đợt trước (${filters.includeSeptBaseline ? 'tất cả các tháng còn lại' : prevBatch})`}
                   className={`h-6 rounded-2xs px-2 text-[11px] font-bold transition cursor-pointer ${
                     activeComparisonMode === 'latest-only'
                       ? 'bg-[#245b86] text-white shadow-2xs'
                       : 'text-slate-600 dark:text-slate-300 hover:text-foreground'
                   }`}
                 >
-                  Riêng {newestBatch.split('/')[0]} vs {prevBatch.split('/')[0]}
+                  Riêng {newestBatch.split('/')[0]} vs {filters.includeSeptBaseline ? 'các tháng trước' : prevBatch.split('/')[0]}
+                </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setFilters((prev) => ({
+                      ...prev,
+                      comparisonMode: 'combined-latest',
+                    }))
+                  }
+                  title={`Gộp đợt ${prevBatch} + ${newestBatch} làm kỳ hiện tại so với ${prev2Batch}`}
+                  className={`h-6 rounded-2xs px-2 text-[11px] font-bold transition cursor-pointer ${
+                    activeComparisonMode === 'combined-latest'
+                      ? 'bg-[#245b86] text-white shadow-2xs'
+                      : 'text-slate-600 dark:text-slate-300 hover:text-foreground'
+                  }`}
+                >
+                  Gộp {prevBatch.split('/')[0]}+{newestBatch.split('/')[0]} vs {prev2Batch.split('/')[0]}
                 </button>
               </div>
             )}
 
-            {/* Công tắc tách/gộp các đợt nền cũ (vd 02/2026 + 09/2026) */}
+            {/* Công tắc tách/gộp các đợt nền cũ */}
             {report.olderBaselineBatches.length > 0 && (
               <button
                 type="button"
@@ -408,7 +408,7 @@ export function ExamTrendsView({
                     includeSeptBaseline: !prev.includeSeptBaseline,
                   }))
                 }
-                title={`Mặc định chỉ lấy đợt ${report.baselineDefaultBatch} làm kỳ nền. Bật nút này để gộp thêm các đợt cũ (${report.olderBaselineBatches.join(', ')}).`}
+                title={`Đang ${filters.includeSeptBaseline ? `so với tất cả các đợt trước (${report.baselineLabel})` : `chỉ so với đợt liền trước (${report.baselineDefaultBatch})`}. Nhấn để chuyển đổi.`}
                 className={`flex h-7 items-center gap-1.5 rounded-xs border px-2.5 text-xs font-semibold transition cursor-pointer ${
                   filters.includeSeptBaseline
                     ? 'border-amber-300 bg-amber-50 text-amber-900 dark:border-amber-700 dark:bg-amber-950/60 dark:text-amber-200'
@@ -419,7 +419,7 @@ export function ExamTrendsView({
                 <span>
                   Kỳ nền:{' '}
                   {filters.includeSeptBaseline
-                    ? `Gộp ${report.baselineLabel}`
+                    ? `Các tháng trước (${report.baselineLabel})`
                     : `Chỉ ${report.baselineDefaultBatch}`}
                 </span>
               </button>
