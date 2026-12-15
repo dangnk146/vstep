@@ -267,5 +267,213 @@
         "[+] local customs"
       ]
     }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "dtu12-speaking-part1-3",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTU 05/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 1: School Subjects",
+    "Nội dung chi tiết": "1. What was your favorite subject at school? Why?\n2. Are there any subjects you found difficult?\n3. Do you think learning practical skills is more important than school subjects?",
+    "Mã trường": "DTU",
+    "Đợt thi": "12/2026",
+    "id": "dtu12-speaking-part1-3",
+    "skill": "speaking",
+    "school": "DTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế DTU 05/12/2026 (Sáng)",
+    "title": "Topic 1: School Subjects",
+    "content": "1. What was your favorite subject at school? Why?\n2. Are there any subjects you found difficult?\n3. Do you think learning practical skills is more important than school subjects?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "School Subjects",
+      "reusedSource": "Trục Knowledge & Mental health + Cụm đa năng (#4, #14)",
+      "questions": [
+        {
+          "q": "What was your favorite subject at school? Why?",
+          "pillar": "Knowledge",
+          "answer": "Of course, my favorite subject at school was English, and I also really enjoyed Literature.",
+          "reason": "Learning English helps me broaden my horizons, read interesting articles online, and opens better job opportunities with higher income in the future.",
+          "example": "Back in high school, I always joined my teacher's speaking club on Friday afternoons to practice with classmates."
+        },
+        {
+          "q": "Are there any subjects you found difficult?",
+          "pillar": "Mental health",
+          "answer": "Honestly, I found Physics and Chemistry quite hard to learn.",
+          "reason": "There were too many long formulas to remember, and when I fell behind, I easily felt stressed and tired before exams.",
+          "example": "Whenever a big test came up, I had to ask my close friend to explain the exercises step by step at the library."
+        },
+        {
+          "q": "Do you think learning practical skills is more important than school subjects?",
+          "pillar": "Knowledge",
+          "answer": "I think both are necessary, though practical skills play a very important role after graduation.",
+          "reason": "School subjects give us basic knowledge, while communication, teamwork, and computer skills help us adjust and adapt to the real working environment.",
+          "example": "Many fresh graduates struggle at work because school lessons focus too much on theory instead of real life practice."
+        }
+      ],
+      "reusedVocab": [
+        "broaden my horizons",
+        "opens better job opportunities with higher income",
+        "feel stressed and tired",
+        "adjust and adapt to the social environment",
+        "focus too much on theory"
+      ],
+      "extraVocab": [
+        "[+] long formulas",
+        "[+] speaking club",
+        "[+] step by step"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "dtu12-speaking-part2-2",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTU 05/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 2 - Situation 2: Choosing How to Look After Your Sister's Child While She Travels",
+    "Nội dung chi tiết": "Situation: Your sister has to go on a trip and asks you to babysit her young child. You are deciding how to spend time with your nephew/niece among three options:\n- Taking the child out to play (đưa cháu đi chơi bên ngoài)\n- Letting the child play by himself/herself at home (để cháu tự chơi ở nhà)\n- Organizing educational activities for the child (tổ chức các hoạt động giáo dục cho cháu)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "DTU",
+    "Đợt thi": "12/2026",
+    "id": "dtu12-speaking-part2-2",
+    "skill": "speaking",
+    "school": "DTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế DTU 05/12/2026 (Sáng)",
+    "title": "Part 2 - Situation 2: Choosing How to Look After Your Sister's Child While She Travels",
+    "content": "Situation: Your sister has to go on a trip and asks you to babysit her young child. You are deciding how to spend time with your nephew/niece among three options:\n- Taking the child out to play (đưa cháu đi chơi bên ngoài)\n- Letting the child play by himself/herself at home (để cháu tự chơi ở nhà)\n- Organizing educational activities for the child (tổ chức các hoạt động giáo dục cho cháu)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My sister asks me to take care of her young child while she goes travelling, and I need to choose between taking the child out, letting the child play alone, or organizing educational activities.",
+      "chosen": {
+        "option": "Organizing educational activities for the child",
+        "khen1Code": "KHEN-0",
+        "khen1Text": "In the first place, it is convenient and suitable because simple educational games like drawing, reading picture books, or building blocks are super easy to start right away at home without any complicated preparation.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Doing fun educational activities at home allows my nephew/niece to exercise their brain while staying completely safe indoors.",
+          "reason": "Young children learn best through creative play; reading stories or solving simple puzzles helps them gain knowledge, stay away from smartphone screens, and bond closely with me.",
+          "example": "Last weekend, I taught my little cousin to paint animals and read a short English picture book, and he laughed happily for two hours without asking for an iPad."
+        },
+        "khen3Code": "KHEN-0",
+        "khen3Text": "Finally, it is great for reducing my mental worry as a babysitter. Everything stays strictly under my control at home, so both my sister and I can feel safe and relaxed."
+      },
+      "rejected": [
+        {
+          "option": "Taking the child out to play",
+          "cheCode": "CUSTOM",
+          "reason": "Taking a young child to crowded places alone can be tiring and risky; children run around quickly, and bad weather or heavy traffic outside makes it hard to keep them safe."
+        },
+        {
+          "option": "Letting the child play by himself/herself at home",
+          "cheCode": "DEFAULT",
+          "reason": "Leaving a young child alone is unsafe and boring; without proper guidance, children often spend hours watching TV or smartphones, which hurts their eyes and makes them feel lonely."
+        }
+      ],
+      "reusedVocab": [
+        "allow their brain to exercise",
+        "gain knowledge",
+        "build a strong sense of belonging",
+        "lack proper guidance",
+        "stays strictly under our control",
+        "limiting daily screen time"
+      ],
+      "extraVocab": [
+        "[+] picture books",
+        "[+] building blocks",
+        "[+] babysitter"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "dtu12-speaking-part3-2",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTU 05/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 3 - Topic 2: Benefits of Hiring a Housekeeper",
+    "Nội dung chi tiết": "Topic: Benefits of hiring a housekeeper\nSuggestions:\n- Saving time (tiết kiệm thời gian)\n- Reducing stress and tiredness (giảm căng thẳng và mệt mỏi)\n- Keeping the house clean and organized (giữ nhà cửa sạch sẽ, gọn gàng)\n- [Your own ideas]\n\nFollow-up questions:\n1. What factors should a family consider before hiring a housekeeper?\n2. Do you think family members should still share housework even if they have a housekeeper?\n3. How can families build a good relationship with their housekeeper?",
+    "Mã trường": "DTU",
+    "Đợt thi": "12/2026",
+    "id": "dtu12-speaking-part3-2",
+    "skill": "speaking",
+    "school": "DTU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế DTU 05/12/2026 (Sáng)",
+    "title": "Part 3 - Topic 2: Benefits of Hiring a Housekeeper",
+    "content": "Topic: Benefits of hiring a housekeeper\nSuggestions:\n- Saving time (tiết kiệm thời gian)\n- Reducing stress and tiredness (giảm căng thẳng và mệt mỏi)\n- Keeping the house clean and organized (giữ nhà cửa sạch sẽ, gọn gàng)\n- [Your own ideas]\n\nFollow-up questions:\n1. What factors should a family consider before hiring a housekeeper?\n2. Do you think family members should still share housework even if they have a housekeeper?\n3. How can families build a good relationship with their housekeeper?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "hiring a housekeeper for busy families",
+      "mindmapPoints": [
+        {
+          "cue": "Saving time",
+          "wordForm": "V",
+          "sentence": "Hiring a housekeeper helps busy families save a lot of time.",
+          "expand": "because modern workers have tight work schedules and spend hours commuting, so paying someone to clean and cook lets them focus on work and spend quality time with children",
+          "impact": "good for reaching a healthy balance between work and family time"
+        },
+        {
+          "cue": "Reducing stress and tiredness",
+          "wordForm": "V",
+          "sentence": "Having a housekeeper helps people relieve stress and reduce fatigue.",
+          "expand": "For example, after an eight-hour workday, parents can come home, put their feet up, and rest instead of washing piles of dishes or mopping floors late at night",
+          "impact": "beneficial to mental health and family happiness"
+        },
+        {
+          "cue": "Keeping the house clean and organized",
+          "wordForm": "V",
+          "sentence": "A professional housekeeper keeps the living space clean and comfortable.",
+          "expand": "This is because they do daily chores carefully, wash clothes neatly, and clean the kitchen properly, which prevents dust and common illnesses",
+          "impact": "positive effects on physical health for the whole family"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What factors should a family consider before hiring a housekeeper?",
+          "formula": "what",
+          "answer": "There are some important factors to consider, such as honesty, clear salary, and working experience.",
+          "reason": "Since a housekeeper enters your private home every day, families must check personal IDs and trusted references to stay on the safe side, while making sure the wage fits their monthly budget.",
+          "example": "When my aunt hired a part-time cleaner, she chose an experienced person recommended by a neighbor and agreed clearly on the hourly pay."
+        },
+        {
+          "q": "Do you think family members should still share housework even if they have a housekeeper?",
+          "formula": "do you think",
+          "answer": "Yes, I think children and parents should still do simple daily chores themselves.",
+          "reason": "Sharing small tasks like tidying bedrooms or washing your own cup teaches children practical life skills and prevents them from becoming lazy or dependent.",
+          "example": "Even in families with a cleaner, kids can still water the plants and make their own beds every morning."
+        },
+        {
+          "q": "How can families build a good relationship with their housekeeper?",
+          "formula": "should/how",
+          "answer": "I think both the family and the housekeeper should treat each other with respect and clear communication.",
+          "reason": "On a personal level, family members should speak politely, appreciate the housekeeper's hard work, and pay salaries on time. At the same time, clear rules about daily tasks and rest days avoid misunderstandings.",
+          "example": "Giving a small bonus or gift during the Tet holiday makes the housekeeper feel respected and happy to stay long term."
+        }
+      ],
+      "reusedVocab": [
+        "reach a healthy balance between work and family time",
+        "can relieve stress and reduce fatigue",
+        "put my feet up",
+        "prevents common illnesses",
+        "stay on the safe side",
+        "fit comfortably within my budget",
+        "teaches children practical life skills"
+      ],
+      "extraVocab": [
+        "[+] trusted references",
+        "[+] hourly pay",
+        "[+] daily chores"
+      ]
+    }
   }
 ]

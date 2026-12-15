@@ -1,0 +1,257 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "phenikaa12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế PHENIKAA 13/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 1.1: Informal Email Advising a Friend on Preparing for a Gap Year",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend who is planning to take a gap year before university. Read part of the email:\n\n\"I am thinking about taking a gap year before starting university. What should I prepare before going on my gap year? How can I manage my time effectively during the year? Also, what preparations should I make before returning to school?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "PHENIKAA",
+    "Đợt thi": "12/2026",
+    "id": "phenikaa12-writing-task1-1",
+    "skill": "writing",
+    "school": "PHENIKAA",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế PHENIKAA 13/12/2026 (Sáng)",
+    "title": "Task 1.1: Informal Email Advising a Friend on Preparing for a Gap Year",
+    "content": "You have received an email from your English-speaking friend who is planning to take a gap year before university. Read part of the email:\n\n\"I am thinking about taking a gap year before starting university. What should I prepare before going on my gap year? How can I manage my time effectively during the year? Also, what preparations should I make before returning to school?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Give Advice on Gap Year Preparations + Time Management + Returning to School",
+      "opening": {
+        "template": "Informal",
+        "fill": "helpful preparations and time management tips for your gap year"
+      },
+      "body": [
+        {
+          "requirement": "What to prepare before going on a gap year",
+          "frame": "A. Câu dẫn cảm xúc + G. Provide Instruction / Suggestion",
+          "answer": "I'm happy to hear about your exciting plan! Before you start, I believe you should set clear goals, save a clear budget, and inform your university properly.",
+          "reason": "Planning money and official school paperwork early helps you stay on the safe side and avoid unnecessary trouble.",
+          "example": "You can also research safe part-time jobs or volunteer programs that fit comfortably within your budget."
+        },
+        {
+          "requirement": "How to manage time during the gap year",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "During the year, why don't you create a weekly timetable that balances working, travelling, and resting?",
+          "reason": "Breaking big plans into small monthly steps stops you from wasting time or feeling bored without a school schedule.",
+          "example": "For example, spend the first six months working to gain experience and the next few months volunteering or travelling."
+        },
+        {
+          "requirement": "What to prepare before returning to school",
+          "frame": "G. Provide Instruction / Suggestion + H. Provide Opinion",
+          "answer": "About one month before returning to university, I think you should review basic study skills, confirm your class registration, and reset your daily sleep routine.",
+          "reason": "Getting back into reading and an early schedule will help you adjust quickly and focus well from day one.",
+          "example": "Reviewing key textbooks for 30 minutes a day makes the return to class much smoother."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your gap year plan"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "stay on the safe side and think things through calmly to avoid unnecessary trouble",
+        "fit comfortably within my budget",
+        "Creating a daily study timetable",
+        "Break large tasks into small daily steps",
+        "adjust and adapt to the social environment"
+      ],
+      "extraVocab": [
+        "[+] school paperwork",
+        "[+] class registration",
+        "[+] sleep routine"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "phenikaa12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế PHENIKAA 13/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 2.1: Discussing Factors That Influence Job Satisfaction",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Today, job satisfaction is considered one of the most important things in a person's working life, yet people have different opinions about what truly makes a job satisfying.\"\n\nWrite an essay to an educated reader discussing the main factors that contribute to job satisfaction. Support your arguments with specific reasons and examples.",
+    "Mã trường": "PHENIKAA",
+    "Đợt thi": "12/2026",
+    "id": "phenikaa12-writing-task2-1",
+    "skill": "writing",
+    "school": "PHENIKAA",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế PHENIKAA 13/12/2026 (Sáng)",
+    "title": "Task 2.1: Discussing Factors That Influence Job Satisfaction",
+    "content": "Read the following statement:\n\n\"Today, job satisfaction is considered one of the most important things in a person's working life, yet people have different opinions about what truly makes a job satisfying.\"\n\nWrite an essay to an educated reader discussing the main factors that contribute to job satisfaction. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Agree or Disagree",
+      "reusedSource": "Dạng 2 + Mini-essay #4 (Workplace Stress & Burnout) + Luận điểm #1 (Passion)",
+      "intro": {
+        "debai": "job satisfaction in modern working life",
+        "ld1": "competitive salary and personal passion",
+        "ld2": "supportive management and healthy work-life balance"
+      },
+      "body1": {
+        "focus": "Thu nhập & Đam mê: Lương đủ sống giúp ổn định cuộc sống + công việc đúng sở thích giúp làm lâu dài",
+        "frame": "Mở: First and foremost, people should recognize that fair income and doing work you enjoy are key drivers of job satisfaction | Ruột ĐOẠN 1 | Chốt: Clearly, salary and passion provide strong motivation every day.",
+        "point": "A very important point to consider is that a good salary helps employees improve their living standard and afford housing, food, and healthcare for their families. This means that even an interesting job cannot keep workers happy for long if they worry about unpaid bills. Another point I would like to make is that doing meaningful work aligned with your interest makes every workday enjoyable. This is because of the fact that employees who follow their true passion stay creative and eager to learn new skills.",
+        "example": "For instance, my brother used to hate his boring office job even though the pay was acceptable. Therefore, he decided to switch to graphic design, a field he truly loved. As a result, he finally felt happy and energetic at work."
+      },
+      "body2": {
+        "focus": "Môi trường & Cân bằng: Đồng nghiệp/sếp thân thiện giảm burnout + thời gian linh hoạt cho gia đình",
+        "frame": "Mở: Secondly, there are further arguments in support of the idea that workplace culture and work-life balance are equally important | Ruột ĐOẠN 2 | Chốt: It is clear that a healthy environment keeps workers loyal and productive.",
+        "point": "In fact, respectful bosses and helpful teammates reduce daily stress and make the office feel welcoming. This happens because when managers overload staff with tight deadlines and force unpaid overtime, workers feel exhausted and quit quickly. In addition, flexible schedules let people reach a healthy balance between work and family time.",
+        "example": "For example, I once worked part-time at a friendly café where the manager listened to staff schedules. For this reason, everyone worked happily and gave great service to customers."
+      },
+      "conclusion": "In conclusion, true job satisfaction comes from a fair salary, personal interest in the job, a supportive team, and balanced working hours. Therefore, both employers and workers should value these factors to build happier careers.",
+      "reusedVocab": [
+        "improve people's living standard",
+        "follow your true passion",
+        "meet tight deadlines",
+        "work overtime",
+        "reach a healthy balance between work and family time",
+        "companies and employers"
+      ],
+      "extraVocab": [
+        "[+] unpaid bills",
+        "[+] workplace culture",
+        "[+] respectful bosses"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "phenikaa12-writing-task1-2",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế PHENIKAA 13/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 1.2: Informal Email About Preparing for a Birthday Party",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend asking about the birthday party you are organizing. Read part of the email:\n\n\"I heard you are preparing a special birthday party this weekend! Who is the party for, and where will it take place? What have you prepared for the food and activities? Also, is there anything I can bring or help you with?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "PHENIKAA",
+    "Đợt thi": "12/2026",
+    "id": "phenikaa12-writing-task1-2",
+    "skill": "writing",
+    "school": "PHENIKAA",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế PHENIKAA 13/12/2026 (Ca 2)",
+    "title": "Task 1.2: Informal Email About Preparing for a Birthday Party",
+    "content": "You have received an email from your English-speaking friend asking about the birthday party you are organizing. Read part of the email:\n\n\"I heard you are preparing a special birthday party this weekend! Who is the party for, and where will it take place? What have you prepared for the food and activities? Also, is there anything I can bring or help you with?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Party Details + Food & Activities Preparations + Request Small Help",
+      "opening": {
+        "template": "Informal",
+        "fill": "my preparations for the upcoming birthday party this weekend"
+      },
+      "body": [
+        {
+          "requirement": "Say who the party is for and where it will take place",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear that you are excited about the party! I would like to let you know that I am organizing a small surprise birthday party for my younger sister at my house this Saturday at 6:00 p.m.",
+          "reason": "Celebrating at home is cozy, fits comfortably within my budget, and lets everyone sit down and chat freely without any rush.",
+          "example": "We have invited about ten close friends and family members so the living room feels warm and lively."
+        },
+        {
+          "requirement": "Describe what you have prepared for food and activities",
+          "frame": "D. Provide Information",
+          "answer": "For the food, my mom and I have already ordered a fresh fruit birthday cake and planned to cook homemade fried spring rolls, grilled chicken, and salad.",
+          "reason": "Home-cooked meals are clean, delicious, and much healthier than fast food, and we will also play fun board games and sing karaoke to relieve stress and laugh together.",
+          "example": "I have also bought colorful balloons and warm fairy lights to decorate the dining area."
+        },
+        {
+          "requirement": "Say what your friend can bring or help with",
+          "frame": "B. Request",
+          "answer": "I have a small request about the party. Firstly, I would appreciate it if you could arrive thirty minutes early to help me set up the music speaker and hang the balloons.",
+          "reason": "Secondly, you do not need to buy anything expensive—just bring a bottle of fruit juice or your camera so we can take meaningful photos together.",
+          "example": "Your presence is the best gift, and I am sure my sister will feel over the moon to see you."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "the birthday party"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "fit comfortably within my budget",
+        "relieve stress",
+        "I would appreciate it if you could",
+        "take meaningful photos together",
+        "feel over the moon"
+      ],
+      "extraVocab": [
+        "[+] surprise birthday party",
+        "[+] fairy lights",
+        "[+] music speaker"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "phenikaa12-writing-task2-2",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế PHENIKAA 13/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 2.2: Causes and Effects of Climate Change",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Climate change has become one of the most serious environmental challenges facing our planet today, affecting both nature and human life.\"\n\nWrite an essay to an educated reader discussing the main causes and effects of climate change. Support your arguments with specific reasons and examples.",
+    "Mã trường": "PHENIKAA",
+    "Đợt thi": "12/2026",
+    "id": "phenikaa12-writing-task2-2",
+    "skill": "writing",
+    "school": "PHENIKAA",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế PHENIKAA 13/12/2026 (Ca 2)",
+    "title": "Task 2.2: Causes and Effects of Climate Change",
+    "content": "Read the following statement:\n\n\"Climate change has become one of the most serious environmental challenges facing our planet today, affecting both nature and human life.\"\n\nWrite an essay to an educated reader discussing the main causes and effects of climate change. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Effects",
+      "reusedSource": "Dạng 4 (Causes–Effects) + Ruột ĐOẠN 1 & ĐOẠN 2 (bản môi trường/vĩ mô) + Mini-essay #6 (Electric Vehicles) + Part 3 chunks (#16, #22) + Khung B",
+      "intro": {
+        "debai": "climate change",
+        "ld1": "burning fossil fuels, vehicle exhaust fumes, and cutting down forests",
+        "ld2": "extreme weather events, damage to farming, and serious health problems"
+      },
+      "body1": {
+        "focus": "Causes: Đốt nhiên liệu hóa thạch từ nhà máy & xe xăng + chặt phá rừng làm giảm hấp thụ CO2",
+        "frame": "Mở: First and foremost, there are several major causes leading to climate change | Ruột ĐOẠN 1 (bản môi trường/đô thị) | Chốt: Clearly, human industrial activities and weak environmental protection are the key causes of climate change.",
+        "point": "A very important point to consider is that factories and traditional gasoline vehicles release a huge amount of harmful exhaust fumes and carbon emissions every day. This means that burning fossil fuels traps heat in the atmosphere and directly drives global warming. Another point I would like to make is that cutting down large forests for wood and city expansion makes the problem much worse. This is because of the fact that green trees absorb CO2 and keep the air cool, so destroying forests speeds up rising temperatures.",
+        "example": "For instance, in many big cities today, millions of private motorbikes and cars crowd the streets while factories burn coal nonstop. As a result, urban air becomes hotter and more polluted every year."
+      },
+      "body2": {
+        "focus": "Effects: Thời tiết cực đoan (nắng nóng, bão lũ) phá hủy mùa màng & nhà cửa + ảnh hưởng trực tiếp sức khỏe con người",
+        "frame": "Mở: Secondly, there are many serious effects of this issue | Ruột ĐOẠN 2 (bản môi trường/vĩ mô) | Chốt: It is clear that these consequences cannot be overlooked.",
+        "point": "In fact, climate change causes more frequent extreme weather such as heavy floods, long droughts, and boiling-hot summers. This happens because when global temperatures rise, sea levels increase and storms become stronger, which destroys homes, roads, and farmland. In addition, hotter weather and polluted air directly harm human health and damage natural habitats for wildlife.",
+        "example": "For example, many coastal residents and farmers in Vietnam often face sudden floods and saltwater damaging their rice fields. If this issue is ignored, food prices will rise and millions of families will lose their livelihoods."
+      },
+      "conclusion": "In conclusion, climate change is closely linked to fossil fuel emissions and deforestation, and it leads to severe weather, economic damage, and health risks. Therefore, both citizens and local authorities need to take steady, practical actions—such as saving energy, using public transport or electric vehicles, and planting more trees—to reduce this problem in the long run.",
+      "reusedVocab": [
+        "traditional gasoline vehicles have released a huge amount of harmful exhaust fumes",
+        "carbon emissions",
+        "fossil fuels",
+        "global warming",
+        "absorb CO2",
+        "boiling-hot",
+        "damage natural habitats",
+        "should be involved in environmental protection",
+        "reducing plastic waste, saving energy, and using public transport"
+      ],
+      "extraVocab": [
+        "[+] extreme weather",
+        "[+] rising temperatures",
+        "[+] sea levels"
+      ]
+    }
+  }
+]
+

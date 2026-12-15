@@ -1,0 +1,1758 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "ufm12-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/2026",
+    "Tiêu đề đề bài": "Topic 1: Family",
+    "Nội dung chi tiết": "1. Do you have a large or small family? Tell me about them.\n2. What activities do you usually do together with your family?\n3. Why is family important to you?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part1-1",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 12/2026",
+    "title": "Topic 1: Family",
+    "content": "1. Do you have a large or small family? Tell me about them.\n2. What activities do you usually do together with your family?\n3. Why is family important to you?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Family",
+      "reusedSource": "Bộ đề 1 (Leisure Activities & Family — Câu #3, #4, #6)",
+      "questions": [
+        {
+          "q": "Do you have a large or small family? Tell me about them.",
+          "pillar": "Bộ đề gốc",
+          "answer": "I have a small nuclear family of four people: my parents, my younger sister, and me.",
+          "reason": "We have a lot of things in common and get on really well with each other, even though my sister and I used to have some sibling rivalry when we were kids.",
+          "example": "We live together in a cozy house in Ho Chi Minh City and always have dinner together at 7 p.m."
+        },
+        {
+          "q": "What activities do you usually do together with your family?",
+          "pillar": "Mental health",
+          "answer": "On weekends, we love cooking nice meals, watching comedy movies, or going on a picnic together.",
+          "reason": "Spending quality time together strengthens bonds within our family, makes us feel peaceful, and lets us openly share our daily thoughts and emotions.",
+          "example": "Last Sunday, my mom and I cooked hotpot while my dad and sister prepared fresh fruit."
+        },
+        {
+          "q": "Why is family important to you?",
+          "pillar": "Bộ đề gốc",
+          "answer": "My family means the world to me and plays an essential role in my life.",
+          "reason": "My parents love me unconditionally, teach me important life skills, and stay beside me whenever I face difficulties at school or work.",
+          "example": "Before my university entrance exam, my mom always encouraged me and cooked healthy meals for me."
+        }
+      ],
+      "reusedVocab": [
+        "get on well with each other",
+        "sibling rivalry",
+        "spend quality time with family",
+        "strengthen bonds within a family",
+        "love me unconditionally",
+        "teach me important values & life skills"
+      ],
+      "extraVocab": [
+        "[+] nuclear family",
+        "[+] hotpot",
+        "[+] entrance exam"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "ufm12-speaking-part1-2",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/2026",
+    "Tiêu đề đề bài": "Topic 2: Games You Want to Play",
+    "Nội dung chi tiết": "1. Do you like playing games in your free time? What kind?\n2. Is there a new game or sport you want to try in the future? Why?\n3. Do you prefer playing games alone or with friends?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part1-2",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 12/2026",
+    "title": "Topic 2: Games You Want to Play",
+    "content": "1. Do you like playing games in your free time? What kind?\n2. Is there a new game or sport you want to try in the future? Why?\n3. Do you prefer playing games alone or with friends?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Games You Want to Play",
+      "reusedSource": "Bộ đề 1 (Leisure #1, #2) + Cụm Part 3 (#8 Problem-solving)",
+      "questions": [
+        {
+          "q": "Do you like playing games in your free time? What kind?",
+          "pillar": "Mental health",
+          "answer": "Yes, I am keen on playing board games like chess and relaxing mobile puzzle games in my spare time.",
+          "reason": "Playing games helps me unwind, recharge my batteries after hard study hours, and allows my brain to exercise creatively.",
+          "example": "Every Saturday night, I play two or three quick chess matches with my younger brother at home."
+        },
+        {
+          "q": "Is there a new game or sport you want to try in the future? Why?",
+          "pillar": "Physical health",
+          "answer": "In the future, I really want to try playing pickleball or badminton with a local club.",
+          "reason": "Unlike sitting in front of a screen, active court games help me keep fit, improve teamwork, and meet like-minded people.",
+          "example": "Many of my classmates play pickleball after school, and it looks fun and easy to learn."
+        },
+        {
+          "q": "Do you prefer playing games alone or with friends?",
+          "pillar": "Social",
+          "answer": "I definitely prefer playing games with my close friends rather than playing alone.",
+          "reason": "Playing together brings lots of laughter, builds a strong sense of belonging, and helps us understand each other better through face-to-face interaction.",
+          "example": "At the weekend, my friends and I often meet at a board-game café to play Uno and chat."
+        }
+      ],
+      "reusedVocab": [
+        "keen on",
+        "recharge my batteries",
+        "allow their brain to exercise",
+        "keep fit",
+        "meet like-minded people",
+        "build a strong sense of belonging",
+        "face-to-face interaction"
+      ],
+      "extraVocab": [
+        "[+] board games",
+        "[+] puzzle games",
+        "[+] pickleball"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "ufm12-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/2026",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Choosing the Most Important Factor When Looking for a First Job",
+    "Nội dung chi tiết": "Situation: Your friend has just graduated from university and wants to find a job. He/She is considering which factor is the most important among three options:\n- High salary (lương cao)\n- Good working environment (môi trường làm việc tốt)\n- Flexible working hours (thời gian làm việc linh hoạt)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part2-1",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFM 12/2026",
+    "title": "Part 2 - Situation 1: Choosing the Most Important Factor When Looking for a First Job",
+    "content": "Situation: Your friend has just graduated from university and wants to find a job. He/She is considering which factor is the most important among three options:\n- High salary (lương cao)\n- Good working environment (môi trường làm việc tốt)\n- Flexible working hours (thời gian làm việc linh hoạt)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My friend has just graduated from university and wants to find a job, and needs to choose the most important factor among high salary, good working environment, or flexible working hours.",
+      "chosen": {
+        "option": "Good working environment",
+        "khen1Code": "KHEN-3",
+        "khen1Text": "In the first place, it is convenient and suitable because a friendly, supportive workplace with helpful colleagues makes it super easy for a fresh graduate to adjust and adapt to the new job.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Choosing a good working environment helps my friend learn practical skills, reduce mental pressure, and build a strong career foundation.",
+          "reason": "Fresh graduates lack real experience, so working with patient managers who give instant feedback and proper guidance lets them grow much faster and avoid burnout.",
+          "example": "My older sister chose a friendly marketing agency for her first job instead of a stressful high-paying firm, and within one year she learned all the key skills and got promoted."
+        },
+        "khen3Code": "KHEN-3",
+        "khen3Text": "Finally, it is a safe and inspiring environment to gain real working experience, build confidence, and get ready for a stable career."
+      },
+      "rejected": [
+        {
+          "option": "High salary",
+          "cheCode": "CUSTOM",
+          "reason": "Focusing only on a high salary at the start often comes with heavy deadlines, constant overtime, and unfriendly bosses, which easily leads to severe stress and wanting to quit early."
+        },
+        {
+          "option": "Flexible working hours",
+          "cheCode": "DEFAULT",
+          "reason": "Flexible hours sound comfortable, but without a fixed office schedule and direct teamwork, fresh graduates may lack guidance, feel isolated, and learn slower."
+        }
+      ],
+      "reusedVocab": [
+        "adjust and adapt to the social environment",
+        "proper guidance",
+        "receive instant feedback",
+        "gain real working experience, build confidence, and get ready for a stable career",
+        "meet tight deadlines",
+        "lead to isolation"
+      ],
+      "extraVocab": [
+        "[+] fresh graduate",
+        "[+] patient managers",
+        "[+] get promoted"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "ufm12-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/2026",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Benefits of Eating Out",
+    "Nội dung chi tiết": "Topic: Benefits of eating out\nSuggestions:\n- Bonding with family and friends (gắn kết với gia đình và bạn bè)\n- Convenient for busy people (tiện lợi cho người bận rộn)\n- Diverse food choices (đa dạng món ăn)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the disadvantages of eating out too often?\n2. Do you think young people eat out more often than older people? Why?\n3. How can people stay healthy when they have to eat out frequently?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part3-1",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế UFM 12/2026",
+    "title": "Part 3 - Topic 1: Benefits of Eating Out",
+    "content": "Topic: Benefits of eating out\nSuggestions:\n- Bonding with family and friends (gắn kết với gia đình và bạn bè)\n- Convenient for busy people (tiện lợi cho người bận rộn)\n- Diverse food choices (đa dạng món ăn)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the disadvantages of eating out too often?\n2. Do you think young people eat out more often than older people? Why?\n3. How can people stay healthy when they have to eat out frequently?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the benefits of eating out",
+      "mindmapPoints": [
+        {
+          "cue": "Bonding with family and friends",
+          "wordForm": "V",
+          "sentence": "Eating out brings people together and strengthens family and social bonds.",
+          "expand": "because sitting around a restaurant table lets everyone talk freely, share stories, and enjoy face-to-face interaction without worrying about washing dishes",
+          "impact": "good for mental health and close relationships"
+        },
+        {
+          "cue": "Convenient for busy people",
+          "wordForm": "Adj",
+          "sentence": "Eating out is fast and convenient for busy people in modern society.",
+          "expand": "For example, office workers who finish late do not have to shop for groceries or spend an hour cooking and cleaning up afterward",
+          "impact": "beneficial to saving time and reducing daily fatigue"
+        },
+        {
+          "cue": "Diverse food choices",
+          "wordForm": "Adj+N",
+          "sentence": "Local restaurants and food courts offer diverse and delicious food choices.",
+          "expand": "This is because people can easily try regional Vietnamese dishes or international food like Korean BBQ and sushi that are hard to cook at home",
+          "impact": "positive effects on dining enjoyment and cultural experience"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are the disadvantages of eating out too often?",
+          "formula": "what",
+          "answer": "There are some drawbacks, such as spending a lot of money and facing health risks from oily food.",
+          "reason": "Restaurant meals are much more expensive than cooking at home, and many dishes contain too much fat, salt, and sugar or lack clean food hygiene.",
+          "example": "Students who eat fast food every day often spend over half their monthly allowance and gain unhealthy weight."
+        },
+        {
+          "q": "Do you think young people eat out more often than older people? Why?",
+          "formula": "do you think",
+          "answer": "Yes, I think young people eat out much more often than older generations.",
+          "reason": "Young adults have busy study and work schedules, love meeting friends at trendy cafes or restaurants, and often do not know how to cook many dishes, whereas older people prefer safe home-cooked meals.",
+          "example": "My parents almost always cook rice and soup at home, while my friends and I eat out every Friday evening."
+        },
+        {
+          "q": "How can people stay healthy when they have to eat out frequently?",
+          "formula": "should/how",
+          "answer": "I think both individuals and restaurants have a role to play.",
+          "reason": "On a personal level, people should choose clean, trusted restaurants and order balanced meals with fresh vegetables instead of fried fast food. At the same time, local authorities and food shops should maintain clean kitchens and offer healthier menu choices.",
+          "example": "Ordering grilled chicken with salad and plain water instead of fried chicken and soda is an easy way to stay fit."
+        }
+      ],
+      "reusedVocab": [
+        "brings people together and strengthens relationships",
+        "face-to-face interaction",
+        "fast, convenient for busy people in modern-day society",
+        "diverse, flavorful, unique, lots of delicious dishes",
+        "too much fat and sugar",
+        "choosing fresh food",
+        "home-cooked meals"
+      ],
+      "extraVocab": [
+        "[+] food hygiene",
+        "[+] monthly allowance",
+        "[+] grilled chicken"
+      ]
+    }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "ufm12-speaking-part1-3",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 1)",
+    "Tiêu đề đề bài": "Topic 1: Public Events",
+    "Nội dung chi tiết": "1. What kinds of public events are popular in your hometown?\n2. Do you like going to big public events like concerts or festivals? Why?\n3. What should people do to stay safe and polite at crowded public events?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part1-3",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 1)",
+    "title": "Topic 1: Public Events",
+    "content": "1. What kinds of public events are popular in your hometown?\n2. Do you like going to big public events like concerts or festivals? Why?\n3. What should people do to stay safe and polite at crowded public events?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Public Events",
+      "reusedSource": "Bộ đề 2 (Hometown/Festivals) + Trục Mental health & Peace & Privacy + Cụm đa năng (#23, #24)",
+      "questions": [
+        {
+          "q": "What kinds of public events are popular in your hometown?",
+          "pillar": "Bộ đề gốc",
+          "answer": "In Ho Chi Minh City, traditional festivals like Tet flower markets, Mid-Autumn celebrations, and outdoor music concerts are very popular.",
+          "reason": "These lively events bring people together, lift up everyone's mood, and showcase local culture and delicious street food.",
+          "example": "Every spring, thousands of families walk along Nguyen Hue Flower Street to enjoy flowers in blossom and take photos."
+        },
+        {
+          "q": "Do you like going to big public events like concerts or festivals? Why?",
+          "pillar": "Mental health",
+          "answer": "Yes, I enjoy going to big events with my close friends from time to time, though I prefer places that are not too noisy.",
+          "reason": "Joining a fun concert helps me let my hair down, elevate my mood, and meet like-minded people who share my taste in music.",
+          "example": "Last December, I went to an outdoor countdown music night with my university friends and we had a wonderful time."
+        },
+        {
+          "q": "What should people do to stay safe and polite at crowded public events?",
+          "pillar": "Peace & Privacy",
+          "answer": "I think people should stay on the safe side, keep their personal belongings close, and follow all event rules.",
+          "reason": "Being in crowded public venues can easily cause stress or accidents if people push each other, so respecting public rules and keeping shared spaces clean keeps everyone safe.",
+          "example": "Whenever I attend a festival, I carry a small front bag, stay with my friends, and put my trash in proper bins."
+        }
+      ],
+      "reusedVocab": [
+        "biggest public holiday",
+        "enjoy flowers in blossom",
+        "lift up people's mood",
+        "let my hair down",
+        "meet like-minded people",
+        "stay on the safe side",
+        "respecting public rules and keeping shared spaces clean"
+      ],
+      "extraVocab": [
+        "[+] flower markets",
+        "[+] countdown night",
+        "[+] personal belongings"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "ufm12-speaking-part2-2",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 1)",
+    "Tiêu đề đề bài": "Part 2 - Situation 2: Choosing the Most Important Factor When Buying a House",
+    "Nội dung chi tiết": "Situation: You are planning to buy a new house for your family and are considering which factor is the most important among three options:\n- Location (vị trí)\n- Cost (giá cả)\n- Size (diện tích)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part2-2",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 1)",
+    "title": "Part 2 - Situation 2: Choosing the Most Important Factor When Buying a House",
+    "content": "Situation: You are planning to buy a new house for your family and are considering which factor is the most important among three options:\n- Location (vị trí)\n- Cost (giá cả)\n- Size (diện tích)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I am planning to buy a new house for my family and need to choose the most important factor among location, cost, or size.",
+      "chosen": {
+        "option": "Location",
+        "khen1Code": "KHEN-3",
+        "khen1Text": "In the first place, it is convenient and suitable because a house in a good location close to my workplace, schools, and local markets saves a lot of daily travel time for my whole family.",
+        "khen2Pillar": "Peace & Privacy",
+        "khen2ARE": {
+          "answer": "Choosing the right location gives my family daily convenience, safety, and a healthy balance between work and family time.",
+          "reason": "When our home is near bus stops, hospitals, and quiet, safe neighborhoods, we avoid spending two hours stuck on congested roads every day and have more energy to rest and eat together.",
+          "example": "My uncle bought a modest house near my cousin's school and a green park, so they can walk there in ten minutes and enjoy peaceful family dinners every evening."
+        },
+        "khen3Code": "KHEN-3",
+        "khen3Text": "Finally, it is a safe and practical long-term choice that keeps daily life comfortable and reduces stress for every family member."
+      },
+      "rejected": [
+        {
+          "option": "Cost",
+          "cheCode": "CHÊ-4",
+          "reason": "Choosing a house just because it is cheap is not wise, because very cheap houses are often too far from the city center, located in noisy or flooded areas, and force the family to travel long hours every day."
+        },
+        {
+          "option": "Size",
+          "cheCode": "CHÊ-3",
+          "reason": "A huge house sounds attractive, but buying a very large house in a good area costs too much money and can force a family to borrow heavily, creating constant financial worry while taking hours to clean."
+        }
+      ],
+      "reusedVocab": [
+        "close to home, which saves daily travel time",
+        "reach a healthy balance between work and family time",
+        "traveling two or three hours on congested roads",
+        "stay on the safe side",
+        "creating constant financial worry for the whole family"
+      ],
+      "extraVocab": [
+        "[+] safe neighborhoods",
+        "[+] city center",
+        "[+] flooded areas"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "ufm12-speaking-part3-2",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 1)",
+    "Tiêu đề đề bài": "Part 3 - Topic 2: Benefits of Self-Employment",
+    "Nội dung chi tiết": "Topic: Benefits of self-employment\nSuggestions:\n- Flexible working hours (giờ giấc làm việc linh hoạt)\n- Being your own boss (tự làm chủ bản thân)\n- Unlimited income potential (tiềm năng thu nhập không giới hạn)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the common challenges of being self-employed?\n2. Do you think self-employment is suitable for fresh graduates? Why?\n3. How can self-employed people manage their time and stay productive?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part3-2",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 1)",
+    "title": "Part 3 - Topic 2: Benefits of Self-Employment",
+    "content": "Topic: Benefits of self-employment\nSuggestions:\n- Flexible working hours (giờ giấc làm việc linh hoạt)\n- Being your own boss (tự làm chủ bản thân)\n- Unlimited income potential (tiềm năng thu nhập không giới hạn)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the common challenges of being self-employed?\n2. Do you think self-employment is suitable for fresh graduates? Why?\n3. How can self-employed people manage their time and stay productive?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the benefits of self-employment",
+      "mindmapPoints": [
+        {
+          "cue": "Flexible working hours",
+          "wordForm": "Adj+N",
+          "sentence": "Self-employment offers flexible working hours for workers.",
+          "expand": "because you can control your own schedule and choose when to work or rest around family needs without commuting in rush hour",
+          "impact": "good for reaching a healthy balance between work and family time"
+        },
+        {
+          "cue": "Being your own boss",
+          "wordForm": "V",
+          "sentence": "Self-employed people can be their own boss and follow their true passion.",
+          "expand": "For example, a freelance designer can choose favorite projects and make creative decisions without a strict manager watching over them",
+          "impact": "beneficial to reducing workplace stress and increasing motivation"
+        },
+        {
+          "cue": "Unlimited income potential",
+          "wordForm": "Adj+N",
+          "sentence": "Working for yourself brings unlimited income potential.",
+          "expand": "This is because the harder and smarter you work, the more clients you attract and the higher living standard you can achieve",
+          "impact": "positive effects on financial independence and personal growth"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are the common challenges of being self-employed?",
+          "formula": "what",
+          "answer": "There are some common challenges, such as unstable monthly income, working alone, and high financial risks.",
+          "reason": "Running your own business brings no fixed salary and a high risk of losing savings if there are few customers, and working at home can lead to isolation.",
+          "example": "During quiet months, freelance workers still have to pay rent and bills without paid sick leave or company insurance."
+        },
+        {
+          "q": "Do you think self-employment is suitable for fresh graduates? Why?",
+          "formula": "do you think",
+          "answer": "No, I don't think self-employment is the best choice right after graduation.",
+          "reason": "Many fresh graduates only know university theory and lack real market experience and proper guidance, so working in a good company for two or three years first helps them gain skills safely.",
+          "example": "My older sister worked at an accounting firm for three years before opening her own small service office."
+        },
+        {
+          "q": "How can self-employed people manage their time and stay productive?",
+          "formula": "should/how",
+          "answer": "I think both individuals and local business communities have a role to play.",
+          "reason": "On a personal level, self-employed workers should create a daily timetable, break large tasks into small steps, and set clear work-life limits. At the same time, local coworking spaces and professional clubs can support them by providing quiet desks and helpful workshops.",
+          "example": "Working from 8 a.m. to 5 p.m. in a dedicated study corner helps freelancers avoid relaxing too much or working late at night."
+        }
+      ],
+      "reusedVocab": [
+        "Working for yourself lets you control your own schedule and follow your true passion without a boss watching over you",
+        "Running a new business brings unstable monthly income and a high risk of losing all your savings without market experience",
+        "reach a healthy balance between work and family time",
+        "lead to isolation",
+        "proper guidance",
+        "break large tasks into small daily steps"
+      ],
+      "extraVocab": [
+        "[+] freelance designer",
+        "[+] fixed salary",
+        "[+] coworking spaces"
+      ]
+    }
+  },
+  {
+    "STT": "8",
+    "Mã câu hỏi": "ufm12-speaking-part1-4",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Topic 1: Milk Tea",
+    "Nội dung chi tiết": "1. Do you like drinking milk tea? How often do you drink it?\n2. What are some popular milk tea brands in your country?\n3. Why do you think so many young people like drinking milk tea?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part1-4",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 2)",
+    "title": "Topic 1: Milk Tea",
+    "content": "1. Do you like drinking milk tea? How often do you drink it?\n2. What are some popular milk tea brands in your country?\n3. Why do you think so many young people like drinking milk tea?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Milk Tea",
+      "reusedSource": "Trục Mental health (Social) & Physical health + Cụm đa năng (#9, #21)",
+      "questions": [
+        {
+          "q": "Do you like drinking milk tea? How often do you drink it?",
+          "pillar": "Mental health",
+          "answer": "Yes, I quite like milk tea, and I usually drink it once or twice a month as a small treat.",
+          "reason": "The sweet creamy taste helps me unwind and elevate my mood after hard study days, though I order less sugar so I do not harm my physical health.",
+          "example": "Last Friday after my midterm test, I bought an oolong milk tea with black pearls on my way home."
+        },
+        {
+          "q": "What are some popular milk tea brands in your country?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Some very popular milk tea brands in Vietnam are Phuc Long, Gong Cha, and Mixue.",
+          "reason": "They offer diverse, flavorful drinks in clean, air-conditioned shops, and brands like Mixue have low prices that fit comfortably within a student's budget.",
+          "example": "The Phuc Long shop near my university is always crowded with students studying or chatting."
+        },
+        {
+          "q": "Why do you think so many young people like drinking milk tea?",
+          "pillar": "Social",
+          "answer": "I think young people love milk tea because it is both delicious and a great way to socialize.",
+          "reason": "In modern-day society, milk tea shops are fast, convenient meeting spots where friends can sit together, talk freely, and build a strong sense of belonging.",
+          "example": "My classmates often meet at a milk tea café every weekend to discuss group projects and take photos."
+        }
+      ],
+      "reusedVocab": [
+        "elevate my mood",
+        "fit comfortably within my budget",
+        "too much fat and sugar",
+        "fast, convenient for busy people in modern-day society",
+        "build a strong sense of belonging"
+      ],
+      "extraVocab": [
+        "[+] less sugar",
+        "[+] black pearls",
+        "[+] group projects"
+      ]
+    }
+  },
+  {
+    "STT": "9",
+    "Mã câu hỏi": "ufm12-speaking-part1-5",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Topic 2: Eating Out vs Eating at Home",
+    "Nội dung chi tiết": "1. Do you prefer eating out or eating at home? Why?\n2. How often do you eat out with your family or friends?\n3. What are the benefits of cooking and eating at home?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part1-5",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 2)",
+    "title": "Topic 2: Eating Out vs Eating at Home",
+    "content": "1. Do you prefer eating out or eating at home? Why?\n2. How often do you eat out with your family or friends?\n3. What are the benefits of cooking and eating at home?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Eating Out vs Eating at Home",
+      "reusedSource": "Bộ đề 1 (Family) + Trục Physical health & Mental health + Cụm đa năng (#21, #23)",
+      "questions": [
+        {
+          "q": "Do you prefer eating out or eating at home? Why?",
+          "pillar": "Physical health",
+          "answer": "I definitely prefer eating at home on most days, although eating out on special occasions is nice too.",
+          "reason": "Home-cooked meals use fresh food with less oil and sugar, which strengthens my immune system and fits comfortably within my monthly budget.",
+          "example": "Every evening, my mom cooks rice, vegetable soup, and grilled fish for our whole family."
+        },
+        {
+          "q": "How often do you eat out with your family or friends?",
+          "pillar": "Social",
+          "answer": "I usually eat out once a week, mainly on Saturday or Sunday evening.",
+          "reason": "Eating out at the weekend saves busy people time from cooking and washing dishes, and lets us try diverse dishes while strengthening our friendship.",
+          "example": "Last Saturday, my close friends and I went to a cozy hotpot restaurant near campus to celebrate finishing our exams."
+        },
+        {
+          "q": "What are the benefits of cooking and eating at home?",
+          "pillar": "Mental health",
+          "answer": "Cooking and eating at home brings clear benefits for both our health and family bonds.",
+          "reason": "Besides saving money and staying healthy, preparing dinner together in a cozy home lets family members openly share daily thoughts and feel peaceful.",
+          "example": "On Sunday mornings, my sister and I often help our parents wash vegetables and chat happily in the kitchen."
+        }
+      ],
+      "reusedVocab": [
+        "home-cooked meals",
+        "choosing fresh food",
+        "strengthen my immune system",
+        "fit comfortably within my budget",
+        "strengthen bonds within a family",
+        "feel refreshed and peaceful"
+      ],
+      "extraVocab": [
+        "[+] vegetable soup",
+        "[+] grilled fish",
+        "[+] washing dishes"
+      ]
+    }
+  },
+  {
+    "STT": "10",
+    "Mã câu hỏi": "ufm12-speaking-part2-3",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Part 2 - Situation 3: Choosing How to Spend a Free Weekend",
+    "Nội dung chi tiết": "Situation: You have a completely free weekend after busy work/study days and want to relax. You are considering three options:\n- Meeting some friends (gặp gỡ bạn bè)\n- Going shopping (đi mua sắm)\n- Going to a café alone (đi quán cà phê một mình)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part2-3",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 2)",
+    "title": "Part 2 - Situation 3: Choosing How to Spend a Free Weekend",
+    "content": "Situation: You have a completely free weekend after busy work/study days and want to relax. You are considering three options:\n- Meeting some friends (gặp gỡ bạn bè)\n- Going shopping (đi mua sắm)\n- Going to a café alone (đi quán cà phê một mình)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I have a completely free weekend after busy study and work days and want to relax by choosing among meeting some friends, going shopping, or going to a café alone.",
+      "chosen": {
+        "option": "Meeting some friends",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable because it is easy to meet up with my friends at a casual local café or park, sit down, share good snacks, and chat comfortably without any complicated preparation.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "Spending a free weekend with friends is great for my mental health and enriches my social life.",
+          "reason": "In today's hectic week, laughing and talking with like-minded people who understand me helps me relieve stress, boost my mood, and build a strong sense of belonging.",
+          "example": "Last month after my final presentations, I met three close friends at a small garden café; we drank iced tea, shared funny stories, and felt completely refreshed for Monday."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to help all of us forget about study pressure, refresh our minds, and take meaningful photos together."
+      },
+      "rejected": [
+        {
+          "option": "Going shopping",
+          "cheCode": "CHÊ-2",
+          "reason": "Going shopping at crowded malls often tempts me to waste money on expensive items I do not really need, which burdens my pocket and makes my legs tired from walking all day."
+        },
+        {
+          "option": "Going to a café alone",
+          "cheCode": "DEFAULT",
+          "reason": "Although going to a café alone sounds quiet, sitting by myself for hours after an exhausting week can feel lonely and boring compared to laughing with good friends."
+        }
+      ],
+      "reusedVocab": [
+        "easy to meet up, so everyone can sit down, share good food, and chat comfortably",
+        "meet like-minded people",
+        "can relieve stress and reduce fatigue",
+        "build a strong sense of belonging",
+        "burden our pockets",
+        "feel refreshed"
+      ],
+      "extraVocab": [
+        "[+] garden café",
+        "[+] crowded malls",
+        "[+] final presentations"
+      ]
+    }
+  },
+  {
+    "STT": "11",
+    "Mã câu hỏi": "ufm12-speaking-part3-3",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Part 3 - Topic 3: Benefits of Reading Books",
+    "Nội dung chi tiết": "Topic: Benefits of reading books\nSuggestions:\n- Broaden knowledge (mở mang kiến thức)\n- Improve vocabulary (cải thiện vốn từ vựng)\n- Relax (thư giãn)\n- [Your own ideas]\n\nFollow-up questions:\n1. Do you prefer reading printed books or e-books? Why?\n2. Why do some young people read fewer books nowadays?\n3. How can schools and parents encourage children to read more?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part3-3",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 2)",
+    "title": "Part 3 - Topic 3: Benefits of Reading Books",
+    "content": "Topic: Benefits of reading books\nSuggestions:\n- Broaden knowledge (mở mang kiến thức)\n- Improve vocabulary (cải thiện vốn từ vựng)\n- Relax (thư giãn)\n- [Your own ideas]\n\nFollow-up questions:\n1. Do you prefer reading printed books or e-books? Why?\n2. Why do some young people read fewer books nowadays?\n3. How can schools and parents encourage children to read more?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "education",
+      "coreTopic": "the benefits of reading books",
+      "mindmapPoints": [
+        {
+          "cue": "Broaden knowledge",
+          "wordForm": "V",
+          "sentence": "Reading books helps people broaden their knowledge and horizons.",
+          "expand": "because books give us deep information about history, science, and different cultures around the world",
+          "impact": "good for self-discovery and personal development"
+        },
+        {
+          "cue": "Improve vocabulary",
+          "wordForm": "V",
+          "sentence": "Reading regularly helps learners improve their vocabulary and writing skills.",
+          "expand": "For example, reading short English novels teaches students natural expressions and grammar in real sentences",
+          "impact": "beneficial to school essays and daily communication"
+        },
+        {
+          "cue": "Relax",
+          "wordForm": "V",
+          "sentence": "Reading a good book helps people unwind and relax.",
+          "expand": "This is because diving into the world of a book lets us forget daily worries and slow down in a quiet place",
+          "impact": "positive effects on mental health and better sleep"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Do you prefer reading printed books or e-books? Why?",
+          "formula": "do you think",
+          "answer": "I prefer reading printed books at home, although digital e-books are convenient during trips.",
+          "reason": "E-books are easy to carry on a phone, but printed books protect our eyes from blue-light strain and help us stay focused without constant phone messages.",
+          "example": "I love reading paper books on my bed before sleeping and reading e-books on the bus to school."
+        },
+        {
+          "q": "Why do some young people read fewer books nowadays?",
+          "formula": "what",
+          "answer": "There are some main reasons, such as busy study schedules and fast entertainment on smartphones.",
+          "reason": "Short videos on TikTok and social media give instant fun, so many young people lose patience for long pages and spend their free time scrolling instead.",
+          "example": "Many high school students spend two hours watching short clips every evening rather than opening a book."
+        },
+        {
+          "q": "How can schools and parents encourage children to read more?",
+          "formula": "should/how",
+          "answer": "I think both parents and schools have a role to play.",
+          "reason": "On a personal level, parents should limit daily screen time and read fun stories with their children before bed. At the same time, schools can support them by building cozy libraries, providing interesting comic and story books, and organizing weekly reading clubs.",
+          "example": "Taking children to a bookstore once a month and letting them pick their favorite book makes reading exciting."
+        }
+      ],
+      "reusedVocab": [
+        "broaden my horizons",
+        "is a gateway to self-discovery and self-development",
+        "dive into the world of a book",
+        "Digital e-books are easy to carry on trips, but printed books in quiet libraries protect our eyes from blue-light strain",
+        "limiting daily screen time",
+        "schools and families"
+      ],
+      "extraVocab": [
+        "[+] phone messages",
+        "[+] short clips",
+        "[+] cozy libraries"
+      ]
+    }
+  },
+  {
+    "STT": "12",
+    "Mã câu hỏi": "ufm12-speaking-part1-6",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Ca 3)",
+    "Tiêu đề đề bài": "Topic 1: Travelling",
+    "Nội dung chi tiết": "1. Do you like travelling? Where did you go on your last trip?\n2. Do you prefer travelling alone or with family and friends?\n3. What do you usually do to prepare before a trip?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part1-6",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Ca 3)",
+    "title": "Topic 1: Travelling",
+    "content": "1. Do you like travelling? Where did you go on your last trip?\n2. Do you prefer travelling alone or with family and friends?\n3. What do you usually do to prepare before a trip?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Travelling",
+      "reusedSource": "Trục Knowledge & Mental health + Bộ đề 1 (Family/Friends) + Bộ đề 2 (Landmarks/Cuisine)",
+      "questions": [
+        {
+          "q": "Do you like travelling? Where did you go on your last trip?",
+          "pillar": "Knowledge",
+          "answer": "Yes, I am a big fan of travelling, and on my last trip I visited Da Lat with two close friends.",
+          "reason": "Visiting new places helps me broaden my horizons, enjoy cool weather and breathtaking views, and relieve stress after busy exams.",
+          "example": "We stayed in a cozy wooden homestay for three days and tried delicious hot soy milk at the night market."
+        },
+        {
+          "q": "Do you prefer travelling alone or with family and friends?",
+          "pillar": "Social",
+          "answer": "I definitely prefer travelling with my family or close friends rather than going alone.",
+          "reason": "Travelling together strengthens bonds within our group, makes us feel safer in unfamiliar places, and lets us share hotel costs so it fits within our budget.",
+          "example": "On our family summer trip to Nha Trang, my parents and I swam in the sea and took many happy photos."
+        },
+        {
+          "q": "What do you usually do to prepare before a trip?",
+          "pillar": "Peace & Privacy",
+          "answer": "Before any trip, I always check the weather forecast, book tickets early, and pack suitable clothes.",
+          "reason": "Preparing carefully helps me stay on the safe side and avoid unnecessary trouble like forgetting my ID card or bringing the wrong outfit.",
+          "example": "I usually write a short checklist on my phone with medicine, comfortable sneakers, and a portable charger."
+        }
+      ],
+      "reusedVocab": [
+        "broaden my horizons",
+        "breathtaking",
+        "can relieve stress and reduce fatigue",
+        "strengthen bonds within a family",
+        "fit comfortably within my budget",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] night market",
+        "[+] weather forecast",
+        "[+] short checklist"
+      ]
+    }
+  },
+  {
+    "STT": "13",
+    "Mã câu hỏi": "ufm12-speaking-part1-7",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Ca 3)",
+    "Tiêu đề đề bài": "Topic 2: Hobbies",
+    "Nội dung chi tiết": "1. What is your favorite hobby in your free time?\n2. Have your hobbies changed since you were a child?\n3. Why is it important for people to have a hobby?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part1-7",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Ca 3)",
+    "title": "Topic 2: Hobbies",
+    "content": "1. What is your favorite hobby in your free time?\n2. Have your hobbies changed since you were a child?\n3. Why is it important for people to have a hobby?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Hobbies",
+      "reusedSource": "Bộ đề 1 (Leisure Activities #1) + Trục Mental health & Physical health",
+      "questions": [
+        {
+          "q": "What is your favorite hobby in your free time?",
+          "pillar": "Physical health",
+          "answer": "In my free time, I am keen on jogging in the park and listening to relaxing music.",
+          "reason": "Jogging helps me keep fit, stay energetic, and recharge my batteries after long hours sitting in front of a computer.",
+          "example": "I usually jog for 30 minutes at 5:30 p.m. in a green park near my house with my headphones on."
+        },
+        {
+          "q": "Have your hobbies changed since you were a child?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Yes, my hobbies have changed quite a lot since my childhood.",
+          "reason": "When I was a kid, I loved reading comic books and watching cartoons, whereas now I enjoy cooking and outdoor sports because I want to stay healthy and become more independent.",
+          "example": "Recently, I learned to cook simple family meals on Sundays instead of spending all weekend playing video games."
+        },
+        {
+          "q": "Why is it important for people to have a hobby?",
+          "pillar": "Mental health",
+          "answer": "Having a healthy hobby plays an essential role in keeping a happy, balanced life.",
+          "reason": "Hobbies help people relieve stress after work, prevent mental burnout, and allow them to join clubs to meet like-minded people.",
+          "example": "My friend joined a weekend cycling club last year, and he feels much more cheerful and active now."
+        }
+      ],
+      "reusedVocab": [
+        "keen on",
+        "keep fit and stay healthy",
+        "recharge my batteries",
+        "plays an essential role in",
+        "can relieve stress and reduce fatigue",
+        "meet like-minded people"
+      ],
+      "extraVocab": [
+        "[+] relaxing music",
+        "[+] comic books",
+        "[+] cycling club"
+      ]
+    }
+  },
+  {
+    "STT": "14",
+    "Mã câu hỏi": "ufm12-speaking-part2-4",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Ca 3)",
+    "Tiêu đề đề bài": "Part 2 - Situation 4: Choosing a Weekend Activity",
+    "Nội dung chi tiết": "Situation: You and your friends want to choose one activity to relax and have fun together on the weekend. There are three options:\n- Going hiking (đi leo núi / đi bộ đường dài)\n- Going to the beach (đi biển)\n- Visiting a museum (đi tham quan bảo tàng)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part2-4",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Ca 3)",
+    "title": "Part 2 - Situation 4: Choosing a Weekend Activity",
+    "content": "Situation: You and your friends want to choose one activity to relax and have fun together on the weekend. There are three options:\n- Going hiking (đi leo núi / đi bộ đường dài)\n- Going to the beach (đi biển)\n- Visiting a museum (đi tham quan bảo tàng)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My friends and I want to choose one weekend activity to relax and have fun together among going hiking, going to the beach, or visiting a museum.",
+      "chosen": {
+        "option": "Going to the beach",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable because going to the beach is easy for a group of friends to organize, with plenty of space to swim, enjoy fresh seafood, and chat comfortably without complicated preparation.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "Going to the beach is wonderful for both our physical health and mental health.",
+          "reason": "Breathing fresh sea air, swimming in cool water, and watching the sunset help us relieve stress, feel refreshed, and strengthen our friendship.",
+          "example": "Last summer, my classmates and I took a two-day trip to Vung Tau beach; we played volleyball on the sand, ate grilled seafood, and laughed all evening."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to help all of us forget about study pressure, refresh our minds, and take meaningful photos together."
+      },
+      "rejected": [
+        {
+          "option": "Going hiking",
+          "cheCode": "CHÊ-6",
+          "reason": "Hiking on steep mountain trails can be exhausting and dangerous, especially for friends who are not physically fit or when sudden rain makes paths slippery."
+        },
+        {
+          "option": "Visiting a museum",
+          "cheCode": "DEFAULT",
+          "reason": "Although visiting a museum helps us learn history, walking quietly indoors for hours feels a bit boring and strict when a group of young friends wants to talk freely and relax."
+        }
+      ],
+      "reusedVocab": [
+        "easy to meet up, so everyone can sit down, share good food, and chat comfortably",
+        "can relieve stress and reduce fatigue",
+        "feel refreshed",
+        "take meaningful photos together",
+        "especially when it rains heavily"
+      ],
+      "extraVocab": [
+        "[+] fresh sea air",
+        "[+] beach volleyball",
+        "[+] slippery paths"
+      ]
+    }
+  },
+  {
+    "STT": "15",
+    "Mã câu hỏi": "ufm12-speaking-part3-4",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Ca 3)",
+    "Tiêu đề đề bài": "Part 3 - Topic 4: Ways to Reduce Traffic Jams",
+    "Nội dung chi tiết": "Topic: Ways to reduce traffic jams\nSuggestions:\n- Using public transport (sử dụng phương tiện công cộng)\n- Building more roads (xây dựng thêm đường sá)\n- Raising public awareness (nâng cao ý thức người dân)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the main causes of traffic jams in big cities?\n2. Why do many people still prefer private motorbikes or cars over public buses?\n3. What can the government and individuals do together to improve city traffic?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part3-4",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Ca 3)",
+    "title": "Part 3 - Topic 4: Ways to Reduce Traffic Jams",
+    "content": "Topic: Ways to reduce traffic jams\nSuggestions:\n- Using public transport (sử dụng phương tiện công cộng)\n- Building more roads (xây dựng thêm đường sá)\n- Raising public awareness (nâng cao ý thức người dân)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the main causes of traffic jams in big cities?\n2. Why do many people still prefer private motorbikes or cars over public buses?\n3. What can the government and individuals do together to improve city traffic?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "transport",
+      "coreTopic": "effective ways to reduce traffic jams",
+      "mindmapPoints": [
+        {
+          "cue": "Using public transport",
+          "wordForm": "V",
+          "sentence": "Using public transport helps reduce traffic congestion and carbon emissions.",
+          "expand": "because one public bus can carry forty passengers instead of forty separate motorbikes or cars on the street",
+          "impact": "good for cleaner air and smoother daily travel"
+        },
+        {
+          "cue": "Building more roads",
+          "wordForm": "V",
+          "sentence": "Building more roads and bridges gives vehicles more space to move smoothly.",
+          "expand": "For example, widening narrow streets and building overpasses at busy intersections prevents long lines of cars from blocking each other",
+          "impact": "beneficial to saving travel time for workers and students"
+        },
+        {
+          "cue": "Raising public awareness",
+          "wordForm": "V",
+          "sentence": "Raising public awareness encourages drivers to obey traffic rules.",
+          "expand": "This is because when people stop jumping red lights or driving on sidewalks, traffic flows faster and safer for everyone",
+          "impact": "positive effects on road safety and city order"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are the main causes of traffic jams in big cities?",
+          "formula": "what",
+          "answer": "There are some main causes, such as too many private vehicles, narrow roads, and rush-hour crowds.",
+          "reason": "Millions of residents travel to work and school at the exact same hours, while heavy rain or road repairs easily block crowded streets.",
+          "example": "Every Monday at 7:30 a.m. in Ho Chi Minh City, drivers often wait 20 or 30 minutes at major crossroads."
+        },
+        {
+          "q": "Why do many people still prefer private motorbikes or cars over public buses?",
+          "formula": "do you think",
+          "answer": "Yes, I think private vehicles are still more popular because they are flexible and convenient.",
+          "reason": "With a motorbike, people can go anywhere anytime and enter small alleys easily, whereas buses can be slow, crowded, or far from home.",
+          "example": "My friend lives in a narrow lane 15 minutes from the main bus stop, so riding her motorbike saves her half an hour every morning."
+        },
+        {
+          "q": "What can the government and individuals do together to improve city traffic?",
+          "formula": "should/how",
+          "answer": "I think citizens and local authorities need to work together.",
+          "reason": "People should follow traffic rules and use public buses or metro trains whenever possible, while the government should upgrade clean bus services, fix roads, and apply fair traffic fines.",
+          "example": "Building clean air-conditioned metro lines with cheap student tickets encourages many young people to leave motorbikes at home."
+        }
+      ],
+      "reusedVocab": [
+        "reduces traffic congestion and carbon emissions",
+        "convenient and flexible: go anywhere anytime",
+        "local authorities and communities",
+        "respecting public rules",
+        "upgrading public facilities"
+      ],
+      "extraVocab": [
+        "[+] rush-hour crowds",
+        "[+] traffic rules",
+        "[+] major crossroads"
+      ]
+    }
+  },
+  {
+    "STT": "16",
+    "Mã câu hỏi": "ufm12-speaking-part1-8",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 13/12/2026",
+    "Tiêu đề đề bài": "Topic 1: Mobile Phones",
+    "Nội dung chi tiết": "1. What is your favorite mobile phone brand? Why?\n2. How many hours a day do you usually spend on your phone?\n3. What are the benefits and drawbacks of using mobile phones?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part1-8",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 13/12/2026",
+    "title": "Topic 1: Mobile Phones",
+    "content": "1. What is your favorite mobile phone brand? Why?\n2. How many hours a day do you usually spend on your phone?\n3. What are the benefits and drawbacks of using mobile phones?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Mobile Phones",
+      "reusedSource": "Trục Knowledge & Peace & Privacy + Cụm đa năng (#8, #18, #21, #23)",
+      "questions": [
+        {
+          "q": "What is your favorite mobile phone brand? Why?",
+          "pillar": "Bộ đề gốc",
+          "answer": "My favorite mobile phone brand is Samsung because its mid-range phones are reliable and affordable.",
+          "reason": "It fits comfortably within a student's budget, has long battery life, and runs study apps smoothly without lagging.",
+          "example": "I bought my current Samsung phone two years ago, and I still use it every day for English classes and taking photos."
+        },
+        {
+          "q": "How many hours a day do you usually spend on your phone?",
+          "pillar": "Peace & Privacy",
+          "answer": "I usually spend around three to four hours a day on my phone, including time for studying and messaging.",
+          "reason": "I try to limit my daily screen time so I can protect my eyes, stay focused on homework, and sleep well at night.",
+          "example": "I put my phone on silent mode during study hours and only check social media for 30 minutes after dinner."
+        },
+        {
+          "q": "What are the benefits and drawbacks of using mobile phones?",
+          "pillar": "Knowledge",
+          "answer": "Mobile phones bring clear convenience, though overusing them also has some drawbacks.",
+          "reason": "On the positive side, they are fast and convenient for calling family, looking up dictionary words, and improving study productivity; however, staring at screens too long causes eye strain and reduces face-to-face interaction.",
+          "example": "My cousins often sit together in the living room looking at their own phones instead of talking with each other."
+        }
+      ],
+      "reusedVocab": [
+        "fit comfortably within my budget",
+        "limiting daily screen time",
+        "fast, convenient for busy people in modern-day society",
+        "make the most of new technology to improve productivity",
+        "face-to-face interaction"
+      ],
+      "extraVocab": [
+        "[+] battery life",
+        "[+] silent mode",
+        "[+] eye strain"
+      ]
+    }
+  },
+  {
+    "STT": "17",
+    "Mã câu hỏi": "ufm12-speaking-part3-5",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 13/12/2026",
+    "Tiêu đề đề bài": "Part 3 - Topic 5: Benefits of Being Self-Employed",
+    "Nội dung chi tiết": "Topic: Benefits of being self-employed\nSuggestions:\n- Flexible schedule (lịch trình linh hoạt)\n- Following personal passion (theo đuổi đam mê cá nhân)\n- Independence in decision-making (tự chủ trong quyết định)\n- [Your own ideas]\n\nFollow-up questions:\n1. What qualities does a person need to succeed when working for themselves?\n2. What are the biggest risks of leaving a regular office job to become self-employed?\n3. How can someone prepare well before starting their own business or freelance work?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part3-5",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế UFM 13/12/2026",
+    "title": "Part 3 - Topic 5: Benefits of Being Self-Employed",
+    "content": "Topic: Benefits of being self-employed\nSuggestions:\n- Flexible schedule (lịch trình linh hoạt)\n- Following personal passion (theo đuổi đam mê cá nhân)\n- Independence in decision-making (tự chủ trong quyết định)\n- [Your own ideas]\n\nFollow-up questions:\n1. What qualities does a person need to succeed when working for themselves?\n2. What are the biggest risks of leaving a regular office job to become self-employed?\n3. How can someone prepare well before starting their own business or freelance work?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the benefits of being self-employed",
+      "mindmapPoints": [
+        {
+          "cue": "Flexible schedule",
+          "wordForm": "Adj+N",
+          "sentence": "Being self-employed gives people a very flexible work schedule.",
+          "expand": "because they can plan tasks around family duties and work during the hours when they feel most energetic",
+          "impact": "good for reaching a healthy balance between work and family time"
+        },
+        {
+          "cue": "Following personal passion",
+          "wordForm": "V",
+          "sentence": "Working for yourself allows you to follow your true passion.",
+          "expand": "For example, someone who loves baking or photography can turn their favorite hobby into a real career without a boss limiting their ideas",
+          "impact": "beneficial to daily happiness and job motivation"
+        },
+        {
+          "cue": "Independence in decision-making",
+          "wordForm": "N",
+          "sentence": "Self-employed workers have full independence in making business decisions.",
+          "expand": "This is because they can pick their own clients, set fair prices, and quickly adjust their service to customer needs",
+          "impact": "positive effects on confidence and problem-solving skills"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What qualities does a person need to succeed when working for themselves?",
+          "formula": "what",
+          "answer": "There are some important qualities, such as strong self-discipline, patience, and good money management.",
+          "reason": "Without a manager checking on you every day, hard work is equally important—only people who stick to a clear timetable and solve problems calmly can do well.",
+          "example": "Successful freelancers always set strict daily deadlines for themselves even when working from home."
+        },
+        {
+          "q": "What are the biggest risks of leaving a regular office job to become self-employed?",
+          "formula": "what",
+          "answer": "There are some serious financial risks, such as unstable monthly income and losing personal savings.",
+          "reason": "Unlike an office job with a fixed salary, a new business may have very few clients in the first months while rent and living bills still keep coming.",
+          "example": "A friend of mine opened a small café without enough market experience and struggled badly during the slow rainy season."
+        },
+        {
+          "q": "How can someone prepare well before starting their own business or freelance work?",
+          "formula": "should/how",
+          "answer": "I think both individuals and local support groups have a role to play.",
+          "reason": "On a personal level, someone should gain real working experience first, save an emergency fund, and build good client contacts before quitting their job. At the same time, business clubs and training centers can support them by offering practical courses and helpful advice.",
+          "example": "Doing freelance projects on weekends for six months first is a safe way to test the market."
+        }
+      ],
+      "reusedVocab": [
+        "Working for yourself lets you control your own schedule and follow your true passion without a boss watching over you",
+        "Running a new business brings unstable monthly income and a high risk of losing all your savings without market experience",
+        "reach a healthy balance between work and family time",
+        "Hard work is equally important",
+        "gain real working experience",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] self-discipline",
+        "[+] emergency fund",
+        "[+] business decisions"
+      ]
+    }
+  },
+  {
+    "STT": "18",
+    "Mã câu hỏi": "ufm12-speaking-part1-9",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Topic 1: Cycling",
+    "Nội dung chi tiết": "1. Do you have a bicycle? Why or why not?\n2. When was the last time you rode a bike?\n3. Is cycling safe in your hometown?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part1-9",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Ca 4)",
+    "title": "Topic 1: Cycling",
+    "content": "1. Do you have a bicycle? Why or why not?\n2. When was the last time you rode a bike?\n3. Is cycling safe in your hometown?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Cycling",
+      "reusedSource": "Trục Physical health & Mental health + Bộ đề 3 (Transport)",
+      "questions": [
+        {
+          "q": "Do you have a bicycle? Why or why not?",
+          "pillar": "Physical health",
+          "answer": "Yes, I have a simple sport bicycle that I keep at home.",
+          "reason": "Cycling is cheap, environmentally friendly, and beneficial to my physical health because it helps me keep fit, strengthen my immune system, and feel more energetic.",
+          "example": "I usually ride it around the local park near my house in the early morning."
+        },
+        {
+          "q": "When was the last time you rode a bike?",
+          "pillar": "Mental health",
+          "answer": "The last time I rode my bike was last Sunday morning with my younger sister.",
+          "reason": "Cycling together in cool morning air makes me feel refreshed and peaceful, and helps me recharge my batteries after a busy week of studying.",
+          "example": "We rode for about 40 minutes along the riverside path and stopped for fresh orange juice."
+        },
+        {
+          "q": "Is cycling safe in your hometown?",
+          "pillar": "Peace & Privacy",
+          "answer": "Honestly, cycling is quite safe in quiet parks or small neighborhoods, but not very safe on main city roads.",
+          "reason": "Big streets are crowded with fast motorbikes and cars during rush hour, and there are very few separate bike lanes, so cyclists must stay on the safe side.",
+          "example": "That is why I only cycle inside green parks or early on Sunday mornings when traffic is light."
+        }
+      ],
+      "reusedVocab": [
+        "keep fit and stay healthy",
+        "strengthen my immune system",
+        "feel more energetic",
+        "feel refreshed and peaceful",
+        "recharge my batteries",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] bike lanes",
+        "[+] riverside path",
+        "[+] sport bicycle"
+      ]
+    }
+  },
+  {
+    "STT": "19",
+    "Mã câu hỏi": "ufm12-speaking-part1-10",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Topic 2: Shopping",
+    "Nội dung chi tiết": "1. Do you like shopping? Why?\n2. What do you usually buy?\n3. Do you like online shopping? Why?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part1-10",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Ca 4)",
+    "title": "Topic 2: Shopping",
+    "content": "1. Do you like shopping? Why?\n2. What do you usually buy?\n3. Do you like online shopping? Why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Shopping",
+      "reusedSource": "Trục Mental health + Cụm đa năng (#18, #21) + Câu luận điểm #10 (Mua sắm online)",
+      "questions": [
+        {
+          "q": "Do you like shopping? Why?",
+          "pillar": "Mental health",
+          "answer": "Yes, I quite enjoy shopping from time to time, especially when I go with my close friends or my mom.",
+          "reason": "Walking around cool shopping malls and picking out nice items helps me unwind and elevate my mood, as long as I spend within my budget.",
+          "example": "At the weekend, I sometimes visit a mall near my house to browse bookstores and grab a drink."
+        },
+        {
+          "q": "What do you usually buy?",
+          "pillar": "Peace & Privacy",
+          "answer": "I mostly buy everyday necessities like cotton clothes, study notebooks, books, and fresh food.",
+          "reason": "As a student, I prefer useful items that fit comfortably within my budget instead of wasting money on luxury brands.",
+          "example": "Last week, I bought two simple T-shirts and a new English vocabulary notebook on sale."
+        },
+        {
+          "q": "Do you like online shopping? Why?",
+          "pillar": "Peace & Privacy",
+          "answer": "I like online shopping for simple items like books, though I am careful when buying clothes online.",
+          "reason": "E-commerce apps are fast and convenient for busy people, but they can also tempt buyers to waste money on cheap clothes that look nothing like the advertised photos.",
+          "example": "I always check customer reviews and real photos carefully before clicking the order button."
+        }
+      ],
+      "reusedVocab": [
+        "elevate my mood",
+        "fit comfortably within my budget",
+        "fast, convenient for busy people",
+        "Shopping on e-commerce apps often tempts buyers to waste money on cheap items that look nothing like the advertised photos"
+      ],
+      "extraVocab": [
+        "[+] everyday necessities",
+        "[+] customer reviews",
+        "[+] on sale"
+      ]
+    }
+  },
+  {
+    "STT": "20",
+    "Mã câu hỏi": "ufm12-speaking-part2-5",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Part 2 - Situation 5: Choosing a Pet Gift for a 12-Year-Old Child",
+    "Nội dung chi tiết": "Situation: You want to buy a pet as a birthday gift for a 12-year-old child. There are three options:\n- A goldfish (một con cá vàng)\n- A cat (một con mèo)\n- A puppy (một chú chó con)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part2-5",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Ca 4)",
+    "title": "Part 2 - Situation 5: Choosing a Pet Gift for a 12-Year-Old Child",
+    "content": "Situation: You want to buy a pet as a birthday gift for a 12-year-old child. There are three options:\n- A goldfish (một con cá vàng)\n- A cat (một con mèo)\n- A puppy (một chú chó con)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I want to buy a pet as a birthday gift for a 12-year-old child and need to choose among a goldfish, a cat, or a puppy.",
+      "chosen": {
+        "option": "A cat",
+        "khen1Code": "KHEN-2",
+        "khen1Text": "In the first place, it is convenient and suitable because a cute domestic cat is easy to find, fits my budget, and is clean and independent enough for a 12-year-old child to look after indoors every day.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "Keeping a cat brings warm companionship, relieves study stress, and teaches the child daily responsibility.",
+          "reason": "Cats are gentle, quiet, and playful; petting a cat after school helps the child feel happy and relaxed, while feeding it and keeping its corner clean builds good life skills.",
+          "example": "When my younger cousin received a small tabby cat for his 12th birthday, he spent less time on his smartphone and loved playing with the cat every afternoon."
+        },
+        "khen3Code": "KHEN-2",
+        "khen3Text": "Finally, it is a warm and meaningful companion that brings joy to the whole family and reminds the child of my care for many years to come."
+      },
+      "rejected": [
+        {
+          "option": "A puppy",
+          "cheCode": "CUSTOM",
+          "reason": "A puppy is very energetic, barks loudly, and needs daily outdoor walks and expensive training or vet care, which is too tiring and hard for a busy 12-year-old student to handle."
+        },
+        {
+          "option": "A goldfish",
+          "cheCode": "DEFAULT",
+          "reason": "Although a goldfish is cheap, it just swims inside a glass bowl; a 12-year-old child cannot hold or play with it, so it gets boring quickly, and cleaning the fish tank regularly is inconvenient."
+        }
+      ],
+      "reusedVocab": [
+        "easy to find in local shops, fits our budget",
+        "Keeping a household pet brings warm companionship every day",
+        "can relieve stress",
+        "teaches children practical life skills",
+        "limiting daily screen time"
+      ],
+      "extraVocab": [
+        "[+] tabby cat",
+        "[+] fish tank",
+        "[+] vet care"
+      ]
+    }
+  },
+  {
+    "STT": "21",
+    "Mã câu hỏi": "ufm12-speaking-part3-6",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Part 3 - Topic 6: Having a Hobby",
+    "Nội dung chi tiết": "Topic: Having a hobby\nSuggestions:\n- Build skills (rèn luyện kỹ năng)\n- Connect with like-minded people (kết nối với những người cùng sở thích)\n- Stay fit (giữ dáng, khỏe mạnh)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some possible drawbacks of having a hobby?\n2. Do you think people should have just one hobby or many different hobbies? Why?\n3. How can busy people find time to maintain a hobby?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part3-6",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Ca 4)",
+    "title": "Part 3 - Topic 6: Having a Hobby",
+    "content": "Topic: Having a hobby\nSuggestions:\n- Build skills (rèn luyện kỹ năng)\n- Connect with like-minded people (kết nối với những người cùng sở thích)\n- Stay fit (giữ dáng, khỏe mạnh)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some possible drawbacks of having a hobby?\n2. Do you think people should have just one hobby or many different hobbies? Why?\n3. How can busy people find time to maintain a hobby?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the benefits of having a hobby",
+      "mindmapPoints": [
+        {
+          "cue": "Build skills",
+          "wordForm": "V",
+          "sentence": "Having a hobby helps people build practical skills and develop themselves.",
+          "expand": "because practicing something regularly, like cooking, painting, or learning guitar, allows our brain to exercise and is a gateway to self-discovery",
+          "impact": "good for personal growth and future career confidence"
+        },
+        {
+          "cue": "Connect with like-minded people",
+          "wordForm": "V",
+          "sentence": "Pursuing a hobby helps people connect with like-minded people.",
+          "expand": "For example, joining a weekend book club or badminton group lets us meet friendly people who share our interests and build a strong sense of belonging",
+          "impact": "beneficial to our social life and mental health"
+        },
+        {
+          "cue": "Stay fit",
+          "wordForm": "V",
+          "sentence": "Active hobbies help people stay fit and healthy.",
+          "expand": "This is because outdoor hobbies like cycling, swimming, or gardening keep our body moving and strengthen our immune system",
+          "impact": "positive effects on physical health and daily energy"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are some possible drawbacks of having a hobby?",
+          "formula": "what",
+          "answer": "There are some drawbacks, such as spending too much money and losing focus on work or study.",
+          "reason": "Certain hobbies like photography or collecting expensive items can burden our pockets, and spending too many hours on a hobby like gaming can make students miss deadlines.",
+          "example": "A friend of mine spent nearly all his savings buying camera lenses and stayed up late editing photos before exams."
+        },
+        {
+          "q": "Do you think people should have just one hobby or many different hobbies? Why?",
+          "formula": "do you think",
+          "answer": "I think having two or three balanced hobbies is better than having only one or too many.",
+          "reason": "Having one active hobby like sports and one quiet hobby like reading supports both physical and mental health without making us feel overwhelmed or wasting time.",
+          "example": "I play badminton to keep fit and read short books at night to unwind."
+        },
+        {
+          "q": "How can busy people find time to maintain a hobby?",
+          "formula": "should/how",
+          "answer": "I think both individuals and companies or schools have a role to play.",
+          "reason": "On a personal level, people should manage their daily schedule, limit aimless phone scrolling, and spend even 20 minutes a day on what they love. At the same time, companies and schools can support them by creating hobby clubs and avoiding unnecessary overtime.",
+          "example": "Listening to an audiobook on the bus or jogging for 20 minutes after work is super easy to keep up."
+        }
+      ],
+      "reusedVocab": [
+        "is a gateway to self-discovery and self-development",
+        "allow their brain to exercise",
+        "meet like-minded people",
+        "build a strong sense of belonging",
+        "keep fit and stay healthy",
+        "strengthen my immune system",
+        "burden our pockets"
+      ],
+      "extraVocab": [
+        "[+] camera lenses",
+        "[+] phone scrolling",
+        "[+] hobby clubs"
+      ]
+    }
+  },
+  {
+    "STT": "22",
+    "Mã câu hỏi": "ufm12-speaking-part1-11",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 13/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 1: Video Games",
+    "Nội dung chi tiết": "1. Do you like playing video games? Why or why not?\n2. What kind of video games are popular among young people in your country?\n3. Do you think playing video games is good or bad for children?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part1-11",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 13/12/2026 (Sáng)",
+    "title": "Topic 1: Video Games",
+    "content": "1. Do you like playing video games? Why or why not?\n2. What kind of video games are popular among young people in your country?\n3. Do you think playing video games is good or bad for children?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Video Games",
+      "reusedSource": "Trục Mental health + Chunk Part 3 (#8, #9) + Cụm đa năng (#22)",
+      "questions": [
+        {
+          "q": "Do you like playing video games? Why or why not?",
+          "pillar": "Mental health",
+          "answer": "Yes, I enjoy playing light video games for about 30 minutes on weekends, though I do not play every day.",
+          "reason": "Playing a short match helps me relieve stress, recharge my batteries after hard study days, and enhances problem-solving skills and teamwork.",
+          "example": "On Saturday evenings, I often play a quick team game online with two university friends."
+        },
+        {
+          "q": "What kind of video games are popular among young people in your country?",
+          "pillar": "Social",
+          "answer": "In Vietnam, mobile team strategy games, football games, and creative building games like Minecraft are very popular.",
+          "reason": "Most students own a smartphone, so mobile games are fast, free to download, and let friends chat and play together easily.",
+          "example": "Whenever my classmates have a short break at campus, many of them play a quick mobile match together."
+        },
+        {
+          "q": "Do you think playing video games is good or bad for children?",
+          "pillar": "Knowledge",
+          "answer": "I think video games have both good and bad sides, depending on how parents manage screen time.",
+          "reason": "Creative games like Minecraft can be educational and boost problem-solving, but too much screen time harms children's eyes, reduces outdoor activities, and makes them lose concentration on schoolwork.",
+          "example": "Parents should let kids play for 30 minutes only after finishing homework and encourage them to play sports outside."
+        }
+      ],
+      "reusedVocab": [
+        "can relieve stress",
+        "recharge my batteries",
+        "enhance problem-solving skills and teamwork",
+        "playing Minecraft encourages creativity and collaboration among players",
+        "screen time can affect health and social development",
+        "lose concentration"
+      ],
+      "extraVocab": [
+        "[+] strategy games",
+        "[+] short match",
+        "[+] schoolwork"
+      ]
+    }
+  },
+  {
+    "STT": "23",
+    "Mã câu hỏi": "ufm12-speaking-part1-12",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Topic 1: Work and Study",
+    "Nội dung chi tiết": "1. Are you currently working or studying? Tell me about it.\n2. What do you like most about your current job or major?\n3. What do you find most challenging about your work or study?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part1-12",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 12/2026 (Ca 5)",
+    "title": "Topic 1: Work and Study",
+    "content": "1. Are you currently working or studying? Tell me about it.\n2. What do you like most about your current job or major?\n3. What do you find most challenging about your work or study?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Work and Study",
+      "reusedSource": "Khung Part 1 (`Currently, I am a...`) + Trục Knowledge & Mental health + Cụm đa năng (#4, #10)",
+      "questions": [
+        {
+          "q": "Are you currently working or studying? Tell me about it.",
+          "pillar": "Knowledge",
+          "answer": "Currently, I am a university student majoring in business and information technology in Ho Chi Minh City.",
+          "reason": "I chose this major simply because it helps me keep pace with modern technology and opens better job opportunities with higher income after graduation.",
+          "example": "I go to classes five days a week and also practice English every evening."
+        },
+        {
+          "q": "What do you like most about your current job or major?",
+          "pillar": "Social",
+          "answer": "What I like most is learning practical skills and working with friendly classmates and supportive teachers.",
+          "reason": "Doing group projects helps me broaden my mind, meet like-minded people, and get ready for a stable career.",
+          "example": "Last semester, my team built a small online store demo and received great feedback from our lecturer."
+        },
+        {
+          "q": "What do you find most challenging about your work or study?",
+          "pillar": "Mental health",
+          "answer": "The biggest challenge for me is managing tight deadlines during final exam weeks.",
+          "reason": "When several assignments arrive at the same time, it is easy to feel stressed and tired if I do not keep a clear daily study timetable.",
+          "example": "To solve this problem, I break large tasks into small daily steps and finish urgent homework early."
+        }
+      ],
+      "reusedVocab": [
+        "Currently, I am a",
+        "keep pace with the fast-paced development of modern science",
+        "opens better job opportunities with higher income",
+        "meet like-minded people",
+        "meet tight deadlines",
+        "break large tasks into small daily steps"
+      ],
+      "extraVocab": [
+        "[+] final exam weeks",
+        "[+] store demo",
+        "[+] urgent homework"
+      ]
+    }
+  },
+  {
+    "STT": "24",
+    "Mã câu hỏi": "ufm12-speaking-part1-13",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Topic 2: Emails",
+    "Nội dung chi tiết": "1. How often do you send and receive emails?\n2. Who do you usually write emails to?\n3. Do you prefer sending emails or texting messages? Why?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part1-13",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 12/2026 (Ca 5)",
+    "title": "Topic 2: Emails",
+    "content": "1. How often do you send and receive emails?\n2. Who do you usually write emails to?\n3. Do you prefer sending emails or texting messages? Why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Emails",
+      "reusedSource": "Cụm đa năng (#8, #18) + Câu luận điểm #11 (An ninh mạng)",
+      "questions": [
+        {
+          "q": "How often do you send and receive emails?",
+          "pillar": "Knowledge",
+          "answer": "I check my email inbox almost every day, and I usually send around five to ten emails a week.",
+          "reason": "Email is fast and convenient for busy students and workers to receive official schedules, study files, and important notices.",
+          "example": "Every morning before class, I open Gmail on my laptop to check updates from my university."
+        },
+        {
+          "q": "Who do you usually write emails to?",
+          "pillar": "Knowledge",
+          "answer": "I mostly write formal emails to my university lecturers, club organizers, and potential employers.",
+          "reason": "Sending a polite, well-structured email shows respect and makes it easy to attach reports or CVs clearly.",
+          "example": "Last week, I emailed my English teacher to ask for feedback on my practice essay."
+        },
+        {
+          "q": "Do you prefer sending emails or texting messages? Why?",
+          "pillar": "Social",
+          "answer": "It depends on who I am talking to—I prefer texting for friends and family, but emails for school and work.",
+          "reason": "Texting on Zalo or Messenger is much faster for quick daily chats, whereas emails are more professional and easier to search later, as long as we avoid clicking strange spam links.",
+          "example": "I text my mom when I am coming home for dinner, but I always email my lecturer to submit homework."
+        }
+      ],
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "make the most of new technology to improve productivity",
+        "clicking strange links",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] email inbox",
+        "[+] attach reports",
+        "[+] spam links"
+      ]
+    }
+  },
+  {
+    "STT": "25",
+    "Mã câu hỏi": "ufm12-speaking-part2-6",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Part 2 - Situation 6: Choosing a Picnic Venue for a Company",
+    "Nội dung chi tiết": "Situation: Your company is planning a weekend picnic for all staff members to relax and build teamwork. You are considering three venues:\n- A riverbank (bờ sông)\n- A rural park (công viên vùng ngoại ô / nông thôn)\n- A theme park (công viên giải trí)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part2-6",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFM 12/2026 (Ca 5)",
+    "title": "Part 2 - Situation 6: Choosing a Picnic Venue for a Company",
+    "content": "Situation: Your company is planning a weekend picnic for all staff members to relax and build teamwork. You are considering three venues:\n- A riverbank (bờ sông)\n- A rural park (công viên vùng ngoại ô / nông thôn)\n- A theme park (công viên giải trí)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My company is planning a weekend picnic for all staff members, and I need to choose the best venue among a riverbank, a rural park, or a theme park.",
+      "chosen": {
+        "option": "A rural park",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable because a rural park has wide green lawns, shaded trees, and clean public restrooms, making it easy for everyone to sit down, share good food, and chat comfortably without complicated preparation.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "Organizing the company picnic in a peaceful rural park relieves workplace stress and strengthens teamwork among all employees.",
+          "reason": "Breathing fresh air away from noisy city streets helps staff recharge their batteries, while open green space is ideal for fun team-building games that suit every age group.",
+          "example": "Last year, my brother's office held a picnic at a green park outside the city; they played tug-of-war, shared homemade sandwiches, and everyone returned to work much closer."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to help all colleagues forget about work pressure, refresh their minds, and take meaningful group photos together."
+      },
+      "rejected": [
+        {
+          "option": "A theme park",
+          "cheCode": "CHÊ-1",
+          "reason": "A theme park costs too much money for entrance tickets for a whole company, and it is usually crowded and noisy, so colleagues get separated on rides instead of talking together."
+        },
+        {
+          "option": "A riverbank",
+          "cheCode": "CHÊ-6",
+          "reason": "Having a big picnic right beside a riverbank can be unsafe and inconvenient, especially if the ground is slippery, it rains suddenly, or there are no clean restrooms and shaded areas."
+        }
+      ],
+      "reusedVocab": [
+        "easy to meet up, so everyone can sit down, share good food, and chat comfortably",
+        "forget about work pressure, refresh our minds, and take meaningful photos together",
+        "can relieve stress",
+        "recharge my batteries",
+        "brings people together and strengthens relationships",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] wide green lawns",
+        "[+] team-building games",
+        "[+] entrance tickets"
+      ]
+    }
+  },
+  {
+    "STT": "26",
+    "Mã câu hỏi": "ufm12-speaking-part3-7",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Part 3 - Topic 7: Benefits of Training Workshops",
+    "Nội dung chi tiết": "Topic: Benefits of training workshops\nSuggestions:\n- Learn practical skills (học kỹ năng thực tế)\n- Network with experts and peers (mở rộng mối quan hệ với chuyên gia và đồng nghiệp)\n- Boost confidence and productivity (tăng sự tự tin và năng suất làm việc)\n- [Your own ideas]\n\nFollow-up questions:\n1. What makes a training workshop successful and engaging?\n2. Do you prefer online workshops or in-person workshops? Why?\n3. How can companies encourage employees to join training workshops actively?",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-speaking-part3-7",
+    "skill": "speaking",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế UFM 12/2026 (Ca 5)",
+    "title": "Part 3 - Topic 7: Benefits of Training Workshops",
+    "content": "Topic: Benefits of training workshops\nSuggestions:\n- Learn practical skills (học kỹ năng thực tế)\n- Network with experts and peers (mở rộng mối quan hệ với chuyên gia và đồng nghiệp)\n- Boost confidence and productivity (tăng sự tự tin và năng suất làm việc)\n- [Your own ideas]\n\nFollow-up questions:\n1. What makes a training workshop successful and engaging?\n2. Do you prefer online workshops or in-person workshops? Why?\n3. How can companies encourage employees to join training workshops actively?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "education",
+      "coreTopic": "the benefits of training workshops",
+      "mindmapPoints": [
+        {
+          "cue": "Learn practical skills",
+          "wordForm": "V",
+          "sentence": "Training workshops help participants learn practical skills quickly.",
+          "expand": "because instead of reading long theory books, learners practice hands-on exercises and receive instant feedback from experienced trainers",
+          "impact": "good for keeping pace with modern technology and job demands"
+        },
+        {
+          "cue": "Network with experts and peers",
+          "wordForm": "V",
+          "sentence": "Joining workshops allows people to meet like-minded people and industry experts.",
+          "expand": "For example, during group discussions and tea breaks, staff can exchange real experiences and build useful professional contacts",
+          "impact": "beneficial to teamwork and future career opportunities"
+        },
+        {
+          "cue": "Boost confidence and productivity",
+          "wordForm": "V",
+          "sentence": "Training workshops help workers boost their confidence and work productivity.",
+          "expand": "This is because learning smarter tools and clearer methods reduces daily mistakes and helps employees finish tasks faster",
+          "impact": "positive effects on job satisfaction and company growth"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What makes a training workshop successful and engaging?",
+          "formula": "what",
+          "answer": "There are some key factors, such as a lively speaker, practical real-life examples, and interactive group activities.",
+          "reason": "When workshops focus too much on boring slides, participants lose concentration quickly, whereas short hands-on tasks keep everyone awake and involved.",
+          "example": "The best English workshop I joined had a 15-minute speaking game where everyone practiced real interview questions."
+        },
+        {
+          "q": "Do you prefer online workshops or in-person workshops? Why?",
+          "formula": "do you think",
+          "answer": "I prefer in-person workshops for hands-on skills, although online workshops are convenient for busy people.",
+          "reason": "Face-to-face workshops make it much easier to ask questions, stay focused without home distractions, and chat naturally with other learners.",
+          "example": "Last month, I attended an in-person CV writing workshop at university and got direct advice on my resume."
+        },
+        {
+          "q": "How can companies encourage employees to join training workshops actively?",
+          "formula": "should/how",
+          "answer": "I think both employees and companies have a role to play.",
+          "reason": "On a personal level, workers should stay open to learning new skills to grow their career. At the same time, companies and employers can support them by holding workshops during paid working hours, covering course fees, and recognizing staff who apply new skills well.",
+          "example": "Offering a small certificate or linking workshop skills to yearly promotions motivates staff immediately."
+        }
+      ],
+      "reusedVocab": [
+        "practice hands-on skills",
+        "receive instant feedback",
+        "meet like-minded people",
+        "make the most of new technology to improve productivity",
+        "focus too much on theory",
+        "face-to-face interaction",
+        "companies and employers"
+      ],
+      "extraVocab": [
+        "[+] hands-on exercises",
+        "[+] professional contacts",
+        "[+] paid working hours"
+      ]
+    }
+  }
+]
+

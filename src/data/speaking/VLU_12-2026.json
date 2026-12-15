@@ -5112,7 +5112,7 @@
     "group": "Đề thi thực tế VLU 06/12/2026 (Chiều - Ca 3)",
     "title": "Topic 37: Cartoons",
     "content": "1. Do you like watching cartoons? Why or why not?\n2. What types of cartoons do you know?\n3. Why do children like watching cartoons so much?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -5173,7 +5173,7 @@
     "group": "Đề thi thực tế VLU 06/12/2026 (Chiều - Ca 3)",
     "title": "Part 2 - Situation 21: Choosing a Destination for a Company Trip (Vung Tau, Da Lat, Can Tho)",
     "content": "Situation: Your company is planning a weekend team-building trip for all employees and is choosing among three destinations:\n- Vung Tau Beach (biển Vũng Tàu)\n- Da Lat Mountains (núi Đà Lạt)\n- Can Tho (Cần Thơ)\n\nWhich option do you think is the best choice and why?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "speaking-part2",
@@ -5235,7 +5235,7 @@
     "group": "Đề thi thực tế VLU 06/12/2026 (Chiều - Ca 3)",
     "title": "Part 3 - Topic 21: Impacts of Social Media on Modern Life",
     "content": "Topic: The impacts of social media on modern life\nSuggestions:\n- Fast communication and networking (giao tiếp và kết nối nhanh chóng)\n- Sharing knowledge and daily news (chia sẻ kiến thức và tin tức nhanh)\n- Entertainment and business opportunities (giải trí và cơ hội kinh doanh)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the negative impacts of spending too much time on social media?\n2. Do you think social media has replaced traditional newspapers and TV? Why?\n3. How can young people use social media responsibly?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "speaking-part3",
@@ -5321,7 +5321,7 @@
     "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 6)",
     "title": "Topic 38: Breakfast",
     "content": "1. Do you often eat breakfast?\n2. Do you usually eat breakfast at home or eat out?\n3. Do you think breakfast is important? Why or why not?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -5379,7 +5379,7 @@
     "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 6)",
     "title": "Topic 39: Mobile Phones (Calling vs Texting)",
     "content": "1. Do you often use a mobile phone?\n2. What do you mainly use your mobile phone for?\n3. Do you prefer calling or texting on your phone? Why?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -5437,7 +5437,7 @@
     "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 6)",
     "title": "Part 2 - Situation 22: Planning a Weekend Trip with Friends (Spa, Museum/Park, Hiking)",
     "content": "Situation: You want to plan a relaxing weekend outing with a group of close friends. There are three options:\n- Going to a spa (đi spa thư giãn)\n- Visiting a museum and park (tham quan bảo tàng và công viên)\n- Going hiking (đi leo núi / đi bộ đường dài)\n\nWhich option do you think is the best choice and why?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "speaking-part2",
@@ -5500,7 +5500,7 @@
     "group": "Đề thi thực tế VLU 05/12/2026 (Chiều - Ca 6)",
     "title": "Part 3 - Topic 22: Benefits of Volunteering",
     "content": "Topic: Benefits of doing volunteer work\nSuggestions:\n- Helping people in need (giúp đỡ những người khó khăn)\n- Developing teamwork and practical skills (phát triển kỹ năng làm việc nhóm và thực tế)\n- Expanding social networks (mở rộng mối quan hệ xã hội)\n- [Your own ideas]\n\nFollow-up questions:\n1. Have you ever taken part in any volunteer activities? Tell me about it.\n2. What difficulties or challenges do volunteers often face?\n3. How can schools encourage more young people to do volunteer work?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "speaking-part3",
@@ -5567,6 +5567,2512 @@
         "[+] book-donation campaign"
       ]
     }
+  },
+  {
+    "STT": "84",
+    "Mã câu hỏi": "vlu12-speaking-part1-40",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 40: Future Plans",
+    "Nội dung chi tiết": "1. What are your plans for the future?\n2. Do you prefer making detailed plans or being spontaneous? Why?\n3. What do you want to achieve in the next five years?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-40",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Sáng)",
+    "title": "Topic 40: Future Plans",
+    "content": "1. What are your plans for the future?\n2. Do you prefer making detailed plans or being spontaneous? Why?\n3. What do you want to achieve in the next five years?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Future Plans",
+      "reusedSource": "Cụm đa năng (#3, #4, #10) + Câu luận điểm #13 + Trục Peace & Privacy",
+      "questions": [
+        {
+          "q": "What are your plans for the future?",
+          "pillar": "Knowledge",
+          "answer": "Of course, my main plan is to graduate from university, get a B2 English certificate, and find a stable job in my major.",
+          "reason": "Studying hard and improving my English will help improve my living standard and open better job opportunities with higher income.",
+          "example": "Right now, I practice speaking English for thirty minutes every evening after finishing my homework."
+        },
+        {
+          "q": "Do you prefer making detailed plans or being spontaneous? Why?",
+          "pillar": "Peace & Privacy",
+          "answer": "I prefer making simple plans for my study and work rather than leaving everything to chance.",
+          "reason": "Creating a clear daily timetable helps solve the problem of missing deadlines and keeps my mind peaceful, though I still keep weekends flexible.",
+          "example": "Before every exam week, I write a short checklist in my notebook so I can finish urgent tasks calmly without stress."
+        },
+        {
+          "q": "What do you want to achieve in the next five years?",
+          "pillar": "Social",
+          "answer": "In the next five years, I hope to build a stable career, save enough money, and reach a healthy balance between work and family time.",
+          "reason": "Focusing on my career in my early twenties gives me freedom to gain experience and take good care of my parents later.",
+          "example": "I want to work at a friendly company in Ho Chi Minh City where I can learn practical skills and still visit my family on weekends."
+        }
+      ],
+      "reusedVocab": [
+        "improve people's living standard",
+        "Creating a daily study timetable helps solve the problem of missing deadlines",
+        "reach a healthy balance between work and family time",
+        "build a stable career and save enough money"
+      ],
+      "extraVocab": [
+        "[+] leave everything to chance",
+        "[+] short checklist"
+      ]
+    }
+  },
+  {
+    "STT": "85",
+    "Mã câu hỏi": "vlu12-speaking-part2-23",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 2 - Situation 23: Spending Half a Free Day (Walk, Shopping Mall, Children's Theatre)",
+    "Nội dung chi tiết": "Situation: You have half a day free and want to choose an activity to enjoy your time. There are three options:\n- Going for a walk (đi dạo)\n- Going to a shopping mall (đi trung tâm thương mại)\n- Going to a children's theatre (đi xem nhà hát thiếu nhi)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part2-23",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Sáng)",
+    "title": "Part 2 - Situation 23: Spending Half a Free Day (Walk, Shopping Mall, Children's Theatre)",
+    "content": "Situation: You have half a day free and want to choose an activity to enjoy your time. There are three options:\n- Going for a walk (đi dạo)\n- Going to a shopping mall (đi trung tâm thương mại)\n- Going to a children's theatre (đi xem nhà hát thiếu nhi)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I have half a day free and need to choose the best activity among three options: going for a walk, going to a shopping mall, or going to a children's theatre.",
+      "chosen": {
+        "option": "Going for a walk",
+        "khen1Code": "KHEN-0",
+        "khen1Text": "In the first place, it is convenient and suitable because going for a walk in a nearby park is super easy to start right away without spending money or requiring any complicated preparation.",
+        "khen2Pillar": "Physical health",
+        "khen2ARE": {
+          "answer": "Going for a walk is beneficial to both my physical health and mental health after busy study days.",
+          "reason": "Walking outdoors allows me to breathe fresh air, keep fit, get into good shape, and feel refreshed instead of staring at screens all day.",
+          "example": "Whenever I have a free afternoon, I put on my sneakers, walk around a quiet green park near my house for an hour, and listen to soft music to recharge my batteries."
+        },
+        "khen3Code": "KHEN-0",
+        "khen3Text": "Finally, it is great for reducing mental pressure. This is because everything stays strictly under my control, allowing me to feel safe, relaxed, and emotionally balanced."
+      },
+      "rejected": [
+        {
+          "option": "Going to a shopping mall",
+          "cheCode": "CUSTOM",
+          "reason": "Shopping malls are often crowded and noisy on free afternoons, which makes me feel tired, and walking past shiny stores easily tempts me to waste money on things I do not need."
+        },
+        {
+          "option": "Going to a children's theatre",
+          "cheCode": "DEFAULT",
+          "reason": "A children's theatre is designed mainly for little kids, so the simple stories are not interesting for an adult student, and it also costs ticket money and follows fixed showtimes."
+        }
+      ],
+      "reusedVocab": [
+        "super easy to start right away without requiring any complicated preparation",
+        "keep fit and get into good shape",
+        "feel refreshed",
+        "recharge my batteries",
+        "crowded, noisy public venues easily makes people feel overwhelmed and stressed",
+        "great for reducing mental pressure"
+      ],
+      "extraVocab": [
+        "[+] breathe fresh air",
+        "[+] fixed showtimes"
+      ]
+    }
+  },
+  {
+    "STT": "86",
+    "Mã câu hỏi": "vlu12-speaking-part3-23",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 3 - Topic 23: Parenting Styles Affect Children's Development",
+    "Nội dung chi tiết": "Topic: Parenting styles affect children's development\nSuggestions:\n- Personality and emotional health (tính cách và sức khỏe tinh thần)\n- Social skills and relationships (kỹ năng xã hội và các mối quan hệ)\n- Academic performance and independence (kết quả học tập và tính tự lập)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the differences between strict parenting and supportive parenting?\n2. Do you think modern parents are too busy to spend time with their children? Why?\n3. How can parents and schools work together to raise confident children?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-23",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Sáng)",
+    "title": "Part 3 - Topic 23: Parenting Styles Affect Children's Development",
+    "content": "Topic: Parenting styles affect children's development\nSuggestions:\n- Personality and emotional health (tính cách và sức khỏe tinh thần)\n- Social skills and relationships (kỹ năng xã hội và các mối quan hệ)\n- Academic performance and independence (kết quả học tập và tính tự lập)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the differences between strict parenting and supportive parenting?\n2. Do you think modern parents are too busy to spend time with their children? Why?\n3. How can parents and schools work together to raise confident children?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "how parenting styles affect children's development",
+      "mindmapPoints": [
+        {
+          "cue": "Personality and emotional health",
+          "wordForm": "N",
+          "sentence": "Parenting styles strongly shape children's personality and emotional health.",
+          "expand": "because warm and patient parents listen to their children's worries with care, whereas forcing strict rules without listening can make kids stressed and widen the generation gap",
+          "impact": "has a direct effect on children's mental health and confidence"
+        },
+        {
+          "cue": "Social skills and relationships",
+          "wordForm": "N",
+          "sentence": "Children learn important social skills and relationship habits from how parents treat them.",
+          "expand": "For example, when parents speak kindly and share family meals, children learn to communicate politely and get on well with classmates at school",
+          "impact": "beneficial to building strong friendships and social life"
+        },
+        {
+          "cue": "Academic performance and independence",
+          "wordForm": "N",
+          "sentence": "Good parenting helps children build independence and improve their academic performance.",
+          "expand": "This is because parents who give proper guidance instead of doing everything for their kids teach them how to manage time and solve daily problems",
+          "impact": "positive effects on personal growth and school results"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are the differences between strict parenting and supportive parenting?",
+          "formula": "what",
+          "answer": "There are some clear differences, such as how parents set rules, talk to their children, and react when kids make mistakes.",
+          "reason": "Strict parents often demand obedience with little explanation, while supportive parents explain reasons calmly and encourage children to share their own thoughts.",
+          "example": "When a child gets a low test mark, a supportive parent helps them review the lesson instead of shouting at them."
+        },
+        {
+          "q": "Do you think modern parents are too busy to spend time with their children? Why?",
+          "formula": "do you think",
+          "answer": "Yes, I think many modern parents work long hours and sometimes fail to spend enough quality time with their kids.",
+          "reason": "Because of tight job deadlines and living expenses, parents often come home tired, so children spend hours on smartphones instead of talking with family.",
+          "example": "Many families only eat dinner together on weekends because parents work overtime during the week."
+        },
+        {
+          "q": "How can parents and schools work together to raise confident children?",
+          "formula": "should/how",
+          "answer": "I think both parents and schools have a role to play.",
+          "reason": "On a personal level, parents should balance work and family time and listen to their children patiently every day. At the same time, schools can support families by organizing parent-teacher meetings and offering clear guidance on students' strengths.",
+          "example": "When teachers and parents stay in regular contact, shy students receive encouragement both in class and at home."
+        }
+      ],
+      "reusedVocab": [
+        "widens the generation gap",
+        "proper guidance",
+        "spend quality time with family",
+        "reach a healthy balance between work and family time",
+        "I think both individuals and schools have a role to play",
+        "offering clear guidance and useful support"
+      ],
+      "extraVocab": [
+        "[+] demand obedience",
+        "[+] parent-teacher meetings"
+      ]
+    }
+  },
+  {
+    "STT": "87",
+    "Mã câu hỏi": "vlu12-speaking-part2-24",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 1)",
+    "Tiêu đề đề bài": "Part 2 - Situation 24: Advising Your Sister How to Get Travel Info for Singapore",
+    "Nội dung chi tiết": "Situation: Your older sister and her friend are planning a trip from Vietnam to Singapore. You want to advise her on how she should get information for the trip. There are three options:\n- Reading travel books (đọc sách hướng dẫn du lịch)\n- Surfing the internet (lướt internet tìm thông tin)\n- Asking a friend who has visited Singapore (hỏi một người bạn đã từng đi Singapore)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part2-24",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 1)",
+    "title": "Part 2 - Situation 24: Advising Your Sister How to Get Travel Info for Singapore",
+    "content": "Situation: Your older sister and her friend are planning a trip from Vietnam to Singapore. You want to advise her on how she should get information for the trip. There are three options:\n- Reading travel books (đọc sách hướng dẫn du lịch)\n- Surfing the internet (lướt internet tìm thông tin)\n- Asking a friend who has visited Singapore (hỏi một người bạn đã từng đi Singapore)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My older sister and her friend are planning a trip from Vietnam to Singapore, and I need to advise her on how to get travel information among three options: reading travel books, surfing the internet, or asking a friend who has visited Singapore.",
+      "chosen": {
+        "option": "Asking a friend who has visited Singapore",
+        "khen1Code": "KHEN-0",
+        "khen1Text": "In the first place, it is convenient and suitable because asking a close friend is super easy to start right away with a quick phone call or coffee chat without spending any money.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Talking to someone who actually visited Singapore gives my sister honest, practical knowledge and helps her stay on the safe side.",
+          "reason": "A real friend can share updated tips on subway tickets, cheap delicious food, hotel areas, and local rules, so she avoids tourist traps and saves time and money.",
+          "example": "For example, my sister's friend who went to Singapore last month can tell her which bus card to buy at the airport and which affordable hawker centers serve great meals."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is a warm and reliable choice that reduces travel worry and helps my sister and her friend feel fully confident before flying abroad."
+      },
+      "rejected": [
+        {
+          "option": "Reading travel books",
+          "cheCode": "CUSTOM",
+          "reason": "Printed travel books cost money to buy, are heavy to carry, and often contain outdated ticket prices or closed restaurants from several years ago."
+        },
+        {
+          "option": "Surfing the internet",
+          "cheCode": "DEFAULT",
+          "reason": "There are thousands of websites and travel ads online, so it takes hours to read everything, and sponsored photos often look nothing like the real places."
+        }
+      ],
+      "reusedVocab": [
+        "super easy to start right away",
+        "stay on the safe side and think things through calmly to avoid unnecessary trouble",
+        "save time, money, and effort",
+        "look nothing like the advertised photos",
+        "reduce travel worry"
+      ],
+      "extraVocab": [
+        "[+] tourist traps",
+        "[+] outdated ticket prices",
+        "[+] subway tickets"
+      ]
+    }
+  },
+  {
+    "STT": "88",
+    "Mã câu hỏi": "vlu12-speaking-part3-24",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 1)",
+    "Tiêu đề đề bài": "Part 3 - Topic 24: Older Leaders Are Effective",
+    "Nội dung chi tiết": "Topic: Older leaders are effective\nSuggestions:\n- More knowledge (nhiều kiến thức hơn)\n- More responsible (có trách nhiệm hơn)\n- More experience (nhiều kinh nghiệm hơn)\n- [Your own ideas]\n\nFollow-up questions:\n1. What qualities make someone a good leader in modern companies?\n2. Do you think young people can also become effective leaders? Why?\n3. How can older and younger workers cooperate well in the same team?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-24",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 1)",
+    "title": "Part 3 - Topic 24: Older Leaders Are Effective",
+    "content": "Topic: Older leaders are effective\nSuggestions:\n- More knowledge (nhiều kiến thức hơn)\n- More responsible (có trách nhiệm hơn)\n- More experience (nhiều kinh nghiệm hơn)\n- [Your own ideas]\n\nFollow-up questions:\n1. What qualities make someone a good leader in modern companies?\n2. Do you think young people can also become effective leaders? Why?\n3. How can older and younger workers cooperate well in the same team?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "why older leaders are effective",
+      "mindmapPoints": [
+        {
+          "cue": "More knowledge",
+          "wordForm": "N",
+          "sentence": "Older leaders usually have deeper practical knowledge in their field.",
+          "expand": "because after many years of studying and working, they understand company rules, market changes, and how different teams work together",
+          "impact": "good for making wise and steady business decisions"
+        },
+        {
+          "cue": "More responsible",
+          "wordForm": "Adj",
+          "sentence": "Older leaders are often calmer and more responsible at work.",
+          "expand": "For example, when a project faces a tight deadline or an unexpected mistake, a senior manager stays calm, solves the problem fairly, and protects the team",
+          "impact": "beneficial to building trust and a stable workplace"
+        },
+        {
+          "cue": "More experience",
+          "wordForm": "N",
+          "sentence": "Older leaders gain valuable experience from solving real problems over many years.",
+          "expand": "This is because they have worked with many kinds of clients and staff, so they can provide proper guidance and help younger workers grow",
+          "impact": "positive effects on team productivity and long-term success"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What qualities make someone a good leader in modern companies?",
+          "formula": "what",
+          "answer": "There are some key qualities, such as clear communication, fairness, problem-solving skills, and willingness to listen.",
+          "reason": "A good manager who treats employees fairly and sets clear goals helps workers feel respected and motivated rather than stressed.",
+          "example": "In my cousin's company, her team leader holds short Monday meetings to divide tasks fairly and listen to everyone's ideas."
+        },
+        {
+          "q": "Do you think young people can also become effective leaders? Why?",
+          "formula": "do you think",
+          "answer": "Yes, I think young people can be great leaders too if they work hard and keep learning.",
+          "reason": "Younger leaders are often energetic, creative, and quick to make the most of new technology to improve productivity, especially in tech and media teams.",
+          "example": "Many small online businesses and university clubs are led successfully by energetic people in their twenties."
+        },
+        {
+          "q": "How can older and younger workers cooperate well in the same team?",
+          "formula": "should/how",
+          "answer": "I think both workers and companies have a role to play.",
+          "reason": "On a personal level, both generations should respect each other and stay open to sharing ideas—older staff share experience while younger staff help with new tools. At the same time, companies can support them by building friendly team projects and clear communication rules.",
+          "example": "Pairing a senior worker with a fresh graduate on a project lets both learn useful skills from each other."
+        }
+      ],
+      "reusedVocab": [
+        "proper guidance",
+        "make the most of new technology to improve productivity",
+        "solve the problem",
+        "I think both individuals and companies have a role to play",
+        "build a strong sense of belonging"
+      ],
+      "extraVocab": [
+        "[+] senior manager",
+        "[+] market changes"
+      ]
+    }
+  },
+  {
+    "STT": "89",
+    "Mã câu hỏi": "vlu12-speaking-part1-41",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Topic 41: Family",
+    "Nội dung chi tiết": "1. Do you have a big or small family?\n2. Who are you closest to in your family? Why?\n3. What do you and your family usually do together on weekends?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-41",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 2)",
+    "title": "Topic 41: Family",
+    "content": "1. Do you have a big or small family?\n2. Who are you closest to in your family? Why?\n3. What do you and your family usually do together on weekends?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Family",
+      "reusedSource": "Bộ đề 1 (Leisure Activities & Family) + Trục Mental health",
+      "questions": [
+        {
+          "q": "Do you have a big or small family?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I have a small, cozy family of four people: my parents, my sibling, and me, and my family means the world to me.",
+          "reason": "We have a lot of things in common, get on really well with each other, and always support one another through busy days.",
+          "example": "Even when everyone is busy with work or school, we try to eat dinner together every evening in our living room."
+        },
+        {
+          "q": "Who are you closest to in your family? Why?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I am definitely closest to my mom, who is the most understanding and supportive person in my eyes.",
+          "reason": "She loves me unconditionally, teaches me important values and life skills, and is always beside me when I face difficulties.",
+          "example": "Whenever I feel stressed before exams, I share everything with her over a cup of warm tea, and she is always a great source of inspiration."
+        },
+        {
+          "q": "What do you and your family usually do together on weekends?",
+          "pillar": "Mental health",
+          "answer": "On weekends, we usually cook a big home-cooked meal together or go on a short picnic in a nearby park.",
+          "reason": "Spending quality time together strengthens bonds within our family and makes all of us feel over the moon and peaceful after a hard week.",
+          "example": "Every Sunday morning, my parents and I go to the local market to buy fresh vegetables and prepare lunch together."
+        }
+      ],
+      "reusedVocab": [
+        "my family means the world to me",
+        "get on really well with each other",
+        "love me unconditionally",
+        "teach me important values & life skills",
+        "a great source of inspiration and motivation",
+        "strengthen bonds within a family",
+        "feel over the moon and peaceful"
+      ],
+      "extraVocab": [
+        "[+] home-cooked meal"
+      ]
+    }
+  },
+  {
+    "STT": "90",
+    "Mã câu hỏi": "vlu12-speaking-part1-42",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Topic 42: Generations",
+    "Nội dung chi tiết": "1. Do you think there is a generation gap in your family?\n2. What topics do older and younger generations often disagree on?\n3. How can different generations understand each other better?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-42",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 2)",
+    "title": "Topic 42: Generations",
+    "content": "1. Do you think there is a generation gap in your family?\n2. What topics do older and younger generations often disagree on?\n3. How can different generations understand each other better?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Generations",
+      "reusedSource": "Câu luận điểm #15 + Cụm đa năng (#22, #23) + Bộ đề 1 (Family)",
+      "questions": [
+        {
+          "q": "Do you think there is a generation gap in your family?",
+          "pillar": "Social",
+          "answer": "Yes, there is a small generation gap between my parents and me, though we still get on really well.",
+          "reason": "Growing up in different times means older and younger people have different habits with phones, music, and daily routines.",
+          "example": "My dad prefers watching evening news on TV and sleeping early, while I enjoy listening to pop music and studying late at night."
+        },
+        {
+          "q": "What topics do older and younger generations often disagree on?",
+          "pillar": "Social",
+          "answer": "They often disagree on career choices, clothes, screen time, and marriage.",
+          "reason": "Family conflicts often happen when parents force traditional views on young people instead of listening to their modern concerns with patience.",
+          "example": "Many parents want their kids to choose safe office jobs, while young people want to try creative careers like design or marketing."
+        },
+        {
+          "q": "How can different generations understand each other better?",
+          "pillar": "Mental health",
+          "answer": "I think both parents and children need to talk openly and respectfully with each other.",
+          "reason": "Spending quality time together without phones builds a strong sense of belonging and helps us truly understand each other through face-to-face interaction.",
+          "example": "At family dinners, I often teach my grandparents how to use video calls, and they tell me interesting stories about their youth."
+        }
+      ],
+      "reusedVocab": [
+        "Family conflicts often happen when parents force traditional views on teenagers instead of listening to their modern concerns with patience",
+        "widens the generation gap",
+        "openly and respectfully share/express thoughts",
+        "build a strong sense of belonging and help us truly understand each other through face-to-face interaction"
+      ],
+      "extraVocab": [
+        "[+] creative careers"
+      ]
+    }
+  },
+  {
+    "STT": "91",
+    "Mã câu hỏi": "vlu12-speaking-part2-25",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Part 2 - Situation 25: Advising Your Brother After Graduation (Job, Volunteer, Study)",
+    "Nội dung chi tiết": "Situation: Your older brother has just graduated from university and is deciding what to do next. There are three options:\n- Finding a job by writing a CV and applying to companies (tìm việc làm, viết CV và nộp đơn)\n- Doing volunteer work (làm công việc tình nguyện)\n- Continuing to study (học tiếp lên cao)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part2-25",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 2)",
+    "title": "Part 2 - Situation 25: Advising Your Brother After Graduation (Job, Volunteer, Study)",
+    "content": "Situation: Your older brother has just graduated from university and is deciding what to do next. There are three options:\n- Finding a job by writing a CV and applying to companies (tìm việc làm, viết CV và nộp đơn)\n- Doing volunteer work (làm công việc tình nguyện)\n- Continuing to study (học tiếp lên cao)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My older brother has just graduated from university and needs to decide what to do next among three options: finding a job, doing volunteer work, or continuing to study.",
+      "chosen": {
+        "option": "Finding a job by writing a CV and applying to companies",
+        "khen1Code": "KHEN-3",
+        "khen1Text": "In the first place, it is convenient and suitable because applying for a job right after graduation helps him start earning his own money and reduces financial pressure on our parents.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Starting work early lets my brother gain real working experience and improve his living standard step by step.",
+          "reason": "University lessons focus mostly on theory, so working in a real company teaches him practical skills, teamwork, and how to adapt to the social environment.",
+          "example": "For example, if he prepares a neat CV and joins a local company as a junior staff member, he can learn from senior colleagues and grow fast in his career."
+        },
+        "khen3Code": "KHEN-3",
+        "khen3Text": "Finally, it is a safe and practical environment to gain real working experience, build confidence, and get ready for a stable career."
+      },
+      "rejected": [
+        {
+          "option": "Continuing to study",
+          "cheCode": "CHÊ-3",
+          "reason": "High tuition fees for a master's degree will force our parents to keep paying for years, creating financial worry for the family while he still lacks real job experience."
+        },
+        {
+          "option": "Doing volunteer work",
+          "cheCode": "CUSTOM",
+          "reason": "Although volunteering is meaningful, it does not pay a monthly salary, and as a fresh graduate he needs a real income to support himself and become independent."
+        }
+      ],
+      "reusedVocab": [
+        "improve people's living standard",
+        "adjust and adapt to the social environment",
+        "a safe and practical environment to gain real working experience, build confidence, and get ready for a stable career",
+        "high tuition fees will force parents to borrow money, creating constant financial worry",
+        "university lessons focus too much on theory instead of real company internships"
+      ],
+      "extraVocab": [
+        "[+] junior staff member",
+        "[+] master's degree"
+      ]
+    }
+  },
+  {
+    "STT": "92",
+    "Mã câu hỏi": "vlu12-speaking-part3-25",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Part 3 - Topic 25: Qualities of a Good Teacher",
+    "Nội dung chi tiết": "Topic: Qualities of a good teacher\nSuggestions:\n- Deep knowledge and clear explanation (kiến thức sâu rộng và giảng bài dễ hiểu)\n- Patience and kindness (kiên nhẫn và tốt bụng)\n- Passion and encouragement (nhiệt huyết và biết khích lệ)\n- [Your own ideas]\n\nFollow-up questions:\n1. What challenges do teachers face in classrooms today?\n2. Do you think technology or AI can replace teachers in the future? Why?\n3. How can schools support teachers to improve teaching quality?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-25",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 2)",
+    "title": "Part 3 - Topic 25: Qualities of a Good Teacher",
+    "content": "Topic: Qualities of a good teacher\nSuggestions:\n- Deep knowledge and clear explanation (kiến thức sâu rộng và giảng bài dễ hiểu)\n- Patience and kindness (kiên nhẫn và tốt bụng)\n- Passion and encouragement (nhiệt huyết và biết khích lệ)\n- [Your own ideas]\n\nFollow-up questions:\n1. What challenges do teachers face in classrooms today?\n2. Do you think technology or AI can replace teachers in the future? Why?\n3. How can schools support teachers to improve teaching quality?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "education",
+      "coreTopic": "the qualities of a good teacher",
+      "mindmapPoints": [
+        {
+          "cue": "Deep knowledge and clear explanation",
+          "wordForm": "N",
+          "sentence": "A good teacher needs deep subject knowledge and clear explanation skills.",
+          "expand": "because when teachers explain difficult ideas in simple words and real examples, students can understand lessons quickly and feel less stressed",
+          "impact": "good for improving students' knowledge and exam results"
+        },
+        {
+          "cue": "Patience and kindness",
+          "wordForm": "N",
+          "sentence": "Patience and kindness are essential qualities of a devoted teacher.",
+          "expand": "For example, when slow learners make grammar mistakes, a patient teacher gives instant feedback calmly instead of scolding them in front of classmates",
+          "impact": "beneficial to building students' confidence and mental comfort"
+        },
+        {
+          "cue": "Passion and encouragement",
+          "wordForm": "N",
+          "sentence": "Good teachers bring passion and encouragement into the classroom.",
+          "expand": "This is because an inspiring teacher creates a warm learning environment and motivates students to work diligently every day",
+          "impact": "positive effects on students' love for learning and personal growth"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What challenges do teachers face in classrooms today?",
+          "formula": "what",
+          "answer": "There are some common challenges, such as large class sizes, heavy paperwork, and students getting distracted by smartphones.",
+          "reason": "When classes are too crowded, it is hard for teachers to check every student's progress, and some teenagers lose focus easily during long lessons.",
+          "example": "In a class of fifty students, a teacher barely has enough time to listen to every student speak English."
+        },
+        {
+          "q": "Do you think technology or AI can replace teachers in the future? Why?",
+          "formula": "do you think",
+          "answer": "No, I do not think technology or AI can ever completely replace a devoted human teacher.",
+          "reason": "While AI tools are great study partners that give instant answers, only real teachers can understand students' feelings, teach moral values, and inspire young people.",
+          "example": "An app can check my English grammar, but my high school teacher's kind encouragement made me believe in myself."
+        },
+        {
+          "q": "How can schools support teachers to improve teaching quality?",
+          "formula": "should/how",
+          "answer": "I think both teachers and schools have a role to play.",
+          "reason": "On a personal level, teachers should keep updating their teaching methods and making the most of modern tools. At the same time, schools can support them by providing state-of-the-art facilities, reducing unnecessary paperwork, and offering fair salaries.",
+          "example": "Equipping classrooms with smart boards and stable Wi-Fi helps teachers create much more lively lessons."
+        }
+      ],
+      "reusedVocab": [
+        "receive instant feedback on their grammar errors",
+        "an inspiring learning environment",
+        "Technology can never completely replace a devoted teacher",
+        "be equipped with state-of-the-art facilities and modern teaching tools",
+        "I think both individuals and schools have a role to play"
+      ],
+      "extraVocab": [
+        "[+] heavy paperwork",
+        "[+] slow learners"
+      ]
+    }
+  },
+  {
+    "STT": "93",
+    "Mã câu hỏi": "vlu12-speaking-part1-43",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 3)",
+    "Tiêu đề đề bài": "Topic 43: Sports",
+    "Nội dung chi tiết": "1. Do you often play sports? Which sport and why or why not?\n2. What is a sport you want to play in the future and why?\n3. Do you often watch sports?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-43",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 3)",
+    "title": "Topic 43: Sports",
+    "content": "1. Do you often play sports? Which sport and why or why not?\n2. What is a sport you want to play in the future and why?\n3. Do you often watch sports?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Sports",
+      "reusedSource": "Trục 1 Physical health + Trục 2 Mental health & Social network + Bộ đề 1",
+      "questions": [
+        {
+          "q": "Do you often play sports? Which sport and why or why not?",
+          "pillar": "Physical health",
+          "answer": "Yes, I am keen on playing badminton with my friends twice a week after school.",
+          "reason": "Playing badminton is beneficial to my physical health because it helps me keep fit, strengthen my immune system, and recharge my batteries after studying.",
+          "example": "Every Tuesday and Thursday evening, my classmates and I book an indoor badminton court near our university for one hour."
+        },
+        {
+          "q": "What is a sport you want to play in the future and why?",
+          "pillar": "Social",
+          "answer": "In the future, I really want to try swimming regularly at a local sports center.",
+          "reason": "Swimming helps me stay in good shape without hurting my knees, and joining a swimming club is a great way to meet like-minded people.",
+          "example": "I plan to sign up for a weekend swimming course this summer so I can exercise safely even during hot weather."
+        },
+        {
+          "q": "Do you often watch sports?",
+          "pillar": "Mental health",
+          "answer": "Yes, I sometimes watch football matches on TV, especially when the Vietnamese national team plays.",
+          "reason": "Cheering for our team with family or friends elevates my mood, relieves stress, and builds exciting shared memories together.",
+          "example": "During big football tournaments, my dad and I always watch the matches in the living room with snacks and iced tea."
+        }
+      ],
+      "reusedVocab": [
+        "keen on",
+        "keep fit and get into good shape",
+        "strengthen my immune system",
+        "recharge my batteries",
+        "meet like-minded people",
+        "elevate my mood",
+        "relieve stress"
+      ],
+      "extraVocab": [
+        "[+] indoor badminton court",
+        "[+] national team"
+      ]
+    }
+  },
+  {
+    "STT": "94",
+    "Mã câu hỏi": "vlu12-speaking-part1-44",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 3)",
+    "Tiêu đề đề bài": "Topic 44: Favorite Food",
+    "Nội dung chi tiết": "1. What is your favorite food and why?\n2. Do you usually cook it yourself or buy it?\n3. How often do you eat it?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-44",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 3)",
+    "title": "Topic 44: Favorite Food",
+    "content": "1. What is your favorite food and why?\n2. Do you usually cook it yourself or buy it?\n3. How often do you eat it?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Favorite Food",
+      "reusedSource": "Mẫu A-R-E #1 (Fresh food/Vitamins) + Writing Task 1 Chunk K (Pho) + Cụm #21",
+      "questions": [
+        {
+          "q": "What is your favorite food and why?",
+          "pillar": "Physical health",
+          "answer": "Of course, my favorite food is traditional Vietnamese beef noodle soup, or Pho.",
+          "reason": "The flavors are absolutely authentic, and a warm bowl with fresh green herbs gives me plenty of energy and vitamins for a busy day.",
+          "example": "I love adding a little fresh lime and chili to the hot soup whenever I eat it for breakfast."
+        },
+        {
+          "q": "Do you usually cook it yourself or buy it?",
+          "pillar": "Peace & Privacy",
+          "answer": "I usually buy Pho at a clean local restaurant near my house rather than cooking it myself.",
+          "reason": "Cooking traditional broth takes many hours of simmering, so buying a bowl fits comfortably within my budget and busy daily routine.",
+          "example": "On weekends, I sometimes cook simple noodle dishes at home with my mom, but for Pho I always visit our favorite family-run shop."
+        },
+        {
+          "q": "How often do you eat it?",
+          "pillar": "Mental health",
+          "answer": "I usually eat Pho once or twice a week, mostly on Saturday or Sunday mornings.",
+          "reason": "Having a hot, delicious breakfast with my family on the weekend makes me feel happy, comfortable, and ready for a relaxing day.",
+          "example": "Last Sunday morning, my sister and I went to our neighborhood Pho stall right after our morning walk."
+        }
+      ],
+      "reusedVocab": [
+        "The flavors are absolutely authentic",
+        "provides vitamins & prevents common illnesses",
+        "fit comfortably within my budget and daily routine without sacrificing quality",
+        "makes me feel happy and comfortable"
+      ],
+      "extraVocab": [
+        "[+] traditional broth",
+        "[+] fresh green herbs"
+      ]
+    }
+  },
+  {
+    "STT": "95",
+    "Mã câu hỏi": "vlu12-speaking-part2-26",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 3)",
+    "Tiêu đề đề bài": "Part 2 - Situation 26: Choosing the Best Dish for Your Class Trip to Hanoi",
+    "Nội dung chi tiết": "Situation: You are travelling with your class to Hanoi and need to choose the best dish for the whole class to enjoy together. There are three options:\n- Beef noodle (Pho) (phở bò)\n- Fried rice (cơm chiên)\n- Spring rolls (nem rán / chả giò)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part2-26",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 3)",
+    "title": "Part 2 - Situation 26: Choosing the Best Dish for Your Class Trip to Hanoi",
+    "content": "Situation: You are travelling with your class to Hanoi and need to choose the best dish for the whole class to enjoy together. There are three options:\n- Beef noodle (Pho) (phở bò)\n- Fried rice (cơm chiên)\n- Spring rolls (nem rán / chả giò)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I am travelling with my class to Hanoi and need to choose the best dish for the whole class among three options: beef noodle (Pho), fried rice, or spring rolls.",
+      "chosen": {
+        "option": "Beef noodle (Pho)",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable because Pho is served quickly in almost every Hanoi street, fits a student budget, and lets the whole class sit down and eat comfortably together.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Trying famous Hanoi Pho gives my classmates both a filling meal and a meaningful cultural experience.",
+          "reason": "Pho is the most iconic traditional dish of Hanoi with authentic flavors, soft noodles, and warm soup that gives students plenty of energy for sightseeing.",
+          "example": "For example, when our class visits Hanoi's Old Quarter in the morning, enjoying a hot bowl of beef Pho together lets everyone taste real northern cuisine and take happy group photos."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to help all of us share good food, chat happily, and create unforgettable memories during our class trip."
+      },
+      "rejected": [
+        {
+          "option": "Fried rice",
+          "cheCode": "CUSTOM",
+          "reason": "Fried rice is too common everywhere in Vietnam, so eating it in Hanoi feels boring and does not give our classmates any special local cultural experience."
+        },
+        {
+          "option": "Spring rolls",
+          "cheCode": "DEFAULT",
+          "reason": "Spring rolls are mostly a snack or side dish rather than a full main meal, and deep-fried food can feel too oily for a whole class after a long bus ride."
+        }
+      ],
+      "reusedVocab": [
+        "easy to meet up, so everyone can sit down, share good food, and chat comfortably",
+        "fit comfortably within my budget",
+        "When it comes to food, you certainly shouldn't miss Pho. The flavors are absolutely authentic",
+        "gain a deeper understanding of people, culture, and tradition",
+        "take meaningful photos together"
+      ],
+      "extraVocab": [
+        "[+] iconic traditional dish",
+        "[+] full main meal"
+      ]
+    }
+  },
+  {
+    "STT": "96",
+    "Mã câu hỏi": "vlu12-speaking-part3-26",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 3)",
+    "Tiêu đề đề bài": "Part 3 - Topic 26: Group Travel (Advantages and Disadvantages)",
+    "Nội dung chi tiết": "Topic: Group travel\nSuggestions:\n- Sharing costs and safety (chia sẻ chi phí và an toàn hơn)\n- Creating fun memories together (tạo kỷ niệm vui cùng nhau)\n- Less personal freedom and disagreements (ít tự do cá nhân và dễ bất đồng)\n- [Your own ideas]\n\nFollow-up questions:\n1. What problems can happen when travelling in a large group?\n2. Do you prefer travelling with friends or with family? Why?\n3. How can a group make sure everyone enjoys the trip smoothly?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-26",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 3)",
+    "title": "Part 3 - Topic 26: Group Travel (Advantages and Disadvantages)",
+    "content": "Topic: Group travel\nSuggestions:\n- Sharing costs and safety (chia sẻ chi phí và an toàn hơn)\n- Creating fun memories together (tạo kỷ niệm vui cùng nhau)\n- Less personal freedom and disagreements (ít tự do cá nhân và dễ bất đồng)\n- [Your own ideas]\n\nFollow-up questions:\n1. What problems can happen when travelling in a large group?\n2. Do you prefer travelling with friends or with family? Why?\n3. How can a group make sure everyone enjoys the trip smoothly?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the advantages and disadvantages of group travel",
+      "mindmapPoints": [
+        {
+          "cue": "Sharing costs and safety",
+          "wordForm": "V",
+          "sentence": "Travelling in a group helps people share expenses and stay safer.",
+          "expand": "because travellers can split hotel rooms, taxis, and food bills, and look after one another in unfamiliar places",
+          "impact": "good for saving money and staying on the safe side"
+        },
+        {
+          "cue": "Creating fun memories together",
+          "wordForm": "V",
+          "sentence": "Group trips bring people together and create happy memories.",
+          "expand": "For example, playing beach games, sharing meals, and taking group photos let friends laugh freely and forget daily study stress",
+          "impact": "beneficial to strengthening friendships and mental health"
+        },
+        {
+          "cue": "Less personal freedom and disagreements",
+          "wordForm": "N",
+          "sentence": "On the other hand, group travel brings less personal freedom and easy disagreements.",
+          "expand": "This is because every member has different wake-up times, food tastes, and budgets, which can cause delays or arguments",
+          "impact": "negative effects on personal comfort and trip schedules"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What problems can happen when travelling in a large group?",
+          "formula": "what",
+          "answer": "There are some common problems, such as waiting for late members, arguing over restaurants, and missing transport schedules.",
+          "reason": "With ten or fifteen people, it takes a long time just to get everyone ready in the morning or agree on where to eat lunch.",
+          "example": "On a class trip last summer, half of our group wanted seafood while the rest wanted noodles, so we wasted almost an hour deciding."
+        },
+        {
+          "q": "Do you prefer travelling with friends or with family? Why?",
+          "formula": "do you think",
+          "answer": "I enjoy both, but I slightly prefer travelling with close friends for short weekend trips.",
+          "reason": "Friends of the same age usually share similar energy, hobbies, and flexible budgets, so we can explore lively places comfortably together.",
+          "example": "Last month, three close friends and I took a two-day trip to Vung Tau by bus and had a wonderful time."
+        },
+        {
+          "q": "How can a group make sure everyone enjoys the trip smoothly?",
+          "formula": "should/how",
+          "answer": "I think both the group leader and every member have a role to play.",
+          "reason": "On a personal level, each traveller should be punctual, respect the group plan, and stay flexible. At the same time, the trip organizer can support everyone by setting a clear schedule and budget before the trip starts.",
+          "example": "Creating a shared group chat to vote on hotels and restaurants avoids arguments during the holiday."
+        }
+      ],
+      "reusedVocab": [
+        "stay on the safe side",
+        "brings people together and strengthens relationships",
+        "take meaningful photos together",
+        "save time, money, and effort",
+        "I think both individuals and organizations have a role to play"
+      ],
+      "extraVocab": [
+        "[+] split hotel rooms",
+        "[+] punctual"
+      ]
+    }
+  },
+  {
+    "STT": "97",
+    "Mã câu hỏi": "vlu12-speaking-part1-45",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 4)",
+    "Tiêu đề đề bài": "Topic 45: Advertisements",
+    "Nội dung chi tiết": "1. Do you often see advertisements in your daily life?\n2. What kind of advertisements do you like or dislike?\n3. Do advertisements influence what you buy? Why or why not?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-45",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 4)",
+    "title": "Topic 45: Advertisements",
+    "content": "1. Do you often see advertisements in your daily life?\n2. What kind of advertisements do you like or dislike?\n3. Do advertisements influence what you buy? Why or why not?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Advertisements",
+      "reusedSource": "Câu luận điểm #10 + Cụm đa năng (#21, #24) + Trục Knowledge",
+      "questions": [
+        {
+          "q": "Do you often see advertisements in your daily life?",
+          "pillar": "Knowledge",
+          "answer": "Yes, advertisements are everywhere today—on street billboards, television, and especially on social media apps.",
+          "reason": "Whenever I scroll through Facebook, TikTok, or YouTube, short product videos pop up between clips to introduce new shops and sales.",
+          "example": "On my bus ride to school every morning, I pass dozens of colorful posters advertising drinks, phones, and English centers."
+        },
+        {
+          "q": "What kind of advertisements do you like or dislike?",
+          "pillar": "Mental health",
+          "answer": "I like short, funny, and creative ads with touching family stories, while I dislike loud or long pop-up ads that interrupt my videos.",
+          "reason": "Meaningful ads cheer me up and show useful information clearly, whereas repetitive pop-up ads are annoying and waste my study time.",
+          "example": "Every Tet holiday, I really enjoy watching warm family ads from Vietnamese food brands because they feel nostalgic and heartwarming."
+        },
+        {
+          "q": "Do advertisements influence what you buy? Why or why not?",
+          "pillar": "Peace & Privacy",
+          "answer": "Sometimes they help me learn about new products, but I try not to let ads push me into buying things impulsively.",
+          "reason": "Online ads often tempt buyers to waste money on cheap items that look nothing like the advertised photos, so I prefer to check real reviews and stay within my budget.",
+          "example": "Before buying skincare or shoes I saw in an ad, I always read honest customer comments first to stay on the safe side."
+        }
+      ],
+      "reusedVocab": [
+        "tempts buyers to waste money on cheap items that look nothing like the advertised photos",
+        "fit comfortably within my budget",
+        "stay on the safe side",
+        "nostalgic"
+      ],
+      "extraVocab": [
+        "[+] street billboards",
+        "[+] pop-up ads"
+      ]
+    }
+  },
+  {
+    "STT": "98",
+    "Mã câu hỏi": "vlu12-speaking-part1-46",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 4)",
+    "Tiêu đề đề bài": "Topic 46: Favorite Color & Decorating",
+    "Nội dung chi tiết": "1. What is your favorite color? Why?\n2. Does color affect your mood or feelings?\n3. How do you like to decorate your room or home?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-46",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 4)",
+    "title": "Topic 46: Favorite Color & Decorating",
+    "content": "1. What is your favorite color? Why?\n2. Does color affect your mood or feelings?\n3. How do you like to decorate your room or home?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Favorite Color & Decorating",
+      "reusedSource": "Trục 4 Peace & Privacy + Bộ đề 2 (affect moods) + Mẫu #2 (Green plants)",
+      "questions": [
+        {
+          "q": "What is your favorite color? Why?",
+          "pillar": "Mental health",
+          "answer": "Of course, my favorite color is light blue, along with soft green.",
+          "reason": "Looking at soft blue and green makes me feel peaceful, cools down my eyes after using a laptop, and helps me relieve stress.",
+          "example": "Most of my notebooks, phone wallpapers, and casual cotton shirts are light blue."
+        },
+        {
+          "q": "Does color affect your mood or feelings?",
+          "pillar": "Mental health",
+          "answer": "Yes, I believe colors have a big impact on people's emotions and daily moods.",
+          "reason": "Bright and soft colors lift up my mood and make a room feel energetic and warm, whereas dark or messy colors can easily make people feel down or tired.",
+          "example": "When I study in a brightly painted room with natural sunlight, I feel much more focused and cheerful."
+        },
+        {
+          "q": "How do you like to decorate your room or home?",
+          "pillar": "Peace & Privacy",
+          "answer": "I like to decorate my bedroom in a simple, neat style with a few small green plants and warm yellow desk lights.",
+          "reason": "Keeping things simple creates a quiet, cozy environment where I can relax comfortably without distractions, and green plants keep the air fresh.",
+          "example": "On my study desk, I keep two small potted plants and a framed photo of my family to make the space feel warm."
+        }
+      ],
+      "reusedVocab": [
+        "has a big impact on people's emotions and moods",
+        "lift up people's mood",
+        "quiet, cozy environment",
+        "Green plants absorb CO2, keep air fresh",
+        "relieve stress"
+      ],
+      "extraVocab": [
+        "[+] potted plants",
+        "[+] warm desk lights"
+      ]
+    }
+  },
+  {
+    "STT": "99",
+    "Mã câu hỏi": "vlu12-speaking-part2-27",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 4)",
+    "Tiêu đề đề bài": "Part 2 - Situation 27: Choosing a Place to Visit (Water Park, Museum, Amusement Park)",
+    "Nội dung chi tiết": "Situation: You want to choose a place to visit for a weekend outing. There are three options:\n- A water park (công viên nước)\n- A museum (bảo tàng)\n- An amusement park (công viên giải trí)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part2-27",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 4)",
+    "title": "Part 2 - Situation 27: Choosing a Place to Visit (Water Park, Museum, Amusement Park)",
+    "content": "Situation: You want to choose a place to visit for a weekend outing. There are three options:\n- A water park (công viên nước)\n- A museum (bảo tàng)\n- An amusement park (công viên giải trí)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I want to choose a place to visit for a weekend outing among three options: a water park, a museum, or an amusement park.",
+      "chosen": {
+        "option": "A museum",
+        "khen1Code": "KHEN-4",
+        "khen1Text": "In the first place, it is convenient and suitable because a city museum has air-conditioned halls, cheap student tickets, and is easy to reach without worrying about hot sun or rain.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Visiting a museum gives me a great opportunity to broaden my horizons while enjoying a quiet, comfortable weekend.",
+          "reason": "Walking through historical exhibitions helps me gain a deeper understanding of our culture, people, and past traditions in an enjoyable, unhurried way.",
+          "example": "Last month, I visited the War Remnants Museum in Ho Chi Minh City on a Sunday morning and learned many moving stories I had never read in school textbooks."
+        },
+        "khen3Code": "KHEN-0",
+        "khen3Text": "Finally, it offers a calm and peaceful space away from noisy crowds, allowing my mind to slow down, learn something meaningful, and feel refreshed."
+      },
+      "rejected": [
+        {
+          "option": "A water park",
+          "cheCode": "CUSTOM",
+          "reason": "Water parks on weekends are packed with crowds, sharing pool water with hundreds of strangers is not hygienic, and staying under the boiling-hot sun can cause sunburn or tiredness."
+        },
+        {
+          "option": "An amusement park",
+          "cheCode": "CHÊ-1",
+          "reason": "Entrance and game tickets at an amusement park cost too much money for students, and waiting in long noisy queues in hot weather feels exhausting rather than relaxing."
+        }
+      ],
+      "reusedVocab": [
+        "air-conditioned",
+        "broaden my horizons",
+        "gain a deeper understanding of people, culture, and tradition",
+        "calm and peaceful space",
+        "boiling-hot",
+        "costs too much money"
+      ],
+      "extraVocab": [
+        "[+] historical exhibitions",
+        "[+] long noisy queues"
+      ]
+    }
+  },
+  {
+    "STT": "100",
+    "Mã câu hỏi": "vlu12-speaking-part3-27",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 4)",
+    "Tiêu đề đề bài": "Part 3 - Topic 27: Drawbacks of Living in an Apartment",
+    "Nội dung chi tiết": "Topic: Drawbacks of living in an apartment\nSuggestions:\n- Limited space (không gian hạn chế)\n- No pets allowed (không cho phép nuôi thú cưng)\n- Problems with neighbors (vấn đề với hàng xóm)\n- [Your own ideas]\n\nFollow-up questions:\n1. Why do many young people still choose to live in apartments today?\n2. What are the advantages of living in a private house compared to an apartment?\n3. How can apartment residents get along well and solve neighbor problems?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-27",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 4)",
+    "title": "Part 3 - Topic 27: Drawbacks of Living in an Apartment",
+    "content": "Topic: Drawbacks of living in an apartment\nSuggestions:\n- Limited space (không gian hạn chế)\n- No pets allowed (không cho phép nuôi thú cưng)\n- Problems with neighbors (vấn đề với hàng xóm)\n- [Your own ideas]\n\nFollow-up questions:\n1. Why do many young people still choose to live in apartments today?\n2. What are the advantages of living in a private house compared to an apartment?\n3. How can apartment residents get along well and solve neighbor problems?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the drawbacks of living in an apartment",
+      "mindmapPoints": [
+        {
+          "cue": "Limited space",
+          "wordForm": "Adj+N",
+          "sentence": "Living space in most city apartments is quite limited.",
+          "expand": "because families do not have a private yard or garden for children to play, and storing large items or hosting big family parties is very difficult",
+          "impact": "harmful to daily comfort and personal privacy"
+        },
+        {
+          "cue": "No pets allowed",
+          "wordForm": "N",
+          "sentence": "Many apartment buildings do not allow residents to keep pets.",
+          "expand": "For example, animal lovers miss out on the warm companionship of having a dog or cat at home, or they have to pay extra deposits",
+          "impact": "negative effects on residents' emotional happiness"
+        },
+        {
+          "cue": "Problems with neighbors",
+          "wordForm": "N",
+          "sentence": "Apartment residents often face annoying problems with noisy neighbors.",
+          "expand": "This is because thin walls and shared hallways mean loud music, crying kids, or cooking smells from next door easily disturb your rest",
+          "impact": "negative effects on sleep quality and mental health"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Why do many young people still choose to live in apartments today?",
+          "formula": "what",
+          "answer": "There are some practical reasons, such as lower starting prices, 24-hour security, and convenient locations near workplaces.",
+          "reason": "Apartments often have supermarkets, gyms, and parking basements right downstairs, which is fast and convenient for busy young workers.",
+          "example": "My cousin rents a small one-bedroom apartment near her office so she only needs ten minutes to commute every morning."
+        },
+        {
+          "q": "What are the advantages of living in a private house compared to an apartment?",
+          "formula": "what",
+          "answer": "There are several clear advantages, such as having more living space, full privacy, and no monthly building management fees.",
+          "reason": "In a private house, families can grow a small rooftop garden, keep pets freely, and repair or paint the house whenever they like.",
+          "example": "My parents live in a small house with a front yard where we can park motorbikes easily and grow fresh vegetables."
+        },
+        {
+          "q": "How can apartment residents get along well and solve neighbor problems?",
+          "formula": "should/how",
+          "answer": "I think both residents and building managers have a role to play.",
+          "reason": "On a personal level, residents should respect quiet hours at night and keep shared hallways clean. At the same time, building managers can support everyone by setting clear community rules and solving complaints fairly and calmly.",
+          "example": "Setting quiet hours after 10 p.m. helps every family in the building enjoy a peaceful night's sleep."
+        }
+      ],
+      "reusedVocab": [
+        "Keeping a household pet brings warm companionship every day",
+        "fast, convenient for busy people in modern-day society",
+        "quiet, cozy environment",
+        "respecting public rules and keeping shared spaces clean",
+        "I think both individuals and local communities have a role to play"
+      ],
+      "extraVocab": [
+        "[+] thin walls",
+        "[+] building management fees",
+        "[+] quiet hours"
+      ]
+    }
+  },
+  {
+    "STT": "101",
+    "Mã câu hỏi": "vlu12-speaking-part1-47",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 6)",
+    "Tiêu đề đề bài": "Topic 47: Emails & Spam Emails",
+    "Nội dung chi tiết": "1. Is email useful? Why or why not?\n2. What do you think about spam emails?\n3. How often do you check your email?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-47",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 6)",
+    "title": "Topic 47: Emails & Spam Emails",
+    "content": "1. Is email useful? Why or why not?\n2. What do you think about spam emails?\n3. How often do you check your email?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Emails & Spam Emails",
+      "reusedSource": "Cụm đa năng (#18, #24) + Câu luận điểm #11 (An ninh mạng)",
+      "questions": [
+        {
+          "q": "Is email useful? Why or why not?",
+          "pillar": "Knowledge",
+          "answer": "Yes, email is extremely useful for university students and office workers today.",
+          "reason": "It is fast and convenient for busy people to send large homework files, receive formal teacher notices, and keep important records neatly.",
+          "example": "Every week, I use my university email to submit group assignments and receive feedback from my lecturers."
+        },
+        {
+          "q": "What do you think about spam emails?",
+          "pillar": "Peace & Privacy",
+          "answer": "I find spam emails very annoying and sometimes even dangerous for users.",
+          "reason": "Junk ads fill up my inbox so I might miss urgent messages, and clicking strange links in fake emails allows cyber criminals to steal personal details and bank accounts easily.",
+          "example": "Whenever I see strange prize emails in my inbox, I delete them immediately without opening any links to stay on the safe side."
+        },
+        {
+          "q": "How often do you check your email?",
+          "pillar": "Peace & Privacy",
+          "answer": "I check my email two or three times every day, usually in the morning and evening.",
+          "reason": "Checking regularly helps me stay updated on class schedules and solve urgent problems quickly without missing important deadlines.",
+          "example": "Every morning at 8 a.m. while having breakfast, I open Gmail on my phone to check for any new announcements from school."
+        }
+      ],
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "clicking strange links allows cyber criminals to steal bank accounts and personal identities easily",
+        "stay on the safe side",
+        "solve the problem of missing deadlines"
+      ],
+      "extraVocab": [
+        "[+] spam emails",
+        "[+] junk ads"
+      ]
+    }
+  },
+  {
+    "STT": "102",
+    "Mã câu hỏi": "vlu12-speaking-part3-28",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 6)",
+    "Tiêu đề đề bài": "Part 3 - Topic 28: Benefits of Learning English",
+    "Nội dung chi tiết": "Topic: Benefits of learning English\nSuggestions:\n- Better job opportunities (cơ hội việc làm tốt hơn)\n- Broadening knowledge and communication (mở rộng kiến thức và giao tiếp)\n- Easier travelling and studying abroad (dễ dàng du lịch và du học)\n- [Your own ideas]\n\nFollow-up questions:\n1. Should students start learning English from a young age?\n2. Can students also learn art or sports?\n3. What do you think is the most important thing in learning English?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-28",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 6)",
+    "title": "Part 3 - Topic 28: Benefits of Learning English",
+    "content": "Topic: Benefits of learning English\nSuggestions:\n- Better job opportunities (cơ hội việc làm tốt hơn)\n- Broadening knowledge and communication (mở rộng kiến thức và giao tiếp)\n- Easier travelling and studying abroad (dễ dàng du lịch và du học)\n- [Your own ideas]\n\nFollow-up questions:\n1. Should students start learning English from a young age?\n2. Can students also learn art or sports?\n3. What do you think is the most important thing in learning English?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "education",
+      "coreTopic": "the benefits of learning English",
+      "mindmapPoints": [
+        {
+          "cue": "Better job opportunities",
+          "wordForm": "Adj+N",
+          "sentence": "Learning English brings better job opportunities and higher income.",
+          "expand": "because many international companies require fluent communication, so having a B2 certificate helps workers get promoted and improve their living standard",
+          "impact": "good for building a stable and successful career"
+        },
+        {
+          "cue": "Broadening knowledge and communication",
+          "wordForm": "V",
+          "sentence": "Knowing English helps people broaden their horizons and communicate worldwide.",
+          "expand": "For example, students can read international books, watch science videos, and make friends with like-minded people from different countries",
+          "impact": "beneficial to personal growth and cultural understanding"
+        },
+        {
+          "cue": "Easier travelling and studying abroad",
+          "wordForm": "V",
+          "sentence": "Speaking English makes travelling and studying abroad much easier.",
+          "expand": "This is because travellers can read airport signs, book hotels, and talk comfortably with local people without worrying about language barriers",
+          "impact": "positive effects on independence and confidence abroad"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Should students start learning English from a young age?",
+          "formula": "do you think",
+          "answer": "Yes, I think starting English from a young age brings clear benefits as long as lessons stay fun and light.",
+          "reason": "Young children remember new sounds and vocabulary very fast, and learning through songs and games builds natural confidence without pressure.",
+          "example": "My little cousin started singing simple English songs in primary school and now speaks with very clear pronunciation."
+        },
+        {
+          "q": "Can students also learn art or sports?",
+          "formula": "do you think",
+          "answer": "Yes, of course—students should definitely learn art or sports alongside academic subjects like English.",
+          "reason": "Playing sports keeps students fit and healthy, while drawing or music helps them relieve study stress and stay creative and balanced.",
+          "example": "At my school, students who join the weekend basketball or painting club look much happier and more energetic in class."
+        },
+        {
+          "q": "What do you think is the most important thing in learning English?",
+          "formula": "what",
+          "answer": "I think daily hard work and regular practice are the most important things in learning English.",
+          "reason": "People who practice diligently every day build real speaking habits and do not forget grammar, while modern AI apps also help give instant feedback.",
+          "example": "Spending just twenty minutes each evening listening to short English podcasts and speaking out loud works much better than cramming once a month."
+        }
+      ],
+      "reusedVocab": [
+        "improve people's living standard",
+        "Fluent communication opens better job opportunities with higher income",
+        "broaden my horizons",
+        "meet like-minded people",
+        "People who train diligently are more likely to do well in their field",
+        "keep fit and stay healthy"
+      ],
+      "extraVocab": [
+        "[+] language barriers",
+        "[+] cramming"
+      ]
+    }
+  },
+  {
+    "STT": "103",
+    "Mã câu hỏi": "vlu12-speaking-part1-48",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 7)",
+    "Tiêu đề đề bài": "Topic 48: Hometown",
+    "Nội dung chi tiết": "1. Where is your hometown?\n2. What do you like most about your hometown?\n3. Is there anything you dislike about your hometown?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-48",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 7)",
+    "title": "Topic 48: Hometown",
+    "content": "1. Where is your hometown?\n2. What do you like most about your hometown?\n3. Is there anything you dislike about your hometown?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Hometown",
+      "reusedSource": "Bộ đề 2 (Hometown & Weather)",
+      "questions": [
+        {
+          "q": "Where is your hometown?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I was born and grew up in Ho Chi Minh City, which is located in the South of Vietnam.",
+          "reason": "It is a huge, bustling city with modern schools, lively streets, and lots of opportunities for young people.",
+          "example": "I have lived there with my family since I was a child, so I know almost every corner of my neighborhood."
+        },
+        {
+          "q": "What do you like most about your hometown?",
+          "pillar": "Bộ đề gốc",
+          "answer": "What I love most about my hometown is its diverse, flavorful cuisine and friendly, hospitable people.",
+          "reason": "You can find delicious local dishes at affordable prices anytime, and neighbors are always kind, helpful, and willing to lend a hand.",
+          "example": "Whenever my friends from other provinces visit me, I love taking them out for broken rice, Pho, and iced milk coffee."
+        },
+        {
+          "q": "Is there anything you dislike about your hometown?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Yes, the things I dislike most are heavy traffic jams, air pollution, and high living expenses.",
+          "reason": "During rush hours, crowded streets and noisy motorbikes make commuters feel stressed and exhausted.",
+          "example": "Sometimes a short five-kilometer ride to university takes me nearly forty minutes because of traffic congestion."
+        }
+      ],
+      "reusedVocab": [
+        "I was born and grew up in [city], which is located in the South of Vietnam",
+        "a huge bustling city",
+        "diverse, flavorful, unique cuisine",
+        "kind, helpful, friendly, hospitable",
+        "higher living expenses, stressed/exhausted, environmental pollution"
+      ],
+      "extraVocab": [
+        "[+] broken rice"
+      ]
+    }
+  },
+  {
+    "STT": "104",
+    "Mã câu hỏi": "vlu12-speaking-part1-49",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 7)",
+    "Tiêu đề đề bài": "Topic 49: Travelling",
+    "Nội dung chi tiết": "1. How do you usually travel when you go on a trip?\n2. How often do you travel?\n3. Who do you usually travel with? Why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-49",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 7)",
+    "title": "Topic 49: Travelling",
+    "content": "1. How do you usually travel when you go on a trip?\n2. How often do you travel?\n3. Who do you usually travel with? Why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Travelling",
+      "reusedSource": "Bộ đề 3 (Transport) + Bộ đề 1 (Family/Friends) + Trục Mental health",
+      "questions": [
+        {
+          "q": "How do you usually travel when you go on a trip?",
+          "pillar": "Bộ đề gốc",
+          "answer": "When I go on a short holiday, I usually travel by coach bus or train, and by plane for far destinations.",
+          "reason": "Taking a sleeper bus or train is affordable, safe, and stress-free because I can relax, sleep, or enjoy the scenery outside the window.",
+          "example": "Last summer, I took a comfortable overnight coach from Ho Chi Minh City to Da Lat and arrived early in the morning."
+        },
+        {
+          "q": "How often do you travel?",
+          "pillar": "Mental health",
+          "answer": "Since I am a busy student, I usually travel two or three times a year during summer or public holidays.",
+          "reason": "Taking short breaks lets me unwind, recharge my batteries, and boost my energy before returning to heavy study schedules.",
+          "example": "I always try to plan a two-day beach trip after finishing my final exams each semester."
+        },
+        {
+          "q": "Who do you usually travel with? Why?",
+          "pillar": "Social",
+          "answer": "I usually travel with my family or a small group of close university friends.",
+          "reason": "Travelling together lets us spend quality time away from daily worries, strengthen our bonds, and take happy photos together.",
+          "example": "Every Tet holiday, my parents and I take a short coastal trip together after visiting our grandparents."
+        }
+      ],
+      "reusedVocab": [
+        "cheap/affordable",
+        "stress-free travel",
+        "recharge my batteries",
+        "boost my energy",
+        "spend quality time with family & friends",
+        "strengthen bonds within family/friend group",
+        "Taking a family trip during the Tet holiday offers great relaxation"
+      ],
+      "extraVocab": [
+        "[+] overnight coach"
+      ]
+    }
+  },
+  {
+    "STT": "105",
+    "Mã câu hỏi": "vlu12-speaking-part2-28",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 7)",
+    "Tiêu đề đề bài": "Part 2 - Situation 28: Choosing a Club to Join (Chess, Football, Swimming)",
+    "Nội dung chi tiết": "Situation: You want to join a club in your free time to stay active and meet new people. There are three options:\n- A chess club (câu lạc bộ cờ vua)\n- A football club (câu lạc bộ bóng đá)\n- A swimming club (câu lạc bộ bơi lội)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part2-28",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 7)",
+    "title": "Part 2 - Situation 28: Choosing a Club to Join (Chess, Football, Swimming)",
+    "content": "Situation: You want to join a club in your free time to stay active and meet new people. There are three options:\n- A chess club (câu lạc bộ cờ vua)\n- A football club (câu lạc bộ bóng đá)\n- A swimming club (câu lạc bộ bơi lội)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I want to join a club in my free time among three options: a chess club, a football club, or a swimming club.",
+      "chosen": {
+        "option": "A swimming club",
+        "khen1Code": "KHEN-4",
+        "khen1Text": "In the first place, it is convenient and suitable because a local indoor swimming club has clean facilities, flexible evening hours, and is easy to join right after school without waiting for a big team.",
+        "khen2Pillar": "Physical health",
+        "khen2ARE": {
+          "answer": "Joining a swimming club brings huge benefits to both my physical health and social network.",
+          "reason": "Swimming is a great full-body exercise that helps me keep fit, strengthen my immune system, feel more energetic, and also meet like-minded people who care about a healthy lifestyle.",
+          "example": "Last summer, my cousin joined a weekend swimming club near our house, got into much better shape in two months, and made three great friends there."
+        },
+        "khen3Code": "KHEN-0",
+        "khen3Text": "Finally, it is great for reducing mental pressure because moving gently in cool water helps me wash away study stress, recharge my batteries, and sleep deeply at night."
+      },
+      "rejected": [
+        {
+          "option": "A chess club",
+          "cheCode": "CUSTOM",
+          "reason": "Chess requires sitting still indoors for hours, which feels boring after a whole day of sitting in class and gives no physical exercise to keep fit."
+        },
+        {
+          "option": "A football club",
+          "cheCode": "CHÊ-6",
+          "reason": "Playing football outdoors under the boiling-hot sun or heavy rain is exhausting, and rough physical contact on the field easily causes leg injuries."
+        }
+      ],
+      "reusedVocab": [
+        "keep fit and stay healthy",
+        "strengthen my immune system",
+        "feel more energetic",
+        "meet like-minded people",
+        "get into good shape",
+        "recharge my batteries",
+        "boiling-hot"
+      ],
+      "extraVocab": [
+        "[+] full-body exercise",
+        "[+] leg injuries"
+      ]
+    }
+  },
+  {
+    "STT": "106",
+    "Mã câu hỏi": "vlu12-speaking-part3-29",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 7)",
+    "Tiêu đề đề bài": "Part 3 - Topic 29: Playing Team Sports",
+    "Nội dung chi tiết": "Topic: Playing team sports\nSuggestions:\n- Improving physical health (cải thiện sức khỏe thể chất)\n- Developing teamwork and communication (phát triển kỹ năng làm việc nhóm và giao tiếp)\n- Building friendships and reducing stress (xây dựng tình bạn và giảm căng thẳng)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the benefits of playing team sports compared to individual sports?\n2. Do you think schools should organize more sports competitions for students? Why?\n3. How can busy students or workers find time to play sports regularly?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-29",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 7)",
+    "title": "Part 3 - Topic 29: Playing Team Sports",
+    "content": "Topic: Playing team sports\nSuggestions:\n- Improving physical health (cải thiện sức khỏe thể chất)\n- Developing teamwork and communication (phát triển kỹ năng làm việc nhóm và giao tiếp)\n- Building friendships and reducing stress (xây dựng tình bạn và giảm căng thẳng)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the benefits of playing team sports compared to individual sports?\n2. Do you think schools should organize more sports competitions for students? Why?\n3. How can busy students or workers find time to play sports regularly?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "health",
+      "coreTopic": "playing team sports",
+      "mindmapPoints": [
+        {
+          "cue": "Improving physical health",
+          "wordForm": "V",
+          "sentence": "Playing team sports helps people improve their physical health.",
+          "expand": "because running and moving on a football or basketball court lets players keep fit, get into good shape, and strengthen their immune system",
+          "impact": "good for staying energetic and preventing common illnesses"
+        },
+        {
+          "cue": "Developing teamwork and communication",
+          "wordForm": "V",
+          "sentence": "Team sports help young people develop teamwork and communication skills.",
+          "expand": "For example, teammates have to pass the ball, listen to each other, and solve problems together during a match",
+          "impact": "beneficial to study groups and future workplace collaboration"
+        },
+        {
+          "cue": "Building friendships and reducing stress",
+          "wordForm": "V",
+          "sentence": "Joining team sports builds friendships and reduces daily stress.",
+          "expand": "This is because players meet like-minded people, laugh together after hard work, and elevate their mood naturally",
+          "impact": "positive effects on mental health and social life"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are the benefits of playing team sports compared to individual sports?",
+          "formula": "what",
+          "answer": "There are some clear benefits, such as stronger motivation, better social connections, and learning how to cooperate with others.",
+          "reason": "When exercising alone, it is easy to feel lazy and skip workouts, whereas teammates encourage you to show up and push through hard training.",
+          "example": "On days when I feel tired, knowing my badminton partners are waiting at the court motivates me to go play."
+        },
+        {
+          "q": "Do you think schools should organize more sports competitions for students? Why?",
+          "formula": "do you think",
+          "answer": "Yes, I think schools should organize friendly sports competitions every semester.",
+          "reason": "Sports festivals encourage students to leave their smartphones, work together with classmates, and build a strong sense of belonging at school.",
+          "example": "Last year, our university's annual football tournament brought every class closer together and helped freshmen make new friends quickly."
+        },
+        {
+          "q": "How can busy students or workers find time to play sports regularly?",
+          "formula": "should/how",
+          "answer": "I think both individuals and organizations have a role to play.",
+          "reason": "On a personal level, people should manage their daily schedule and set aside just thirty to forty minutes after school or work for exercise. At the same time, schools and companies can support them by building affordable sports spaces and running after-work clubs.",
+          "example": "Booking a weekly 7 p.m. court right after work makes playing sports an easy habit instead of skipping it."
+        }
+      ],
+      "reusedVocab": [
+        "keep fit and get into good shape",
+        "strengthen my immune system",
+        "enhance problem-solving skills and teamwork",
+        "meet like-minded people",
+        "elevate my mood",
+        "build a strong sense of belonging",
+        "building affordable sports spaces"
+      ],
+      "extraVocab": [
+        "[+] push through hard training",
+        "[+] sports festivals"
+      ]
+    }
+  },
+  {
+    "STT": "107",
+    "Mã câu hỏi": "vlu12-speaking-part1-50",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 8)",
+    "Tiêu đề đề bài": "Topic 50: Farming",
+    "Nội dung chi tiết": "1. What can you see on a farm?\n2. What activities can people do on a farm?\n3. Is farming necessary for your country? Why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-50",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 8)",
+    "title": "Topic 50: Farming",
+    "content": "1. What can you see on a farm?\n2. What activities can people do on a farm?\n3. Is farming necessary for your country? Why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Farming",
+      "reusedSource": "Trục Physical health & Peace & Privacy + Bộ đề 2 (Countryside) + Mẫu A-R-E #1 + Câu luận điểm #17",
+      "questions": [
+        {
+          "q": "What can you see on a farm?",
+          "pillar": "Peace & Privacy",
+          "answer": "Of course, on a typical farm in Vietnam, you can see wide green rice fields, vegetable gardens, fruit trees, and farm animals like cows, pigs, and chickens.",
+          "reason": "Unlike huge, bustling cities, farms are peaceful rural areas with fresh air, picturesque scenery, and plenty of open space.",
+          "example": "Last summer, I visited my grandparents' farm in the countryside and saw rows of green lettuce, fresh tomatoes, and a small fish pond."
+        },
+        {
+          "q": "What activities can people do on a farm?",
+          "pillar": "Physical health",
+          "answer": "Certainly, people can do many interesting outdoor activities on a farm, such as watering vegetables, feeding animals, and picking fresh fruit.",
+          "reason": "Doing light farm work is beneficial to both physical health and mental health, because moving outdoors helps us keep fit, relieve stress, and forget city pressure.",
+          "example": "When my family visits the countryside on weekends, we love harvesting fresh vegetables together and cooking a healthy homemade meal."
+        },
+        {
+          "q": "Is farming necessary for your country? Why?",
+          "pillar": "Knowledge",
+          "answer": "Yes, farming plays an essential role in Vietnam because our country relies heavily on agriculture.",
+          "reason": "First, buying fresh local food supports domestic farmers directly and provides clean, healthy meals for everyone. Second, exporting rice, coffee, and fruit helps boost economic development and improve farmers' living standard.",
+          "example": "Everyday Vietnamese staples like rice, green vegetables, and morning coffee all come from hardworking local farms."
+        }
+      ],
+      "reusedVocab": [
+        "peaceful rural area",
+        "huge bustling city",
+        "picturesque",
+        "Fresh organic vegetables play an essential role in maintaining our family's health",
+        "keep fit and stay healthy",
+        "can relieve stress and reduce fatigue",
+        "Buying fresh local food supports domestic farmers directly",
+        "boost economic development",
+        "improve people's living standard"
+      ],
+      "extraVocab": [
+        "[+] farm animals",
+        "[+] fish pond",
+        "[+] rice fields"
+      ]
+    }
+  },
+  {
+    "STT": "108",
+    "Mã câu hỏi": "vlu12-speaking-part2-29",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 8)",
+    "Tiêu đề đề bài": "Part 2 - Situation 29: Choosing a Gift for a Sick Friend in the Hospital",
+    "Nội dung chi tiết": "Situation: Your friend is staying in the hospital and you are going to visit him/her. You want to bring a thoughtful gift from three options:\n- Flowers (hoa tươi)\n- Drawing or coloring supplies (dụng cụ vẽ / tô màu)\n- Healthy snacks (đồ ăn nhẹ tốt cho sức khỏe)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part2-29",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 8)",
+    "title": "Part 2 - Situation 29: Choosing a Gift for a Sick Friend in the Hospital",
+    "content": "Situation: Your friend is staying in the hospital and you are going to visit him/her. You want to bring a thoughtful gift from three options:\n- Flowers (hoa tươi)\n- Drawing or coloring supplies (dụng cụ vẽ / tô màu)\n- Healthy snacks (đồ ăn nhẹ tốt cho sức khỏe)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My friend is staying in the hospital and I am going to visit him or her. I need to choose the best gift among three options: flowers, drawing or coloring supplies, or healthy snacks.",
+      "chosen": {
+        "option": "Healthy snacks",
+        "khen1Code": "KHEN-2",
+        "khen1Text": "In the first place, it is convenient and suitable because healthy snacks like fresh fruit, yogurt, or soft nuts are easy to find in local shops, fit comfortably within my budget, and my friend can enjoy them every day in the hospital room.",
+        "khen2Pillar": "Physical health",
+        "khen2ARE": {
+          "answer": "Giving healthy snacks plays an essential role in helping my sick friend recover faster and feel more energetic.",
+          "reason": "Hospital meals can sometimes be plain or light, so clean, fresh snacks provide natural vitamins, strengthen my friend's immune system, and lift their mood without hurting their stomach.",
+          "example": "Last year, when my close friend was in the hospital for five days, I brought her peeled oranges, sweet bananas, and soft biscuits, and she happily shared them with her family."
+        },
+        "khen3Code": "KHEN-2",
+        "khen3Text": "Finally, it is a warm and meaningful gift that shows our care and sincere friendship, helping my friend feel comforted and less lonely while recovering."
+      },
+      "rejected": [
+        {
+          "option": "Flowers",
+          "cheCode": "CHÊ-7",
+          "reason": "Fresh flowers wither and die after a few days, and in hospital rooms, flower pollen can even cause sneezing and breathing trouble for sick people."
+        },
+        {
+          "option": "Drawing or coloring supplies",
+          "cheCode": "CUSTOM",
+          "reason": "Not everyone enjoys drawing when they feel weak, tired, or have a needle in their arm, so coloring books might just sit unused on the table."
+        }
+      ],
+      "reusedVocab": [
+        "easy to find in local shops",
+        "fit comfortably within my budget",
+        "plays an essential role in",
+        "provides vitamins & prevents common illnesses",
+        "strengthen my immune system",
+        "feel more energetic",
+        "fresh flowers wither and die after a few days, and in hospital rooms, flower pollen can even cause sneezing and breathing trouble for sick people"
+      ],
+      "extraVocab": [
+        "[+] soft biscuits",
+        "[+] coloring books",
+        "[+] hospital meals"
+      ]
+    }
+  },
+  {
+    "STT": "109",
+    "Mã câu hỏi": "vlu12-speaking-part3-30",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 8)",
+    "Tiêu đề đề bài": "Part 3 - Topic 30: Benefits of Leadership",
+    "Nội dung chi tiết": "Topic: Benefits of leadership\nSuggestions:\n- Improving communication and teamwork skills (cải thiện kỹ năng giao tiếp và làm việc nhóm)\n- Building confidence and responsibility (xây dựng sự tự tin và tinh thần trách nhiệm)\n- Creating better career opportunities (tạo cơ hội nghề nghiệp tốt hơn)\n- [Your own ideas]\n\nFollow-up questions:\n1. What qualities make a good leader?\n2. Are leaders born or made?\n3. Should leadership skills be taught at school?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-30",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 8)",
+    "title": "Part 3 - Topic 30: Benefits of Leadership",
+    "content": "Topic: Benefits of leadership\nSuggestions:\n- Improving communication and teamwork skills (cải thiện kỹ năng giao tiếp và làm việc nhóm)\n- Building confidence and responsibility (xây dựng sự tự tin và tinh thần trách nhiệm)\n- Creating better career opportunities (tạo cơ hội nghề nghiệp tốt hơn)\n- [Your own ideas]\n\nFollow-up questions:\n1. What qualities make a good leader?\n2. Are leaders born or made?\n3. Should leadership skills be taught at school?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the benefits of leadership",
+      "mindmapPoints": [
+        {
+          "cue": "Improving communication and teamwork skills",
+          "wordForm": "V",
+          "sentence": "Developing leadership helps people improve their communication and teamwork skills.",
+          "expand": "because a leader has to listen carefully to team members, solve problems calmly, and divide tasks clearly so everyone works well together",
+          "impact": "good for building a strong sense of belonging and group success"
+        },
+        {
+          "cue": "Building confidence and responsibility",
+          "wordForm": "V",
+          "sentence": "Taking a leadership role builds personal confidence and responsibility.",
+          "expand": "For example, leading a university club or group project teaches young people to make careful decisions, meet tight deadlines, and stay calm under pressure",
+          "impact": "beneficial to self-discovery and personal growth"
+        },
+        {
+          "cue": "Creating better career opportunities",
+          "wordForm": "V",
+          "sentence": "Having leadership experience creates much better career opportunities in the future.",
+          "expand": "This is because companies always value workers who can organize projects, guide coworkers, and improve overall team productivity",
+          "impact": "positive effects on long-term income and living standard"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What qualities make a good leader?",
+          "formula": "what",
+          "answer": "There are some key qualities of a good leader, such as good listening skills, fairness, and a high sense of responsibility.",
+          "reason": "A supportive leader respects everyone's ideas, gives proper guidance instead of just giving orders, and stays calm to solve problems when the team faces trouble.",
+          "example": "My university club leader always divides tasks fairly and helps stressed members finish before deadlines, so everyone trusts her."
+        },
+        {
+          "q": "Are leaders born or made?",
+          "formula": "do you think",
+          "answer": "I think leaders are mostly made through hard work and real-life practice rather than just being born that way.",
+          "reason": "Even though some people are naturally outgoing, anyone who trains diligently, learns from mistakes, and practices guiding small teams can become a good leader.",
+          "example": "A shy classmate of mine practiced leading small group presentations every semester and eventually became the head of our English club."
+        },
+        {
+          "q": "Should leadership skills be taught at school?",
+          "formula": "should/how",
+          "answer": "I think both schools and families have a role to play in teaching leadership early.",
+          "reason": "At school, teachers can encourage students to take turns as group leaders during projects and class clubs. At the same time, parents can give teenagers small responsibilities at home so they learn to make decisions independently.",
+          "example": "Organizing a school charity event teaches students much more about leadership than only reading textbooks."
+        }
+      ],
+      "reusedVocab": [
+        "build a strong sense of belonging",
+        "is a gateway to self-discovery and self-development",
+        "make the most of new technology to improve productivity",
+        "improve people's living standard",
+        "proper guidance",
+        "solve the problem",
+        "People who train diligently are more likely to do well in their field"
+      ],
+      "extraVocab": [
+        "[+] divide tasks",
+        "[+] take turns",
+        "[+] charity event"
+      ]
+    }
+  },
+  {
+    "STT": "110",
+    "Mã câu hỏi": "vlu12-speaking-part1-51",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 15/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 51: Free Time",
+    "Nội dung chi tiết": "1. What do you usually do in your free time?\n2. Do you prefer spending your free time alone or with others? Why?\n3. Has the way you spend your free time changed compared to when you were a child?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-51",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 15/12/2026 (Sáng)",
+    "title": "Topic 51: Free Time",
+    "content": "1. What do you usually do in your free time?\n2. Do you prefer spending your free time alone or with others? Why?\n3. Has the way you spend your free time changed compared to when you were a child?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Free Time",
+      "reusedSource": "Bộ đề 1 (Leisure Activities & Family) + Trục Mental health & Physical health",
+      "questions": [
+        {
+          "q": "What do you usually do in your free time?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Of course, in my free time I am a big fan of playing badminton, reading books, and listening to soft music.",
+          "reason": "These activities are great for both my mental health and physical health: playing sports helps me keep fit and feel energetic, while music and books let me relax my mind and recharge my batteries.",
+          "example": "Every weekend afternoon, I play badminton with my close friends at a local court and read novels before bed."
+        },
+        {
+          "q": "Do you prefer spending your free time alone or with others? Why?",
+          "pillar": "Mental health",
+          "answer": "It depends on my mood, though after a busy week I often enjoy spending quality time with my family and close friends.",
+          "reason": "Hanging out, cooking together, or watching movies helps us strengthen bonds within our family and friend group, share funny stories openly, and reduce stress.",
+          "example": "On Sunday evenings, my family usually cooks dinner together and chats comfortably in the living room."
+        },
+        {
+          "q": "Has the way you spend your free time changed compared to when you were a child?",
+          "pillar": "Knowledge",
+          "answer": "Yes, certainly—my free-time hobbies have changed quite a lot since I grew up.",
+          "reason": "When I was a child, I spent hours playing outdoor games like hide-and-seek or reading comic books, whereas now I have a tighter study schedule and prefer activities that broaden my horizons or relieve study pressure.",
+          "example": "Nowadays, instead of watching cartoons after school, I often listen to English podcasts or go jogging in the park."
+        }
+      ],
+      "reusedVocab": [
+        "I am keen on / a big fan of",
+        "keep fit and stay healthy",
+        "feel more energetic",
+        "relax my mind, recharge my battery, reduce stress",
+        "spend quality time with family & friends",
+        "strengthen bonds within family/friend group",
+        "broaden my horizons"
+      ],
+      "extraVocab": [
+        "[+] hide-and-seek",
+        "[+] English podcasts",
+        "[+] tight study schedule"
+      ]
+    }
+  },
+  {
+    "STT": "111",
+    "Mã câu hỏi": "vlu12-speaking-part1-52",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 15/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 52: Quiet vs Noisy Places",
+    "Nội dung chi tiết": "1. Do you prefer quiet places or noisy places? Why?\n2. Where do you usually go when you want some peace and quiet?\n3. What noisy places do you often avoid or dislike?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-52",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 15/12/2026 (Sáng)",
+    "title": "Topic 52: Quiet vs Noisy Places",
+    "content": "1. Do you prefer quiet places or noisy places? Why?\n2. Where do you usually go when you want some peace and quiet?\n3. What noisy places do you often avoid or dislike?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Quiet vs Noisy Places",
+      "reusedSource": "Trục Peace & Privacy + Trục Mental health + Bộ đề 2 (City vs Countryside)",
+      "questions": [
+        {
+          "q": "Do you prefer quiet places or noisy places? Why?",
+          "pillar": "Peace & Privacy",
+          "answer": "Certainly, I strongly prefer quiet places over loud, crowded ones.",
+          "reason": "Being in crowded, noisy public venues easily makes people feel overwhelmed and stressed, whereas a quiet, cozy environment allows my mind to slow down, focus better on studying, and enjoy a genuine sense of inner peace.",
+          "example": "Whenever I prepare for an exam, I always study in my bedroom or a quiet campus library rather than a noisy cafe."
+        },
+        {
+          "q": "Where do you usually go when you want some peace and quiet?",
+          "pillar": "Peace & Privacy",
+          "answer": "When I want some peace and quiet, I usually go to my university library or take a slow walk in a green park early in the morning.",
+          "reason": "In those peaceful places, there are no distracting sounds or heavy traffic, so I can put my feet up, breathe fresh air, and feel refreshed.",
+          "example": "Last Sunday morning, I sat under a tree in the local park for an hour reading a novel, and I felt completely relaxed afterward."
+        },
+        {
+          "q": "What noisy places do you often avoid or dislike?",
+          "pillar": "Mental health",
+          "answer": "I usually try to avoid busy city streets during rush hour and super loud nightclubs or karaoke bars.",
+          "reason": "Constant car horns, shouting, and loud speakers cause noise pollution, give me a headache, and make it hard to talk comfortably with friends.",
+          "example": "If my friends want to meet up, I always suggest a cozy, quiet coffee shop where we can actually hear each other talk."
+        }
+      ],
+      "reusedVocab": [
+        "being in crowded, noisy public venues easily makes people feel overwhelmed and stressed",
+        "quiet, cozy environment",
+        "enjoy a genuine sense of inner peace",
+        "put my feet up",
+        "feel refreshed",
+        "noise/water/air/light"
+      ],
+      "extraVocab": [
+        "[+] campus library",
+        "[+] rush hour",
+        "[+] car horns"
+      ]
+    }
+  },
+  {
+    "STT": "112",
+    "Mã câu hỏi": "vlu12-speaking-part3-31",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 15/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 3 - Topic 31: Benefits of Using Public Transport",
+    "Nội dung chi tiết": "Topic: Benefits of using public transport\nSuggestions:\n- Saving money (tiết kiệm tiền bạc)\n- Reducing traffic jams and air pollution (giảm kẹt xe và ô nhiễm không khí)\n- Being safe and relaxing (an toàn và thư giãn)\n- [Your own ideas]\n\nFollow-up questions:\n1. Why do many people in Vietnam still prefer private motorbikes or cars over public buses?\n2. Do you think public transport should be free for students and elderly people? Why?\n3. How can the government encourage more people to use public transport?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-31",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 15/12/2026 (Sáng)",
+    "title": "Part 3 - Topic 31: Benefits of Using Public Transport",
+    "content": "Topic: Benefits of using public transport\nSuggestions:\n- Saving money (tiết kiệm tiền bạc)\n- Reducing traffic jams and air pollution (giảm kẹt xe và ô nhiễm không khí)\n- Being safe and relaxing (an toàn và thư giãn)\n- [Your own ideas]\n\nFollow-up questions:\n1. Why do many people in Vietnam still prefer private motorbikes or cars over public buses?\n2. Do you think public transport should be free for students and elderly people? Why?\n3. How can the government encourage more people to use public transport?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "transport",
+      "coreTopic": "the benefits of using public transport",
+      "mindmapPoints": [
+        {
+          "cue": "Saving money",
+          "wordForm": "V",
+          "sentence": "Using public transport helps people save a lot of money every month.",
+          "expand": "because bus and metro tickets are very cheap and affordable, which reduces fuel, parking fees, and motorbike maintenance costs",
+          "impact": "good for students and workers to fit comfortably within their budget"
+        },
+        {
+          "cue": "Reducing traffic jams and air pollution",
+          "wordForm": "V",
+          "sentence": "Public transport reduces traffic congestion and carbon emissions in big cities.",
+          "expand": "For example, bus networks and metro lines carry dozens of passengers in one trip and encourage people to leave their cars at home",
+          "impact": "beneficial to protecting the environment and keeping city air cleaner"
+        },
+        {
+          "cue": "Being safe and relaxing",
+          "wordForm": "Adj",
+          "sentence": "Travelling by public transport is very safe and relaxing.",
+          "expand": "This is because passengers do not have to drive through boiling-hot sun or heavy rain, so they can listen to music, read e-books, or rest during the ride",
+          "impact": "positive effects on mental health and road safety"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Why do many people in Vietnam still prefer private motorbikes or cars over public buses?",
+          "formula": "what",
+          "answer": "There are some common reasons, such as better flexibility, time savings, and more personal comfort.",
+          "reason": "Private motorbikes are convenient and flexible: people can go anywhere anytime, enter small alleys near home, and avoid waiting at hot bus stops or sharing crowded seats during rush hour.",
+          "example": "When a worker has to drop off children at school before going to the office, a motorbike is much faster than taking two different buses."
+        },
+        {
+          "q": "Do you think public transport should be free for students and elderly people? Why?",
+          "formula": "do you think",
+          "answer": "Yes, I think public buses and trains should be free or very cheap for students and elderly people.",
+          "reason": "Students do not have high income yet, and elderly people should not drive alone on busy streets; free tickets improve their living standard, keep them safe, and encourage green travel habits.",
+          "example": "In Ho Chi Minh City, student bus passes are already very affordable, which helps thousands of university students go to campus every day."
+        },
+        {
+          "q": "How can the government encourage more people to use public transport?",
+          "formula": "should/how",
+          "answer": "I think citizens and local authorities need to work together to improve public transport.",
+          "reason": "Local authorities should upgrade clean air-conditioned buses, expand metro routes, and make sure buses run on time. At the same time, citizens should change their daily habits by trying public transport for regular work or school trips.",
+          "example": "Since the new metro line opened with cool, on-time trains, many office workers happily switched from motorbikes to the metro."
+        }
+      ],
+      "reusedVocab": [
+        "Cheap/affordable: reduce fuel, parking fees, vehicle maintenance",
+        "Public transport reduces traffic congestion and carbon emissions. For instance, bus networks encourage people to leave their cars at home",
+        "fit comfortably within my budget",
+        "boiling-hot",
+        "Convenient and flexible: go anywhere anytime",
+        "improve people's living standard",
+        "local authorities and communities should improve public facilities"
+      ],
+      "extraVocab": [
+        "[+] metro lines",
+        "[+] bus stops",
+        "[+] on-time trains"
+      ]
+    }
+  },
+  {
+    "STT": "113",
+    "Mã câu hỏi": "vlu12-speaking-part1-53",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 10)",
+    "Tiêu đề đề bài": "Topic 53: Family Roles & Responsibilities",
+    "Nội dung chi tiết": "1. What is your main role in the family?\n2. What are your responsibilities within the family?\n3. How do you manage responsibilities to your family?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-53",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 10)",
+    "title": "Topic 53: Family Roles & Responsibilities",
+    "content": "1. What is your main role in the family?\n2. What are your responsibilities within the family?\n3. How do you manage responsibilities to your family?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Family Roles & Responsibilities",
+      "reusedSource": "Bộ đề 1 (Family) + Câu luận điểm #14 (Chia sẻ việc nhà) + Cụm đa năng (#10, #23)",
+      "questions": [
+        {
+          "q": "What is your main role in the family?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Of course, as the oldest child and a university student, my main role in the family is to study hard and support my parents at home.",
+          "reason": "My family means the world to me because my parents love me unconditionally and work hard every day, so I want to be a good role model for my younger sibling.",
+          "example": "Whenever my younger brother has trouble with his English homework, I sit down with him and explain the lessons patiently."
+        },
+        {
+          "q": "What are your responsibilities within the family?",
+          "pillar": "Social",
+          "answer": "My main responsibilities are sharing daily housework like washing dishes, cleaning the living room, and helping my mom cook dinner.",
+          "reason": "Sharing daily housework teaches me practical life skills, prevents my mother from carrying the entire family burden alone, and strengthens bonds within our family.",
+          "example": "Every evening after classes, I usually buy fresh vegetables from the local market and prepare dinner with my mom."
+        },
+        {
+          "q": "How do you manage responsibilities to your family?",
+          "pillar": "Mental health",
+          "answer": "I manage my family responsibilities by creating a simple daily timetable so I can reach a healthy balance between study and family time.",
+          "reason": "Planning my tasks clearly helps me finish my university assignments on time without stress, leaving free evenings to spend quality time with my parents.",
+          "example": "I do my schoolwork in the afternoon and keep Sunday mornings completely free for cleaning the house and eating breakfast together."
+        }
+      ],
+      "reusedVocab": [
+        "My family means the world / everything to me",
+        "love me unconditionally",
+        "Sharing daily housework teaches children practical life skills and prevents mothers from carrying the entire family burden alone",
+        "strengthen bonds within a family",
+        "Creating a daily study timetable",
+        "reach a healthy balance between work and family time",
+        "spend quality time with family & friends"
+      ],
+      "extraVocab": [
+        "[+] good role model",
+        "[+] oldest child",
+        "[+] washing dishes"
+      ]
+    }
+  },
+  {
+    "STT": "114",
+    "Mã câu hỏi": "vlu12-speaking-part1-54",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 10)",
+    "Tiêu đề đề bài": "Topic 54: Money",
+    "Nội dung chi tiết": "1. What do you usually use money for?\n2. Do you use money to make yourself happy?\n3. Do you think saving money is important?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-54",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 10)",
+    "title": "Topic 54: Money",
+    "content": "1. What do you usually use money for?\n2. Do you use money to make yourself happy?\n3. Do you think saving money is important?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Money",
+      "reusedSource": "Trục Mental health + Cụm đa năng (#4, #21, #24) + Câu luận điểm #10 (Mua sắm online)",
+      "questions": [
+        {
+          "q": "What do you usually use money for?",
+          "pillar": "Peace & Privacy",
+          "answer": "Currently, I am a student, so I mostly use my money for daily basic needs like food, motorbike fuel, study books, and phone bills.",
+          "reason": "Focusing on essential expenses helps everything fit comfortably within my budget and stops me from wasting money on unnecessary things on shopping apps.",
+          "example": "Every week, I set a small spending limit for lunches at the university canteen and buying notebooks."
+        },
+        {
+          "q": "Do you use money to make yourself happy?",
+          "pillar": "Mental health",
+          "answer": "Yes, sometimes I spend a little money on small treats or experiences to lift my mood, though I do not buy luxury items.",
+          "reason": "Treating myself to a nice cup of coffee, a movie ticket, or a meal with friends is advantageous to my mental health because it helps me relieve stress and recharge my batteries after hard exams.",
+          "example": "Last weekend, I bought cinema tickets and snacks to watch a comedy film with my best friend, and we had a wonderful time."
+        },
+        {
+          "q": "Do you think saving money is important?",
+          "pillar": "Peace & Privacy",
+          "answer": "Certainly, I strongly believe saving money plays an essential role in everyone's life.",
+          "reason": "Having savings helps us stay on the safe side during emergencies like sudden medical bills, improves our living standard, and lets us plan for big future goals like buying a laptop or travelling.",
+          "example": "I always put 20 percent of my part-time tutoring income into a separate savings account at the start of each month."
+        }
+      ],
+      "reusedVocab": [
+        "Currently, I am a",
+        "fit comfortably within my budget",
+        "advantageous to my mental health",
+        "can relieve stress",
+        "recharge my batteries",
+        "plays an essential role in",
+        "stay on the safe side",
+        "improve people's living standard"
+      ],
+      "extraVocab": [
+        "[+] basic needs",
+        "[+] spending limit",
+        "[+] savings account"
+      ]
+    }
+  },
+  {
+    "STT": "115",
+    "Mã câu hỏi": "vlu12-speaking-part2-30",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 10)",
+    "Tiêu đề đề bài": "Part 2 - Situation 30: Choosing a First Job for a Newly Graduated Cousin",
+    "Nội dung chi tiết": "Situation: Your cousin has just graduated from university and is deciding what kind of job to choose. There are three options:\n- A job matching his interest (một công việc đúng với sở thích của anh ấy)\n- An environmentally friendly job (một công việc thân thiện với môi trường)\n- A high-salary job (một công việc lương cao)\n\nWhich option do you think is the best choice for your cousin and why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part2-30",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 10)",
+    "title": "Part 2 - Situation 30: Choosing a First Job for a Newly Graduated Cousin",
+    "content": "Situation: Your cousin has just graduated from university and is deciding what kind of job to choose. There are three options:\n- A job matching his interest (một công việc đúng với sở thích của anh ấy)\n- An environmentally friendly job (một công việc thân thiện với môi trường)\n- A high-salary job (một công việc lương cao)\n\nWhich option do you think is the best choice for your cousin and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My cousin has just graduated from university and needs to choose his first job among three options: a job matching his interest, an environmentally friendly job, or a high-salary job.",
+      "chosen": {
+        "option": "A job matching his interest",
+        "khen1Code": "KHEN-0",
+        "khen1Text": "In the first place, it is convenient and suitable because starting a job that matches his interest is much easier to adapt to right away, as he already has natural curiosity and motivation to learn without forcing himself.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "Doing work he truly enjoys is advantageous to his mental health and helps him build a strong, lasting career.",
+          "reason": "When a fresh graduate loves his field, he feels happy and energetic at work, stays loyal instead of changing jobs every few months, and naturally masters deep professional skills that will bring a higher salary later.",
+          "example": "My older cousin loved graphic design, so he joined a small creative studio after graduation; because he enjoyed every project, he improved fast and got promoted within two years."
+        },
+        "khen3Code": "KHEN-3",
+        "khen3Text": "Finally, it is a safe and practical environment to gain real working experience, build confidence, and get ready for a stable career."
+      },
+      "rejected": [
+        {
+          "option": "A high-salary job",
+          "cheCode": "CUSTOM",
+          "reason": "High-salary jobs for fresh graduates often come with tight deadlines, heavy overtime, and constant stress; working only for money in a field he dislikes can quickly cause burnout and make him quit early."
+        },
+        {
+          "option": "An environmentally friendly job",
+          "cheCode": "DEFAULT",
+          "reason": "Although protecting the environment is meaningful, green jobs are still limited in number for fresh graduates and may not match his university major; moreover, this option receives little agreement from people around me in similar situations."
+        }
+      ],
+      "reusedVocab": [
+        "advantageous to my mental health",
+        "feel happy and comfortable",
+        "Changing jobs every few months makes employers doubt your loyalty and stops you from mastering deep professional skills",
+        "a safe and practical environment to gain real working experience, build confidence, and get ready for a stable career",
+        "meet tight deadlines",
+        "work overtime",
+        "this opinion has received little agreement and few choices"
+      ],
+      "extraVocab": [
+        "[+] fresh graduate",
+        "[+] burnout",
+        "[+] creative studio"
+      ]
+    }
+  },
+  {
+    "STT": "116",
+    "Mã câu hỏi": "vlu12-speaking-part3-32",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 10)",
+    "Tiêu đề đề bài": "Part 3 - Topic 32: The Benefits of Failure",
+    "Nội dung chi tiết": "Topic: The benefits of failure\nSuggestions:\n- Learn valuable lessons (học được những bài học quý giá)\n- Improve skills (cải thiện kỹ năng)\n- Make you stronger / work harder (giúp bạn mạnh mẽ hơn / làm việc chăm chỉ hơn)\n- [Your own ideas]\n\nFollow-up questions:\n1. What can failure bring to you?\n2. What are the main causes of failure?\n3. How can people overcome failure?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-32",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 10)",
+    "title": "Part 3 - Topic 32: The Benefits of Failure",
+    "content": "Topic: The benefits of failure\nSuggestions:\n- Learn valuable lessons (học được những bài học quý giá)\n- Improve skills (cải thiện kỹ năng)\n- Make you stronger / work harder (giúp bạn mạnh mẽ hơn / làm việc chăm chỉ hơn)\n- [Your own ideas]\n\nFollow-up questions:\n1. What can failure bring to you?\n2. What are the main causes of failure?\n3. How can people overcome failure?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the benefits of failure",
+      "mindmapPoints": [
+        {
+          "cue": "Learn valuable lessons",
+          "wordForm": "V",
+          "sentence": "Experiencing failure helps people learn valuable lessons about their mistakes.",
+          "expand": "because when something goes wrong, we can see our weak points clearly, think things through calmly, and avoid repeating the same errors next time",
+          "impact": "good for self-discovery and self-development in study and work"
+        },
+        {
+          "cue": "Improve skills",
+          "wordForm": "V",
+          "sentence": "Failure encourages people to learn new things and improve essential skills.",
+          "expand": "For example, a student who fails an English speaking mock test will practice pronunciation and problem-solving skills much more carefully before the real exam",
+          "impact": "beneficial to personal growth and better career opportunities"
+        },
+        {
+          "cue": "Make you stronger / work harder",
+          "wordForm": "V",
+          "sentence": "Facing failure makes people mentally stronger and motivates them to work harder.",
+          "expand": "This is because hard work is equally important—people who train diligently after a setback become more patient and confident when facing future challenges",
+          "impact": "positive effects on mental strength and long-term success"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What can failure bring to you?",
+          "formula": "what",
+          "answer": "There are some positive things failure can bring, such as practical experience, humility, and stronger motivation.",
+          "reason": "Failure is a gateway to self-discovery and self-development because it shows us what truly matters and helps us adjust and adapt to difficult situations.",
+          "example": "When I failed to get a scholarship in my first year, it pushed me to create a daily study timetable and win it the following year."
+        },
+        {
+          "q": "What are the main causes of failure?",
+          "formula": "what",
+          "answer": "There are some common causes of failure, such as poor preparation, lack of self-control, and refusing to learn new skills.",
+          "reason": "Many people fail because they rush without a clear plan, waste time on distractions, or give up too early when they face small problems.",
+          "example": "For instance, starting a small shop without checking customer needs or managing money carefully often leads to losing savings."
+        },
+        {
+          "q": "How can people overcome failure?",
+          "formula": "should/how",
+          "answer": "I think both individuals and their families or teachers have a role to play in overcoming failure.",
+          "reason": "On a personal level, people should stay calm, accept their mistakes, and break their goals into small daily steps. At the same time, family and friends can support them by listening patiently and offering clear guidance.",
+          "example": "Whenever I get a low grade, I take a short walk to clear my mind, talk to my mom for advice, and then make a better study plan."
+        }
+      ],
+      "reusedVocab": [
+        "is a gateway to self-discovery and self-development",
+        "It's learning new things, improving essential skills",
+        "Hard work is equally important. People who train diligently are more likely to do well in their field",
+        "think things through calmly",
+        "adjust and adapt to the social environment",
+        "lack proper guidance and self-control",
+        "Refusing to learn new skills",
+        "offering clear guidance and useful support"
+      ],
+      "extraVocab": [
+        "[+] weak points",
+        "[+] mock test",
+        "[+] setback"
+      ]
+    }
+  },
+  {
+    "STT": "117",
+    "Mã câu hỏi": "vlu12-speaking-part1-55",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 15/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Topic 55: Reading Books",
+    "Nội dung chi tiết": "1. Do you like reading books? Why or why not?\n2. What kind of books do you usually read?\n3. Do you think it is important for children to read books?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-55",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 15/12/2026 (Sáng - Ca 2)",
+    "title": "Topic 55: Reading Books",
+    "content": "1. Do you like reading books? Why or why not?\n2. What kind of books do you usually read?\n3. Do you think it is important for children to read books?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Reading Books",
+      "reusedSource": "Bộ đề 4 (Reading Books) + Trục Mental health & Knowledge + Cụm đa năng (#14, #16, #17)",
+      "questions": [
+        {
+          "q": "Do you like reading books? Why or why not?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Of course, I am a big fan of reading books whenever I have free time.",
+          "reason": "Reading is great for both my mental health and knowledge: diving into the world of a book helps me relax my mind, recharge my batteries, gain richer vocabulary, and broaden my horizons.",
+          "example": "I usually read for about 30 minutes before going to bed in my quiet bedroom instead of scrolling on my phone."
+        },
+        {
+          "q": "What kind of books do you usually read?",
+          "pillar": "Knowledge",
+          "answer": "I usually read short novels, self-development books, and sometimes comic books when I want something light.",
+          "reason": "Novels and non-fiction books give me a deeper understanding of culture, history, and people, while also allowing my brain to exercise and making me more interesting to talk to.",
+          "example": "When I was a child, Harry Potter was a must-read that became a beloved part of my childhood."
+        },
+        {
+          "q": "Do you think it is important for children to read books?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Certainly, reading books plays an essential role in children's growth and education.",
+          "reason": "Printed books protect children's eyes from blue-light strain, help them focus better than watching short videos on smartphones, and teach them good life values early.",
+          "example": "Parents can encourage this habit by reading bedtime stories with their kids and taking them to local bookstores on weekends."
+        }
+      ],
+      "reusedVocab": [
+        "I am a big fan of",
+        "dive into the world of a book",
+        "relax my mind, recharge my battery, reduce stress",
+        "richer vocab, gain general knowledge, broaden horizons",
+        "deeper understanding into culture/history/people",
+        "allow their brain to exercise",
+        "A must-read; became a beloved part of my childhood",
+        "protect our eyes from blue-light strain"
+      ],
+      "extraVocab": [
+        "[+] self-development books",
+        "[+] bedtime stories",
+        "[+] local bookstores"
+      ]
+    }
+  },
+  {
+    "STT": "118",
+    "Mã câu hỏi": "vlu12-speaking-part1-56",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 15/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Topic 56: Banking & Saving Money",
+    "Nội dung chi tiết": "1. Do you have a bank account? How often do you use it?\n2. Do you prefer using cash or mobile banking apps? Why?\n3. How do you usually save money for the future?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-56",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 15/12/2026 (Sáng - Ca 2)",
+    "title": "Topic 56: Banking & Saving Money",
+    "content": "1. Do you have a bank account? How often do you use it?\n2. Do you prefer using cash or mobile banking apps? Why?\n3. How do you usually save money for the future?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Banking & Saving Money",
+      "reusedSource": "Cụm đa năng (#8, #18, #21, #24) + Câu luận điểm #11 (An ninh mạng)",
+      "questions": [
+        {
+          "q": "Do you have a bank account? How often do you use it?",
+          "pillar": "Peace & Privacy",
+          "answer": "Certainly, I have a personal bank account at a local Vietnamese bank, and I use it almost every single day.",
+          "reason": "Having a bank account makes it easy to receive my part-time salary, pay university tuition fees, and track my monthly spending clearly.",
+          "example": "Almost every morning, I scan a QR code on my banking app to pay for my breakfast and iced coffee."
+        },
+        {
+          "q": "Do you prefer using cash or mobile banking apps? Why?",
+          "pillar": "Peace & Privacy",
+          "answer": "I definitely prefer mobile banking apps for daily payments, though I still carry a little cash just to stay on the safe side.",
+          "reason": "Mobile banking is fast and convenient for busy people in modern-day society, and I do not need to carry a heavy wallet; however, I always avoid clicking strange links so cyber criminals cannot steal my bank account.",
+          "example": "When I eat out with friends, we easily split the bill in seconds using our banking apps."
+        },
+        {
+          "q": "How do you usually save money for the future?",
+          "pillar": "Peace & Privacy",
+          "answer": "I usually save money by putting a fixed part of my monthly income into an online savings deposit and cooking more meals at home.",
+          "reason": "Controlling small daily costs helps everything fit comfortably within my budget and builds a safe fund for future study courses or family emergencies.",
+          "example": "I also check my banking app every Sunday night to see if I spent too much on milk tea or online shopping."
+        }
+      ],
+      "reusedVocab": [
+        "stay on the safe side",
+        "fast, convenient for busy people in modern-day society",
+        "clicking strange links allows cyber criminals to steal bank accounts",
+        "fit comfortably within my budget"
+      ],
+      "extraVocab": [
+        "[+] scan a QR code",
+        "[+] mobile banking apps",
+        "[+] split the bill"
+      ]
+    }
+  },
+  {
+    "STT": "119",
+    "Mã câu hỏi": "vlu12-speaking-part2-31",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 15/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Part 2 - Situation 31: Dealing with Noisy Neighbors",
+    "Nội dung chi tiết": "Situation: Your neighbors often make a lot of noise late at night, which disturbs your sleep and study. You are considering three ways to deal with this problem:\n- Report to local authorities (báo với chính quyền địa phương)\n- Move to another place (chuyển sang nơi ở khác)\n- Talk and negotiate with them directly (nói chuyện và thương lượng trực tiếp với họ)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part2-31",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 15/12/2026 (Sáng - Ca 2)",
+    "title": "Part 2 - Situation 31: Dealing with Noisy Neighbors",
+    "content": "Situation: Your neighbors often make a lot of noise late at night, which disturbs your sleep and study. You are considering three ways to deal with this problem:\n- Report to local authorities (báo với chính quyền địa phương)\n- Move to another place (chuyển sang nơi ở khác)\n- Talk and negotiate with them directly (nói chuyện và thương lượng trực tiếp với họ)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My neighbors often make a lot of noise late at night, disturbing my sleep and study. I need to choose the best way to solve this problem among three options: reporting to local authorities, moving to another place, or talking and negotiating with them directly.",
+      "chosen": {
+        "option": "Talk and negotiate with them directly",
+        "khen1Code": "KHEN-5",
+        "khen1Text": "In the first place, it is convenient and suitable because it solves the problem calmly and privately through polite conversation without causing a big argument or ruining our neighborhood relationship.",
+        "khen2Pillar": "Peace & Privacy",
+        "khen2ARE": {
+          "answer": "Talking face to face helps us truly understand each other and quickly restores a quiet, cozy environment at home.",
+          "reason": "Sometimes neighbors do not even realize how loud their music or karaoke sounds through thin walls; if we explain our study and sleep schedule politely, most people are willing to lower the volume after 10 p.m.",
+          "example": "Last year, my next-door neighbor often played loud guitar at midnight, so I knocked politely and explained I had early morning classes; he apologized right away and started using headphones."
+        },
+        "khen3Code": "KHEN-5",
+        "khen3Text": "Finally, it is the right, respectful action that keeps our neighborhood friendly, avoids unnecessary trouble, and lets us stay on the safe side."
+      },
+      "rejected": [
+        {
+          "option": "Move to another place",
+          "cheCode": "CHÊ-3",
+          "reason": "Moving to a new house or apartment costs a great deal of money, time, and effort; high moving fees or new rent can create constant financial worry, and a new place might be too far from school or work."
+        },
+        {
+          "option": "Report to local authorities",
+          "cheCode": "CUSTOM",
+          "reason": "Reporting them to local authorities immediately without talking first can embarrass our neighbors and turn a small misunderstanding into a long-lasting conflict; we should only report if polite talking fails."
+        }
+      ],
+      "reusedVocab": [
+        "solves the problem calmly and privately",
+        "build a strong sense of belonging and help us truly understand each other through face-to-face interaction",
+        "quiet, cozy environment",
+        "stay on the safe side and think things through calmly to avoid unnecessary trouble",
+        "costs a great deal of money, time, and effort",
+        "creating constant financial worry"
+      ],
+      "extraVocab": [
+        "[+] thin walls",
+        "[+] lower the volume",
+        "[+] moving fees"
+      ]
+    }
+  },
+  {
+    "STT": "120",
+    "Mã câu hỏi": "vlu12-speaking-part3-33",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 15/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Part 3 - Topic 33: Reasons People Get Divorced",
+    "Nội dung chi tiết": "Topic: Reasons people get divorced\nSuggestions:\n- Lack of communication and understanding (thiếu giao tiếp và thấu hiểu)\n- Financial problems (vấn đề tài chính)\n- Different lifestyles and family conflicts (khác biệt lối sống và mâu thuẫn gia đình)\n- [Your own ideas]\n\nFollow-up questions:\n1. How does divorce affect children in the family?\n2. Do you think couples should stay together only for the sake of their children? Why or why not?\n3. How can married couples build a happy and lasting marriage?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part3-33",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế VLU 15/12/2026 (Sáng - Ca 2)",
+    "title": "Part 3 - Topic 33: Reasons People Get Divorced",
+    "content": "Topic: Reasons people get divorced\nSuggestions:\n- Lack of communication and understanding (thiếu giao tiếp và thấu hiểu)\n- Financial problems (vấn đề tài chính)\n- Different lifestyles and family conflicts (khác biệt lối sống và mâu thuẫn gia đình)\n- [Your own ideas]\n\nFollow-up questions:\n1. How does divorce affect children in the family?\n2. Do you think couples should stay together only for the sake of their children? Why or why not?\n3. How can married couples build a happy and lasting marriage?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the reasons why people get divorced",
+      "mindmapPoints": [
+        {
+          "cue": "Lack of communication and understanding",
+          "wordForm": "N",
+          "sentence": "Many married couples suffer from a lack of communication and mutual understanding.",
+          "expand": "because modern people are too busy with work and smartphones, so husbands and wives stop sharing their feelings openly and respectfully",
+          "impact": "negative effects on family bonds and emotional happiness"
+        },
+        {
+          "cue": "Financial problems",
+          "wordForm": "Adj+N",
+          "sentence": "Financial problems are very stressful for many families today.",
+          "expand": "For example, when living expenses are high and a couple has unstable income or disagrees on how to spend and save money, constant arguments easily happen",
+          "impact": "harmful to mental health and family stability"
+        },
+        {
+          "cue": "Different lifestyles and family conflicts",
+          "wordForm": "Adj+N",
+          "sentence": "Different lifestyles and family conflicts often push couples apart.",
+          "expand": "This is because when one person refuses to share daily housework or when parents interfere too much in the couple's choices, stress builds up day by day",
+          "impact": "negative effects on trust and long-term marriage"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "How does divorce affect children in the family?",
+          "formula": "what",
+          "answer": "There are some serious effects on children, such as feeling lonely, stressed, or losing concentration at school.",
+          "reason": "When parents separate and fail to spend enough time talking with or guiding their children, kids may feel insecure or lack proper guidance during their growing years.",
+          "example": "A child who sees parents arguing loudly before a divorce may become quiet at school and find it harder to trust people."
+        },
+        {
+          "q": "Do you think couples should stay together only for the sake of their children? Why or why not?",
+          "formula": "do you think",
+          "answer": "No, I don't think couples should force themselves to stay in an unhappy, stressful marriage just for their children.",
+          "reason": "Growing up in a house full of daily arguments and cold silence hurts children's mental health more than living peacefully with separated parents who still love and care for them.",
+          "example": "If both parents stay respectful after divorce and share time raising their child, the child can still grow up happy and confident."
+        },
+        {
+          "q": "How can married couples build a happy and lasting marriage?",
+          "formula": "should/how",
+          "answer": "I think both partners and their wider families have a role to play in building a happy marriage.",
+          "reason": "On a personal level, couples should talk openly with patience, share daily housework fairly, and reach a healthy balance between work and family time. At the same time, parents and relatives can support them by respecting their personal privacy instead of interfering.",
+          "example": "Simply eating dinner together without phones and planning a small family trip on weekends can strengthen love and mutual understanding."
+        }
+      ],
+      "reusedVocab": [
+        "openly and respectfully share/express thoughts and emotions",
+        "genuine love and mutual understanding",
+        "higher living expenses",
+        "unstable monthly income",
+        "Sharing daily housework",
+        "Family conflicts often happen when",
+        "lack proper guidance and self-control",
+        "reach a healthy balance between work and family time",
+        "total personal privacy"
+      ],
+      "extraVocab": [
+        "[+] living expenses",
+        "[+] cold silence",
+        "[+] mutual respect"
+      ]
+    }
   }
 ]
-

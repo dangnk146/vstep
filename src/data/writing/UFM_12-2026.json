@@ -1,0 +1,1007 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "ufm12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/2026",
+    "Tiêu đề đề bài": "Task 1.1: Formal Email Answering Questions About an Upcoming Camping Trip",
+    "Nội dung chi tiết": "You are a member of an outdoor club organizing a weekend camping trip for new students. You have received a formal email from a participant asking four questions about the trip (schedule, accommodation, what to bring, and cost/fee). Write a formal email answering all four questions clearly.",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-writing-task1-1",
+    "skill": "writing",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 12/2026",
+    "title": "Task 1.1: Formal Email Answering Questions About an Upcoming Camping Trip",
+    "content": "You are a member of an outdoor club organizing a weekend camping trip for new students. You have received a formal email from a participant asking four questions about the trip (schedule, accommodation, what to bring, and cost/fee). Write a formal email answering all four questions clearly.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Formal",
+      "purpose": "Reply to Inquiry (Answer 4 Questions About Upcoming Camping Trip)",
+      "opening": {
+        "template": "Formal",
+        "fill": "provide clear details regarding the four questions about our upcoming camping trip"
+      },
+      "body": [
+        {
+          "requirement": "Question 1 & 2: Schedule and accommodation",
+          "frame": "I. Formal Reply (First of all + Regarding)",
+          "answer": "First of all, I would like to inform you that our bus will depart from the main university gate at 7:00 a.m. this Saturday and return at 5:00 p.m. on Sunday. Regarding accommodation, all participants will stay in safe, clean group tents at the pine forest campsite.",
+          "reason": "The campsite has clean bathrooms, 24-hour security guards, and shaded picnic areas so everyone can relax comfortably.",
+          "example": "Each tent fits four students of the same gender and includes warm sleeping mats."
+        },
+        {
+          "requirement": "Question 3: What to bring",
+          "frame": "I. Formal Reply (As to your next concern)",
+          "answer": "As to your next concern about personal items, please bring comfortable sneakers, a warm jacket for the night, a personal water bottle, and basic medicine.",
+          "reason": "Temperatures drop at night in the forest, so warm clothes and proper shoes help everyone stay healthy and stay on the safe side.",
+          "example": "You do not need to bring cooking tools because our club will prepare all meals."
+        },
+        {
+          "requirement": "Question 4: Total cost and payment",
+          "frame": "I. Formal Reply (Regarding your fourth question)",
+          "answer": "Regarding your fourth question about the fee, the total cost is 450,000 VND per student, which covers bus transport, meals, and tent rental.",
+          "reason": "We keep the price affordable so that it fits comfortably within a student's budget.",
+          "example": "Please complete the payment at the club desk before Thursday afternoon."
+        }
+      ],
+      "closing": {
+        "template": "Formal",
+        "topic": "the upcoming camping trip"
+      },
+      "reusedVocab": [
+        "First of all, I would like to inform you that",
+        "Regarding",
+        "As to your next concern",
+        "stay on the safe side",
+        "fit comfortably within my budget"
+      ],
+      "extraVocab": [
+        "[+] group tents",
+        "[+] sleeping mats",
+        "[+] tent rental"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "ufm12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/2026",
+    "Tiêu đề đề bài": "Task 2.1: Advantages and Disadvantages of Letting Students Choose Their Own Textbooks",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Some people think schools should allow students to choose their own textbooks for learning instead of using one fixed book for everyone.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of letting students choose their own textbooks. Support your arguments with specific reasons and examples.",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-writing-task2-1",
+    "skill": "writing",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFM 12/2026",
+    "title": "Task 2.1: Advantages and Disadvantages of Letting Students Choose Their Own Textbooks",
+    "content": "Read the following statement:\n\n\"Some people think schools should allow students to choose their own textbooks for learning instead of using one fixed book for everyone.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of letting students choose their own textbooks. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Bảng ý Kỹ năng/Chi phí + Khung A (Balance)",
+      "intro": {
+        "debai": "letting students choose their own textbooks",
+        "ld1": "learn according to their personal level and interest",
+        "ld2": "classroom confusion and unequal book quality"
+      },
+      "body1": {
+        "focus": "Advantages: Phù hợp trình độ & sở thích cá nhân + giảm áp lực, tăng hứng thú tự học",
+        "frame": "Mở: On the one hand, letting students choose their own textbooks brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make flexible textbook choices appealing to many learners.",
+        "point": "A very important point to consider is that students have different learning speeds and interests, so choosing their own books lets them pick materials that fit their real English or academic level. This means that fast learners can explore deeper topics while weaker students can review basic lessons without feeling stressed. Another point I would like to make is that learners feel more motivated when they read books they personally like. This is because of the fact that clear layouts and interesting examples help students stay focused and broaden their mind.",
+        "example": "For instance, my brother used to feel bored with his old school grammar book. Therefore, he decided to choose a colorful modern textbook with audio lessons. As a result, he finally improved his test scores."
+      },
+      "body2": {
+        "focus": "Disadvantages: Giáo viên khó dạy chung + chất lượng sách không đồng đều & tốn chi phí",
+        "frame": "Mở: On the other hand, the disadvantages of letting students choose their own textbooks are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that textbook inconsistency can create serious drawbacks if ignored.",
+        "point": "In fact, when 30 students in one class use different textbooks, teachers face great difficulty organizing shared exercises, homework, and fair exams. This happens because when every book has a different lesson order and vocabulary list, students easily get confused and miss important exam knowledge. In addition, some students lack proper guidance and may pick cheap, low-quality books with mistakes or spend too much money buying new editions.",
+        "example": "For example, I once bought a self-study book online without asking my teacher, only to find out later that its exercises did not match our final exam format."
+      },
+      "conclusion": "In conclusion, letting students choose their own textbooks brings both pros and cons. While learners benefit from personalized study materials, schools also need to prevent classroom confusion and poor book quality. Therefore, teachers and schools should set a trusted list of approved books so students can choose wisely.",
+      "reusedVocab": [
+        "broaden their mind",
+        "feel stressed",
+        "lack proper guidance",
+        "schools and families",
+        "fit comfortably within my budget"
+      ],
+      "extraVocab": [
+        "[+] learning speeds",
+        "[+] approved books",
+        "[+] exam format"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "ufm12-writing-task1-2",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 1)",
+    "Tiêu đề đề bài": "Task 1.2: Informal Email About Organizing a Class Reunion Party",
+    "Nội dung chi tiết": "You have received an email from your university friend about organizing a class reunion party. Read part of the email:\n\n\"I heard we are planning a class reunion party next month, and I'm really excited! Where do you think we should hold the party? Who should we invite? Also, do I need to buy or bring anything for the party?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-writing-task1-2",
+    "skill": "writing",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 1)",
+    "title": "Task 1.2: Informal Email About Organizing a Class Reunion Party",
+    "content": "You have received an email from your university friend about organizing a class reunion party. Read part of the email:\n\n\"I heard we are planning a class reunion party next month, and I'm really excited! Where do you think we should hold the party? Who should we invite? Also, do I need to buy or bring anything for the party?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Provide Info + Suggestion About Class Reunion Party (Venue, Guest List, What to Bring)",
+      "opening": {
+        "template": "Informal",
+        "fill": "our upcoming class reunion party"
+      },
+      "body": [
+        {
+          "requirement": "Say where to hold the party",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear you are excited about our class reunion! I would like to let you know that we plan to hold the party at a cozy garden restaurant near our old university.",
+          "reason": "It is easy for everyone to meet up, fits comfortably within everyone's budget, and offers a private room where we can talk freely without loud noise.",
+          "example": "We can sit together, enjoy warm Vietnamese food, and take meaningful photos in the garden."
+        },
+        {
+          "requirement": "Say who to invite",
+          "frame": "D. Provide Information",
+          "answer": "Regarding the guest list, I think we should invite all 30 classmates from our course as well as our former homeroom teacher, Mr. Minh.",
+          "reason": "Having the whole class together will strengthen our friendship, relieve stress from work, and let us catch up through face-to-face interaction.",
+          "example": "I already created a small group chat to share the date and time with everyone."
+        },
+        {
+          "requirement": "Say whether your friend needs to buy or bring anything",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make about what to bring. You do not need to buy any food or drinks because the restaurant will prepare everything, so why don't you just bring some old class photos or a camera?",
+          "reason": "Looking at funny university pictures together will bring back good memories and make everyone laugh.",
+          "example": "Also, I believe you should wear comfortable clothes so we can relax all evening."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "our class reunion party"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "fit comfortably within my budget",
+        "face-to-face interaction",
+        "can relieve stress and reduce fatigue",
+        "There are two suggestions that I would like to make"
+      ],
+      "extraVocab": [
+        "[+] class reunion",
+        "[+] former teacher",
+        "[+] old class photos"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "ufm12-writing-task2-2",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 1)",
+    "Tiêu đề đề bài": "Task 2.2: Positive and Negative Impacts of Tourism Development",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In many countries, tourism has developed rapidly in recent years, bringing significant changes to local communities and the environment.\"\n\nWrite an essay to an educated reader discussing both the positive and negative impacts of tourism development. Support your arguments with specific reasons and examples.",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-writing-task2-2",
+    "skill": "writing",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 1)",
+    "title": "Task 2.2: Positive and Negative Impacts of Tourism Development",
+    "content": "Read the following statement:\n\n\"In many countries, tourism has developed rapidly in recent years, bringing significant changes to local communities and the environment.\"\n\nWrite an essay to an educated reader discussing both the positive and negative impacts of tourism development. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Cụm đa năng (#4, #5, #11, #14) + Chunk Part 3 (#13, #14) + Khung A (Balance)",
+      "intro": {
+        "debai": "tourism development",
+        "ld1": "boost economic development and bring cultural exchanges",
+        "ld2": "environmental damage and higher local living costs"
+      },
+      "body1": {
+        "focus": "Positive impacts: Phát triển kinh tế, tạo việc làm & cải thiện mức sống + giao lưu văn hóa, mở mang hiểu biết",
+        "frame": "Mở: On the one hand, tourism development brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make tourism appealing to many local communities.",
+        "point": "A very important point to consider is that tourism helps boost economic development and improve people's living standard. This means that hotels, restaurants, and local shops earn more money and create steady jobs for local residents. Another point I would like to make is that tourism brings cultural exchanges between local people and foreign visitors. This is because of the fact that meeting tourists helps residents broaden their mind, practice foreign languages, and feel proud of their local culture.",
+        "example": "For instance, in many coastal cities in Vietnam like Da Nang, growing tourism has helped local families open small homestays and food stalls. As a result, many residents have better incomes and cleaner public roads."
+      },
+      "body2": {
+        "focus": "Negative impacts: Ô nhiễm môi trường, rác thải nhựa + quá tải và tăng giá sinh hoạt cho người dân địa phương",
+        "frame": "Mở: On the other hand, the disadvantages of tourism development are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that uncontrolled tourism can create serious drawbacks if ignored.",
+        "point": "In fact, too many visitors at the same time often cause environmental damage and pollute beaches or natural parks with plastic waste. This happens because when crowds throw trash carelessly or new hotels cut down trees, natural habitats are harmed quickly. In addition, popular tourist towns often become noisy and crowded, and daily prices for food or housing rise so high that local families struggle to pay their bills.",
+        "example": "For example, many residents in famous mountain towns often face heavy traffic jams and crowded streets during long holidays. If this issue is ignored, it will ruin the peaceful beauty that visitors came to see."
+      },
+      "conclusion": "In conclusion, tourism development brings both pros and cons. While people can benefit from economic growth and cultural exchanges, communities also need to handle environmental pollution and rising prices. Therefore, both tourists and local authorities should work together to support clean, responsible tourism.",
+      "reusedVocab": [
+        "boost economic development",
+        "improve people's living standard",
+        "broaden their mind",
+        "should be involved in environmental protection",
+        "local authorities and communities",
+        "reducing plastic waste"
+      ],
+      "extraVocab": [
+        "[+] cultural exchanges",
+        "[+] natural habitats",
+        "[+] tourist crowds"
+      ]
+    }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "ufm12-writing-task1-3",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Task 1.3: Informal Email Replying to a Friend's Invitation to Visit in the Summer",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend inviting you to visit and stay at their house this summer. Read part of the email:\n\n\"Summer is coming soon, and I would love for you to come and stay at my house for a few days! When can you visit? Do you have any questions about the weather or what to bring? Also, what would you like us to do together while you are here?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-writing-task1-3",
+    "skill": "writing",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 2)",
+    "title": "Task 1.3: Informal Email Replying to a Friend's Invitation to Visit in the Summer",
+    "content": "You have received an email from your English-speaking friend inviting you to visit and stay at their house this summer. Read part of the email:\n\n\"Summer is coming soon, and I would love for you to come and stay at my house for a few days! When can you visit? Do you have any questions about the weather or what to bring? Also, what would you like us to do together while you are here?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Accept Summer Invitation + Share Travel Dates + Ask Questions + Suggest Activities",
+      "opening": {
+        "template": "Informal",
+        "fill": "your kind invitation to visit and stay at your house this summer"
+      },
+      "body": [
+        {
+          "requirement": "Accept the invitation and confirm when you can visit",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I am genuinely thrilled to hear that you invited me to stay at your house! I would like to let you know that I can visit from July 15th to July 19th right after my final exams finish.",
+          "reason": "After a busy semester at university, taking a short trip will help me relieve stress, recharge my batteries, and spend quality time with you.",
+          "example": "I plan to take the morning train on Saturday and arrive around noon."
+        },
+        {
+          "requirement": "Ask about the weather and what to bring",
+          "frame": "C. Question (Đặt câu hỏi)",
+          "answer": "I have a few questions about my stay. Firstly, could you tell me if the weather in your town is very hot in July so I know whether to pack light clothes?",
+          "reason": "Packing the right clothes and footwear helps me stay comfortable when we walk around outside.",
+          "example": "Secondly, would you mind if I ask whether I should bring any special Vietnamese snacks or small gifts for your parents?"
+        },
+        {
+          "requirement": "Suggest what to do together",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make for our schedule. Why don't we visit a famous local market to try authentic street food, and spend one quiet evening cooking dinner and playing board games at home?",
+          "reason": "I love simple activities that fit comfortably within a student budget and let us talk freely.",
+          "example": "We can also go for a morning walk in the nearby park if the weather is nice."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "my summer visit"
+      },
+      "reusedVocab": [
+        "I am genuinely thrilled to hear",
+        "I would like to let you know that",
+        "Firstly, could you tell me if",
+        "Secondly, would you mind if I ask",
+        "pack light clothes",
+        "can relieve stress and reduce fatigue",
+        "fit comfortably within my budget"
+      ],
+      "extraVocab": [
+        "[+] final exams",
+        "[+] morning train",
+        "[+] small gifts"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "ufm12-writing-task2-3",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Task 2.3: Causes and Solutions of Water Shortage",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In many parts of the world, clean fresh water is becoming harder to find, and water shortage is turning into a serious problem.\"\n\nWrite an essay to an educated reader discussing the main causes of water shortage and suggesting practical solutions to solve this problem. Support your arguments with specific reasons and examples.",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-writing-task2-3",
+    "skill": "writing",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Chiều - Ca 2)",
+    "title": "Task 2.3: Causes and Solutions of Water Shortage",
+    "content": "Read the following statement:\n\n\"In many parts of the world, clean fresh water is becoming harder to find, and water shortage is turning into a serious problem.\"\n\nWrite an essay to an educated reader discussing the main causes of water shortage and suggesting practical solutions to solve this problem. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Causes–Solutions) + Cụm đa năng (#11, #13) + Khung B (Practical Solution)",
+      "intro": {
+        "debai": "water shortage",
+        "ld1": "growing water demand, daily water waste, and river pollution",
+        "ld2": "saving water at home and stricter protection of clean water sources"
+      },
+      "body1": {
+        "focus": "Causes: Dân số tăng & nhu cầu lớn + thói quen lãng phí nước và ô nhiễm sông hồ do chất thải",
+        "frame": "Mở: First and foremost, there are several major causes leading to water shortage | Ruột ĐOẠN 1 (bản đô thị/vĩ mô) | Chốt: Clearly, these are the key causes of water shortage.",
+        "point": "A very important point to consider is that fast-growing cities, factories, and farms use huge amounts of fresh water every day while dry weather makes water supplies smaller. This means that demand grows faster than nature can refill lakes and rivers. Another point I would like to make is that weak public awareness and water pollution make the problem much worse. This is because of the fact that many people leave taps running carelessly at home, while dirty waste from factories pollutes rivers so the water is no longer safe to drink.",
+        "example": "For instance, in many big cities and dry farming areas today, residents face low water pressure during hot summer months. As a result, families have to store water in tanks and pay higher water bills."
+      },
+      "body2": {
+        "focus": "Solutions: Mỗi cá nhân tiết kiệm nước hàng ngày + chính quyền nâng cấp đường ống, phạt xả thải & giáo dục ý thức",
+        "frame": "Mở: In order to resolve such problems, both individuals and organizations should take practical measures | Ruột Solutions + Khung B | Chốt: With steady effort from both sides, this problem can be reduced step by step.",
+        "point": "One primary solution would be that individuals should build better daily habits, such as turning off taps while brushing teeth, fixing leaking pipes quickly, and reusing washing water for plants. In addition, local authorities and communities need to upgrade old water pipes, stop factories from dumping waste into rivers, and apply fair water rules. Above all, education plays a key role in raising the public's awareness of conserving water so that everyone uses water responsibly.",
+        "example": "For example, when schools teach children simple ways to save water and install sensor taps in restrooms, daily water waste drops quickly."
+      },
+      "conclusion": "In conclusion, water shortage is closely linked to daily water waste, river pollution, and rising demand, and it requires practical steps such as saving water at home and protecting clean water sources. Therefore, both citizens and local authorities need to take steady, practical actions to reduce this problem in the long run.",
+      "reusedVocab": [
+        "raise the public's awareness of conserving water",
+        "should be involved in environmental protection",
+        "weak public awareness and the lack of strict rules",
+        "local authorities and communities",
+        "With steady effort from both sides"
+      ],
+      "extraVocab": [
+        "[+] leaking pipes",
+        "[+] water supplies",
+        "[+] sensor taps"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "ufm12-writing-task1-4",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Ca 3)",
+    "Tiêu đề đề bài": "Task 1.4: Informal Email About Summer Plans and Advice on Learning a Musical Instrument vs Playing a Sport",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend asking about your summer vacation and wanting your advice. Read part of the email:\n\n\"Summer break is almost here! Where are you planning to go, and who are you going with? Also, I have two months free and want to try something new—should I learn a musical instrument or play a sport?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-writing-task1-4",
+    "skill": "writing",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Ca 3)",
+    "title": "Task 1.4: Informal Email About Summer Plans and Advice on Learning a Musical Instrument vs Playing a Sport",
+    "content": "You have received an email from your English-speaking friend asking about your summer vacation and wanting your advice. Read part of the email:\n\n\"Summer break is almost here! Where are you planning to go, and who are you going with? Also, I have two months free and want to try something new—should I learn a musical instrument or play a sport?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Summer Travel Plan (Where & Who) + Advise on Musical Instrument vs Sport",
+      "opening": {
+        "template": "Informal",
+        "fill": "my summer vacation plan and my advice on your new summer activity"
+      },
+      "body": [
+        {
+          "requirement": "Say where you plan to go and who you will go with",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear from you before the summer break! I would like to let you know that I am planning a four-day trip to Da Nang, a beautiful coastal city in central Vietnam, together with my parents and younger sister.",
+          "reason": "We all want to swim in the sea, enjoy fresh seafood, relieve stress after a busy year, and spend quality time strengthening our family bonds.",
+          "example": "We already booked a cozy homestay near the beach and plan to visit Hoi An ancient town in the evening."
+        },
+        {
+          "requirement": "Advise whether to learn a musical instrument or play a sport",
+          "frame": "H. Provide Opinion + G. Provide Instruction / Suggestion",
+          "answer": "From my point of view, I think that playing a sport like badminton or swimming is a better choice for your two-month break, although learning guitar also allows your brain to exercise creatively.",
+          "reason": "After sitting inside classrooms for months, playing a sport is beneficial to your physical health, strengthens your immune system, and lets you meet like-minded people outdoors.",
+          "example": "My brother joined a local badminton club last summer, and he became much healthier and made three close friends."
+        },
+        {
+          "requirement": "Give a practical tip to start the activity",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make if you choose a sport. Why don't you start with a friendly local club twice a week and choose basic gear that fits comfortably within your budget?",
+          "reason": "Starting slowly with a regular schedule helps you enjoy it without feeling too tired, so you stay on the safe side.",
+          "example": "Playing just one hour in the late afternoon is cool, fun, and easy to keep up."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "our summer plans"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "From my point of view",
+        "allow their brain to exercise",
+        "strengthen my immune system",
+        "meet like-minded people",
+        "fit comfortably within my budget",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] coastal city",
+        "[+] summer break",
+        "[+] basic gear"
+      ]
+    }
+  },
+  {
+    "STT": "8",
+    "Mã câu hỏi": "ufm12-writing-task2-4",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Ca 3)",
+    "Tiêu đề đề bài": "Task 2.4: Advantages and Disadvantages of Social Media",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Social media platforms such as Facebook, TikTok, and Instagram have become a regular part of daily life for millions of people around the world.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of social media. Support your arguments with specific reasons and examples.",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-writing-task2-4",
+    "skill": "writing",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Ca 3)",
+    "title": "Task 2.4: Advantages and Disadvantages of Social Media",
+    "content": "Read the following statement:\n\n\"Social media platforms such as Facebook, TikTok, and Instagram have become a regular part of daily life for millions of people around the world.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of social media. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Mini-essay #3 (Peer Pressure & Social Media) + Câu luận điểm #11 (An ninh mạng) + Khung A (Balance)",
+      "intro": {
+        "debai": "social media",
+        "ld1": "connect with people easily and share useful knowledge fast",
+        "ld2": "peer pressure, study distractions, and online privacy risks"
+      },
+      "body1": {
+        "focus": "Advantages: Kết nối bạn bè gia đình nhanh chóng + học tập, mở mang kiến thức miễn phí",
+        "frame": "Mở: On the one hand, social media brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make social media appealing to millions of users.",
+        "point": "A very important point to consider is that social media is a fast, convenient way for busy people to stay in touch with family and friends living far away. This means that people can chat, share daily moments, and join interest groups to meet like-minded people anytime. Another point I would like to make is that social platforms help users broaden their mind and learn practical skills from free study pages. This is because of the fact that many teachers and trusted news channels share useful English lessons, job tips, and daily updates online.",
+        "example": "For instance, my brother used to feel shy and struggled with English speaking. Therefore, he decided to join an online study group on social media and practice with short daily videos. As a result, he finally improved his confidence and grades."
+      },
+      "body2": {
+        "focus": "Disadvantages: Tốn thời gian, mất tập trung, áp lực đồng trang lứa + rủi ro lộ thông tin cá nhân",
+        "frame": "Mở: On the other hand, the disadvantages of social media are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that overusing social media can create serious drawbacks if ignored.",
+        "point": "In fact, spending too many hours scrolling through Facebook or TikTok makes young people lose concentration on study and creates terrible peer pressure. This happens because when teenagers see friends posting luxury trips or expensive clothes, they feel stressed, insecure, and unhappy with their own life. In addition, sharing too many private details online or clicking strange links allows cyber criminals to steal personal information and bank accounts easily.",
+        "example": "For example, I was once addicted to watching short videos late at night before exams. For this reason, I felt exhausted the next morning and had to limit my daily screen time."
+      },
+      "conclusion": "In conclusion, social media brings both pros and cons. While people can benefit from fast communication and useful knowledge, they also need to handle screen addiction, peer pressure, and online risks. Therefore, both users and tech companies should work together to limit daily screen time and protect online safety.",
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "meet like-minded people",
+        "broaden their mind",
+        "lose concentration",
+        "feel stressed",
+        "limiting daily screen time",
+        "tech companies and platforms"
+      ],
+      "extraVocab": [
+        "[+] peer pressure",
+        "[+] cyber criminals",
+        "[+] strange links"
+      ]
+    }
+  },
+  {
+    "STT": "9",
+    "Mã câu hỏi": "ufm12-writing-task1-5",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 13/12/2026",
+    "Tiêu đề đề bài": "Task 1.5: Informal Email Replying to Tom About Gardening and Growing Vegetables",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend, Tom, asking about your hobby of gardening. Read part of the email:\n\n\"I saw your photos online and noticed that you love gardening and growing vegetables at home! Why do you enjoy this hobby? What kinds of vegetables do you usually grow? Also, do you have any tips for a beginner like me who wants to start a small garden?\"\n\nWrite an informal email responding to Tom.",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-writing-task1-5",
+    "skill": "writing",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 13/12/2026",
+    "title": "Task 1.5: Informal Email Replying to Tom About Gardening and Growing Vegetables",
+    "content": "You have received an email from your English-speaking friend, Tom, asking about your hobby of gardening. Read part of the email:\n\n\"I saw your photos online and noticed that you love gardening and growing vegetables at home! Why do you enjoy this hobby? What kinds of vegetables do you usually grow? Also, do you have any tips for a beginner like me who wants to start a small garden?\"\n\nWrite an informal email responding to Tom.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Reply to Tom About Gardening Hobby (Why You Enjoy It, Vegetables Grown, Beginner Tips)",
+      "opening": {
+        "template": "Informal",
+        "fill": "my hobby of gardening and growing fresh vegetables at home"
+      },
+      "body": [
+        {
+          "requirement": "Explain why you enjoy gardening and growing vegetables",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear that you liked my garden photos! I would like to let you know that gardening plays an essential role in keeping both my body and mind healthy.",
+          "reason": "Eating clean organic vegetables provides natural vitamins and prevents common illnesses, while watering green plants after school helps me relieve stress and makes a small contribution to protecting the environment.",
+          "example": "Spending 20 minutes on my balcony every morning makes me feel refreshed and peaceful."
+        },
+        {
+          "requirement": "Describe what kinds of vegetables you usually grow",
+          "frame": "D. Provide Information",
+          "answer": "Right now, I mostly grow easy, fast-growing vegetables like green lettuce, cherry tomatoes, spinach, and fresh cooking herbs in plastic pots.",
+          "reason": "These plants do not need a large backyard and save us some grocery money every week.",
+          "example": "My mom and I harvest fresh lettuce and tomatoes almost every weekend to make healthy family salads."
+        },
+        {
+          "requirement": "Give tips for Tom to start a small garden",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make for beginners. First, why don't you start small with two or three easy pots that fit comfortably within your budget and balcony space?",
+          "reason": "Secondly, I believe you should place them in a sunny spot and water them gently every morning or evening to stay on the safe side.",
+          "example": "Using simple kitchen vegetable scraps as natural plant food also works very well."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "gardening and growing vegetables"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "plays an essential role in",
+        "provides vitamins & prevents common illnesses",
+        "can relieve stress and reduce fatigue",
+        "make a contribution to",
+        "fit comfortably within my budget",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] green lettuce",
+        "[+] cherry tomatoes",
+        "[+] sunny spot"
+      ]
+    }
+  },
+  {
+    "STT": "10",
+    "Mã câu hỏi": "ufm12-writing-task2-5",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 13/12/2026",
+    "Tiêu đề đề bài": "Task 2.5: Causes and Solutions of Electronic Waste (E-Waste)",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Nowadays, old phones, computers, and broken household electronics are creating a rapidly growing amount of electronic waste (e-waste) around the world.\"\n\nWrite an essay to an educated reader discussing the main causes of electronic waste and suggesting practical solutions to reduce it. Support your arguments with specific reasons and examples.",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-writing-task2-5",
+    "skill": "writing",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFM 13/12/2026",
+    "title": "Task 2.5: Causes and Solutions of Electronic Waste (E-Waste)",
+    "content": "Read the following statement:\n\n\"Nowadays, old phones, computers, and broken household electronics are creating a rapidly growing amount of electronic waste (e-waste) around the world.\"\n\nWrite an essay to an educated reader discussing the main causes of electronic waste and suggesting practical solutions to reduce it. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Causes–Solutions) + Chunk Part 3 (#18, #19, #20) + Khung B (Practical Solution)",
+      "intro": {
+        "debai": "electronic waste (e-waste)",
+        "ld1": "rapid technology updates and improper disposal of old devices",
+        "ld2": "repairing and recycling electronics responsibly along with better collection rules"
+      },
+      "body1": {
+        "focus": "Causes: Công nghệ đổi mới nhanh khiến người dùng thay máy liên tục + vứt bỏ bừa bãi thiếu điểm thu gom tái chế",
+        "frame": "Mở: First and foremost, there are several major causes leading to electronic waste | Ruột ĐOẠN 1 (bản đô thị/vĩ mô) | Chốt: Clearly, these are the key causes of e-waste today.",
+        "point": "A very important point to consider is that electronic waste is caused by rapid technology growth and short product lifespans. This means that tech companies launch new phones and laptops every year, encouraging buyers to replace working devices just to look modern. Another point I would like to make is that many citizens throw old batteries, broken chargers, and phones into regular household trash instead of recycling them. This is because of the fact that weak public awareness and a lack of nearby collection bins make improper disposal very common.",
+        "example": "For instance, in many big cities today, millions of old smartphones and broken TVs end up in landfills every year. As a result, harmful parts leak into the soil and water and damage public health."
+      },
+      "body2": {
+        "focus": "Solutions: Người tiêu dùng sửa chữa, tái chế + nhà sản xuất làm máy bền dễ sửa + chính quyền lập điểm thu gom & quy định",
+        "frame": "Mở: In order to resolve such problems, both individuals and organizations should take practical measures | Ruột Solutions + Khung B | Chốt: With steady effort from both sides, this problem can be reduced step by step.",
+        "point": "One primary solution would be that individuals should repair broken devices instead of upgrading too often, and bring old electronics to proper recycling bins. In addition, tech companies need to make durable products that are easier to fix, while local authorities should set up convenient e-waste drop-off points and apply fair recycling rules. Above all, education plays a key role in encouraging citizens to be involved in environmental protection.",
+        "example": "For example, when phone stores offer small trade-in discounts for old devices, many young people happily return their old phones instead of throwing them in the trash."
+      },
+      "conclusion": "In conclusion, electronic waste is closely linked to frequent device upgrades and improper disposal, and it requires practical steps such as repairing electronics, responsible recycling, and better collection systems. Therefore, both citizens and local authorities need to take steady, practical actions to reduce this problem in the long run.",
+      "reusedVocab": [
+        "should be involved in environmental protection",
+        "weak public awareness and the lack of strict rules",
+        "local authorities and communities",
+        "tech companies and platforms",
+        "With steady effort from both sides"
+      ],
+      "extraVocab": [
+        "[+] electronic waste",
+        "[+] recycling bins",
+        "[+] trade-in discounts"
+      ]
+    }
+  },
+  {
+    "STT": "11",
+    "Mã câu hỏi": "ufm12-writing-task1-6",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Task 1.6: Informal Email to a US Friend About Public Transport in Vietnam",
+    "Nội dung chi tiết": "You have received an email from your friend in the US who is coming to Vietnam for a two-month course. Read part of the email:\n\n\"I'm so excited to come to Vietnam next month for my two-month course! I want to plan my travel carefully. What types of public transport are available there? Which one is the most convenient and cheapest for students? Also, when I arrive at Noi Bai Airport, should I take a bus or a taxi to your house?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-writing-task1-6",
+    "skill": "writing",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Ca 4)",
+    "title": "Task 1.6: Informal Email to a US Friend About Public Transport in Vietnam",
+    "content": "You have received an email from your friend in the US who is coming to Vietnam for a two-month course. Read part of the email:\n\n\"I'm so excited to come to Vietnam next month for my two-month course! I want to plan my travel carefully. What types of public transport are available there? Which one is the most convenient and cheapest for students? Also, when I arrive at Noi Bai Airport, should I take a bus or a taxi to your house?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Provide Info About Public Transport in Vietnam + Recommend Best Option + Advise Airport Transfer (Bus vs Taxi)",
+      "opening": {
+        "template": "Informal",
+        "fill": "public transport in Vietnam and how to get from Noi Bai Airport to my house"
+      },
+      "body": [
+        {
+          "requirement": "Say what types of public transport are available",
+          "frame": "K. Informal Chunks + D. Provide Information",
+          "answer": "I am genuinely thrilled to hear that you are coming to Vietnam for your two-month course! I would like to let you know that we have city buses, electric buses, metro trains, and motorbike or car ride-hailing apps like Grab.",
+          "reason": "These options are widely available across the city and make getting to class or visiting local places quite easy.",
+          "example": "Most university students use bus apps on their phones to check bus routes and arrival times."
+        },
+        {
+          "requirement": "Say which option is the most convenient and cheapest",
+          "frame": "H. Provide Opinion",
+          "answer": "From my point of view, the city bus is the cheapest choice, while Grab motorbike is fast and convenient for short trips.",
+          "reason": "A single bus ticket costs less than half a dollar, which fits comfortably within a student's budget and reduces air pollution, while you can relax or study on the bus.",
+          "example": "I take the electric bus to school every morning and it is clean, cool, and stress-free."
+        },
+        {
+          "requirement": "Advise whether to take a bus or a taxi from Noi Bai Airport to your house",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make for your arrival. First, I believe you should take a trusted airport taxi or book a Grab car directly to my house instead of a bus.",
+          "reason": "After a long international flight with heavy suitcases, taking a taxi helps you stay on the safe side, avoid changing bus routes, and rest right away.",
+          "example": "Why don't you message me your flight number so I can wait outside my house and help you carry your bags?"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "getting around in Vietnam"
+      },
+      "reusedVocab": [
+        "I am genuinely thrilled to hear",
+        "I would like to let you know that",
+        "From my point of view",
+        "fit comfortably within my budget",
+        "There are two suggestions that I would like to make",
+        "stay on the safe side",
+        "fast, convenient for busy people"
+      ],
+      "extraVocab": [
+        "[+] ride-hailing apps",
+        "[+] airport taxi",
+        "[+] heavy suitcases"
+      ]
+    }
+  },
+  {
+    "STT": "12",
+    "Mã câu hỏi": "ufm12-writing-task2-6",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/12/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Task 2.6: Discuss Both Views on the True Value of Friendship",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Some people believe that friendship is the most valuable relationship in life, even more important than family. Others, however, think that friendship is only temporary and is mostly based on mutual help.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-writing-task2-6",
+    "skill": "writing",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFM 12/12/2026 (Ca 4)",
+    "title": "Task 2.6: Discuss Both Views on the True Value of Friendship",
+    "content": "Read the following statement:\n\n\"Some people believe that friendship is the most valuable relationship in life, even more important than family. Others, however, think that friendship is only temporary and is mostly based on mutual help.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Discuss both views",
+      "reusedSource": "Dạng 1 (Discuss both views) + Bộ đề 1 (Family & Friends) + Cụm đa năng (#9, #23)",
+      "intro": {
+        "debai": "the true value of friendship",
+        "ld1": "give strong emotional support and enrich our social life",
+        "ld2": "some friendships change over time when people's goals or needs shift"
+      },
+      "body1": {
+        "focus": "View 1 (Tình bạn cực kỳ quý giá): Thấu hiểu đồng trang lứa, giảm căng thẳng, chia sẻ điều khó nói với gia đình",
+        "frame": "Mở: First and foremost, people should recognize why some support the view that friendship is the most valuable thing in life | Ruột ĐOẠN 1 | Chốt: Clearly, this perspective has reasonable points.",
+        "point": "A very important point to consider is that close friends are often the same age and share similar interests, which makes it easy to openly share daily thoughts and emotions. This means that spending quality time with trusted friends can relieve stress and build a strong sense of belonging, especially when young people feel shy talking to their parents. Another point I would like to make is that true friends stand beside us during difficult times at school or work. This is because of the fact that like-minded friends give honest advice and cheer us up without expecting anything in return.",
+        "example": "For instance, my brother felt very lonely when he first moved to another city for university. Therefore, he joined a student club and made two close friends. As a result, they helped him adjust to city life and became like a second family to him."
+      },
+      "body2": {
+        "focus": "View 2 (Tình bạn có thể tạm thời & thực tế hơn gia đình): Nhiều mối quan hệ dựa trên lợi ích/hoàn cảnh chung, dễ phai nhạt khi đổi trường/việc; gia đình vẫn yêu thương vô điều kiện",
+        "frame": "Mở: On the other hand, there are stronger arguments in support of the view that many friendships are temporary and cannot replace family | Ruột ĐOẠN 2 | Chốt: It is clear that while true friends are precious, lasting friendship requires real care and cannot easily surpass family bonds.",
+        "point": "In fact, many school or workplace friendships begin simply because people study in the same class or need mutual help with daily tasks. This happens because when people graduate, change jobs, or move far away, they have less face-to-face interaction and slowly grow apart. In addition, unlike family members who love us unconditionally even when we fail, some casual friends may disappear once we can no longer help them.",
+        "example": "For example, I used to have a friend who only called me before exams to borrow my study notes. For this reason, I realized that genuine friendship takes time to test, while my parents always support me no matter what happens."
+      },
+      "conclusion": "In conclusion, although both views have reasonable points, I believe that true friendship is deeply valuable for mental happiness, even though casual friendships can be temporary and cannot fully replace family. Therefore, people should treasure loyal friends while always respecting and caring for their family.",
+      "reusedVocab": [
+        "can relieve stress and reduce fatigue",
+        "build a strong sense of belonging",
+        "meet like-minded people",
+        "face-to-face interaction",
+        "love me unconditionally",
+        "adjust and adapt to the social environment"
+      ],
+      "extraVocab": [
+        "[+] mutual help",
+        "[+] grow apart",
+        "[+] genuine friendship"
+      ]
+    }
+  },
+  {
+    "STT": "13",
+    "Mã câu hỏi": "ufm12-writing-task1-7",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 13/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 1.7: Informal Email Giving Your Opinion About Books and CDs",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend asking for your opinion about books and CDs. Read part of the email:\n\n\"I'm doing a project on how people enjoy reading and listening to music today. Do you still read printed books or buy music CDs? Which one do you think is better or more useful for young people today, books or CDs? Also, do you think people will still use them in the future?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-writing-task1-7",
+    "skill": "writing",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 13/12/2026 (Sáng)",
+    "title": "Task 1.7: Informal Email Giving Your Opinion About Books and CDs",
+    "content": "You have received an email from your English-speaking friend asking for your opinion about books and CDs. Read part of the email:\n\n\"I'm doing a project on how people enjoy reading and listening to music today. Do you still read printed books or buy music CDs? Which one do you think is better or more useful for young people today, books or CDs? Also, do you think people will still use them in the future?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Personal Habit + Give Opinion on Books vs CDs + Future Prediction",
+      "opening": {
+        "template": "Informal",
+        "fill": "my opinion about books and CDs for your project"
+      },
+      "body": [
+        {
+          "requirement": "Say whether you still read printed books or buy CDs",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear about your interesting project! I would like to let you know that I still read printed books regularly, but I almost never buy music CDs anymore.",
+          "reason": "Listening to music on Spotify or YouTube is fast and convenient for busy people, whereas printed books protect my eyes from blue-light strain and let me dive into the world of a book quietly.",
+          "example": "I usually buy one paper novel every month and read it for 30 minutes before going to bed."
+        },
+        {
+          "requirement": "Give your opinion on which is more useful for young people",
+          "frame": "H. Provide Opinion",
+          "answer": "From my point of view, I think that books are much more useful than CDs for young people today.",
+          "reason": "Reading books helps students broaden their mind, improve their vocabulary, and allow their brain to exercise, while CDs are less practical because most modern laptops do not even have a CD drive.",
+          "example": "Even when I study English, my textbooks and short storybooks help me learn much better than old audio CDs."
+        },
+        {
+          "requirement": "Say whether people will still use books and CDs in the future",
+          "frame": "H. Provide Opinion",
+          "answer": "I think that printed books will definitely stay popular in the future, while CDs will mostly become collectible items for music fans.",
+          "reason": "Many readers love the warm feeling of turning real pages and keeping a home bookshelf, whereas digital streaming apps have already replaced daily CD players.",
+          "example": "For instance, my sister only buys K-pop CD albums as keepsakes to support her favorite singers."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "books and CDs"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "From my point of view",
+        "fast, convenient for busy people",
+        "protect our eyes from blue-light strain",
+        "dive into the world of a book",
+        "broaden their mind",
+        "allow their brain to exercise"
+      ],
+      "extraVocab": [
+        "[+] CD drive",
+        "[+] streaming apps",
+        "[+] collectible items"
+      ]
+    }
+  },
+  {
+    "STT": "14",
+    "Mã câu hỏi": "ufm12-writing-task2-7",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 13/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 2.7: Advantages and Disadvantages of Nuclear Families",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In modern society, more and more young couples choose to live in nuclear families (consisting only of parents and their children) instead of living together with grandparents and relatives in extended families.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of nuclear families. Support your arguments with specific reasons and examples.",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-writing-task2-7",
+    "skill": "writing",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFM 13/12/2026 (Sáng)",
+    "title": "Task 2.7: Advantages and Disadvantages of Nuclear Families",
+    "content": "Read the following statement:\n\n\"In modern society, more and more young couples choose to live in nuclear families (consisting only of parents and their children) instead of living together with grandparents and relatives in extended families.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of nuclear families. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Trục Peace & Privacy + Câu luận điểm #14, #15 (Chia sẻ việc nhà & Mâu thuẫn thế hệ)",
+      "intro": {
+        "debai": "living in nuclear families",
+        "ld1": "enjoy personal privacy and avoid generation-gap conflicts",
+        "ld2": "lack daily support with childcare and face higher living costs"
+      },
+      "body1": {
+        "focus": "Advantages: Riêng tư thoải mái, ít mâu thuẫn thế hệ + rèn tính tự lập và gắn kết vợ chồng con cái",
+        "frame": "Mở: On the one hand, nuclear families bring a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make nuclear families appealing to many young couples.",
+        "point": "A very important point to consider is that living in a small family offers personal privacy and reduces daily arguments caused by the generation gap. This means that young parents can freely decide how to decorate their home, manage their budget, and raise their children without older relatives forcing traditional views on them. Another point I would like to make is that nuclear families encourage every member to become more independent. This is because of the fact that parents and children share daily housework together, which teaches children practical life skills and strengthens family bonds.",
+        "example": "For instance, my brother used to feel stressed living in a crowded house with ten relatives. Therefore, he decided to rent a cozy two-bedroom apartment with his wife and son. As a result, they enjoyed a quieter, happier home and learned to manage everything well."
+      },
+      "body2": {
+        "focus": "Disadvantages: Thiếu người phụ giúp trông con/việc nhà khi bận + chi phí sinh hoạt cao & người già dễ cô đơn",
+        "frame": "Mở: On the other hand, the disadvantages of nuclear families are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that these challenges can create real pressure if families do not plan well.",
+        "point": "In fact, when both parents have full-time jobs and no grandparents live nearby, they often struggle to look after young children and handle daily chores. This happens because when a child gets sick or parents have to work overtime, they easily feel exhausted and have to pay extra money for babysitters or private schools. In addition, living far apart from grandparents can weaken extended family ties and make elderly parents feel lonely.",
+        "example": "For example, I once saw my aunt rush back and forth between her office and her daughter's kindergarten every afternoon. For this reason, she realized how helpful living close to grandparents can be."
+      },
+      "conclusion": "In conclusion, nuclear families bring both pros and cons. While young couples benefit from privacy, freedom, and independence, they also need to handle childcare pressure and higher living expenses. Therefore, families should stay closely connected through regular weekend visits and mutual support.",
+      "reusedVocab": [
+        "enjoy total personal privacy",
+        "widens the generation gap",
+        "Family conflicts often happen when parents force traditional views",
+        "Sharing daily housework teaches children practical life skills",
+        "strengthen bonds within a family",
+        "work overtime"
+      ],
+      "extraVocab": [
+        "[+] nuclear families",
+        "[+] extended families",
+        "[+] childcare pressure"
+      ]
+    }
+  },
+  {
+    "STT": "15",
+    "Mã câu hỏi": "ufm12-writing-task1-8",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Task 1.8: Informal Email Recommending Places to Visit, Accommodation, and a Family Gift",
+    "Nội dung chi tiết": "You have received an email from your foreign friend who is planning a short trip to your hometown. Read part of the email:\n\n\"I'm finally visiting your hometown next month for five days! Could you recommend some must-visit places there? Where should I stay so it is safe and affordable? Also, I'd love to buy a meaningful local gift for my family back home—what would you suggest?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-writing-task1-8",
+    "skill": "writing",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFM 12/2026 (Ca 5)",
+    "title": "Task 1.8: Informal Email Recommending Places to Visit, Accommodation, and a Family Gift",
+    "content": "You have received an email from your foreign friend who is planning a short trip to your hometown. Read part of the email:\n\n\"I'm finally visiting your hometown next month for five days! Could you recommend some must-visit places there? Where should I stay so it is safe and affordable? Also, I'd love to buy a meaningful local gift for my family back home—what would you suggest?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Recommend Must-Visit Places + Affordable Accommodation + Local Gift for Friend's Family",
+      "opening": {
+        "template": "Informal",
+        "fill": "places to visit, accommodation, and a nice local gift in my hometown"
+      },
+      "body": [
+        {
+          "requirement": "Recommend must-visit places in your hometown",
+          "frame": "K. Informal Chunks + G. Provide Instruction / Suggestion",
+          "answer": "I am genuinely thrilled to hear that you are planning to visit my hometown! When it comes to sightseeing, you certainly shouldn't miss our historic Old Quarter, the central museum, and the lively night food market.",
+          "reason": "These famous landmarks show our rich local culture and offer diverse, delicious street food like Pho with authentic flavors.",
+          "example": "Also, don't forget to pack light clothes and sneakers because we will do a lot of walking around the town."
+        },
+        {
+          "requirement": "Recommend safe and affordable accommodation",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "Regarding accommodation, I believe you should book a cozy homestay or a 3-star boutique hotel near the city center.",
+          "reason": "It is clean, safe, and fits comfortably within a traveler's budget, while saving daily travel time to main attractions and cafes.",
+          "example": "My cousin stayed at a friendly family-run homestay near the lake last month and loved the warm hospitality."
+        },
+        {
+          "requirement": "Suggest a meaningful local gift for your friend's family",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "Why don't you buy Vietnamese specialty coffee, lotus tea, or handmade silk scarves for your family?",
+          "reason": "They are easy to find in local shops, lightweight to pack in your suitcase, and serve as a warm, meaningful keepsake of Vietnam.",
+          "example": "I can take you to a trusted local shop on your last day so you get good quality at a fair price."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your upcoming trip to my hometown"
+      },
+      "reusedVocab": [
+        "I am genuinely thrilled to hear that you are planning to visit my hometown",
+        "you certainly shouldn't miss Pho. The flavors are absolutely authentic",
+        "pack light clothes",
+        "fit comfortably within my budget",
+        "a warm and meaningful keepsake",
+        "diverse, flavorful, unique, lots of delicious dishes"
+      ],
+      "extraVocab": [
+        "[+] boutique hotel",
+        "[+] silk scarves",
+        "[+] lotus tea"
+      ]
+    }
+  },
+  {
+    "STT": "16",
+    "Mã câu hỏi": "ufm12-writing-task2-8",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFM 12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Task 2.8: Banning Smoking in Public Places",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Some people think that smoking should be completely banned in all public places to protect the health of both smokers and non-smokers. Others argue that such a strict ban may hurt local businesses such as bars and cafés and limit personal freedom.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "Mã trường": "UFM",
+    "Đợt thi": "12/2026",
+    "id": "ufm12-writing-task2-8",
+    "skill": "writing",
+    "school": "UFM",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFM 12/2026 (Ca 5)",
+    "title": "Task 2.8: Banning Smoking in Public Places",
+    "content": "Read the following statement:\n\n\"Some people think that smoking should be completely banned in all public places to protect the health of both smokers and non-smokers. Others argue that such a strict ban may hurt local businesses such as bars and cafés and limit personal freedom.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Discuss both views",
+      "reusedSource": "Dạng 1 (Discuss both views) + Cụm đa năng (#11, #19) + Khung B (Practical Solution)",
+      "intro": {
+        "debai": "banning smoking in public places",
+        "ld1": "protect public health and keep shared spaces clean",
+        "ld2": "reduce short-term income for some bars and cafés"
+      },
+      "body1": {
+        "focus": "View 1 (Ủng hộ cấm hút thuốc nơi công cộng): Bảo vệ sức khỏe người xung quanh (hút thuốc thụ động) + khuyến khích người hút giảm/bỏ thuốc, giữ không khí trong lành",
+        "frame": "Mở: First and foremost, people should recognize why many strongly support banning smoking in public places | Ruột ĐOẠN 1 (bản đô thị/vĩ mô) | Chốt: Clearly, protecting community health is a very strong reason for this ban.",
+        "point": "A very important point to consider is that secondhand smoke is extremely harmful to non-smokers, especially children, pregnant women, and elderly people sitting nearby. This means that banning cigarettes in parks, bus stops, and restaurants lets everyone breathe clean air and lowers the risk of lung and heart diseases. Another point I would like to make is that public smoking bans raise public awareness of healthy lifestyles and encourage smokers to cut down. This is because of the fact that when smokers cannot light up easily in cafés or offices, many gradually smoke less and save money.",
+        "example": "For instance, in many big cities today, smoke-free coffee shops and shopping malls attract more families with young children. As a result, public spaces have become cleaner, fresher, and safer for everyone."
+      },
+      "body2": {
+        "focus": "View 2 (Lo ngại ảnh hưởng quán bar/cà phê & quyền cá nhân): Một số khách hút thuốc ít lui tới quán bar/café + người hút cảm thấy bị hạn chế, nên cần khu vực hút thuốc riêng hợp lý",
+        "frame": "Mở: On the other hand, there are some concerns that a total ban may negatively affect certain businesses and smokers | Ruột ĐOẠN 2 | Chốt: However, it is clear that public health should still come before business convenience.",
+        "point": "In fact, owners of small bars, pubs, and outdoor cafés worry that losing smoking customers could reduce their daily sales. This happens because some regular visitors enjoy having a cigarette with their coffee or drink and may choose to stay at home instead. In addition, some adults argue that smoking is a personal choice and feel uncomfortable when rules are too strict without offering a small separate smoking area.",
+        "example": "For example, many café owners noticed fewer late-night customers right after indoor smoking rules started. However, over time, non-smoking families and office workers happily filled those seats instead."
+      },
+      "conclusion": "In conclusion, although both views have reasonable points, I strongly support banning smoking in public places because it protects everyone's physical health and keeps shared spaces clean. Therefore, local authorities and business owners should apply clear smoke-free rules while providing small, separate outdoor smoking zones where necessary.",
+      "reusedVocab": [
+        "raise public awareness of healthy lifestyle and diseases",
+        "respecting public rules and keeping shared spaces clean",
+        "local authorities and communities",
+        "apply fair rules",
+        "serious health problems like obesity and heart disease"
+      ],
+      "extraVocab": [
+        "[+] secondhand smoke",
+        "[+] smoke-free rules",
+        "[+] outdoor smoking zones"
+      ]
+    }
+  }
+]
+

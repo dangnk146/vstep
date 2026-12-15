@@ -1,0 +1,1364 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "ctu12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 11/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Task 1.1: Replying to a Colleague About Work Handover Before Leaving Your Job",
+    "Nội dung chi tiết": "You are leaving your current job at the end of this month. You have received an email from a colleague who will take over your tasks. Read part of the email below:\n\n\"I will be taking over your projects next month, and I want to make sure everything goes smoothly before you leave. Could you let me know what needs to be done to support your work handover? For example, which files or documents should I check first, what ongoing tasks need urgent attention, and when can we meet to go through everything together?\"\n\nWrite an email responding to your colleague.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task1-1",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế CTU 11/12/2026 (Ca 1)",
+    "title": "Task 1.1: Replying to a Colleague About Work Handover Before Leaving Your Job",
+    "content": "You are leaving your current job at the end of this month. You have received an email from a colleague who will take over your tasks. Read part of the email below:\n\n\"I will be taking over your projects next month, and I want to make sure everything goes smoothly before you leave. Could you let me know what needs to be done to support your work handover? For example, which files or documents should I check first, what ongoing tasks need urgent attention, and when can we meet to go through everything together?\"\n\nWrite an email responding to your colleague.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Formal",
+      "purpose": "Reply to Inquiry + Provide Handover Information & Meeting Suggestion",
+      "opening": {
+        "template": "Formal",
+        "fill": "the work handover steps before I leave the company at the end of this month"
+      },
+      "body": [
+        {
+          "requirement": "Share which files or documents to check first",
+          "frame": "I. [Formal] Thư Trả lời Thông tin (First of all, I would like to inform you that...)",
+          "answer": "First of all, I would like to inform you that I have already put all key project files, client contacts, and weekly schedules into our shared team folder.",
+          "reason": "Keeping all documents in one place is fast and convenient for busy people, and it helps you find everything easily without wasting time.",
+          "example": "Please check the file named 'Monthly Client List' first because it shows each customer's contact details and recent requests."
+        },
+        {
+          "requirement": "Explain ongoing tasks that need urgent attention",
+          "frame": "I. [Formal] Thư Trả lời Thông tin (Regarding...) + D. Provide Information",
+          "answer": "Regarding the ongoing tasks, please be advised that two monthly reports need to be sent before next Friday.",
+          "reason": "Breaking large tasks into small daily steps will help solve the problem of missing deadlines and avoid unnecessary stress during your first week.",
+          "example": "I have already finished the draft for the first report, so you only need to review the numbers and send it to our manager."
+        },
+        {
+          "requirement": "Suggest a time to meet and go through the handover together",
+          "frame": "I. (As to your next concern...) + G. Provide Instruction / Suggestion",
+          "answer": "As to your next concern, I believe we should have a short handover meeting this Thursday morning at 9:30 AM in Meeting Room 2.",
+          "reason": "Talking face-to-face helps us stay on the safe side, answer any questions clearly, and make sure you feel confident taking over the role.",
+          "example": "During the 45-minute meeting, I can show you how to use our report software step by step."
+        }
+      ],
+      "closing": {
+        "template": "Formal",
+        "topic": "my work handover"
+      },
+      "reusedVocab": [
+        "First of all, I would like to inform you that",
+        "Regarding",
+        "As to your next concern",
+        "Please be advised that",
+        "I believe you should",
+        "fast, convenient for busy people",
+        "solve the problem",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] work handover",
+        "[+] ongoing tasks",
+        "[+] shared team folder"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "ctu12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 11/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Task 2.1: Causes and Effects of Ocean Warming and Natural Disasters",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In recent years, ocean temperatures have been rising rapidly, which contributes to severe natural disasters such as stronger storms, heavy floods, coastal tsunamis, and rising sea levels.\"\n\nWrite an essay to an educated reader discussing the main causes of ocean warming and the serious effects it brings to nature and human life. Support your arguments with specific reasons and examples.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task2-1",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế CTU 11/12/2026 (Ca 1)",
+    "title": "Task 2.1: Causes and Effects of Ocean Warming and Natural Disasters",
+    "content": "Read the following statement:\n\n\"In recent years, ocean temperatures have been rising rapidly, which contributes to severe natural disasters such as stronger storms, heavy floods, coastal tsunamis, and rising sea levels.\"\n\nWrite an essay to an educated reader discussing the main causes of ocean warming and the serious effects it brings to nature and human life. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Effects",
+      "reusedSource": "Dạng 4 (Causes–Effects) + Ruột ĐOẠN 1 (môi trường/đô thị) + Ruột ĐOẠN 2 (vĩ mô) + Mini-essay #6 (Global Warming) + Cụm đa năng (#2, #11, #19)",
+      "intro": {
+        "debai": "ocean warming and natural disasters",
+        "ld1": "burning fossil fuels and dumping industrial waste into the sea",
+        "ld2": "stronger storms, dangerous floods, and rising sea levels"
+      },
+      "body1": {
+        "focus": "Causes: Khí thải từ xe cộ/nhà máy gây nóng lên toàn cầu + rác thải nhựa/hóa chất và ý thức bảo vệ môi trường còn yếu",
+        "frame": "Mở: First and foremost, there are several major causes leading to ocean warming | Ruột ĐOẠN 1 (môi trường/đô thị) | Chốt: Clearly, these are the key causes of ocean warming.",
+        "point": "A very important point to consider is that traditional gasoline vehicles and factories release a huge amount of harmful exhaust fumes into the air. This means that heat gets trapped around the earth, causing global warming and making ocean water warmer every year. Another point I would like to make is that many people and companies still dump plastic waste and hot factory water directly into rivers and seas. This is because of the fact that weak public awareness and the lack of strict environmental rules allow people to damage nature without thinking about the long-term results.",
+        "example": "For instance, in many big coastal cities today, heavy traffic and busy industrial zones produce huge amounts of carbon emissions every day. As a result, nearby sea temperatures keep climbing higher each summer."
+      },
+      "body2": {
+        "focus": "Effects: Bão lớn, lũ lụt, sóng thần/nước biển dâng phá hủy nhà cửa, đất nông nghiệp và sinh vật biển",
+        "frame": "Mở: Secondly, there are many serious effects of this issue | Ruột ĐOẠN 2 (vĩ mô) | Chốt: It is clear that these consequences cannot be overlooked.",
+        "point": "In fact, warmer oceans create much stronger storms, heavy floods, and rising sea levels around the world. This happens because when sea water heats up, it gives extra energy to tropical storms and melts polar ice faster, which easily leads to coastal flooding and dangerous natural disasters. In addition, rising ocean temperatures destroy coral reefs and kill many kinds of sea animals, hurting fishermen who depend on the sea for their living.",
+        "example": "For example, many coastal residents and farmers in Southeast Asia often face terrible floods that damage their homes, crops, and roads every rainy season. If this issue is ignored, it will cause even bigger losses of life and property in the future."
+      },
+      "conclusion": "In conclusion, ocean warming is closely linked to air pollution and careless human waste and leads to serious effects such as stronger storms, floods, and rising sea levels. Therefore, both citizens and local authorities need to take steady, practical actions to reduce ocean warming in the long run.",
+      "reusedVocab": [
+        "traditional gasoline vehicles have released a huge amount of harmful exhaust fumes, causing terrible air pollution and global warming",
+        "weak public awareness and the lack of strict rules",
+        "damage the environment",
+        "should be involved in environmental protection",
+        "make a contribution to",
+        "citizens and local authorities need to take steady, practical actions"
+      ],
+      "extraVocab": [
+        "[+] ocean warming",
+        "[+] rising sea levels",
+        "[+] coastal flooding"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "ctu12-writing-task1-2",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 11/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 1.2: Informal Email Replying to a Friend About a Summer Trip and Accommodation",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend about a summer holiday invitation. Read part of the email below:\n\n\"My parents want to invite you to come with us on a summer trip! We plan to spend a few days relaxing at the beach first and then visit the city for sightseeing and shopping. What do you think about this plan? Also, for accommodation, would you prefer staying in a private apartment nearby, or would you like to stay in my sister's room at our house since she is studying away?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task1-2",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế CTU 11/12/2026 (Ca 2)",
+    "title": "Task 1.2: Informal Email Replying to a Friend About a Summer Trip and Accommodation",
+    "content": "You have received an email from your English-speaking friend about a summer holiday invitation. Read part of the email below:\n\n\"My parents want to invite you to come with us on a summer trip! We plan to spend a few days relaxing at the beach first and then visit the city for sightseeing and shopping. What do you think about this plan? Also, for accommodation, would you prefer staying in a private apartment nearby, or would you like to stay in my sister's room at our house since she is studying away?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Accept Invitation + Share Opinion on Summer Plan + Choose Accommodation",
+      "opening": {
+        "template": "Informal",
+        "fill": "your parents' kind summer holiday invitation and my thoughts on the plan"
+      },
+      "body": [
+        {
+          "requirement": "Share what you think about the beach and city summer plan",
+          "frame": "A. Câu dẫn cảm xúc + H. Provide Opinion",
+          "answer": "I'm happy to hear from you, and I think your summer plan sounds wonderful! From my point of view, going to the beach first and then visiting the city is a perfect mix.",
+          "reason": "Relaxing at the beach can relieve stress and recharge our batteries, while visiting the city gives us a chance to enjoy local food and broaden our minds.",
+          "example": "I can already picture us swimming in the cool sea water in the morning and walking around city night markets later in the week."
+        },
+        {
+          "requirement": "Choose between a private apartment and the friend's sister's room",
+          "frame": "H. Provide Opinion + D. Provide Information",
+          "answer": "Regarding accommodation, I would prefer to stay in your sister's room rather than renting a private apartment.",
+          "reason": "Renting a private apartment costs too much money, whereas staying at your house fits comfortably within my budget and lets us spend quality time together with your parents.",
+          "example": "Besides, having my own room at your house gives me enough personal privacy while still making it easy to eat breakfast and chat with your family."
+        },
+        {
+          "requirement": "Confirm travel details and ask about clothes to pack",
+          "frame": "C. Question + K. Informal Chunks",
+          "answer": "Before I come, could you tell me the exact travel dates and whether I should pack light clothes for the warm weather?",
+          "reason": "Knowing the weather and dates early helps me prepare everything neatly before my trip.",
+          "example": "Please also let me know if I should bring any small gifts from my hometown for your parents."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "our summer trip"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "From my point of view",
+        "can relieve stress",
+        "recharge my batteries",
+        "broaden their mind",
+        "fit comfortably within my budget",
+        "spend quality time",
+        "personal privacy",
+        "pack light clothes"
+      ],
+      "extraVocab": [
+        "[+] private apartment",
+        "[+] night markets",
+        "[+] travel dates"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "ctu12-writing-task2-2",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 11/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 2.2: Mothers Doing Housework While Fathers Earn Money",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In many families, mothers often stay at home to do housework and take care of the children while fathers go out to earn money. However, many people today believe both parents should share housework and family responsibilities equally.\"\n\nWrite an essay to an educated reader discussing both views on this issue and sharing relevant personal experiences. Support your arguments with specific reasons and examples.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task2-2",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế CTU 11/12/2026 (Ca 2)",
+    "title": "Task 2.2: Mothers Doing Housework While Fathers Earn Money",
+    "content": "Read the following statement:\n\n\"In many families, mothers often stay at home to do housework and take care of the children while fathers go out to earn money. However, many people today believe both parents should share housework and family responsibilities equally.\"\n\nWrite an essay to an educated reader discussing both views on this issue and sharing relevant personal experiences. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Discuss both views",
+      "reusedSource": "Dạng 1 (Discuss both views) + Ruột ĐOẠN 1 + Ruột ĐOẠN 2 + Câu luận điểm #14 (Chia sẻ việc nhà) + Cụm đa năng (#10, #23)",
+      "intro": {
+        "debai": "mothers staying at home to do housework while fathers earn money",
+        "ld1": "reduce stress on mothers and build stronger family bonds",
+        "ld2": "teach children practical life skills"
+      },
+      "body1": {
+        "focus": "View 1: Một số người ủng hộ phân công truyền thống (mẹ chăm con & việc nhà, bố tập trung kiếm thu nhập ổn định)",
+        "frame": "Mở: First and foremost, people should recognize why some support mothers staying at home while fathers earn money | Ruột ĐOẠN 1 | Chốt: Clearly, this perspective has reasonable points.",
+        "point": "A very important point to consider is that when one parent focuses on earning money and the other takes care of the house, each person has a clear role. This means that fathers can work full-time without worrying about cooking or school pickups, while mothers have time to prepare healthy family meals and guide young children closely. Another point I would like to make is that having a mother at home creates a warm, tidy living space for everyone after a hard day.",
+        "example": "For instance, my brother's neighbor followed this traditional model when his two kids were babies. Therefore, he decided to work extra hours at his company while his wife managed all the home duties. As a result, he finally got promoted and supported his family comfortably. If he had not had his wife's full support at home, he would not have been able to focus so well on his job."
+      },
+      "body2": {
+        "focus": "View 2 (ủng hộ): Chia sẻ việc nhà giúp mẹ bớt gánh nặng, gắn kết gia đình và dạy con kỹ năng sống + trải nghiệm bản thân",
+        "frame": "Mở: On the other hand, there are stronger arguments in support of sharing housework equally among family members | Ruột ĐOẠN 2 | Chốt: It is clear that sharing housework is a more practical choice.",
+        "point": "In fact, sharing daily housework teaches children practical life skills and prevents mothers from carrying the entire family burden alone. This happens because when both parents work outside to improve the family's living standard, leaving all cleaning and cooking to the mother easily leads to exhaustion and family conflicts. In addition, doing chores together helps parents and children talk more and build a strong sense of belonging through face-to-face interaction.",
+        "example": "For example, I was used to seeing my mother do every single chore alone until I turned twelve and started helping her wash dishes and sweep the floor. For this reason, I got to learn how to cook simple meals and understand how tiring housework can be. If I had not shared those daily chores with my parents, I would not have been able to know that teamwork makes every family much happier."
+      },
+      "conclusion": "In conclusion, although both views have reasonable points, I prefer sharing housework equally because it allows people to reach a healthy balance between work and family time and teach children useful life skills. Therefore, both parents and children should work together to share daily responsibilities fairly at home.",
+      "reusedVocab": [
+        "Sharing daily housework teaches children practical life skills and prevents mothers from carrying the entire family burden alone",
+        "reach a healthy balance between work and family time",
+        "improve people's living standard",
+        "build a strong sense of belonging and help us truly understand each other through face-to-face interaction",
+        "cause family conflicts"
+      ],
+      "extraVocab": [
+        "[+] traditional model",
+        "[+] daily chores",
+        "[+] family burden"
+      ]
+    }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "ctu12-writing-task1-3",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 13/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Task 1.3: Informal Email About Your Favorite Free-Time Activity",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend asking about your hobbies. Read part of the email below:\n\n\"I want to try a new hobby to relax after school, so I'm asking my friends about their favorite free-time activities. What do you like doing most in your free time? When and how did you start doing it? Also, do you have any advice for beginners who want to try this activity?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task1-3",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế CTU 13/12/2026 (Ca 1)",
+    "title": "Task 1.3: Informal Email About Your Favorite Free-Time Activity",
+    "content": "You have received an email from your English-speaking friend asking about your hobbies. Read part of the email below:\n\n\"I want to try a new hobby to relax after school, so I'm asking my friends about their favorite free-time activities. What do you like doing most in your free time? When and how did you start doing it? Also, do you have any advice for beginners who want to try this activity?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Favorite Free-Time Activity + When You Started + Advice for Beginners",
+      "opening": {
+        "template": "Informal",
+        "fill": "my favorite free-time activity and some simple tips for beginners"
+      },
+      "body": [
+        {
+          "requirement": "Say what you like doing most in your free time",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear you are looking for a new hobby! I would like to let you know that I am a big fan of playing badminton in my spare time.",
+          "reason": "Playing badminton is beneficial to my physical health because it helps me keep fit, strengthen my immune system, and recharge my batteries after busy school days.",
+          "example": "I usually play for an hour at a local sports court near my house three evenings a week."
+        },
+        {
+          "requirement": "Explain when and how you started doing it",
+          "frame": "D. Provide Information",
+          "answer": "I would like to give you some information on how I got into this sport: I started playing badminton about three years ago during summer vacation.",
+          "reason": "Back then, my cousin invited me to join his weekend club, where I met like-minded friends and found it easy and fun to learn.",
+          "example": "At first, I borrowed my cousin's old racket every Saturday morning until I bought my own."
+        },
+        {
+          "requirement": "Give advice for beginners who want to try it",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make for beginners. First, why don't you start slowly with 20 minutes of light practice and warm-up exercises?",
+          "reason": "Starting slowly helps you avoid muscle pain and stay on the safe side, while playing with a friend keeps you motivated.",
+          "example": "I also believe you should wear comfortable sports shoes and buy an affordable basic racket that fits within your budget."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "free-time activities"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "There are two suggestions that I would like to make",
+        "Why don't you",
+        "I believe you should",
+        "beneficial to my physical health",
+        "keep fit",
+        "strengthen my immune system",
+        "recharge my batteries",
+        "meet like-minded people",
+        "fit comfortably within my budget",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] sports court",
+        "[+] warm-up exercises",
+        "[+] basic racket"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "ctu12-writing-task2-3",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 13/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Task 2.3: Benefits and Drawbacks of Becoming Famous",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Nowadays, many people—especially young people—want to become famous like their idols. However, being famous also brings serious drawbacks, such as being followed everywhere by reporters and losing personal privacy.\"\n\nWrite an essay to an educated reader discussing whether the benefits of becoming famous outweigh the drawbacks. Support your arguments with specific reasons and examples.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task2-3",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế CTU 13/12/2026 (Ca 1)",
+    "title": "Task 2.3: Benefits and Drawbacks of Becoming Famous",
+    "content": "Read the following statement:\n\n\"Nowadays, many people—especially young people—want to become famous like their idols. However, being famous also brings serious drawbacks, such as being followed everywhere by reporters and losing personal privacy.\"\n\nWrite an essay to an educated reader discussing whether the benefits of becoming famous outweigh the drawbacks. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Ruột ĐOẠN 1 + Ruột ĐOẠN 2 + Trục Peace & Privacy + Mini-essay #3 + Cụm đa năng (#4)",
+      "intro": {
+        "debai": "becoming famous",
+        "ld1": "earn a higher income and inspire many fans",
+        "ld2": "losing personal privacy and facing heavy public pressure"
+      },
+      "body1": {
+        "focus": "Advantages: Thu nhập cao, nâng cao mức sống và có sức ảnh hưởng tích cực để giúp đỡ cộng đồng",
+        "frame": "Mở: On the one hand, becoming famous brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make fame appealing to many people.",
+        "point": "A very important point to consider is that famous singers, actors, and online creators can earn a high income and improve their living standard quickly. This means that they can afford comfortable homes, support their families, and enjoy better career opportunities. Another point I would like to make is that public figures have a strong voice to make a contribution to society. This is because of the fact that thousands of fans listen to their advice, so celebrities can raise public awareness of charity work or environmental protection.",
+        "example": "For instance, my brother watched a young Vietnamese singer become popular after a music show. Therefore, he decided to work even harder on his own singing hobby. As a result, he finally saw how that singer used his fame to raise money for poor children in rural schools. If that artist had not become famous, he would not have been able to help so many students at once."
+      },
+      "body2": {
+        "focus": "Disadvantages: Mất quyền riêng tư do phóng viên/mạng xã hội theo dõi + áp lực tinh thần nặng nề",
+        "frame": "Mở: On the other hand, the disadvantages of becoming famous are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that losing personal privacy can create serious drawbacks if ignored.",
+        "point": "In fact, celebrities often lose their personal privacy because reporters and fans follow them everywhere they go. This happens because when every meal, outfit, or mistake is filmed and posted online, it easily leads to constant stress and makes it impossible to enjoy a normal, peaceful life. In addition, famous people face unkind comments on social media every day, which harms their mental health and makes them feel lonely.",
+        "example": "For example, I was surprised when I saw a crowd of reporters waiting outside a restaurant just to take photos of an actor having dinner with his family. For this reason, I got to realize how tiring it must be to never eat in peace. If I had not seen that moment with my own eyes, I would not have been able to know that fame takes away so much simple freedom."
+      },
+      "conclusion": "In conclusion, becoming famous brings both pros and cons. While people can benefit from higher income and positive social influence, they also need to handle the loss of personal privacy and constant public pressure. Therefore, young people should think carefully before chasing fame and keep a healthy balance in their lives.",
+      "reusedVocab": [
+        "improve people's living standard",
+        "better career opportunities",
+        "make a contribution to",
+        "raise public awareness",
+        "lose personal privacy",
+        "feel stressed, lonely",
+        "mental health"
+      ],
+      "extraVocab": [
+        "[+] public figures",
+        "[+] unkind comments",
+        "[+] reporters"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "ctu12-writing-task2-4",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 13/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 2.4: Advantages and Disadvantages of Online Learning",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In recent years, online learning has become a popular choice for students and working adults around the world. However, there are still different opinions about how effective it is compared to traditional classrooms.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of online learning. Support your arguments with specific reasons and examples.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task2-4",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế CTU 13/12/2026 (Ca 2)",
+    "title": "Task 2.4: Advantages and Disadvantages of Online Learning",
+    "content": "Read the following statement:\n\n\"In recent years, online learning has become a popular choice for students and working adults around the world. However, there are still different opinions about how effective it is compared to traditional classrooms.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of online learning. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Ruột ĐOẠN 1 + Ruột ĐOẠN 2 + Mini-essay #5 (AI & Study tools) + Mẫu A-R-E #6 (Online course) + Cụm đa năng (#8, #18, #22)",
+      "intro": {
+        "debai": "online learning",
+        "ld1": "study flexibly while saving time and money",
+        "ld2": "losing concentration and missing face-to-face interaction"
+      },
+      "body1": {
+        "focus": "Advantages: Tiện lợi, linh hoạt, tiết kiệm chi phí đi lại + tận dụng công nghệ và tài liệu đa dạng",
+        "frame": "Mở: On the one hand, online learning brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make online learning appealing to many people.",
+        "point": "A very important point to consider is that online learning is fast and convenient for busy people in modern-day society. This means that students and workers can join classes from home via a laptop without facing heavy traffic, which saves a great deal of time and money. Another point I would like to make is that learners can make the most of new technology to broaden their minds. This is because of the fact that online platforms provide recorded lessons and helpful digital tools so students can review difficult parts anytime.",
+        "example": "For instance, my brother was very busy with his full-time office job and could not attend an evening center. Therefore, he decided to join an online English class at 7:30 PM from his room. As a result, he finally improved his speaking skills and passed his exam. If he had not chosen online learning, he would not have been able to finish the course on time."
+      },
+      "body2": {
+        "focus": "Disadvantages: Dễ mất tập trung khi học ở nhà + thiếu tương tác trực tiếp và mỏi mắt",
+        "frame": "Mở: On the other hand, the disadvantages of online learning are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that poor focus and lack of interaction can create serious drawbacks if ignored.",
+        "point": "In fact, studying online at home can make students lose concentration very easily. This happens because when learners lack proper guidance and self-control, it easily leads to checking social media, playing games, or feeling sleepy during long video lectures. In addition, online classes reduce face-to-face interaction with teachers and classmates, and staring at a screen for hours causes eye strain.",
+        "example": "For example, I was struggling to stay focused during my online classes last year because my home Wi-Fi kept disconnecting and my neighbors were noisy. For this reason, I got to miss some important explanations from my teacher. If I had not created a quiet study corner and turned off phone notifications, I would not have been able to keep up with my classmates."
+      },
+      "conclusion": "In conclusion, online learning brings both pros and cons. While people can benefit from flexible schedules and lower travel costs, they also need to handle digital distractions and weak face-to-face interaction. Therefore, both individuals and schools should work together to make the most of online learning responsibly.",
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "save time, money, and effort",
+        "make the most of new technology",
+        "broaden their mind",
+        "lose concentration",
+        "lack proper guidance and self-control",
+        "reduce face-to-face interaction"
+      ],
+      "extraVocab": [
+        "[+] recorded lessons",
+        "[+] eye strain",
+        "[+] digital distractions"
+      ]
+    }
+  },
+  {
+    "STT": "8",
+    "Mã câu hỏi": "ctu12-writing-task1-4",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 11/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 1.4: Informal Email Advising a Friend on Making a Presentation Poster",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend asking for advice on making a poster for a school presentation. Read part of the email below:\n\n\"Next week, I have to give a short presentation at school, and my teacher asked us to make a poster to go with it. I've never designed a presentation poster before, so I'm not sure where to start. Could you give me some advice on how to make the poster clear and attractive, what information I should put on it, and how to make sure it catches the audience's attention?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task1-4",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế CTU 11/12/2026 (Sáng)",
+    "title": "Task 1.4: Informal Email Advising a Friend on Making a Presentation Poster",
+    "content": "You have received an email from your English-speaking friend asking for advice on making a poster for a school presentation. Read part of the email below:\n\n\"Next week, I have to give a short presentation at school, and my teacher asked us to make a poster to go with it. I've never designed a presentation poster before, so I'm not sure where to start. Could you give me some advice on how to make the poster clear and attractive, what information I should put on it, and how to make sure it catches the audience's attention?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Give Advice on Poster Design + Key Content + Catching Audience Attention",
+      "opening": {
+        "template": "Informal",
+        "fill": "some practical tips on making a clear and attractive poster for your school presentation"
+      },
+      "body": [
+        {
+          "requirement": "Advise how to make the poster clear and attractive",
+          "frame": "A. Câu dẫn cảm xúc + G. Provide Instruction / Suggestion",
+          "answer": "I'm happy to hear about your presentation! There are two suggestions that I would like to make for the design: first, why don't you use a clean layout with two or three soft colors and large readable fonts?",
+          "reason": "Keeping the design neat helps solve the problem of messy text, so students sitting at the back of the classroom can read every heading comfortably without losing concentration.",
+          "example": "You can also break large tasks into small steps by sketching your poster layout on paper first before printing."
+        },
+        {
+          "requirement": "Explain what information to include on the poster",
+          "frame": "D. Provide Information + G. Provide Instruction / Suggestion",
+          "answer": "I would like to let you know that you should only put short bullet points, key facts, and one simple chart instead of copying long paragraphs.",
+          "reason": "Too many full sentences make listeners feel tired, whereas short keywords let you explain the rest smoothly in your own voice.",
+          "example": "For instance, use three clear sections—Main Idea, Key Facts, and Conclusion—with three short lines under each heading."
+        },
+        {
+          "requirement": "Suggest how to catch the audience's attention",
+          "frame": "G. Provide Instruction / Suggestion + H. Provide Opinion",
+          "answer": "Finally, I believe you should add a bold eye-catching title at the top and one or two real photos or colorful icons.",
+          "reason": "Visual pictures immediately wake up the class, and finishing the poster one day early helps you stay on the safe side and check all spelling mistakes calmly.",
+          "example": "Using free templates on Canva is fast and convenient for busy students and will make your poster look super neat."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your presentation poster"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "There are two suggestions that I would like to make",
+        "Why don't you",
+        "I would like to let you know that",
+        "I believe you should",
+        "solve the problem",
+        "lose concentration",
+        "Break large tasks into small daily steps",
+        "stay on the safe side",
+        "fast, convenient for busy people"
+      ],
+      "extraVocab": [
+        "[+] readable fonts",
+        "[+] bullet points",
+        "[+] eye-catching title"
+      ]
+    }
+  },
+  {
+    "STT": "9",
+    "Mã câu hỏi": "ctu12-writing-task2-5",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 11/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 2.5: Causes and Solutions of Road and Traffic Accidents",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In recent years, road and traffic accidents have become a major problem in many big cities and towns, causing serious injuries and loss of life every day.\"\n\nWrite an essay to an educated reader discussing the main causes of road and traffic accidents and suggesting practical solutions to reduce them. Support your arguments with specific reasons and examples.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task2-5",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế CTU 11/12/2026 (Sáng)",
+    "title": "Task 2.5: Causes and Solutions of Road and Traffic Accidents",
+    "content": "Read the following statement:\n\n\"In recent years, road and traffic accidents have become a major problem in many big cities and towns, causing serious injuries and loss of life every day.\"\n\nWrite an essay to an educated reader discussing the main causes of road and traffic accidents and suggesting practical solutions to reduce them. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Causes–Solutions) + Ruột ĐOẠN 1 (đô thị) + Ruột Solutions + Khung B (Practical Solution) + Cụm đa năng (#3, #24)",
+      "intro": {
+        "debai": "road and traffic accidents",
+        "ld1": "careless driving habits and poor road conditions",
+        "ld2": "stronger public awareness and stricter traffic rules"
+      },
+      "body1": {
+        "focus": "Causes: Lái xe ẩu (vượt đèn đỏ, chạy quá tốc độ, dùng điện thoại/rượu bia) + đường hẹp, kẹt xe và thiếu ý thức tuân thủ luật",
+        "frame": "Mở: First and foremost, there are several major causes leading to road and traffic accidents | Ruột ĐOẠN 1 (đô thị) | Chốt: Clearly, these are the key causes of traffic accidents.",
+        "point": "A very important point to consider is that many drivers break traffic laws by driving too fast, checking their smartphones on the road, or driving after drinking alcohol. This means that a single careless second makes drivers lose concentration and crash into other people. Another point I would like to make is that heavy traffic congestion, narrow streets, and weak public awareness make roads even more dangerous. This is because of the fact that the lack of strict rules and poor street lighting at night easily lead to serious collisions.",
+        "example": "For instance, in many big cities today, thousands of motorbikes and cars crowd together during rush hours without keeping a safe distance. As a result, small crashes and serious injuries happen almost every day."
+      },
+      "body2": {
+        "focus": "Solutions: Người dân tự giác đội mũ bảo hiểm, chạy đúng tốc độ, đi xe buýt + chính quyền nâng cấp đường sá, lắp camera và giáo dục luật giao thông",
+        "frame": "Mở: In order to resolve such problems, both individuals and organizations should take practical measures | Ruột Solutions + Khung B | Chốt: With steady effort from both sides, this problem can be reduced step by step.",
+        "point": "One primary solution would be that each citizen should build safer daily habits, such as wearing a helmet, avoiding mobile phones while driving, and using public transport to reduce traffic congestion. In addition, local authorities need to upgrade road surfaces, install clear traffic lights, and apply fair fines for speeding or drunk driving. Above all, education plays a key role in tackling this issue, because young people need clear traffic lessons at school so that they stay on the safe side and drive responsibly.",
+        "example": "For example, when city authorities installed speed cameras and ran safety campaigns on major streets last year, far fewer drivers dared to run red lights, and roads became much safer."
+      },
+      "conclusion": "In conclusion, road and traffic accidents are closely linked to careless driving habits and weak road safety and require practical steps such as stronger public education and fairer traffic rules. Therefore, both citizens and local authorities need to take steady, practical actions to reduce traffic accidents in the long run.",
+      "reusedVocab": [
+        "lose concentration",
+        "weak public awareness and the lack of strict rules",
+        "reduce traffic congestion",
+        "local authorities and communities",
+        "apply fair rules",
+        "stay on the safe side",
+        "With steady effort from both sides"
+      ],
+      "extraVocab": [
+        "[+] traffic accidents",
+        "[+] rush hours",
+        "[+] speed cameras"
+      ]
+    }
+  },
+  {
+    "STT": "10",
+    "Mã câu hỏi": "ctu12-writing-task1-5",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 12/12/2026",
+    "Tiêu đề đề bài": "Task 1.5: Informal Email Replying to a Friend About Visiting Scotland",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend whose uncle lives in Scotland. Read part of the email below:\n\n\"My uncle lives in Scotland and has invited both of us to visit and stay at his house! When would be the best time for you to go? Also, we have to take a long subway and train ride on the way there—what should we do during the journey? Finally, what activities would you like to do together while we are in Scotland?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task1-5",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế CTU 12/12/2026",
+    "title": "Task 1.5: Informal Email Replying to a Friend About Visiting Scotland",
+    "content": "You have received an email from your English-speaking friend whose uncle lives in Scotland. Read part of the email below:\n\n\"My uncle lives in Scotland and has invited both of us to visit and stay at his house! When would be the best time for you to go? Also, we have to take a long subway and train ride on the way there—what should we do during the journey? Finally, what activities would you like to do together while we are in Scotland?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Accept Invitation + Suggest Best Visit Time + Plan Train Activities + Suggest Activities in Scotland",
+      "opening": {
+        "template": "Informal",
+        "fill": "your uncle's kind invitation to Scotland and our upcoming trip plan"
+      },
+      "body": [
+        {
+          "requirement": "Say when the best time for you to visit is",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear about your uncle's invitation! I would like to let you know that early July during my summer vacation would be the best time for me to visit.",
+          "reason": "In summer, I have no school exams, and the weather in Scotland is mild and pleasant instead of freezing-cold and rainy, which helps us enjoy outdoor trips.",
+          "example": "I will be completely free for ten days from July 5th to July 15th."
+        },
+        {
+          "requirement": "Suggest what to do on the subway/train on the way",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make for our long subway and train ride. First, why don't we bring an interesting novel to dive into the world of a book and download soothing music on Spotify?",
+          "reason": "Reading and listening to music help pass the time pleasantly, and we can also play card games, eat snacks, and spend quality time chatting without feeling tired.",
+          "example": "Sitting together by the train window will make the four-hour trip feel super short and relaxing."
+        },
+        {
+          "requirement": "Share what activities you want to do together in Scotland",
+          "frame": "H. Provide Opinion + K. Informal Chunks",
+          "answer": "When it comes to activities in Scotland, I think we should visit historic castles, walk beside breathtaking lakes, and try authentic local dishes.",
+          "reason": "Seeing famous landmarks and talking with friendly, hospitable local people will help us broaden our minds, relieve stress, and recharge our batteries.",
+          "example": "Also, don't forget to pack light comfortable clothes and good walking shoes because we will likely do a lot of walking around the town."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "our trip to Scotland"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "There are two suggestions that I would like to make",
+        "Why don't you",
+        "dive into the world of a book",
+        "spend quality time",
+        "When it comes to",
+        "authentic",
+        "breathtaking",
+        "friendly, hospitable",
+        "broaden their mind",
+        "recharge my batteries",
+        "don't forget to pack light clothes because we will likely do a lot of walking around the town"
+      ],
+      "extraVocab": [
+        "[+] subway and train ride",
+        "[+] historic castles",
+        "[+] card games"
+      ]
+    }
+  },
+  {
+    "STT": "11",
+    "Mã câu hỏi": "ctu12-writing-task2-6",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 12/12/2026",
+    "Tiêu đề đề bài": "Task 2.6: The Benefits of a Healthy Lifestyle",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Nowadays, more people are paying attention to eating balanced meals, exercising regularly, and getting enough sleep in order to maintain a healthy lifestyle.\"\n\nWrite an essay to an educated reader discussing the main benefits of living a healthy lifestyle. Support your arguments with specific reasons and examples.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task2-6",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế CTU 12/12/2026",
+    "title": "Task 2.6: The Benefits of a Healthy Lifestyle",
+    "content": "Read the following statement:\n\n\"Nowadays, more people are paying attention to eating balanced meals, exercising regularly, and getting enough sleep in order to maintain a healthy lifestyle.\"\n\nWrite an essay to an educated reader discussing the main benefits of living a healthy lifestyle. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Agree or Disagree",
+      "reusedSource": "Dạng 2 (Benefits only) + Trục 1 (Physical health) & Trục 2 (Mental health) + Mini-essay #1 (Fast food & Sức khỏe) + Cụm đa năng (#1, #9, #19)",
+      "intro": {
+        "debai": "living a healthy lifestyle",
+        "ld1": "keep fit and prevent common illnesses",
+        "ld2": "relieve stress and improve daily productivity"
+      },
+      "body1": {
+        "focus": "Lợi ích 1 (Physical health): Ăn thực phẩm sạch và tập thể dục giúp tăng đề kháng, giữ dáng, tránh béo phì và bệnh tim từ đồ ăn nhanh",
+        "frame": "Mở: First and foremost, people should recognize that a healthy lifestyle brings huge benefits to physical health | Ruột ĐOẠN 1 | Chốt: Clearly, better physical fitness brings undeniable value in modern life.",
+        "point": "A very important point to consider is that eating fresh organic vegetables and balanced home-cooked meals plays an essential role in maintaining physical health. This means that clean food provides vital vitamins and helps people avoid too much fat and sugar, which lowers the risk of obesity and heart disease. Another point I would like to make is that regular exercise strengthens our immune system and helps us stay in good shape. This is because of the fact that daily movement keeps our body active and prevents common illnesses.",
+        "example": "For instance, my brother was always tired and gaining weight because he ate fast food like fried chicken and instant noodles every day. Therefore, he decided to cook healthy meals at home and go jogging for 30 minutes each morning. As a result, he finally got into good shape and felt much more energetic. If he had not changed his daily habits, he would not have been able to stay so healthy."
+      },
+      "body2": {
+        "focus": "Lợi ích 2 (Mental health & Productivity): Ngủ đủ giấc và vận động giúp giảm stress, nâng cao tâm trạng và làm việc/học tập hiệu quả, tiết kiệm viện phí",
+        "frame": "Mở: Secondly, there are further arguments in support of the idea that healthy habits improve mental health and daily productivity | Ruột ĐOẠN 2 | Chốt: It is clear that mental energy plays an important role in a happy life.",
+        "point": "In fact, getting eight hours of sleep and playing sports regularly can relieve stress and elevate our mood after a hard workday. This happens because when people rest well and spend time outdoors with like-minded friends, it easily leads to better focus, less worry, and stronger happiness. In addition, staying healthy saves a lot of money on hospital bills and helps people work or study faster.",
+        "example": "For example, I was often sleepy and stressed during exam weeks when I stayed up past midnight drinking sweet milk tea. For this reason, I got to try sleeping early and playing badminton twice a week. If I had not made that simple change, I would not have been able to know that a healthy lifestyle makes studying feel twice as easy."
+      },
+      "conclusion": "In conclusion, I strongly agree that living a healthy lifestyle brings clear benefits, mainly because it helps people stay physically fit and supports strong mental health and productivity. Therefore, both individuals and local communities should work together to raise public awareness of healthy habits every day.",
+      "reusedVocab": [
+        "Fresh organic vegetables play an essential role in maintaining our family's health",
+        "causes serious health problems like obesity and heart disease",
+        "strengthen my immune system",
+        "get into good shape",
+        "feel more energetic",
+        "can relieve stress and reduce fatigue",
+        "elevate my mood",
+        "meet like-minded people",
+        "raise public awareness of healthy lifestyle and diseases"
+      ],
+      "extraVocab": [
+        "[+] balanced meals",
+        "[+] healthy habits",
+        "[+] hospital bills"
+      ]
+    }
+  },
+  {
+    "STT": "12",
+    "Mã câu hỏi": "ctu12-writing-task1-6",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 13/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 1.6: Informal Email Inviting a Friend to a Concert",
+    "Nội dung chi tiết": "You have just won two free tickets to a music concert and want to invite your English-speaking friend to go with you. Write an informal email to your friend.\n\nIn your email, you should:\n- Tell your friend where and when the concert is held\n- Explain how you won the two tickets\n- Say why you chose your friend to go with you",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task1-6",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế CTU 13/12/2026 (Chiều)",
+    "title": "Task 1.6: Informal Email Inviting a Friend to a Concert",
+    "content": "You have just won two free tickets to a music concert and want to invite your English-speaking friend to go with you. Write an informal email to your friend.\n\nIn your email, you should:\n- Tell your friend where and when the concert is held\n- Explain how you won the two tickets\n- Say why you chose your friend to go with you",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Invite Friend + Share Concert Time & Place + Explain Winning Tickets + Explain Why Inviting Friend",
+      "opening": {
+        "template": "Informal",
+        "fill": "an exciting music concert and two free tickets I just won for us"
+      },
+      "body": [
+        {
+          "requirement": "Tell your friend where and when the concert is held",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to share some awesome news! I would like to let you know that the live pop concert will take place next Saturday evening at 7:30 PM at the City Outdoor Stadium.",
+          "reason": "The stadium is close to the city center, so it is fast and convenient for us to meet up by bus and enjoy the show without worrying about traffic.",
+          "example": "Why don't we meet at the coffee shop across from the main gate at 6:45 PM so we can grab a quick drink before going inside?"
+        },
+        {
+          "requirement": "Explain how you won the two tickets",
+          "frame": "D. Provide Information",
+          "answer": "You might wonder how I got them: last Sunday, I joined a short online music quiz on our local radio station's Facebook page.",
+          "reason": "Because I listen to pop songs on Spotify almost every day, I answered all five questions about famous singers correctly in under two minutes and won two VIP tickets in the lucky draw.",
+          "example": "When I opened my email yesterday morning and saw the free QR tickets, I was completely over the moon!"
+        },
+        {
+          "requirement": "Say why you chose your friend to go with you",
+          "frame": "H. Provide Opinion + K. Informal Chunks",
+          "answer": "I immediately thought of inviting you because we are both huge fans of live music and have a lot of things in common.",
+          "reason": "Spending quality time together at a lively concert will help us relieve stress after our busy exam weeks, elevate our mood, and strengthen our friendship.",
+          "example": "Besides, we always sing along to the same songs on Spotify, so I know we will have an unforgettable night!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "the upcoming concert"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "fast, convenient for busy people",
+        "Why don't you",
+        "a big fan of",
+        "have a lot of things in common",
+        "spend quality time",
+        "can relieve stress",
+        "elevate my mood",
+        "over the moon"
+      ],
+      "extraVocab": [
+        "[+] live pop concert",
+        "[+] online music quiz",
+        "[+] lucky draw"
+      ]
+    }
+  },
+  {
+    "STT": "13",
+    "Mã câu hỏi": "ctu12-writing-task2-7",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 13/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 2.7: Discuss Both Views on Friendship",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Some people believe that friendship is the most valuable relationship in life, even more important than family. However, others argue that friendship is only temporary and mostly based on mutual needs or personal benefits.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task2-7",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế CTU 13/12/2026 (Chiều)",
+    "title": "Task 2.7: Discuss Both Views on Friendship",
+    "content": "Read the following statement:\n\n\"Some people believe that friendship is the most valuable relationship in life, even more important than family. However, others argue that friendship is only temporary and mostly based on mutual needs or personal benefits.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Discuss both views",
+      "reusedSource": "Dạng 1 (Discuss both views) + Bộ đề 1 (Family & Friends) + Trục Mental health (Social network) + Cụm đa năng (#9, #23)",
+      "intro": {
+        "debai": "the true value of friendship",
+        "ld1": "relieve stress and share daily happiness with like-minded people",
+        "ld2": "strong emotional support alongside unconditional family love"
+      },
+      "body1": {
+        "focus": "View 2 (trong đề: tình bạn có thể tạm thời/vụ lợi): Nhiều mối quan hệ xã giao thay đổi khi chuyển trường/đổi việc hoặc hết lợi ích chung, không bền chặt bằng gia đình",
+        "frame": "Mở: First and foremost, people should recognize why some argue that friendship is temporary and based on mutual needs | Ruột ĐOẠN 1 | Chốt: Clearly, this perspective has reasonable points.",
+        "point": "A very important point to consider is that many school or work friendships only last while people share the same daily schedule or common goals. This means that once someone moves to another city or changes jobs, they talk less and slowly drift apart. Another point I would like to make is that some people only stay friendly when they need favors, study notes, or business connections. This is because of the fact that unlike parents who love us unconditionally, casual friends may disappear when we face money trouble.",
+        "example": "For instance, my brother was very close to several teammates at his old office who went out for coffee with him every day. Therefore, he thought they were lifelong friends. However, when he decided to leave that company, almost none of them called him again. As a result, he finally understood why some relationships feel temporary. If he had not changed jobs, he would not have been able to see who truly cared about him."
+      },
+      "body2": {
+        "focus": "View 1 (ủng hộ giá trị tình bạn chân thành, dù vẫn trân trọng gia đình): Bạn thân cùng sở thích giúp giảm stress, thấu hiểu và nâng đỡ tinh thần trong lúc khó khăn",
+        "frame": "Mở: On the other hand, there are stronger arguments in support of the idea that genuine friendship is one of the most valuable relationships in life | Ruột ĐOẠN 2 | Chốt: It is clear that true friendship is deeply meaningful alongside family.",
+        "point": "In fact, close friends are people we freely choose because we have a lot in common, which helps us relieve stress and share personal worries that we sometimes hide from our parents. This happens because when we spend quality time together and openly share our thoughts through face-to-face interaction, it easily leads to a strong sense of belonging and lasting trust. In addition, true friends stand beside us during hard times and push us to grow.",
+        "example": "For example, I was feeling completely stressed and lonely during my first year living away from home at university. For this reason, my roommate listened to me patiently and helped me review for my final exams. If I had not met such a supportive friend, I would not have been able to know that real friendship can feel just as warm as family."
+      },
+      "conclusion": "In conclusion, although some casual friendships are temporary and based on mutual needs, I believe genuine friendship is deeply valuable alongside family because it helps us relieve stress and enjoy lifelong emotional support. Therefore, people should choose true friends carefully while always treasuring their family bonds.",
+      "reusedVocab": [
+        "love me unconditionally",
+        "have a lot of things in common",
+        "can relieve stress",
+        "openly and respectfully share thoughts",
+        "build a strong sense of belonging and help us truly understand each other through face-to-face interaction",
+        "spend quality time",
+        "feel stressed, lonely",
+        "understanding and supportive"
+      ],
+      "extraVocab": [
+        "[+] drift apart",
+        "[+] lifelong friends",
+        "[+] mutual needs"
+      ]
+    }
+  },
+  {
+    "STT": "14",
+    "Mã câu hỏi": "ctu12-writing-task2-8",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 13/12/2026 (Tổng hợp Writing Task 2)",
+    "Tiêu đề đề bài": "Task 2.8: Advantages and Disadvantages of Living in a Nuclear Family",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Nowadays, more young couples choose to live in a nuclear family with only parents and children rather than in a large extended family with grandparents and relatives.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of living in a nuclear family. Support your arguments with specific reasons and examples.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task2-8",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế CTU 13/12/2026 (Tổng hợp Writing Task 2)",
+    "title": "Task 2.8: Advantages and Disadvantages of Living in a Nuclear Family",
+    "content": "Read the following statement:\n\n\"Nowadays, more young couples choose to live in a nuclear family with only parents and children rather than in a large extended family with grandparents and relatives.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of living in a nuclear family. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Trục 4 (Peace & Privacy) + Câu luận điểm #15 (Mâu thuẫn thế hệ) + Bộ đề 1 (Family) + Cụm đa năng (#22, #23)",
+      "intro": {
+        "debai": "living in a nuclear family",
+        "ld1": "enjoy personal privacy and avoid generation-gap conflicts",
+        "ld2": "having less childcare support and feeling lonely"
+      },
+      "body1": {
+        "focus": "Advantages: Có không gian riêng tư, yên tĩnh + tránh mâu thuẫn thế hệ giữa cha mẹ trẻ và ông bà về cách nuôi dạy con/sinh hoạt",
+        "frame": "Mở: On the one hand, living in a nuclear family brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make nuclear families appealing to many young couples.",
+        "point": "A very important point to consider is that a small nuclear family offers a quiet, cozy environment where parents and children enjoy total personal privacy. This means that young couples can freely decide their daily meals, bedtime, and home budget without asking many relatives. Another point I would like to make is that living separately reduces family conflicts caused by the generation gap. This is because of the fact that family conflicts often happen when older relatives force traditional views on young parents instead of listening to their modern ideas.",
+        "example": "For instance, my brother was constantly arguing with his relatives about how to raise his baby when he lived in a crowded house. Therefore, he decided to move into a small apartment with his wife and son. As a result, he finally enjoyed peace and a happier marriage. If he had not moved out, he would not have been able to avoid those daily arguments."
+      },
+      "body2": {
+        "focus": "Disadvantages: Thiếu người trông con khi bố mẹ đi làm bận rộn + ít tương tác với ông bà, dễ cô đơn và giảm gắn kết đại gia đình",
+        "frame": "Mở: On the other hand, the disadvantages of living in a nuclear family are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that weaker family support can create serious drawbacks if ignored.",
+        "point": "In fact, busy parents in a nuclear family often struggle to take care of young children while working full-time jobs. This happens because when both parents have to work overtime and meet tight deadlines without grandparents at home, it easily leads to high stress and heavy babysitting costs. In addition, living far from grandparents reduces daily face-to-face interaction, which can make older relatives feel lonely and weaken traditional family bonds.",
+        "example": "For example, I was raised in a small nuclear family where my parents worked until 6 PM every day. For this reason, I got to spend many quiet afternoons alone doing homework. If I had not visited my grandparents every weekend, I would not have been able to know many warm traditional family stories."
+      },
+      "conclusion": "In conclusion, living in a nuclear family brings both pros and cons. While people can benefit from personal privacy and fewer generation-gap conflicts, they also need to handle childcare pressure and weaker contact with elderly relatives. Therefore, young families should keep close weekend visits with grandparents to enjoy the best of both worlds.",
+      "reusedVocab": [
+        "offers a quiet, cozy environment where people can enjoy total personal privacy",
+        "Family conflicts often happen when parents force traditional views on teenagers instead of listening to their modern concerns",
+        "widens the generation gap",
+        "work overtime",
+        "meet tight deadlines",
+        "reduce face-to-face interaction",
+        "feel lonely",
+        "strengthen bonds within a family"
+      ],
+      "extraVocab": [
+        "[+] nuclear family",
+        "[+] babysitting costs",
+        "[+] elderly relatives"
+      ]
+    }
+  },
+  {
+    "STT": "15",
+    "Mã câu hỏi": "ctu12-writing-task2-9",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 13/12/2026 (Tổng hợp Writing Task 2)",
+    "Tiêu đề đề bài": "Task 2.9: Causes and Solutions of Climate Change",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Climate change has become one of the most serious global challenges today, leading to extreme weather, hotter summers, and rising sea levels around the world.\"\n\nWrite an essay to an educated reader discussing the main causes of climate change and suggesting practical solutions to slow it down. Support your arguments with specific reasons and examples.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task2-9",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế CTU 13/12/2026 (Tổng hợp Writing Task 2)",
+    "title": "Task 2.9: Causes and Solutions of Climate Change",
+    "content": "Read the following statement:\n\n\"Climate change has become one of the most serious global challenges today, leading to extreme weather, hotter summers, and rising sea levels around the world.\"\n\nWrite an essay to an educated reader discussing the main causes of climate change and suggesting practical solutions to slow it down. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Causes–Solutions) + Mini-essay #6 (Electric Vehicles) + Khung B (Practical Solution) + Cụm đa năng (#11, #13)",
+      "intro": {
+        "debai": "climate change",
+        "ld1": "burning fossil fuels and cutting down forests",
+        "ld2": "green daily habits and clean energy policies"
+      },
+      "body1": {
+        "focus": "Causes: Xe xăng & nhà máy thải khí độc hại + chặt phá rừng, rác thải nhựa và nhận thức cộng đồng còn yếu",
+        "frame": "Mở: First and foremost, there are several major causes leading to climate change | Ruột ĐOẠN 1 (đô thị/môi trường) | Chốt: Clearly, these are the key causes of climate change.",
+        "point": "A very important point to consider is that traditional gasoline vehicles and factories release a huge amount of harmful exhaust fumes into the air. This means that carbon emissions trap heat around the earth, causing global warming and hotter summers every year. Another point I would like to make is that people cut down large forests for wood and throw away huge amounts of plastic waste. This is because of the fact that weak public awareness and the lack of strict environmental rules allow human activities to damage nature rapidly.",
+        "example": "For instance, in many big cities today, millions of gasoline motorbikes and cars cause heavy air pollution every single morning. As a result, urban weather feels much hotter and storms become harder to predict."
+      },
+      "body2": {
+        "focus": "Solutions: Người dân giảm nhựa, tiết kiệm điện nước, đi xe buýt/xe điện + chính quyền đầu tư năng lượng sạch, trồng cây và tuyên truyền",
+        "frame": "Mở: In order to resolve such problems, both individuals and organizations should take practical measures | Ruột Solutions + Khung B | Chốt: With steady effort from both sides, this problem can be reduced step by step.",
+        "point": "One primary solution would be that everyday citizens should build better daily habits, such as reducing plastic use, saving electricity and water, and switching to public transport or electric vehicles. In addition, governments and local authorities need to invest in clean solar and wind energy, plant more trees, and apply fair rules to limit factory pollution. Above all, education plays a key role in tackling this issue, because citizens should be involved in environmental protection so that they act responsibly.",
+        "example": "For example, when cities encourage people to use electric buses and plant green parks along busy streets, carbon emissions drop and citizens can breathe cleaner air every day."
+      },
+      "conclusion": "In conclusion, climate change is closely linked to fossil fuel emissions and forest loss and requires practical steps such as eco-friendly daily habits and clean energy support. Therefore, both citizens and local authorities need to take steady, practical actions to reduce climate change in the long run.",
+      "reusedVocab": [
+        "traditional gasoline vehicles have released a huge amount of harmful exhaust fumes, causing terrible air pollution and global warming",
+        "produce much less carbon emissions",
+        "weak public awareness and the lack of strict rules",
+        "should be involved in environmental protection",
+        "reducing plastic use",
+        "solar and wind power",
+        "apply fair rules",
+        "With steady effort from both sides"
+      ],
+      "extraVocab": [
+        "[+] climate change",
+        "[+] cut down forests",
+        "[+] electric buses"
+      ]
+    }
+  },
+  {
+    "STT": "16",
+    "Mã câu hỏi": "ctu12-writing-task2-10",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 13/12/2026 (Tổng hợp Writing Task 2)",
+    "Tiêu đề đề bài": "Task 2.10: Advantages and Disadvantages of Self-Employment",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In recent years, an increasing number of people prefer being self-employed or running their own business instead of working as full-time employees for a company.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of self-employment. Support your arguments with specific reasons and examples.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task2-10",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế CTU 13/12/2026 (Tổng hợp Writing Task 2)",
+    "title": "Task 2.10: Advantages and Disadvantages of Self-Employment",
+    "content": "Read the following statement:\n\n\"In recent years, an increasing number of people prefer being self-employed or running their own business instead of working as full-time employees for a company.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of self-employment. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Câu luận điểm #1 (Tự làm chủ +) & #2 (Tự kinh doanh -) + Cụm đa năng (#4, #10)",
+      "intro": {
+        "debai": "self-employment",
+        "ld1": "control their own schedule and follow their true passion",
+        "ld2": "unstable monthly income and high financial risks"
+      },
+      "body1": {
+        "focus": "Advantages: Tự chủ thời gian, không bị sếp quản lý gắt + theo đuổi đam mê và có cơ hội tăng thu nhập không giới hạn",
+        "frame": "Mở: On the one hand, self-employment brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make running one's own business appealing to many people.",
+        "point": "A very important point to consider is that working for yourself lets you control your own schedule and follow your true passion without a boss watching over you. This means that self-employed people can choose flexible hours to reach a healthy balance between work and family time. Another point I would like to make is that successful business owners can earn more money and improve their living standard faster than office workers. This is because of the fact that every hour of hard effort directly builds their own business rather than someone else's company.",
+        "example": "For instance, my brother was very tired of strict 8-to-5 office rules at his old job. Therefore, he decided to open a small graphic design studio at home. As a result, he finally worked on creative projects he loved and earned a higher income. If he had not chosen self-employment, he would not have been able to feel so proud and free."
+      },
+      "body2": {
+        "focus": "Disadvantages: Thu nhập bấp bênh, rủi ro mất vốn tiết kiệm + làm việc quá giờ một mình và căng thẳng tinh thần",
+        "frame": "Mở: On the other hand, the disadvantages of self-employment are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that financial risk and heavy stress can create serious drawbacks if ignored.",
+        "point": "In fact, running a new business brings unstable monthly income and a high risk of losing all your savings without market experience. This happens because when customer orders drop or rent rises, it easily leads to heavy financial worry and sleepless nights. In addition, self-employed workers have to handle marketing, accounting, and customer problems alone, often working overtime with no paid holidays.",
+        "example": "For example, I was helping a close friend sell handmade drinks online last year when ingredient prices suddenly went up. For this reason, I got to see how stressful it is when weekly sales do not cover daily costs. If I had not experienced that busy month, I would not have been able to know that being your own boss requires strong planning and savings."
+      },
+      "conclusion": "In conclusion, self-employment brings both pros and cons. While people can benefit from flexible schedules and pursuing their passion, they also need to handle unstable income and business risks. Therefore, young people should gain experience and prepare careful savings before starting their own business.",
+      "reusedVocab": [
+        "Working for yourself lets you control your own schedule and follow your true passion without a boss watching over you",
+        "Running a new business brings unstable monthly income and a high risk of losing all your savings without market experience",
+        "reach a healthy balance between work and family time",
+        "improve people's living standard",
+        "work overtime"
+      ],
+      "extraVocab": [
+        "[+] self-employment",
+        "[+] paid holidays",
+        "[+] customer orders"
+      ]
+    }
+  },
+  {
+    "STT": "17",
+    "Mã câu hỏi": "ctu12-writing-task2-11",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 13/12/2026 (Tổng hợp Writing Task 2)",
+    "Tiêu đề đề bài": "Task 2.11: Causes and Solutions of Student Stress",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Nowadays, many high school and university students suffer from serious stress and tiredness, which negatively affects both their mental health and study results.\"\n\nWrite an essay to an educated reader discussing the main causes of student stress and suggesting practical solutions to manage it. Support your arguments with specific reasons and examples.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task2-11",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế CTU 13/12/2026 (Tổng hợp Writing Task 2)",
+    "title": "Task 2.11: Causes and Solutions of Student Stress",
+    "content": "Read the following statement:\n\n\"Nowadays, many high school and university students suffer from serious stress and tiredness, which negatively affects both their mental health and study results.\"\n\nWrite an essay to an educated reader discussing the main causes of student stress and suggesting practical solutions to manage it. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Causes–Solutions) + Mini-essay #3 (Peer Pressure) + Mẫu A-R-E #3 (Quản lý deadline) + Ruột Solutions + Khung A (Balance)",
+      "intro": {
+        "debai": "student stress",
+        "ld1": "heavy exam pressure, peer competition, and poor time management",
+        "ld2": "better daily timetables and supportive guidance from schools and families"
+      },
+      "body1": {
+        "focus": "Causes: Áp lực bài vở/thi cử và kỳ vọng gia đình + so sánh bản thân trên mạng xã hội và thói quen thức khuya thiếu cân bằng",
+        "frame": "Mở: First and foremost, there are several major causes leading to student stress | Ruột ĐOẠN 1 | Chốt: Clearly, academic overload and unhealthy habits are the key causes of student stress.",
+        "point": "A very important point to consider is that students face heavy workloads, tight assignment deadlines, and high expectations from parents to get top grades. This means that young learners spend hours studying without enough rest, making them feel stressed and exhausted. Another point I would like to make is that spending too much time on Facebook and TikTok creates terrible peer pressure. This is because of the fact that when students compare their grades or lifestyle with successful friends online, they feel insecure and lose concentration on their own goals.",
+        "example": "For instance, my brother was always worried and could not sleep well before his final exams because he left all his homework until the last week. Therefore, he decided to drink strong coffee and stay up past 2 AM. As a result, he finally felt too dizzy to focus during the test. If he had not ignored his daily schedule, he would not have been so stressed."
+      },
+      "body2": {
+        "focus": "Solutions: Học sinh lập thời gian biểu, ngủ đủ giấc, tập thể dục và giới hạn màn hình + nhà trường & gia đình giảm áp lực điểm số và lắng nghe con",
+        "frame": "Mở: In order to resolve such problems, both individuals and organizations should take practical measures | Ruột Solutions + Khung A | Chốt: With steady effort from both sides, student stress can be reduced step by step.",
+        "point": "One primary solution would be that students should create a daily study timetable to break large tasks into small daily steps, while limiting screen time and exercising regularly to relieve stress. In addition, schools and families need to listen to young people with patience, reduce unnecessary exam pressure, and provide friendly study counseling. Above all, education plays a key role in tackling this issue, because both students and parents need to know that mental health is just as important as high grades.",
+        "example": "For example, when my high school opened a quiet sports club every afternoon and taught students how to plan weekly study timetables, students looked much happier and performed better in exams."
+      },
+      "conclusion": "In conclusion, student stress is closely linked to heavy study pressure and digital peer comparison and requires practical steps such as smart time management and stronger support from schools and families. Therefore, both students and educators need to work together to build a healthier, happier learning life.",
+      "reusedVocab": [
+        "Creating a daily study timetable helps solve the problem of missing deadlines",
+        "Break large tasks into small daily steps",
+        "This creates terrible peer pressure, making many young people feel stressed, lonely",
+        "lose concentration",
+        "can relieve stress and reduce fatigue",
+        "limiting daily screen time",
+        "listening to their modern concerns with patience",
+        "schools and families"
+      ],
+      "extraVocab": [
+        "[+] exam pressure",
+        "[+] top grades",
+        "[+] study counseling"
+      ]
+    }
+  },
+  {
+    "STT": "18",
+    "Mã câu hỏi": "ctu12-writing-task2-12",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 13/12/2026 (Tổng hợp Writing Task 2)",
+    "Tiêu đề đề bài": "Task 2.12: Advantages and Disadvantages of Online Shopping vs. In-Store Shopping",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Shopping habits have changed dramatically in recent years as more consumers buy products online rather than visiting traditional brick-and-mortar stores.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of online shopping compared to in-store shopping. Support your arguments with specific reasons and examples.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task2-12",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế CTU 13/12/2026 (Tổng hợp Writing Task 2)",
+    "title": "Task 2.12: Advantages and Disadvantages of Online Shopping vs. In-Store Shopping",
+    "content": "Read the following statement:\n\n\"Shopping habits have changed dramatically in recent years as more consumers buy products online rather than visiting traditional brick-and-mortar stores.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of online shopping compared to in-store shopping. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Câu luận điểm #10 (Mua sắm online -) & #11 (An ninh mạng -) + Cụm đa năng (#18, #21, #24)",
+      "intro": {
+        "debai": "online shopping compared to in-store shopping",
+        "ld1": "shop fast and compare prices from home",
+        "ld2": "poor product quality and online payment risks"
+      },
+      "body1": {
+        "focus": "Advantages: Nhanh chóng, tiện lợi 24/7, tiết kiệm thời gian đi lại và dễ so sánh giá để vừa túi tiền",
+        "frame": "Mở: On the one hand, online shopping brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these convenience benefits make online shopping appealing to many modern buyers.",
+        "point": "A very important point to consider is that buying products on e-commerce apps is fast and convenient for busy people in modern-day society. This means that office workers and students can order daily goods from home in minutes without facing heavy traffic or long checkout lines. Another point I would like to make is that online stores let customers compare prices easily and find items that fit comfortably within their budget. This is because of the fact that shoppers can check customer reviews and discount vouchers across many shops on one screen.",
+        "example": "For instance, my brother was working late every day last month and had no time to visit a supermarket for new running shoes. Therefore, he decided to compare prices on a trusted sports app and order his exact size online. As a result, he finally saved money and received the box at his door two days later. If he had not shopped online, he would not have been able to buy them on time."
+      },
+      "body2": {
+        "focus": "Disadvantages: Dễ mua nhầm hàng kém chất lượng không giống ảnh (khác cửa hàng truyền thống được thử trực tiếp) + rủi ro lừa đảo mạng và mua sắm quá tay",
+        "frame": "Mở: On the other hand, the disadvantages of online shopping are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that poor quality and online scams can create serious drawbacks if ignored.",
+        "point": "In fact, shopping on e-commerce apps often tempts buyers to waste money on cheap items that look nothing like the advertised photos. This happens because unlike traditional stores where customers can touch the fabric and try on clothes directly, online buyers only see edited pictures, which easily leads to disappointment. In addition, sharing bank details online or clicking strange links allows cyber criminals to steal personal information and money.",
+        "example": "For example, I was excited to order a cheap winter jacket online because it looked thick and stylish in the photo. For this reason, I got to feel very disappointed when a thin, poorly sewn shirt arrived instead. If I had not checked traditional stores afterward, I would not have been able to know how important it is to inspect quality in person."
+      },
+      "conclusion": "In conclusion, online shopping compared to in-store shopping brings both pros and cons. While people can benefit from saving time and comparing prices easily, they also need to handle poor product quality and online security risks. Therefore, smart consumers should stay on the safe side by buying basic items online from trusted platforms while visiting real stores for clothes and expensive goods.",
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "fit comfortably within my budget",
+        "Shopping on e-commerce apps often tempts buyers to waste money on cheap items that look nothing like the advertised photos",
+        "Sharing private details online or clicking strange links allows cyber criminals to steal bank accounts and personal identities",
+        "stay on the safe side and think things through calmly"
+      ],
+      "extraVocab": [
+        "[+] in-store shopping",
+        "[+] checkout lines",
+        "[+] discount vouchers"
+      ]
+    }
+  },
+  {
+    "STT": "19",
+    "Mã câu hỏi": "ctu12-writing-task2-13",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 12/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 2.13: Discuss Both Views on Friendship (Valuable in Life vs. Temporary)",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Some people believe that friendship is one of the most valuable things in life and can last forever. Others, however, argue that friendships are only temporary and naturally fade away as people grow older and change their lifestyles.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task2-13",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế CTU 12/12/2026 (Ca 2)",
+    "title": "Task 2.13: Discuss Both Views on Friendship (Valuable in Life vs. Temporary)",
+    "content": "Read the following statement:\n\n\"Some people believe that friendship is one of the most valuable things in life and can last forever. Others, however, argue that friendships are only temporary and naturally fade away as people grow older and change their lifestyles.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Discuss both views",
+      "reusedSource": "Dạng 1 (Discuss both views) + Ruột ĐOẠN 1 & ĐOẠN 2 + Trục Mental health (Social network) + Cụm đa năng (#9, #23)",
+      "intro": {
+        "debai": "whether friendship is valuable for life or only temporary",
+        "ld1": "relieve stress and gain honest support during hard times",
+        "ld2": "a strong sense of belonging and lasting happiness"
+      },
+      "body1": {
+        "focus": "View 2 (Temporary): Bạn bè dễ xa cách theo thời gian vì đổi trường, chuyển nơi làm việc, bận rộn gia đình và thay đổi sở thích",
+        "frame": "Mở: First and foremost, people should recognize why some support the view that friendships are only temporary | Ruột ĐOẠN 1 | Chốt: Clearly, this perspective has reasonable points in our fast-paced society.",
+        "point": "A very important point to consider is that people's daily routines and goals change quickly as they grow up. This means that classmates or coworkers often lose contact once they move to different cities, start new jobs, or focus on raising a family. Another point I would like to make is that busy modern schedules reduce face-to-face interaction. This is because of the fact that when people work long hours, they have less time to meet up and talk, so old friendships slowly fade away.",
+        "example": "For instance, my brother was very close to his high school classmates and used to play football with them every afternoon. Therefore, he thought they would stay close forever. As a result, after they moved to different cities for university and work, they rarely met or texted each other anymore. If they had stayed in the same hometown, they would not have grown so far apart."
+      },
+      "body2": {
+        "focus": "View 1 (Valuable — quan điểm ủng hộ): Tình bạn chân thành mang lại sự sẻ chia tinh thần, giúp vượt qua khó khăn và gắn kết bền lâu nếu đôi bên cùng giữ gìn",
+        "frame": "Mở: On the other hand, there are stronger arguments in support of the idea that true friendship is deeply valuable in life | Ruột ĐOẠN 2 | Chốt: It is clear that building meaningful friendships is a more practical and rewarding choice.",
+        "point": "In fact, close friends play an essential role in supporting our mental health and helping us relieve stress after hard days. This happens because when we share our worries with like-minded people who truly understand us, we feel comforted, less lonely, and stronger during difficult times. In addition, genuine friends build a strong sense of belonging and can still stay close through honest care and regular calls even when living far apart.",
+        "example": "For example, I was feeling very stressed and lost during my first year at university because everything was new to me. For this reason, I got to talk with my best friend from secondary school every weekend, and she always listened patiently and encouraged me. If I had not kept that friendship alive, I would not have been able to overcome those tough months so easily."
+      },
+      "conclusion": "In conclusion, although both views have reasonable points, I prefer the view that friendship is truly valuable in life because it allows people to relieve stress and enjoy genuine emotional support. Therefore, individuals should make time to stay in touch and care for their close friends responsibly.",
+      "reusedVocab": [
+        "plays an essential role in",
+        "can relieve stress and reduce fatigue",
+        "meet like-minded people",
+        "reduce face-to-face interaction",
+        "build a strong sense of belonging and help us truly understand each other through face-to-face interaction",
+        "elevate my mood"
+      ],
+      "extraVocab": [
+        "[+] fade away",
+        "[+] lose contact",
+        "[+] stay in touch"
+      ]
+    }
+  },
+  {
+    "STT": "20",
+    "Mã câu hỏi": "ctu12-writing-task2-14",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 12/12/2026 (Ca 3)",
+    "Tiêu đề đề bài": "Task 2.14: Advantages and Disadvantages of Public Transportation",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In many big cities, residents are encouraged to use public transportation such as buses and metro trains instead of private vehicles.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of public transportation. Support your arguments with specific reasons and examples.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task2-14",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế CTU 12/12/2026 (Ca 3)",
+    "title": "Task 2.14: Advantages and Disadvantages of Public Transportation",
+    "content": "Read the following statement:\n\n\"In many big cities, residents are encouraged to use public transportation such as buses and metro trains instead of private vehicles.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of public transportation. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Bộ đề 3 (Transport) + Chunk Part 3 #16 (Public transport) + Cụm đa năng (#11, #21)",
+      "intro": {
+        "debai": "using public transportation in modern cities",
+        "ld1": "save money and protect the environment",
+        "ld2": "fixed schedules, crowds, and less personal privacy"
+      },
+      "body1": {
+        "focus": "Advantages: Tiết kiệm chi phí (xăng, gửi xe, bảo dưỡng) + thân thiện môi trường, giảm kẹt xe và đi lại đỡ căng thẳng",
+        "frame": "Mở: On the one hand, public transportation brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make public transportation appealing to many city residents.",
+        "point": "A very important point to consider is that buses and trains are very affordable and fit comfortably within people's budgets. This means that daily commuters can save a lot of money on fuel, parking fees, and vehicle maintenance. Another point I would like to make is that public transport reduces traffic congestion and carbon emissions. This is because of the fact that when more citizens leave their private cars and motorbikes at home, the streets become less crowded and city air becomes much cleaner.",
+        "example": "For instance, my brother was spending too much money on petrol and felt exhausted driving in rush-hour traffic every morning. Therefore, he decided to take the city bus to his office instead. As a result, he finally saved half of his monthly travel budget and could read books or listen to music calmly on the bus. If he had not switched to public transport, he would not have enjoyed such a stress-free commute."
+      },
+      "body2": {
+        "focus": "Disadvantages: Giờ giấc cố định kém linh hoạt, hay trễ chuyến + đông đúc, nóng bức giờ cao điểm và thiếu riêng tư",
+        "frame": "Mở: On the other hand, the disadvantages of public transportation are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that inconvenience and overcrowding can create serious drawbacks if ignored.",
+        "point": "In fact, public buses and trains follow fixed routes and schedules, so they are not as flexible as private vehicles. This happens because when passengers live far from a bus stop or face unexpected delays, it easily leads to wasting time and being late for work or school. In addition, crowded vehicles during peak hours offer little personal privacy and can feel uncomfortable or unhygienic.",
+        "example": "For example, I was in a hurry to attend an important morning class last semester and waited for a bus during a heavy rainstorm. For this reason, I got to stand in a packed bus for forty minutes and arrived late and tired. If I had not left home much earlier on other days, I would not have been able to arrive on time."
+      },
+      "conclusion": "In conclusion, public transportation brings both pros and cons. While people can benefit from saving travel costs and reducing air pollution, they also need to handle fixed schedules and crowded rides. Therefore, both citizens and local authorities should work together to upgrade bus and metro services and make public transport more convenient.",
+      "reusedVocab": [
+        "fit comfortably within my budget",
+        "reduce air pollution",
+        "improve traffic congestion",
+        "reduces traffic congestion and carbon emissions",
+        "should be involved in environmental protection",
+        "local authorities"
+      ],
+      "extraVocab": [
+        "[+] rush-hour traffic",
+        "[+] fixed routes",
+        "[+] parking fees"
+      ]
+    }
+  },
+  {
+    "STT": "21",
+    "Mã câu hỏi": "ctu12-writing-task1-7",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 14/12/2026",
+    "Tiêu đề đề bài": "Task 1.7: Informal Email Giving Travel Advice to a Friend Visiting Vietnam",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend who is planning to visit Vietnam next month. Read part of the email:\n\n\"I am so excited to finally visit Vietnam! Could you recommend some interesting places I should visit? Also, do you think it is better for me to rent a bicycle or use public transport to get around? Finally, what famous historical sites should I not miss?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task1-7",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế CTU 14/12/2026",
+    "title": "Task 1.7: Informal Email Giving Travel Advice to a Friend Visiting Vietnam",
+    "content": "You have received an email from your English-speaking friend who is planning to visit Vietnam next month. Read part of the email:\n\n\"I am so excited to finally visit Vietnam! Could you recommend some interesting places I should visit? Also, do you think it is better for me to rent a bicycle or use public transport to get around? Finally, what famous historical sites should I not miss?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Recommend Interesting Places + Advise Bicycle vs. Public Transport + Suggest Historical Sites",
+      "opening": {
+        "template": "Informal",
+        "fill": "your upcoming trip to Vietnam and some travel tips"
+      },
+      "body": [
+        {
+          "requirement": "Recommend interesting places to visit in Vietnam",
+          "frame": "K. Mẫu câu Thân mật (Bạn sắp ghé thăm) + G. Provide Instruction / Suggestion",
+          "answer": "I am genuinely thrilled to hear that you are planning to visit Vietnam! First, why don't you visit Ha Long Bay, Hoi An Ancient Town, and the Mekong Delta?",
+          "reason": "These destinations offer breathtaking scenery, friendly local people, and delicious authentic food like Pho that will help you relax and broaden your horizons.",
+          "example": "In Hoi An, you can walk along lantern-lit streets in the evening and enjoy fresh local dishes at affordable prices."
+        },
+        {
+          "requirement": "Advise whether to rent a bicycle or take public transport",
+          "frame": "H. Provide Opinion + G. Provide Instruction / Suggestion",
+          "answer": "From my point of view, I believe you should use public transport in big cities and rent a bicycle in small peaceful towns.",
+          "reason": "Big cities are quite busy and boiling-hot, so air-conditioned buses or city trains are safer and more comfortable, whereas cycling in quiet towns is cheap, flexible, and good for your physical health.",
+          "example": "You can take city buses in Hanoi or Ho Chi Minh City, then rent a bike to ride through green rice fields in Hoi An or Ninh Binh."
+        },
+        {
+          "requirement": "Recommend famous historical sites to see",
+          "frame": "D. Provide Information",
+          "answer": "I would like to let you know that you certainly shouldn't miss the Imperial City of Hue, the Temple of Literature in Hanoi, and the Independence Palace in Ho Chi Minh City.",
+          "reason": "Visiting these landmarks gives you a deeper understanding of Vietnamese culture, history, and traditional architecture.",
+          "example": "Don't forget to pack light clothes and comfortable shoes because we will likely do a lot of walking around these historic places."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your trip to Vietnam"
+      },
+      "reusedVocab": [
+        "I am genuinely thrilled to hear that you are planning to visit my hometown!",
+        "When it comes to [food/travel], you certainly shouldn't miss Pho",
+        "don't forget to pack light clothes because we will likely do a lot of walking around the town",
+        "From my point of view",
+        "I believe you should",
+        "broaden my horizons",
+        "gain/obtain a deeper understanding of people, culture, and tradition"
+      ],
+      "extraVocab": [
+        "[+] lantern-lit streets",
+        "[+] rice fields",
+        "[+] traditional architecture"
+      ]
+    }
+  },
+  {
+    "STT": "22",
+    "Mã câu hỏi": "ctu12-writing-task2-15",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 14/12/2026",
+    "Tiêu đề đề bài": "Task 2.15: Advantages and Disadvantages of Using Motorbikes",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Motorbikes remain one of the most popular means of transportation in many developing countries, especially in Vietnam.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of using motorbikes. Support your arguments with specific reasons and examples.",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-writing-task2-15",
+    "skill": "writing",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế CTU 14/12/2026",
+    "title": "Task 2.15: Advantages and Disadvantages of Using Motorbikes",
+    "content": "Read the following statement:\n\n\"Motorbikes remain one of the most popular means of transportation in many developing countries, especially in Vietnam.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of using motorbikes. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Bộ đề 3 (Transport) + Mini-essay #6 (Electric Vehicles/Exhaust fumes) + Cụm đa năng (#18, #21)",
+      "intro": {
+        "debai": "using motorbikes as daily transport",
+        "ld1": "travel fast, flexibly, and cheaply on narrow streets",
+        "ld2": "higher accident risks, bad weather discomfort, and air pollution"
+      },
+      "body1": {
+        "focus": "Advantages: Nhanh chóng, linh hoạt đi mọi ngõ nhỏ không phụ thuộc lịch trình + giá mua, tiền xăng và bảo dưỡng vừa túi tiền",
+        "frame": "Mở: On the one hand, using motorbikes brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these practical benefits make motorbikes appealing to many people in Vietnam.",
+        "point": "A very important point to consider is that motorbikes are fast, convenient, and flexible for busy people in modern-day society. This means that riders can go anywhere anytime, choose their own routes, and move easily through narrow alleys where cars or buses cannot enter. Another point I would like to make is that riding a motorbike fits comfortably within most families' budgets. This is because of the fact that motorbikes are much cheaper to buy, use less fuel, and cost far less to park and repair than private cars.",
+        "example": "For instance, my brother was living in a small alley far from the main bus stop when he started his first job. Therefore, he decided to ride a simple motorbike to work every morning. As a result, he finally cut his commuting time in half and saved a lot of money each month. If he had not used a motorbike, he would not have been able to manage his busy schedule so easily."
+      },
+      "body2": {
+        "focus": "Disadvantages: Kém an toàn khi xảy ra tai nạn, vất vả khi trời mưa nắng + thải nhiều khí độc gây ô nhiễm không khí và tiếng ồn",
+        "frame": "Mở: On the other hand, the disadvantages of using motorbikes are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that safety risks and air pollution can create serious drawbacks if ignored.",
+        "point": "In fact, riding motorbikes exposes commuters to higher safety risks and harsh weather conditions. This happens because when riders travel in heavy rain, boiling-hot sunshine, or crowded traffic without the protection of a car frame, it easily leads to exhaustion and serious road accidents. In addition, millions of gasoline motorbikes release harmful exhaust fumes every day, causing air pollution and loud traffic noise in big cities.",
+        "example": "For example, I was riding home from school during a sudden summer storm last year when the road became very slippery. For this reason, I got to stop under a shop roof for almost an hour and arrived home completely soaked. If I had not ridden slowly and worn a good helmet, I would not have been able to stay safe on that trip."
+      },
+      "conclusion": "In conclusion, using motorbikes brings both pros and cons. While people can benefit from flexible, affordable daily travel, they also need to handle traffic dangers and environmental pollution. Therefore, both riders and local authorities should work together to follow traffic rules safely and encourage cleaner electric motorbikes or public transport.",
+      "reusedVocab": [
+        "cheap and convenient, flexible, fast",
+        "go anywhere anytime, choose own routes/schedules",
+        "fast, convenient for busy people in modern-day society",
+        "fit comfortably within my budget",
+        "harmful exhaust fumes, causing terrible air pollution",
+        "boiling-hot and humid",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] narrow alleys",
+        "[+] road accidents",
+        "[+] electric motorbikes"
+      ]
+    }
+  }
+]

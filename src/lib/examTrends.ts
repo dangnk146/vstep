@@ -174,6 +174,8 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
       /\bskills?\s+(?:development\s+)?course\b/i,
       /\bleadership\b/i,
       /\bolder\s+leaders?\b/i,
+      /\btraining\s+workshops?\b/i,
+      /\bjob\s+candidate\b/i,
       /\bteamwork\b/i,
       /\bteam[-\s]?building\b/i,
       /\bjob\s+interview\b/i,
@@ -194,6 +196,8 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
       /\boverwork\b/i,
       /\bburnout\b/i,
       /\bwork\s+pressure\b/i,
+      /\bjob\s+satisfaction\b/i,
+      /\bwork\s+and\s+study\b/i,
     ],
   },
   {
@@ -201,7 +205,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     subtopicId: 'work-job-choice-location',
     strong: [
       /\bjob\s+choice\b/i,
-      /\bchoosing\s+a\s+(?:new\s+)?job\b/i,
+      /\bchoosing\s+a\s+(?:new\s+|first\s+)?job\b/i,
       /\bjob\s+offers?\b/i,
       /\bcareer\s+(?:location|development|choice|plan|path)\b/i,
       /\bchoosing\s+a\s+(?:type\s+of\s+|new\s+)?company\b|\bcompany\s+to\s+work\s+for\b/i,
@@ -267,6 +271,8 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
       /\bbody\s+language\b/i,
       /\bnon[-\s]?verbal\b/i,
       /\bdirect\s+communication\b/i,
+      /\busing\s+emails?\b|\bemails?\s*&\s*spam\s+emails?\b/i,
+      /^(?:topic\s+\d+:\s*)?emails?$/i,
     ],
   },
   {
@@ -291,7 +297,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
       /\bsocial\s+network(?:ing)?\b/i,
       /\bonline\s+social\s+circles?\b/i,
       /\bsharing\s+our\s+lives\s+online\b|\bsharing\s+.*online\b/i,
-      /\bpost(?:ing)?\s+videos?\b/i,
+      /\bpost(?:ing)?\s+videos?\b|\bupload(?:ing)?\s+videos?\b|\bshar(?:ing|e)\s+videos?\b/i,
       /\bcontent\s+creat(?:ion|ors?)\b/i,
       /\binfluencers?\b|\bvlog/i,
     ],
@@ -301,6 +307,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     subtopicId: 'tech-internet-addiction',
     strong: [
       /\binternet\s+(?:overuse|addiction|use|usage)\b/i,
+      /^(?:topic\s+\d+:\s*)?internet$/i,
       /\bcompulsive\s+internet\b/i,
       /\bscreen\s+time\b/i,
       /\bexcessive\s+time\s+on\s+electronic\s+devices\b/i,
@@ -367,6 +374,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
       /\bhomeschool/i,
       /\bprivate\s+school|\bpublic\s+school|\bschool\s+uniform/i,
       /\bteachers?\s+(?:role|importance|qualities)\b/i,
+      /\btextbooks?\b/i,
     ],
     exclude: /\bstress\s+among\s+students?\b/i,
   },
@@ -426,7 +434,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     subtopicId: 'edu-higher-ed-success',
     strong: [
       /\beducation\s+(?:is\s+the\s+key|as\s+the\s+key|is\s+our\s+passport)\b|\bpassport\s+to\s+the\s+future\b/i,
-      /\bhigher\s+education\b|\buniversity\s+degree\b|\bcollege\s+education\b/i,
+      /\bhigher\s+education\b|\buniversity\s+(?:degree|education)\b|\bcollege\s+education\b/i,
       /\bfailures?\b|\bhard\s+work.*success\b|\bpersonal\s+habits?.*success\b|\blifelong\s+learning\b/i,
       /\bschool\s+days?\b|\beducation\s+system\b/i,
     ],
@@ -437,7 +445,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     strong: [
       /\bovercoming\s+(?:life\s+)?difficulties\b/i,
       /\bpersonal\s+success\b/i,
-      /\bmaking\s*&\s*changing\s+plans?\b|\bfuture\s+plans?\s*&\s*goals?\b/i,
+      /\bmaking\s*&\s*changing\s+plans?\b|\bfuture\s+plans?\b/i,
       /\bparticipating\s+in\s+competitions?\b/i,
     ],
   },
@@ -516,14 +524,14 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     subtopicId: 'soc-traffic-motorbikes-safety',
     strong: [
       /\btraffic\s+(?:congestion|jam|accidents?|safety|lights?)\b/i,
-      /\broad\s+safety\b|\bmotorbikes?\b|\bpublic\s+transport\b|\bcommut(?:ing|e)\b|\bdriving\b|\bcar\s+ownership\b/i,
+      /\broad\s+(?:safety|accidents?)\b|\bmotorbikes?\b|\bpublic\s+transport\b|\bcommut(?:ing|e)\b|\bdriving\b|\bcar\s+ownership\b/i,
     ],
   },
   {
     hubId: 'society',
     subtopicId: 'soc-air-plastic-fashion',
     strong: [
-      /\bair\s+pollution\b|\bplastic\s+(?:waste|pollution|bags?)\b|\bfast\s+fashion\b/i,
+      /\bair\s+pollution\b|\blight\s+pollution\b|\bartificial\s+light\b|\bplastic\s+(?:waste|pollution|bags?)\b|\bfast\s+fashion\b/i,
       /\brecycl(?:ing|e)\b|\bprotect(?:ing)?\s+the\s+environment\b|\benvironmental\s+protection\b|\bclimate\s+change\b|\bglobal\s+warming\b|\bcarbon\s+emissions?\b|\bgreen\s+living\b/i,
       /\bparks?\s*&\s*public\s+green\s+spaces?\b|\bplants?\b|\btrees?\b|\bgreenery\b/i,
     ],
@@ -532,7 +540,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     hubId: 'society',
     subtopicId: 'soc-water-biodiversity',
     strong: [
-      /\bfresh\s*water\b|\bwater\s+(?:shortage|conservation|pollution|scarcity)\b/i,
+      /\bfresh\s*water\b|\bwater\s+(?:shortage|conservation|pollution|scarcity)\b|\bocean\s+warming\b|\bnatural\s+disasters?\b/i,
       /\bbiodiversity\b|\bwildlife\b|\bendangered\s+species\b|\bforests?\b|\bdeforestation\b/i,
     ],
   },
@@ -542,7 +550,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     strong: [
       /\burbanization\b|\burban\s+life\b|\bcity\s+(?:life|living)\b|\bbig\s+cities\b/i,
       /\bcountryside\b|\brural\s+living\b|\bhometown\b/i,
-      /\bapartment\s+living\b|\bliving\s+in\s+an?\s+apartment\b|\bhouse\s+vs\s+apartment\b|\bpurchasing\s+a\s+house\b|\bneighborhood\b|\bneighbours?\b|\bneighbors?\b|\baccommodation\b/i,
+      /\bapartment\s+living\b|\bliving\s+in\s+an?\s+apartment\b|\bhouse\s+vs\s+apartment\b|\b(?:purchasing|buying)\s+a\s+house\b|\bneighborhood\b|\bneighbours?\b|\bneighbors?\b|\bnoise\b|\bnoisy\s+places?\b|\baccommodation\b/i,
     ],
     exclude: /\bmountain\s+climbing|student\s+accommodation|university|group\s+trip\b/i,
   },
@@ -550,7 +558,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     hubId: 'society',
     subtopicId: 'soc-tourism-cities',
     strong: [
-      /\btourism\b|\btourist\s+cities\b|\beco[-\s]?tourism\b|\bspiritual\s+tourism\b/i,
+      /\btourism\b|\btourist\s+cities\b|\beco[-\s]?tourism\b|\bspiritual\s+tourism\b|\bfamous\s+places?\b/i,
     ],
   },
   {
@@ -558,7 +566,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     subtopicId: 'soc-trip-planning',
     strong: [
       /\bmountain\s+climbing\s+trip\b|\bplanning\s+a\s+(?:summer\s+)?holiday\s+trip\b/i,
-      /\btravel\s+(?:tour|information|itinerary)\b|\bhosting\s+a\s+foreign\s+friend\b|\bvisiting\s+friend\b/i,
+      /\btravel\s+(?:tour|info(?:rmation)?|itinerary)\b|\bhosting\s+a\s+foreign\s+friend\b|\bvisiting\s+friend\b/i,
       /\btrip\s+to\s+singapore\b|\baccommodation\s+for\s+a\s+.*trip\b|\bgroup\s+trip\b/i,
     ],
   },
@@ -567,7 +575,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     subtopicId: 'soc-travel-holidays-tet',
     strong: [
       /\btravell?ing\b|\btravel\s+preferences?\b|\bexploring\s+new\s+places\b/i,
-      /\btet\s+holiday\b|\bfestivals?\b|\bpublic\s+holidays?\b|\bvacations?\b|\bairplane\s+travel\b|\bflying\b/i,
+      /\btet\s+holiday\b|\bfestivals?\b|\bpublic\s+holidays?\b|\bholiday\s+options?\b|\bvacations?\b|\bairplane\s+travel\b|\bflying\b/i,
     ],
   },
   {
@@ -575,7 +583,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     subtopicId: 'soc-family-marriage-life',
     strong: [
       /\bnuclear\s+famil|\bextended\s+famil|\bmarriage\b|\bmarrying\b|\bstaying\s+single\b|\bsingle\s+life\b/i,
-      /\bgetting\s+married\b|\bdelaying\s+marriage\b|\bdivorce\b|\bdomestic\s+relationships?\b|\bfamily\s+(?:life|bonding|members?)\b|\bfamily\s*&|^(?:topic\s+\d+:\s*)?family$/i,
+      /\bgetting\s+married\b|\bdelaying\s+marriage\b|\bdivorce\b|\bdomestic\s+relationships?\b|\bfamily\s+(?:life|bonding|members?|roles?)\b|\bfamily\s*&|^(?:topic\s+\d+:\s*)?family$/i,
       /\bparents?\s+and\s+teenagers?\b|\bconflicts?\s+between\s+parents?\b/i,
     ],
   },
@@ -591,9 +599,10 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     hubId: 'society',
     subtopicId: 'soc-friendship-consumer-fame',
     strong: [
-      /\bfriendships?\b|\bclose\s+friends?\b|\bmaking\s+friends?\b|\bfit\s+in\s+with\s+friends\b/i,
-      /\bcelebrity\b|\bfamous\s+people\b|\bfame\b/i,
+      /\bfriendships?\b|\bclose\s+friends?\b|\bmaking\s+friends?\b|\bfit\s+in\s+with\s+friends\b|\bhonesty\b|\btelling\s+lies\b/i,
+      /\bcelebrity\b|\bfamous\s+people\b|\bbe(?:ing|coming)\s+famous\b|\bfame\b/i,
       /\bshopping\b|\bshop\s+for\s+daily\s+goods\b|\bclothes?\s*&\s*shopping\b|\bfashion\b|\bconsumer\b|\badvertis(?:ing|ements?)\b/i,
+      /^(?:topic\s+\d+:\s*)?clothes$/i,
     ],
     exclude: /\bonline\s+shopping|shopping\s+online|fast\s+fashion|birthday\s+gift|sick\s+friend|visiting\s+friend\b/i,
   },
@@ -611,7 +620,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     hubId: 'society',
     subtopicId: 'soc-local-food',
     strong: [
-      /\blocal\s+food\b|\bimported\s+food\b|\bagriculture\b|\bfarmers?\b|\btraditional\s+food\b|\bcuisine\b|\bstreet\s+food\b/i,
+      /\blocal\s+food\b|\bimported\s+food\b|\bagriculture\b|\bfarming\b|\bfarmers?\b|\btraditional\s+food\b|\bcuisine\b|\bstreet\s+food\b|\bbuy(?:ing)?\s+food\b/i,
     ],
   },
   {
@@ -653,14 +662,14 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     hubId: 'society',
     subtopicId: 'soc-dining-and-hosting',
     strong: [
-      /\bdining\s+out\b|\beating\s+out\b|\bplace\s+to\s+dine\b|\boffering\s+a\s+meal\b|\bcooking\b|\brestaurant\b|\bclass\s+reunion\b/i,
+      /\bdining\s+out\b|\beating\s+out\b|\bplace\s+to\s+dine\b|\boffering\s+a\s+meal\b|\bfavorite\s+food\b|\bcooking\b|\brestaurant\b|\bclass\s+reunion\b/i,
     ],
   },
   {
     hubId: 'society',
     subtopicId: 'soc-free-time-weekends',
     strong: [
-      /\bweekend\s+(?:activities|outing|plans?|planning)\b|\bspending\s+a\s+free\s+weekend\b|\bouting\s+venue\b|\boutdoor\s+activities\b|\bfree\s+time\b|\bhobbies?\b|\bleisure\b|\bweather\b|\brainy\s+days?\b|\bseasons?\b/i,
+      /\bweekend\s+(?:activities|outing|plans?|planning)\b|\bspending\s+a\s+free\s+weekend\b|\bouting\s+venue\b|\boutdoor\s+activities\b|\bfree\s+time\b|\bhobbies?\b|\bleisure\b|\bweather\b|\brainy\s+days?\b|\bseasons?\b|\bdays?\s+of\s+the\s+week\b/i,
     ],
   },
   {
@@ -725,7 +734,7 @@ const LETTER_SUBTOPIC_RULES: ClassificationRule[] = [
     strong: [
       /\bprovide\s+info(?:rmation)?\b|\bgive\s+info(?:rmation)?\b|\binform(?:ing|ation)?\b/i,
       /\bintroduc(?:e|ing)\b|\bdescribing\b|\bshare\s+personal\b|\bsharing\s+experience\b|\bconfirm(?:ing)?\s+(?:availability|sunday)\b|\bhanding\s+over\s+work\b|\breplying\s+to\b|\bformal\s+reply\b|\bcongratulat/i,
-      /\bupdate\b|\bdirections?\b|\bnew\s+house\b|\bnew\s+hobby\b/i,
+      /\bupdate\b|\bdirections?\b|\bnew\s+house\b|\b(?:new\s+)?hobby\b|\bfree[-\s]?time\b/i,
     ],
   },
 ];

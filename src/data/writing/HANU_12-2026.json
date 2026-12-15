@@ -271,7 +271,7 @@
     "group": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
     "title": "Task 1.3: Formal Email Replying to a Travel Blogger Invited to a School Cultural Festival",
     "content": "Your school is organizing an upcoming cultural festival and has invited a well-known travel blogger to give a guest talk. You have received an email from the travel blogger asking for details before the event. Write a formal email replying to them. In your email, you should:\n- Recommend a suitable topic for their talk at the cultural festival.\n- Describe the student audience (age, interests, and English level).\n- Explain what materials or equipment they should prepare and what the school will provide.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "writing-task1",
@@ -341,7 +341,7 @@
     "group": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
     "title": "Task 2.3: Effects of Work-Related Stress",
     "content": "Read the following statement:\n\n\"Work-related stress has become a widespread problem in modern society, affecting millions of employees across different industries.\"\n\nWrite an essay to an educated reader discussing the main effects of work-related stress on individuals and organizations, and suggesting practical solutions. Support your arguments with specific reasons and examples.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "writing-task2",
@@ -399,7 +399,7 @@
     "group": "Đề thi thực tế HANU 09/12/2026 (Ca 2)",
     "title": "Task 1.4: Informal Email Advising a Friend Who Just Bought a House (Moving Tips, Moving Company, Offering Help)",
     "content": "You have received an email from your close friend who has just bought a new house and is preparing to move in soon. Read part of the email:\n\n\"I finally bought my new house and will move in next weekend! Since you moved house last year, do you have any tips on how to make the moving process go smoothly? Could you recommend a reliable moving company? Also, if you are free next Sunday, could you come over and give me a hand?\"\n\nWrite an informal email responding to your friend.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "writing-task1",
@@ -468,7 +468,7 @@
     "group": "Đề thi thực tế HANU 09/12/2026 (Ca 2)",
     "title": "Task 2.4: Causes and Solutions of Children's Unhealthy Eating Habits",
     "content": "Read the following statement:\n\n\"Nowadays, an increasing number of children eat too much fast food, sugary snacks, and soft drinks instead of healthy home-cooked meals.\"\n\nWrite an essay to an educated reader discussing the main causes of children's unhealthy eating habits and suggesting practical solutions to this problem. Support your arguments with specific reasons and examples.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "writing-task2",
@@ -509,4 +509,3 @@
     }
   }
 ]
-

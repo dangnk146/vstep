@@ -2,11 +2,11 @@
   "id": "society",
   "title": "Society, Charity & Environment",
   "vietnameseTitle": "Xã hội, Từ thiện, Đời sống & Môi trường",
-  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP Speaking & Writing (22 chủ đề cốt lõi, 146 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
+  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP Speaking & Writing (22 chủ đề cốt lõi, 154 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
   "icon": "Users",
   "centerNode": {
     "title": "Society & Environment Hub",
-    "subtitle": "146 Từ Vựng B2 Bám Đề – 22 Chủ Đề Cốt Lõi",
+    "subtitle": "154 Từ Vựng B2 Bám Đề – 22 Chủ Đề Cốt Lõi",
     "categoryBadge": "Topic Hub 5 (Cập nhật T11–T12/2026)"
   },
   "leftBranches": [
@@ -14,7 +14,7 @@
       "id": "soc-group-charity-family-urban",
       "title": "Family, Friends, Charity, Agriculture & Safety (Gia đình, Bạn bè, Từ thiện, Nông nghiệp & Cộng đồng)",
       "viTitle": "Gia đình - Hôn nhân, Tự lập, Tình bạn, Thú cưng, Từ thiện, Nông nghiệp & An ninh",
-      "badge": "Nhánh 1 (46 Từ Vựng Gốc + 7 Chủ Đề Cốt Lõi)",
+      "badge": "Nhánh 1 (49 Từ Vựng Gốc + 7 Chủ Đề Cốt Lõi)",
       "tags": [
         "Family & Marriage",
         "Chores & Youth",
@@ -208,6 +208,18 @@
         {
           "word": "advertisements",
           "meaning": "quảng cáo sản phẩm / dịch vụ"
+        },
+        {
+          "word": "parenting styles",
+          "meaning": "cách nuôi dạy con cái của cha mẹ"
+        },
+        {
+          "word": "local farming",
+          "meaning": "nông nghiệp địa phương / trồng trọt tại chỗ"
+        },
+        {
+          "word": "cultural exchange",
+          "meaning": "giao lưu và chia sẻ văn hóa"
         }
       ],
       "children": [
@@ -1435,7 +1447,7 @@
       "id": "soc-group-agriculture-environment-tourism",
       "title": "Urban Life, Traffic, Environment & Tourism (Đô thị hóa, Giao thông, Môi trường & Du lịch)",
       "viTitle": "Đô thị hóa, Xe điện - Kẹt xe, Ô nhiễm - Rác nhựa, Du lịch & Lễ hội",
-      "badge": "Nhánh 3 (55 Từ Vựng Gốc + 8 Chủ Đề Cốt Lõi)",
+      "badge": "Nhánh 3 (60 Từ Vựng Gốc + 8 Chủ Đề Cốt Lõi)",
       "tags": [
         "Urbanization",
         "Traffic & Safety",
@@ -1665,6 +1677,26 @@
         {
           "word": "split the cost",
           "meaning": "chia đều chi phí (chuyến đi nhóm)"
+        },
+        {
+          "word": "artificial light",
+          "meaning": "ánh sáng nhân tạo (đèn đường, bảng hiệu ban đêm)"
+        },
+        {
+          "word": "light pollution",
+          "meaning": "ô nhiễm ánh sáng đô thị"
+        },
+        {
+          "word": "ocean warming",
+          "meaning": "hiện tượng đại dương nóng lên"
+        },
+        {
+          "word": "natural disasters",
+          "meaning": "thiên tai (bão lũ, động đất, sóng thần)"
+        },
+        {
+          "word": "noise pollution",
+          "meaning": "ô nhiễm tiếng ồn đô thị"
         }
       ],
       "children": [

@@ -34,4 +34,5 @@ export const SCHOOL_DISPLAY_NAMES: Record<string, string> = {
   HNUE: 'ĐH Sư phạm Hà Nội (HNUE)',
   DNC: 'ĐH Nam Cần Thơ (DNC)',
   TMU: 'ĐH Thương mại (TMU)',
+  PHENIKAA: 'ĐH Phenikaa (PHENIKAA)',
 };

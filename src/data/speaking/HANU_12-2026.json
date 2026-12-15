@@ -551,7 +551,7 @@
     "group": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
     "title": "Topic 5: Happiness",
     "content": "1. What makes you feel happy in daily life?\n2. What activities do you usually do when you want to feel happy?\n3. Which season makes you feel the happiest? Why?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -611,7 +611,7 @@
     "group": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
     "title": "Topic 6: Travel",
     "content": "1. Do you like travelling? Why or why not?\n2. What kind of places do you enjoy visiting most?\n3. Would you like to travel abroad in the future? Where?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -670,7 +670,7 @@
     "group": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
     "title": "Part 2 - Situation 3: Choosing a University Based on Key Criteria (Distance, Tuition, Reputation)",
     "content": "Situation: Your younger sibling or cousin is about to apply to university and asks for your advice on the most important factor to consider when choosing a university. There are three options:\n- Distance from home (khoảng cách từ nhà)\n- Tuition fees (học phí)\n- University reputation (danh tiếng của ngôi trường)\n\nWhich option do you think is the best choice and why?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "speaking-part2",
@@ -731,7 +731,7 @@
     "group": "Đề thi thực tế HANU 09/12/2026 (Ca 1)",
     "title": "Part 3 - Topic 3: The Importance of Music in Schools",
     "content": "Topic: The importance of music education in schools\nSuggestions:\n- Memory development (phát triển trí nhớ)\n- Language development (phát triển ngôn ngữ)\n- Emotional development (phát triển cảm xúc)\n- [Your own ideas]\n\nFollow-up questions:\n1. Should music be a compulsory subject or an optional subject at school? Why?\n2. Do you think learning a musical instrument helps children in other academic subjects?\n3. How can schools make music classes more engaging for students?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "speaking-part3",
@@ -816,7 +816,7 @@
     "group": "Đề thi thực tế HANU 09/12/2026 (Ca 2)",
     "title": "Topic 7: Jobs & Career Choices",
     "content": "1. What job do you find easy and what job do you find difficult? Why?\n2. What job would you like to do in the future?\n3. What jobs do young people in your city usually do?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -876,7 +876,7 @@
     "group": "Đề thi thực tế HANU 09/12/2026 (Ca 2)",
     "title": "Part 2 - Situation 4: Helping a Friend Improve Their English Speaking Skills",
     "content": "Situation: Your friend wants to improve their English speaking skills and asks for your advice on the best way to practice. There are three options:\n- Joining an English speaking course at a center (tham gia khóa học tại trung tâm)\n- Practicing with foreign friends (luyện tập với bạn nước ngoài)\n- Joining an English speaking club (tham gia câu lạc bộ tiếng Anh)\n\nWhich option do you think is the best choice and why?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "speaking-part2",
@@ -938,7 +938,7 @@
     "group": "Đề thi thực tế HANU 09/12/2026 (Ca 2)",
     "title": "Part 3 - Topic 4: Benefits of Keeping Pets",
     "content": "Topic: Benefits of keeping pets\nSuggestions:\n- Relieving stress and loneliness (giảm căng thẳng và cô đơn)\n- Encouraging physical exercise (khuyến khích vận động thể chất)\n- Teaching responsibility and empathy (dạy tính trách nhiệm và lòng yêu thương)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the disadvantages or challenges of keeping a pet in a big city?\n2. Do you think children should grow up with a household pet? Why?\n3. What responsibilities should pet owners have in public places?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-10T17:10:00+07:00",
     "hint": {
       "part": "speaking-part3",
@@ -1006,4 +1006,3 @@
     }
   }
 ]
-

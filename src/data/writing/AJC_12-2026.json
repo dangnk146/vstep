@@ -1,0 +1,574 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "ajc12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Task 1.1: Informal Email Advising a Friend on Learning Guitar or Piano",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend, Alex, who wants to learn a musical instrument in his free time. Read part of his email:\n\n\"I really want to start learning a musical instrument this year, and I am trying to choose between the guitar and the piano. Can you compare these two instruments for me? What practical things like cost, space, and practice should I think about, and which one would you advise me to learn first?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-writing-task1-1",
+    "skill": "writing",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Ca 1)",
+    "title": "Task 1.1: Informal Email Advising a Friend on Learning Guitar or Piano",
+    "content": "You have received an email from your English-speaking friend, Alex, who wants to learn a musical instrument in his free time. Read part of his email:\n\n\"I really want to start learning a musical instrument this year, and I am trying to choose between the guitar and the piano. Can you compare these two instruments for me? What practical things like cost, space, and practice should I think about, and which one would you advise me to learn first?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Compare Guitar vs Piano + Discuss Practical Factors (Cost, Space, Practice) + Recommend One",
+      "opening": {
+        "template": "Informal",
+        "fill": "learning a musical instrument and whether you should choose the guitar or the piano"
+      },
+      "body": [
+        {
+          "requirement": "Compare the guitar and the piano (cost and space)",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear that you want to learn music! I would like to let you know that both instruments are great, though the guitar is much cheaper and takes up very little space.",
+          "reason": "A beginner acoustic guitar fits comfortably within a student's budget and can sit in a corner of a small room, whereas a good piano is quite expensive and needs a large living space.",
+          "example": "You can also carry a guitar easily to a friend's house or a weekend picnic, while a piano stays in one place at home."
+        },
+        {
+          "requirement": "Discuss daily practice and learning difficulty",
+          "frame": "H. Provide Opinion + Mẫu A-R-E #17",
+          "answer": "From my point of view, learning either instrument allows your brain to exercise creatively, relieves stress, and reduces fatigue after school or work.",
+          "reason": "For beginners, playing simple songs on the guitar is faster because you only need to learn a few basic chords, while piano takes longer to coordinate both hands.",
+          "example": "Practicing the guitar for just thirty minutes a day helped my cousin play his favorite pop songs within two months."
+        },
+        {
+          "requirement": "Give a clear recommendation on which one to learn first",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make: I believe you should start with the guitar first, and why don't you join a local music club or watch free beginner videos online?",
+          "reason": "Starting with the guitar saves time, money, and effort, and once you meet like-minded people who love music, practicing becomes much more enjoyable.",
+          "example": "If you ever want to try the piano later, knowing basic rhythm from the guitar will also help you learn faster."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "learning guitar or piano"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "fit comfortably within my budget",
+        "From my point of view",
+        "allow their brain to exercise",
+        "can relieve stress and reduce fatigue",
+        "There are two suggestions that I would like to make",
+        "Why don't you",
+        "meet like-minded people"
+      ],
+      "extraVocab": [
+        "[+] acoustic guitar",
+        "[+] basic chords",
+        "[+] living space"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "ajc12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Task 2.1: Arranged Marriage vs Love Marriage",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In some traditional cultures such as India, arranged marriages chosen by parents remain common, whereas in modern societies most young people prefer love marriages where they choose their own partner.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-writing-task2-1",
+    "skill": "writing",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Ca 1)",
+    "title": "Task 2.1: Arranged Marriage vs Love Marriage",
+    "content": "Read the following statement:\n\n\"In some traditional cultures such as India, arranged marriages chosen by parents remain common, whereas in modern societies most young people prefer love marriages where they choose their own partner.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Discuss both views",
+      "reusedSource": "Dạng 1 (Discuss both views) + Ruột ĐOẠN 1 & ĐOẠN 2 + Câu luận điểm #12 (Hôn nhân tình yêu vs sắp đặt) & #15 (Mâu thuẫn gia đình)",
+      "intro": {
+        "debai": "arranged marriage versus love marriage",
+        "ld1": "following family traditions and financial stability in arranged marriages",
+        "ld2": "building a happier home through genuine love and mutual understanding"
+      },
+      "body1": {
+        "focus": "Quan điểm 1 (Arranged marriage): Cha mẹ có kinh nghiệm chọn người hợp gia cảnh, hỗ trợ tài chính & giữ truyền thống",
+        "frame": "Mở: First and foremost, people should recognize why some support arranged marriages | Ruột ĐOẠN 1 | Chốt: Clearly, this traditional perspective has reasonable points.",
+        "point": "A very important point to consider is that parents have rich life experience and want to protect their children from hasty mistakes. This means that in cultures like India, families carefully check education, career stability, and shared values before introducing two young people. Another point I would like to make is that arranged marriages often receive strong financial and emotional support from both families. This is because of the fact that parents feel proud and willing to help the young couple adjust and adapt to married life.",
+        "example": "For instance, my brother had an Indian classmate at university whose parents introduced him to a kind engineer from the same hometown. Therefore, he decided to meet and talk with her for a year. As a result, he finally felt comfortable getting married with both families' support. If he had not listened to his parents' advice calmly, he would not have found a partner with such similar family goals."
+      },
+      "body2": {
+        "focus": "Quan điểm 2 (Love marriage — Ủng hộ): Tình yêu thật & thấu hiểu giúp hạnh phúc bền vững, tránh mâu thuẫn thế hệ",
+        "frame": "Mở: On the other hand, there are stronger arguments in support of love marriage | Ruột ĐOẠN 2 | Chốt: It is clear that choosing a life partner out of love is a more practical choice in modern society.",
+        "point": "In fact, marrying someone out of genuine love and mutual understanding builds a happier home than following an arranged marriage forced by parents. This happens because when two people choose each other freely, they spend time communicating, sharing hobbies, and learning how to solve daily problems together, which leads to a strong sense of belonging. In addition, family conflicts often happen when parents force traditional views on young adults instead of listening to their modern concerns with patience.",
+        "example": "For example, I was worried about marriage pressure after hearing my cousin argue with her aunt over a blind match. For this reason, I got to see how important personal freedom and true feelings are before making a lifelong promise. If I had not seen her stress, I would not have been able to know that forced arrangements can easily create distance between husband and wife."
+      },
+      "conclusion": "In conclusion, although both views have reasonable points, I prefer love marriage because it allows couples to build mutual understanding and enjoy genuine happiness. Therefore, both parents and young people should communicate openly with patience so that marriage brings both love and family respect.",
+      "reusedVocab": [
+        "Marrying someone out of genuine love and mutual understanding builds a happier home than following an arranged marriage forced by parents",
+        "Family conflicts often happen when parents force traditional views on teenagers instead of listening to their modern concerns with patience",
+        "adjust and adapt to the social environment",
+        "build a strong sense of belonging",
+        "think things through calmly"
+      ],
+      "extraVocab": [
+        "[+] life partner",
+        "[+] career stability",
+        "[+] blind match"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "ajc12-writing-task2-2",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 2.2: Benefits and Importance of Culture Sharing in Modern Life",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In today's globalized world, people from different countries are sharing their traditions, food, music, and lifestyles more than ever before.\"\n\nWrite an essay to an educated reader discussing the benefits and importance of culture sharing in modern life. Support your arguments with specific reasons and examples.",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-writing-task2-2",
+    "skill": "writing",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Ca 2)",
+    "title": "Task 2.2: Benefits and Importance of Culture Sharing in Modern Life",
+    "content": "Read the following statement:\n\n\"In today's globalized world, people from different countries are sharing their traditions, food, music, and lifestyles more than ever before.\"\n\nWrite an essay to an educated reader discussing the benefits and importance of culture sharing in modern life. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Agree or Disagree",
+      "reusedSource": "Dạng 2 (Benefits only) + Ruột ĐOẠN 1 & ĐOẠN 2 + Trục 3 (Broaden Knowledge) + Cụm đa năng (#2, #5, #14, #23)",
+      "intro": {
+        "debai": "culture sharing among different countries",
+        "ld1": "broadening people's horizons and building mutual respect across nations",
+        "ld2": "boosting tourism, local business, and friendly international cooperation"
+      },
+      "body1": {
+        "focus": "Lợi ích 1: Mở rộng kiến thức, thấu hiểu văn hóa khác, giảm định kiến & thích nghi môi trường quốc tế",
+        "frame": "Mở: First and foremost, people should recognize that culture sharing helps individuals broaden their mind | Ruột ĐOẠN 1 | Chốt: Clearly, gaining deeper cultural knowledge brings undeniable value in modern life.",
+        "point": "A very important point to consider is that culture sharing gives people a wonderful chance to broaden their horizons and learn about food, music, and customs around the world. This means that citizens gain a deeper understanding of people, culture, and tradition in different countries instead of judging strangers unfairly. Another point I would like to make is that sharing cultural traditions helps young people adjust and adapt to the international social environment. This is because of the fact that communicating with people from diverse backgrounds teaches respect, patience, and open-minded thinking.",
+        "example": "For instance, my brother was very shy when he first met exchange students from Japan and Thailand at his university. Therefore, he decided to join an international cultural food fair on campus. As a result, he finally tasted traditional dishes, practiced English happily, and made close foreign friends. If he had not joined that event, he would not have been able to feel so confident talking with international peers."
+      },
+      "body2": {
+        "focus": "Lợi ích 2: Thúc đẩy du lịch, phát triển kinh tế địa phương và gắn kết cộng đồng",
+        "frame": "Mở: Secondly, there are further arguments in support of the idea that culture sharing boosts economic development and social connections | Ruột ĐOẠN 2 | Chốt: It is clear that cultural exchange plays an important role in building a peaceful, prosperous society.",
+        "point": "In fact, tourism brings economic benefits and cultural exchanges for both visitors and local communities. This happens because when countries share traditional festivals, authentic food, and handmade crafts, more tourists come to visit, which easily leads to higher income and more jobs for local families. In addition, cultural festivals build a strong sense of belonging and help people understand each other through face-to-face interaction.",
+        "example": "For example, I was amazed when I visited Hoi An ancient town and saw tourists from many countries enjoying Vietnamese lanterns and street food. For this reason, I got to see how sharing local traditions makes a great contribution to protecting heritage and improving people's living standard. If I had not visited that festival, I would not have been able to know that culture sharing benefits both local shops and global friendship."
+      },
+      "conclusion": "In conclusion, I strongly believe that culture sharing brings major benefits, mainly because it broadens people's minds and boosts tourism and mutual respect. Therefore, both individuals and local communities should welcome cultural exchange while staying proud of their own national traditions.",
+      "reusedVocab": [
+        "broaden their mind",
+        "gain a deeper understanding of people, culture, and tradition in different countries",
+        "adjust and adapt to the social environment",
+        "Tourism brings economic benefits and cultural exchanges",
+        "boost economic development",
+        "build a strong sense of belonging and help us truly understand each other through face-to-face interaction",
+        "make a contribution to",
+        "improve people's living standard"
+      ],
+      "extraVocab": [
+        "[+] cultural food fair",
+        "[+] exchange students",
+        "[+] national traditions"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "ajc12-writing-task1-2",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 1.2: Formal Letter Replying to a Bookstore Manager",
+    "Nội dung chi tiết": "You recently bought several books from a local bookstore. Yesterday, you received an email from the bookstore manager asking for your feedback. Read part of the email:\n\n\"Thank you for shopping at City Books! Could you let us know if you were satisfied with your recent book order and our staff service? Also, what do you think about our book selection and prices? Finally, we plan to organize weekend reading events next month—do you have any suggestions for us?\"\n\nWrite a formal letter replying to the bookstore manager.",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-writing-task1-2",
+    "skill": "writing",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Chiều)",
+    "title": "Task 1.2: Formal Letter Replying to a Bookstore Manager",
+    "content": "You recently bought several books from a local bookstore. Yesterday, you received an email from the bookstore manager asking for your feedback. Read part of the email:\n\n\"Thank you for shopping at City Books! Could you let us know if you were satisfied with your recent book order and our staff service? Also, what do you think about our book selection and prices? Finally, we plan to organize weekend reading events next month—do you have any suggestions for us?\"\n\nWrite a formal letter replying to the bookstore manager.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Formal",
+      "purpose": "Reply to Bookstore Manager (Confirm Satisfaction with Order/Service + Comment on Selection/Prices + Suggest Events)",
+      "opening": {
+        "template": "Formal",
+        "fill": "reply to your email and share my feedback regarding my recent book order, your store's selection, and your upcoming weekend events"
+      },
+      "body": [
+        {
+          "requirement": "Give feedback on your recent book order and staff service",
+          "frame": "A. Câu dẫn cảm xúc + I. [Formal] Reply to Inquiry (First of all...)",
+          "answer": "I appreciate your concern and willingness to improve your customer service. First of all, I would like to inform you that I was very satisfied with my recent order and the friendly support from your staff.",
+          "reason": "The checkout process was fast and convenient for busy people, and your staff helped me find the exact study books I needed politely.",
+          "example": "All three books I bought last Saturday were neatly packed and arrived in clean, brand-new condition."
+        },
+        {
+          "requirement": "Comment on the bookstore's book selection and prices",
+          "frame": "I. [Formal] Reply to Inquiry (Regarding...) + H. Provide Opinion",
+          "answer": "Regarding your book selection and prices, I think that the store offers a rich variety of English books and novels that help readers broaden their mind and dive into the world of a book.",
+          "reason": "However, some new reference books are a bit costly for university students, so small student discounts would help items fit comfortably within our budget.",
+          "example": "Offering a 10% student discount or combo deals on English exam guides would attract many young readers."
+        },
+        {
+          "requirement": "Give suggestions for upcoming weekend reading events",
+          "frame": "I. [Formal] Reply to Inquiry (As to your next concern...) + G. Suggestion",
+          "answer": "As to your next concern about weekend reading events, there are two suggestions that I would like to make: hosting a weekly book-sharing club and inviting local writers for short talks.",
+          "reason": "Reading clubs allow book lovers to meet like-minded people, exchange study tips, and build a strong sense of belonging in a quiet, cozy environment.",
+          "example": "A one-hour Sunday afternoon discussion corner with free tea would make your bookstore a favorite place for students."
+        }
+      ],
+      "closing": {
+        "template": "Formal",
+        "topic": "your bookstore's service and reading events"
+      },
+      "reusedVocab": [
+        "I appreciate your concern and willingness to",
+        "First of all, I would like to inform you that",
+        "Regarding",
+        "As to your next concern",
+        "fast, convenient for busy people",
+        "broaden their mind",
+        "dive into the world of a book",
+        "fit comfortably within my budget",
+        "meet like-minded people",
+        "build a strong sense of belonging"
+      ],
+      "extraVocab": [
+        "[+] customer service",
+        "[+] student discounts",
+        "[+] book-sharing club"
+      ]
+    }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "ajc12-writing-task2-3",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 2.3: Should Smoking Be Banned in Public Places?",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Smoking in public places such as parks, restaurants, and bus stops harms non-smokers around them. Some people believe that smoking should be completely banned in all public places.\"\n\nTo what extent do you agree or disagree with this opinion? Write an essay to an educated reader supporting your arguments with specific reasons and examples.",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-writing-task2-3",
+    "skill": "writing",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Chiều)",
+    "title": "Task 2.3: Should Smoking Be Banned in Public Places?",
+    "content": "Read the following statement:\n\n\"Smoking in public places such as parks, restaurants, and bus stops harms non-smokers around them. Some people believe that smoking should be completely banned in all public places.\"\n\nTo what extent do you agree or disagree with this opinion? Write an essay to an educated reader supporting your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Agree or Disagree",
+      "reusedSource": "Dạng 2 (Agree or Disagree) + Ruột ĐOẠN 1 & ĐOẠN 2 + Trục 1 (Physical health) + Khung B (Practical Solution) + Cụm đa năng (#19)",
+      "intro": {
+        "debai": "banning smoking in public places",
+        "ld1": "it protects non-smokers' physical health from harmful secondhand smoke",
+        "ld2": "creating a cleaner, safer, and more respectful environment for the community"
+      },
+      "body1": {
+        "focus": "Luận điểm 1 (Agree): Bảo vệ sức khỏe cộng đồng, đặc biệt là trẻ em và người lớn tuổi khỏi khói thuốc thụ động",
+        "frame": "Mở: First and foremost, people should recognize that banning public smoking protects everyone's physical health | Ruột ĐOẠN 1 | Chốt: Clearly, protecting community health brings undeniable value in modern life.",
+        "point": "A very important point to consider is that cigarette smoke contains toxic chemicals that damage the lungs and heart, even for people who do not smoke. This means that banning smoking in parks, schools, and restaurants protects children, pregnant women, and older citizens from breathing dirty air. Another point I would like to make is that public smoke-free rules raise public awareness of a healthy lifestyle and common diseases. This is because of the fact that seeing clear no-smoking signs encourages smokers to cut down on cigarettes and care more about people around them.",
+        "example": "For instance, in many big cities today, families often avoid outdoor cafes or crowded bus stops where people smoke freely. As a result, young children cough easily and feel uncomfortable in shared public areas."
+      },
+      "body2": {
+        "focus": "Luận điểm 2 (Agree + Giải pháp thực tế): Giữ gìn không gian chung sạch sẽ, an toàn + chính quyền áp dụng quy định công bằng",
+        "frame": "Mở: Secondly, there are further arguments in support of the idea that a public smoking ban creates a cleaner, safer community | Ruột ĐOẠN 2 | Chốt: It is clear that keeping public spaces smoke-free plays an important role.",
+        "point": "In fact, public smoking often causes unpleasant smells, cigarette litter on streets, and even fire risks in dry weather. This happens because when smokers throw burning cigarette ends on sidewalks or in parks, it easily leads to dirty surroundings and air pollution. In addition, local authorities and communities should improve public facilities, run clear awareness campaigns, and apply fair rules—such as setting separate outdoor smoking areas far from crowds—so everyone respects shared spaces.",
+        "example": "For example, many residents and office workers feel much happier at modern shopping centers or airports where smoking is strictly kept out of main areas and only allowed in closed smoking rooms. If this issue is ignored, shared spaces will stay polluted and uncomfortable for most citizens."
+      },
+      "conclusion": "In conclusion, I strongly agree that smoking should be banned in public places, mainly because it protects people's physical health and supports a cleaner, safer community. Therefore, both citizens and local authorities need to respect public rules and work together for a healthier environment.",
+      "reusedVocab": [
+        "physical health",
+        "raise public awareness of healthy lifestyle and diseases",
+        "a cleaner, safer community",
+        "respecting public rules and keeping shared spaces clean",
+        "local authorities and communities",
+        "improve public facilities, run clear awareness campaigns, and apply fair rules"
+      ],
+      "extraVocab": [
+        "[+] secondhand smoke",
+        "[+] cigarette litter",
+        "[+] smoke-free rules"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "ajc12-writing-task1-3",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Task 1.3: Informal Email Advising a Close Friend About Buying a House",
+    "Nội dung chi tiết": "Your close friend, Lan, is planning to buy her first house and wrote you an email asking for your advice. Read part of her email:\n\n\"I'm finally saving enough money to buy my first house! Since you already know a lot about housing here, what key factors should I consider before buying a house? What kind of neighborhood or location should I choose? Also, could you share some places or contacts where I can look for reliable houses?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-writing-task1-3",
+    "skill": "writing",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế AJC 12/2026 (Ca 4)",
+    "title": "Task 1.3: Informal Email Advising a Close Friend About Buying a House",
+    "content": "Your close friend, Lan, is planning to buy her first house and wrote you an email asking for your advice. Read part of her email:\n\n\"I'm finally saving enough money to buy my first house! Since you already know a lot about housing here, what key factors should I consider before buying a house? What kind of neighborhood or location should I choose? Also, could you share some places or contacts where I can look for reliable houses?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Advise Friend on Buying a House (Key Factors + Best Location/Area + Useful Contacts/Places to Look)",
+      "opening": {
+        "template": "Informal",
+        "fill": "buying your first house and sharing some practical tips with you"
+      },
+      "body": [
+        {
+          "requirement": "Explain what key factors to consider when buying a house",
+          "frame": "A. Câu dẫn cảm xúc + G. Suggestion",
+          "answer": "I'm happy to hear that you are ready to buy your own house! There are two key things I believe you should check first: your total budget and the legal papers plus building quality of the house.",
+          "reason": "Choosing a home that fits comfortably within your budget helps avoid constant financial worry, and checking legal documents lets you stay on the safe side and avoid unnecessary trouble later.",
+          "example": "Make sure to visit the house during the day and after rain to check for natural light, water pipes, and any wall cracks."
+        },
+        {
+          "requirement": "Advise on what kind of location or area to choose",
+          "frame": "H. Provide Opinion + Trục 4 (Peace & Privacy) + KHEN-3",
+          "answer": "From my point of view, you should choose a quiet, safe neighborhood that is close to your workplace, supermarkets, and public bus stops.",
+          "reason": "Living near work saves daily travel time so you can reach a healthy balance between work and family time, while a peaceful street lets you enjoy personal privacy without noisy city traffic.",
+          "example": "A small residential alley about fifteen minutes from the city center is usually much quieter and more affordable than a busy main street."
+        },
+        {
+          "requirement": "Provide information or contacts where she can look for houses",
+          "frame": "D. Provide Information",
+          "answer": "I would like to give you some useful places to search: you can check trusted property websites like Batdongsan.com.vn, walk around your target area to see 'For Sale' signs directly, and talk to a reliable agent.",
+          "reason": "Comparing several sources helps you know the real market price instead of trusting random ads online.",
+          "example": "I also know a very honest real estate agent, Mr. Minh (0912-345-678), who helped my cousin find a great house last year—feel free to call him and mention my name!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "buying your first house"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "fit comfortably within my budget",
+        "stay on the safe side and think things through calmly to avoid unnecessary trouble",
+        "From my point of view",
+        "saves daily travel time",
+        "reach a healthy balance between work and family time",
+        "enjoy total personal privacy",
+        "I would like to give you information on"
+      ],
+      "extraVocab": [
+        "[+] legal papers",
+        "[+] real estate agent",
+        "[+] residential alley"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "ajc12-writing-task2-4",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Task 2.4: Advantages and Disadvantages of Using Motorbikes in the City",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In many Asian cities, motorbikes remain the most popular means of daily transport despite the rapid growth of cars and public buses.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of using motorbikes in the city. Support your arguments with specific reasons and examples.",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-writing-task2-4",
+    "skill": "writing",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế AJC 12/2026 (Ca 4)",
+    "title": "Task 2.4: Advantages and Disadvantages of Using Motorbikes in the City",
+    "content": "Read the following statement:\n\n\"In many Asian cities, motorbikes remain the most popular means of daily transport despite the rapid growth of cars and public buses.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of using motorbikes in the city. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Ruột ĐOẠN 1 & ĐOẠN 2 + Bộ đề 3 (Transport) + CHÊ-6 + Khung A/B (Giao thông đô thị)",
+      "intro": {
+        "debai": "using motorbikes in the city",
+        "ld1": "travel quickly, flexibly, and cheaply through narrow urban streets",
+        "ld2": "traffic congestion, air pollution, and road safety risks"
+      },
+      "body1": {
+        "focus": "Ưu điểm: Nhanh chóng, linh hoạt trong hẻm nhỏ, tiết kiệm tiền xăng & phí gửi xe so với ô tô",
+        "frame": "Mở: On the one hand, using motorbikes in the city brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these practical benefits make motorbikes appealing to many city residents.",
+        "point": "A very important point to consider is that motorbikes are cheap, fast, and convenient for busy people in modern-day society. This means that commuters can easily move through narrow alleys, find parking spaces quickly, and save time, money, and effort compared to driving expensive cars. Another positive aspect is that riding a motorbike gives workers and students full flexibility over their own routes and daily schedules. This is because of the fact that riders do not have to wait at bus stops or walk far when public transport does not reach small neighborhoods.",
+        "example": "For instance, my brother was often late for work when he depended only on crowded city buses. Therefore, he decided to buy a small scooter for his daily commute. As a result, he finally arrived at his office on time every morning and saved money on taxi fares. If he had not switched to a motorbike, he would not have been able to reach a better balance between work and rest."
+      },
+      "body2": {
+        "focus": "Nhược điểm: Kẹt xe, khí thải gây ô nhiễm không khí, nguy hiểm khi trời mưa & thời tiết nóng ẩm",
+        "frame": "Mở: On the other hand, the disadvantages of using motorbikes in the city are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that traffic jams, pollution, and road accidents can create serious problems if ignored.",
+        "point": "In fact, millions of gasoline motorbikes release harmful exhaust fumes every day, which has a negative impact on air quality and causes serious traffic congestion during rush hour. This happens because when too many motorbikes crowd onto narrow city roads at the same time, it easily leads to long traffic jams and breathing problems for local residents. In addition, riding a motorbike in bad weather is uncomfortable and dangerous, especially when it rains heavily or when Vietnam's weather is boiling-hot and humid.",
+        "example": "For example, many city workers often face slippery roads, heavy dust, and sudden accidents on rainy evenings. If this issue is ignored, urban air pollution and traffic safety will continue to worsen."
+      },
+      "conclusion": "In conclusion, using motorbikes in the city brings both pros and cons. While people can benefit from low costs and flexible daily travel, they also need to handle air pollution and road safety risks. Therefore, both citizens and local authorities should work together by obeying traffic rules, switching to electric motorbikes, and upgrading clean public buses.",
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "save time, money, and effort",
+        "cheap and convenient, flexible, fast, popular in Vietnam",
+        "harmful exhaust fumes",
+        "traffic congestion",
+        "boiling-hot and humid",
+        "electric",
+        "respecting public rules"
+      ],
+      "extraVocab": [
+        "[+] narrow alleys",
+        "[+] rush hour",
+        "[+] slippery roads"
+      ]
+    }
+  },
+  {
+    "STT": "8",
+    "Mã câu hỏi": "ajc12-writing-task1-4",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Task 1.4: Formal Letter Replying to a Job Interview Invitation",
+    "Nội dung chi tiết": "You have received an email from a company inviting you to an interview for an assistant position. Read part of the email:\n\n\"Thank you for applying for the Assistant position at our company. We would like to invite you for an interview next Tuesday at 9:00 a.m. at our main office. Please reply to confirm whether you can attend the interview. In addition, could you let us know your expected salary and when you would be able to start working if you are hired?\"\n\nWrite a formal letter/email responding to the company.",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-writing-task1-4",
+    "skill": "writing",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Ca 5)",
+    "title": "Task 1.4: Formal Letter Replying to a Job Interview Invitation",
+    "content": "You have received an email from a company inviting you to an interview for an assistant position. Read part of the email:\n\n\"Thank you for applying for the Assistant position at our company. We would like to invite you for an interview next Tuesday at 9:00 a.m. at our main office. Please reply to confirm whether you can attend the interview. In addition, could you let us know your expected salary and when you would be able to start working if you are hired?\"\n\nWrite a formal letter/email responding to the company.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Formal",
+      "purpose": "Confirm Interview Attendance + State Expected Salary + State Earliest Start Date",
+      "opening": {
+        "template": "Formal",
+        "fill": "reply to your interview invitation for the assistant position and provide the requested information"
+      },
+      "body": [
+        {
+          "requirement": "Confirm whether you can attend the interview",
+          "frame": "A. Câu dẫn cảm xúc + I. [Formal] Thư Trả lời Thông tin",
+          "answer": "I'm happy to hear that my application was shortlisted. First of all, I would like to inform you that I can definitely attend the interview next Tuesday at 9:00 a.m. at your main office.",
+          "reason": "This position plays an essential role in my career plan, and I am eager to make a contribution to your team.",
+          "example": "I will arrive fifteen minutes early with my printed CV and relevant certificates to stay on the safe side."
+        },
+        {
+          "requirement": "State your expected salary",
+          "frame": "I. [Formal] Thư Trả lời Thông tin",
+          "answer": "Regarding my expected salary, I would like to suggest a monthly income of around 10 to 12 million VND.",
+          "reason": "This range fits comfortably within my living expenses and reflects my English communication and office computer skills, though I am open to discussing it based on company policy.",
+          "example": "I also value training opportunities and a supportive working environment where I can learn practical skills."
+        },
+        {
+          "requirement": "State when you can start working if hired",
+          "frame": "I. [Formal] Thư Trả lời Thông tin + D. Provide Information",
+          "answer": "As to your next concern, please be advised that I can start working immediately—or within one week after receiving the official offer.",
+          "reason": "I have recently completed my final university courses, so I have a flexible schedule and can quickly adjust and adapt to the new working environment.",
+          "example": "I am ready to work full-time from Monday to Friday and begin onboarding right away."
+        }
+      ],
+      "closing": {
+        "template": "Formal",
+        "topic": "my interview and application"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "First of all, I would like to inform you that",
+        "Regarding",
+        "As to your next concern",
+        "Please be advised that",
+        "plays an essential role in",
+        "make a contribution to",
+        "stay on the safe side",
+        "adjust and adapt to the social environment"
+      ],
+      "extraVocab": [
+        "[+] expected salary",
+        "[+] printed CV",
+        "[+] official offer"
+      ]
+    }
+  },
+  {
+    "STT": "9",
+    "Mã câu hỏi": "ajc12-writing-task2-5",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Task 2.5: Should Smartphones Be Allowed in Schools?",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Some people think that students should be allowed to bring and use smartphones at school for learning and safety purposes, while others believe smartphones should be banned in schools because they cause distraction.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion on whether smartphones should be allowed in schools. Support your arguments with specific reasons and examples.",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-writing-task2-5",
+    "skill": "writing",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Ca 5)",
+    "title": "Task 2.5: Should Smartphones Be Allowed in Schools?",
+    "content": "Read the following statement:\n\n\"Some people think that students should be allowed to bring and use smartphones at school for learning and safety purposes, while others believe smartphones should be banned in schools because they cause distraction.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion on whether smartphones should be allowed in schools. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Discuss both views",
+      "reusedSource": "Dạng 1 (Discuss both views) + Ruột ĐOẠN 1 & ĐOẠN 2 + Mini-essay #2 & #5 + Khung A (Balance - schools and families)",
+      "intro": {
+        "debai": "whether smartphones should be allowed in schools",
+        "ld1": "quick learning support and emergency contact with parents",
+        "ld2": "protecting classroom focus and reducing unhealthy screen habits"
+      },
+      "body1": {
+        "focus": "Quan điểm 1 (Cho phép dùng điện thoại): Tra cứu tài liệu/từ điển nhanh + liên lạc khẩn cấp với phụ huynh",
+        "frame": "Mở: First and foremost, people should recognize why some support allowing smartphones in schools | Ruột ĐOẠN 1 | Chốt: Clearly, this perspective has reasonable points for modern learning and student safety.",
+        "point": "A very important point to consider is that smartphones are fast, convenient tools that help students make the most of new technology to improve productivity. This means that learners can quickly look up new English words, scan QR codes for online exercises, and broaden their mind during group discussions. Another point I would like to make is that carrying a phone helps parents and children stay in touch easily after school. This is because of the fact that families feel much safer when students can call home immediately during heavy rain, traffic jams, or unexpected schedule changes.",
+        "example": "For instance, my brother was stuck at school during a sudden storm last semester. Therefore, he decided to call our parents right away using his phone. As a result, he finally got home safely without making our family worry. If he had not brought his phone that day, he would not have been able to contact us quickly."
+      },
+      "body2": {
+        "focus": "Quan điểm 2 (Cấm/hạn chế chặt trong giờ học — Quan điểm ủng hộ): Mất tập trung, nghiện mạng xã hội, giảm tương tác trực tiếp",
+        "frame": "Mở: On the other hand, there are stronger arguments in support of banning smartphones during school lessons | Ruột ĐOẠN 2 | Chốt: It is clear that keeping phones out of class is a more practical choice for student learning.",
+        "point": "In fact, most young students lack proper guidance and self-control, so having a smartphone on the desk easily makes them lose concentration. This happens because when students secretly check TikTok, play mobile games, or message friends under the table, it easily leads to poor grades and bad habits. In addition, spending break time staring at screens reduces face-to-face interaction and stops students from talking or playing sports with their classmates.",
+        "example": "For example, I was once very distracted during a history class because my phone kept ringing with group chat messages. For this reason, I got to realize how hard it is to focus with a phone nearby. If I had not turned it off and put it in my bag, I would not have been able to understand the lesson."
+      },
+      "conclusion": "In conclusion, although both views have reasonable points, I prefer restricting smartphones during class while allowing students to keep them turned off in their bags for emergencies. Therefore, both schools and families should work together to set clear rules and guide students to use technology responsibly.",
+      "reusedVocab": [
+        "fast, convenient for busy people",
+        "make the most of new technology to improve productivity",
+        "broaden their mind",
+        "lack proper guidance and self-control",
+        "lose concentration",
+        "reduce face-to-face interaction",
+        "schools and families"
+      ],
+      "extraVocab": [
+        "[+] emergency contact",
+        "[+] group chat messages",
+        "[+] poor grades"
+      ]
+    }
+  }
+]

@@ -1,0 +1,208 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "ulis12-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế ULIS 12/12/2026",
+    "Tiêu đề đề bài": "Topic 1: Using Emails",
+    "Nội dung chi tiết": "1. Do you often use email? What do you use it for?\n2. Do you prefer sending emails or text messages? Why?\n3. What do you think about spam emails?",
+    "Mã trường": "ULIS",
+    "Đợt thi": "12/2026",
+    "id": "ulis12-speaking-part1-1",
+    "skill": "speaking",
+    "school": "ULIS",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế ULIS 12/12/2026",
+    "title": "Topic 1: Using Emails",
+    "content": "1. Do you often use email? What do you use it for?\n2. Do you prefer sending emails or text messages? Why?\n3. What do you think about spam emails?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Using Emails",
+      "reusedSource": "Cụm đa năng (#8, #18) + Luận điểm #11 (An ninh mạng)",
+      "questions": [
+        {
+          "q": "Do you often use email? What do you use it for?",
+          "pillar": "Knowledge",
+          "answer": "Yes, I check and send emails every day for my university studies and part-time work.",
+          "reason": "Email is fast and convenient for busy people to submit assignments, contact teachers politely, and keep important files organized.",
+          "example": "Every morning, I check my Gmail on my laptop for class notices from my lecturers."
+        },
+        {
+          "q": "Do you prefer sending emails or text messages? Why?",
+          "pillar": "Peace & Privacy",
+          "answer": "It depends on the situation: I use text messages for friends and emails for formal work.",
+          "reason": "Texting is quick for casual chats, whereas emails look professional, allow long documents, and help us explain things clearly without misunderstanding.",
+          "example": "I chat on Zalo with my classmates, but I always write formal emails when applying for internships."
+        },
+        {
+          "q": "What do you think about spam emails?",
+          "pillar": "Peace & Privacy",
+          "answer": "Honestly, spam emails are annoying and can even be dangerous.",
+          "reason": "Too many junk ads waste our time, and clicking strange links in fake emails allows cyber criminals to steal personal data or bank accounts.",
+          "example": "I always delete unknown prize emails immediately to stay on the safe side."
+        }
+      ],
+      "reusedVocab": [
+        "fast, convenient for busy people",
+        "clicking strange links allows cyber criminals to steal bank accounts",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] class notices",
+        "[+] junk ads",
+        "[+] spam emails"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "ulis12-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế ULIS 12/12/2026",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Choosing a Location for a Company Trip",
+    "Nội dung chi tiết": "Situation: Your company is planning a weekend outing for all employees to relax and bond. There are three location options:\n- A riverbank area (khu vực bờ sông)\n- A theme park (công viên giải trí)\n- A rural countryside area (vùng nông thôn yên bình)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "ULIS",
+    "Đợt thi": "12/2026",
+    "id": "ulis12-speaking-part2-1",
+    "skill": "speaking",
+    "school": "ULIS",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế ULIS 12/12/2026",
+    "title": "Part 2 - Situation 1: Choosing a Location for a Company Trip",
+    "content": "Situation: Your company is planning a weekend outing for all employees to relax and bond. There are three location options:\n- A riverbank area (khu vực bờ sông)\n- A theme park (công viên giải trí)\n- A rural countryside area (vùng nông thôn yên bình)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My company is planning a weekend trip for employees and must choose between a riverbank, a theme park, or a rural area.",
+      "chosen": {
+        "option": "A rural countryside area",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable because a peaceful rural homestay makes it easy for everyone to meet up, sit down together, share fresh local food, and chat comfortably without complicated preparation.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "Visiting a quiet countryside area is advantageous to employees' mental health and strengthens team relationships.",
+          "reason": "Office workers spend all week in noisy, crowded cities facing tight deadlines, so fresh air, green fields, and peaceful scenery help everyone recharge their batteries and enjoy face-to-face interaction.",
+          "example": "Last year, my brother's company spent two days at a green farm stay outside Hanoi cooking together and playing team games, and everyone returned to work feeling energetic."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to help all colleagues forget about work pressure, refresh their minds, and take meaningful photos together."
+      },
+      "rejected": [
+        {
+          "option": "A riverbank area",
+          "cheCode": "CHÊ-6",
+          "reason": "Staying outdoors right beside a river can be inconvenient and risky if it rains heavily, gets too muddy, or becomes unsafe near deep water for staff with young children."
+        },
+        {
+          "option": "A theme park",
+          "cheCode": "DEFAULT",
+          "reason": "Theme parks have expensive tickets, loud crowds, and thrilling rides that older employees may not enjoy, making it hard for the whole team to sit and talk comfortably."
+        }
+      ],
+      "reusedVocab": [
+        "share good food, and chat comfortably",
+        "recharge my batteries",
+        "face-to-face interaction",
+        "meet tight deadlines",
+        "forget about work pressure, refresh our minds, and take meaningful photos together"
+      ],
+      "extraVocab": [
+        "[+] farm stay",
+        "[+] green fields",
+        "[+] thrilling rides"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "ulis12-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế ULIS 12/12/2026",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Benefits of Training Workshops",
+    "Nội dung chi tiết": "Topic: Benefits of training workshops for students and workers\nSuggestions:\n- Learning practical skills (học kỹ năng thực tế)\n- Meeting experts and networking (gặp chuyên gia và mở rộng quan hệ)\n- Boosting confidence and work productivity (tăng sự tự tin và hiệu suất)\n- [Your own ideas]\n\nFollow-up questions:\n1. What makes a training workshop successful and interesting?\n2. Do you prefer online workshops or in-person workshops? Why?\n3. How can schools and companies encourage more people to join workshops?",
+    "Mã trường": "ULIS",
+    "Đợt thi": "12/2026",
+    "id": "ulis12-speaking-part3-1",
+    "skill": "speaking",
+    "school": "ULIS",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế ULIS 12/12/2026",
+    "title": "Part 3 - Topic 1: Benefits of Training Workshops",
+    "content": "Topic: Benefits of training workshops for students and workers\nSuggestions:\n- Learning practical skills (học kỹ năng thực tế)\n- Meeting experts and networking (gặp chuyên gia và mở rộng quan hệ)\n- Boosting confidence and work productivity (tăng sự tự tin và hiệu suất)\n- [Your own ideas]\n\nFollow-up questions:\n1. What makes a training workshop successful and interesting?\n2. Do you prefer online workshops or in-person workshops? Why?\n3. How can schools and companies encourage more people to join workshops?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "education",
+      "coreTopic": "the benefits of training workshops",
+      "mindmapPoints": [
+        {
+          "cue": "Learning practical skills",
+          "wordForm": "V",
+          "sentence": "Training workshops help participants learn practical skills quickly.",
+          "expand": "because unlike boring theory lectures, workshops offer hands-on activities and real-life exercises with instant feedback",
+          "impact": "good for closing the gap between school theory and real jobs"
+        },
+        {
+          "cue": "Meeting experts and networking",
+          "wordForm": "V",
+          "sentence": "Workshops let people meet experienced speakers and like-minded peers.",
+          "expand": "For example, participants can ask guest speakers direct questions, exchange contacts, and enrich their social network",
+          "impact": "beneficial to future career opportunities"
+        },
+        {
+          "cue": "Boosting confidence and work productivity",
+          "wordForm": "V",
+          "sentence": "Joining workshops builds confidence and improves work productivity.",
+          "expand": "This is because learning modern tools and new methods helps workers solve daily problems faster and keep pace with modern changes",
+          "impact": "positive effects on personal growth and company results"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What makes a training workshop successful and interesting?",
+          "formula": "what",
+          "answer": "There are some key factors, such as a knowledgeable speaker, hands-on activities, and a clear topic.",
+          "reason": "If a speaker only reads long slides, attendees quickly lose concentration, whereas interactive group tasks keep everyone active and excited.",
+          "example": "The best workshop I attended gave us 30 minutes to practice designing a CV and get direct tips."
+        },
+        {
+          "q": "Do you prefer online workshops or in-person workshops? Why?",
+          "formula": "do you think",
+          "answer": "I prefer in-person workshops because of better focus and face-to-face interaction.",
+          "reason": "Although online workshops are fast and convenient for busy people, sitting in a real room helps me ask questions easily and meet new friends.",
+          "example": "Last month, I met two helpful seniors during a weekend communication workshop at my university."
+        },
+        {
+          "q": "How can schools and companies encourage more people to join workshops?",
+          "formula": "should/how",
+          "answer": "I think both individuals and schools or companies have a role to play.",
+          "reason": "On a personal level, students and workers should manage their schedule and stay eager to learn new skills. At the same time, schools and companies can support them by offering free tickets, inviting practical guest speakers, and choosing convenient weekend times.",
+          "example": "Providing small certificates or free snacks at university workshops always attracts many students."
+        }
+      ],
+      "reusedVocab": [
+        "receive instant feedback",
+        "meet like-minded people",
+        "enrich my social life",
+        "keep pace with the fast-paced development of modern science",
+        "lose concentration",
+        "face-to-face interaction",
+        "schools and families"
+      ],
+      "extraVocab": [
+        "[+] hands-on activities",
+        "[+] guest speakers",
+        "[+] exchange contacts"
+      ]
+    }
+  }
+]
+

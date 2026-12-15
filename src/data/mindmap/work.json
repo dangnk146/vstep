@@ -2,11 +2,11 @@
   "id": "work",
   "title": "Work, Career, Job Hugging & Skills",
   "vietnameseTitle": "Công việc, Sự nghiệp, Bám việc & Kỹ năng",
-  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP Speaking & Writing (10 chủ đề cốt lõi, 69 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
+  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP Speaking & Writing (10 chủ đề cốt lõi, 72 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
   "icon": "Briefcase",
   "centerNode": {
     "title": "Work & Career Hub",
-    "subtitle": "69 Từ Vựng B2 Bám Đề – 10 Chủ Đề Cốt Lõi",
+    "subtitle": "72 Từ Vựng B2 Bám Đề – 10 Chủ Đề Cốt Lõi",
     "categoryBadge": "Topic Hub 4 (Cập nhật T11–T12/2026)"
   },
   "leftBranches": [
@@ -553,7 +553,7 @@
       "id": "work-group-leadership-finance",
       "title": "Career Choices, Soft Skills, Leadership & Work-Life Balance (Chọn nghề, Kỹ năng Mềm, Lãnh đạo & Cân bằng)",
       "viTitle": "Lựa chọn Nghề nghiệp, Địa điểm, Kỹ năng Mềm, Lãnh đạo & Cân bằng",
-      "badge": "Nhánh 2 (34 Từ Vựng Gốc + 5 Chủ Đề Cốt Lõi)",
+      "badge": "Nhánh 2 (37 Từ Vựng Gốc + 5 Chủ Đề Cốt Lõi)",
       "tags": [
         "Job Offers",
         "Soft Skills",
@@ -698,6 +698,18 @@
         {
           "word": "banking app",
           "meaning": "ứng dụng ngân hàng trên điện thoại"
+        },
+        {
+          "word": "work handover",
+          "meaning": "bàn giao công việc trước khi nghỉ việc"
+        },
+        {
+          "word": "older leaders",
+          "meaning": "nhà lãnh đạo lớn tuổi giàu kinh nghiệm"
+        },
+        {
+          "word": "job candidate",
+          "meaning": "ứng viên xin việc"
         }
       ],
       "children": [

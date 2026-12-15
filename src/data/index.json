@@ -20,7 +20,8 @@
     "SGU",
     "HNUE",
     "DNC",
-    "TMU"
+    "TMU",
+    "PHENIKAA"
   ],
   "batches": [
     "09/2026",
@@ -30,16 +31,52 @@
   ],
   "speaking": [
     {
+      "school": "ULIS",
+      "batch": "12/2026",
+      "file": "speaking/ULIS_12-2026.json",
+      "count": 3
+    },
+    {
+      "school": "AJC",
+      "batch": "12/2026",
+      "file": "speaking/AJC_12-2026.json",
+      "count": 18
+    },
+    {
+      "school": "CTU",
+      "batch": "12/2026",
+      "file": "speaking/CTU_12-2026.json",
+      "count": 39
+    },
+    {
+      "school": "PHENIKAA",
+      "batch": "12/2026",
+      "file": "speaking/PHENIKAA_12-2026.json",
+      "count": 4
+    },
+    {
+      "school": "UFL",
+      "batch": "12/2026",
+      "file": "speaking/UFL_12-2026.json",
+      "count": 4
+    },
+    {
+      "school": "UFM",
+      "batch": "12/2026",
+      "file": "speaking/UFM_12-2026.json",
+      "count": 26
+    },
+    {
       "school": "VLU",
       "batch": "12/2026",
       "file": "speaking/VLU_12-2026.json",
-      "count": 83
+      "count": 120
     },
     {
       "school": "DTU",
       "batch": "12/2026",
       "file": "speaking/DTU_12-2026.json",
-      "count": 4
+      "count": 7
     },
     {
       "school": "BAV",
@@ -224,16 +261,52 @@
   ],
   "writing": [
     {
+      "school": "ULIS",
+      "batch": "12/2026",
+      "file": "writing/ULIS_12-2026.json",
+      "count": 2
+    },
+    {
+      "school": "AJC",
+      "batch": "12/2026",
+      "file": "writing/AJC_12-2026.json",
+      "count": 9
+    },
+    {
+      "school": "CTU",
+      "batch": "12/2026",
+      "file": "writing/CTU_12-2026.json",
+      "count": 22
+    },
+    {
+      "school": "PHENIKAA",
+      "batch": "12/2026",
+      "file": "writing/PHENIKAA_12-2026.json",
+      "count": 4
+    },
+    {
+      "school": "UFL",
+      "batch": "12/2026",
+      "file": "writing/UFL_12-2026.json",
+      "count": 2
+    },
+    {
+      "school": "UFM",
+      "batch": "12/2026",
+      "file": "writing/UFM_12-2026.json",
+      "count": 16
+    },
+    {
       "school": "VLU",
       "batch": "12/2026",
       "file": "writing/VLU_12-2026.json",
-      "count": 50
+      "count": 75
     },
     {
       "school": "DTU",
       "batch": "12/2026",
       "file": "writing/DTU_12-2026.json",
-      "count": 2
+      "count": 4
     },
     {
       "school": "BAV",

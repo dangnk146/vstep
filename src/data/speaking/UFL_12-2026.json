@@ -1,0 +1,270 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "ufl12-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 1: Habits",
+    "Nội dung chi tiết": "1. Do you have any good daily habits? What are they?\n2. Are there any bad habits you want to change? Why?\n3. Do you think it is easy to build a new healthy habit?",
+    "Mã trường": "UFL",
+    "Đợt thi": "12/2026",
+    "id": "ufl12-speaking-part1-1",
+    "skill": "speaking",
+    "school": "UFL",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
+    "title": "Topic 1: Habits",
+    "content": "1. Do you have any good daily habits? What are they?\n2. Are there any bad habits you want to change? Why?\n3. Do you think it is easy to build a new healthy habit?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Daily Habits",
+      "reusedSource": "Trục Physical health & Mental health + Mẫu A-R-E #3 (Timetable)",
+      "questions": [
+        {
+          "q": "Do you have any good daily habits? What are they?",
+          "pillar": "Physical health",
+          "answer": "Yes, I try to keep two simple habits: waking up early at 6:30 a.m. and jogging for 20 minutes.",
+          "reason": "This routine is beneficial to my physical health because it helps me stay fit, strengthen my immune system, and feel more energetic all day.",
+          "example": "Every morning, I run around a small park near my house before eating a fresh breakfast."
+        },
+        {
+          "q": "Are there any bad habits you want to change? Why?",
+          "pillar": "Mental health",
+          "answer": "Honestly, I want to stop scrolling on my smartphone late at night before sleeping.",
+          "reason": "Too much screen time hurts my eyes, makes me sleep late, and causes me to lose concentration and feel tired the next morning.",
+          "example": "Last week, I stayed up watching short videos until 1 a.m. and almost slept through my morning class."
+        },
+        {
+          "q": "Do you think it is easy to build a new healthy habit?",
+          "pillar": "Mental health",
+          "answer": "No, building a new habit is not easy at first, though it gets smoother with daily practice.",
+          "reason": "Many people lack self-control and give up early, so creating a daily timetable and breaking large goals into small steps helps solve the problem.",
+          "example": "When I started reading English every day, I began with just 10 minutes after dinner."
+        }
+      ],
+      "reusedVocab": [
+        "beneficial to my physical health",
+        "strengthen my immune system",
+        "feel more energetic",
+        "lose concentration",
+        "creating a daily study timetable",
+        "break large tasks into small daily steps"
+      ],
+      "extraVocab": [
+        "[+] morning routine",
+        "[+] short videos",
+        "[+] sleep through"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "ufl12-speaking-part1-2",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 2: Social Media",
+    "Nội dung chi tiết": "1. Which social media platforms do you use most often?\n2. How much time do you spend on social media every day?\n3. What are the benefits and drawbacks of using social media?",
+    "Mã trường": "UFL",
+    "Đợt thi": "12/2026",
+    "id": "ufl12-speaking-part1-2",
+    "skill": "speaking",
+    "school": "UFL",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
+    "title": "Topic 2: Social Media",
+    "content": "1. Which social media platforms do you use most often?\n2. How much time do you spend on social media every day?\n3. What are the benefits and drawbacks of using social media?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Social Media",
+      "reusedSource": "Trục Social & Knowledge + Mini-essay #3 (Peer Pressure) + Luận điểm #11",
+      "questions": [
+        {
+          "q": "Which social media platforms do you use most often?",
+          "pillar": "Social",
+          "answer": "I use Facebook, Zalo, and YouTube most frequently in my daily life.",
+          "reason": "They are fast and convenient for busy people to message friends, follow university announcements, and watch helpful English lessons.",
+          "example": "Every evening, I check my class Zalo group for homework updates and watch short cooking videos on YouTube."
+        },
+        {
+          "q": "How much time do you spend on social media every day?",
+          "pillar": "Mental health",
+          "answer": "I spend about one to two hours a day on social media, mostly in the evening.",
+          "reason": "Limiting daily screen time helps me unwind after studying without wasting time or harming my study schedule.",
+          "example": "I usually put my phone on silent mode while doing homework and check messages only during short breaks."
+        },
+        {
+          "q": "What are the benefits and drawbacks of using social media?",
+          "pillar": "Knowledge",
+          "answer": "Social media helps us stay connected and broaden our mind, but using it too much brings serious risks.",
+          "reason": "On one hand, it lets us learn new skills and chat with friends far away. On the other hand, seeing friends post luxury photos creates peer pressure, and clicking strange links risks losing personal information.",
+          "example": "My friend almost lost her Facebook account last month after clicking a fake prize link."
+        }
+      ],
+      "reusedVocab": [
+        "fast, convenient for busy people",
+        "limiting daily screen time",
+        "broaden their mind",
+        "creates terrible peer pressure",
+        "click strange links"
+      ],
+      "extraVocab": [
+        "[+] class updates",
+        "[+] silent mode",
+        "[+] fake link"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "ufl12-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Choosing a Company to Work For",
+    "Nội dung chi tiết": "Situation: You have just graduated from university and are deciding which type of company to apply to. There are three options:\n- A foreign company (công ty nước ngoài)\n- A family-run company (công ty gia đình)\n- A long-established local company (công ty lâu năm)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "UFL",
+    "Đợt thi": "12/2026",
+    "id": "ufl12-speaking-part2-1",
+    "skill": "speaking",
+    "school": "UFL",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
+    "title": "Part 2 - Situation 1: Choosing a Company to Work For",
+    "content": "Situation: You have just graduated from university and are deciding which type of company to apply to. There are three options:\n- A foreign company (công ty nước ngoài)\n- A family-run company (công ty gia đình)\n- A long-established local company (công ty lâu năm)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I have just graduated and need to choose which company to work for among three options: a foreign company, a family company, or a long-established company.",
+      "chosen": {
+        "option": "A foreign company",
+        "khen1Code": "KHEN-3",
+        "khen1Text": "In the first place, it is convenient and suitable because working in an international company offers clear rules, fair pay, and modern working tools that help young workers grow fast.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Joining a foreign company helps me broaden my horizons, use English every day, and improve my living standard.",
+          "reason": "International firms provide professional training programs and fair promotion opportunities, so I can learn practical skills, make the most of modern technology, and open better career paths with higher income.",
+          "example": "My older cousin joined a foreign software company right after graduation, and after one year of training, her English fluency and monthly salary improved greatly."
+        },
+        "khen3Code": "KHEN-3",
+        "khen3Text": "Finally, it is a dynamic and professional environment to gain real working experience, build confidence, and get ready for a stable career."
+      },
+      "rejected": [
+        {
+          "option": "A family-run company",
+          "cheCode": "CUSTOM",
+          "reason": "Working in a family business often lacks clear promotion rules; important positions usually go to relatives, and personal relationships can mix awkwardly with daily work."
+        },
+        {
+          "option": "A long-established local company",
+          "cheCode": "DEFAULT",
+          "reason": "Older traditional companies sometimes change slowly, rely on old paperwork, and offer fewer chances for young graduates to practice foreign languages or modern skills."
+        }
+      ],
+      "reusedVocab": [
+        "broaden my horizons",
+        "improve people's living standard",
+        "opens better job opportunities with higher income",
+        "make the most of new technology to improve productivity",
+        "gain real working experience, build confidence, and get ready for a stable career"
+      ],
+      "extraVocab": [
+        "[+] international firm",
+        "[+] promotion rules",
+        "[+] old paperwork"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "ufl12-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Causes and Effects of Traffic Jams",
+    "Nội dung chi tiết": "Topic: Traffic jams in big cities\nSuggestions:\n- Too many private vehicles (quá nhiều phương tiện cá nhân)\n- Poor road infrastructure and narrow streets (hạ tầng đường sá kém)\n- Wasting time and causing air pollution (lãng phí thời gian và gây ô nhiễm không khí)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the main causes of traffic jams in your city?\n2. Do you think using public transport can solve traffic congestion? Why?\n3. What should the government and citizens do to reduce traffic jams?",
+    "Mã trường": "UFL",
+    "Đợt thi": "12/2026",
+    "id": "ufl12-speaking-part3-1",
+    "skill": "speaking",
+    "school": "UFL",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
+    "title": "Part 3 - Topic 1: Causes and Effects of Traffic Jams",
+    "content": "Topic: Traffic jams in big cities\nSuggestions:\n- Too many private vehicles (quá nhiều phương tiện cá nhân)\n- Poor road infrastructure and narrow streets (hạ tầng đường sá kém)\n- Wasting time and causing air pollution (lãng phí thời gian và gây ô nhiễm không khí)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the main causes of traffic jams in your city?\n2. Do you think using public transport can solve traffic congestion? Why?\n3. What should the government and citizens do to reduce traffic jams?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "transport",
+      "coreTopic": "traffic jams in big cities",
+      "mindmapPoints": [
+        {
+          "cue": "Too many private vehicles",
+          "wordForm": "Adj+N",
+          "sentence": "The huge number of private motorbikes and cars causes serious traffic jams.",
+          "expand": "because during rush hours, millions of commuters drive to work and school at the same time on crowded streets",
+          "impact": "negative effects on daily travel speed"
+        },
+        {
+          "cue": "Poor road infrastructure and narrow streets",
+          "wordForm": "Adj+N",
+          "sentence": "Old, narrow roads and unfinished construction sites make traffic move slowly.",
+          "expand": "For example, when heavy rain floods narrow streets or road repairs take months, cars and motorbikes get stuck for hours",
+          "impact": "harmful to commuters' safety and comfort"
+        },
+        {
+          "cue": "Wasting time and causing air pollution",
+          "wordForm": "V",
+          "sentence": "Traffic congestion wastes time and releases harmful exhaust fumes.",
+          "expand": "This is because sitting on congested roads leaves workers tired and causes air pollution that hurts lungs and health",
+          "impact": "negative effects on physical health and work productivity"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are the main causes of traffic jams in your city?",
+          "formula": "what",
+          "answer": "There are some main causes, such as too many private vehicles, narrow roads, and people breaking traffic rules.",
+          "reason": "In big cities, public buses are not always convenient, so almost every adult rides a motorbike or drives a car, and some people even drive on sidewalks or ignore red lights.",
+          "example": "Every morning at 7:30 a.m., the main road near my university is completely packed with students and office workers."
+        },
+        {
+          "q": "Do you think using public transport can solve traffic congestion? Why?",
+          "formula": "do you think",
+          "answer": "Yes, I think public transport helps reduce traffic congestion and carbon emissions greatly.",
+          "reason": "Modern bus networks and metro lines encourage people to leave their private cars at home, which saves fuel, reduces road crowds, and lets commuters relax or read on the bus.",
+          "example": "When many students take the metro or electric bus to school, main streets become much cleaner and clearer."
+        },
+        {
+          "q": "What should the government and citizens do to reduce traffic jams?",
+          "formula": "should/how",
+          "answer": "I think citizens and local authorities need to work together.",
+          "reason": "People should start with simple daily habits like obeying traffic lights, carpooling, or using public buses, while the government should upgrade roads, expand metro systems, and apply fair traffic rules.",
+          "example": "Sharing a ride with classmates or riding a bicycle for short trips can reduce street crowding every day."
+        }
+      ],
+      "reusedVocab": [
+        "harmful exhaust fumes",
+        "air pollution",
+        "reduces traffic congestion and carbon emissions",
+        "bus networks encourage people to leave their cars at home",
+        "citizens and local authorities need to work together",
+        "respecting public rules"
+      ],
+      "extraVocab": [
+        "[+] rush hours",
+        "[+] narrow streets",
+        "[+] carpooling"
+      ]
+    }
+  }
+]
+

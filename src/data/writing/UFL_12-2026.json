@@ -1,0 +1,130 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "ufl12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 1.1: Informal Email Advising a Friend on Safe Weight Loss, Exercise, and Healthy Eating",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend who wants to lose weight safely. Read part of the email:\n\n\"I have gained quite a lot of weight recently and really want to lose weight safely before summer. What kind of exercise should I do? How should I change my daily diet to eat more healthily? Also, do you have any tips to help me stay motivated?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "UFL",
+    "Đợt thi": "12/2026",
+    "id": "ufl12-writing-task1-1",
+    "skill": "writing",
+    "school": "UFL",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
+    "title": "Task 1.1: Informal Email Advising a Friend on Safe Weight Loss, Exercise, and Healthy Eating",
+    "content": "You have received an email from your English-speaking friend who wants to lose weight safely. Read part of the email:\n\n\"I have gained quite a lot of weight recently and really want to lose weight safely before summer. What kind of exercise should I do? How should I change my daily diet to eat more healthily? Also, do you have any tips to help me stay motivated?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Give Advice on Safe Weight Loss + Exercise + Healthy Eating + Motivation",
+      "opening": {
+        "template": "Informal",
+        "fill": "safe and practical ways to lose weight through exercise and healthy eating"
+      },
+      "body": [
+        {
+          "requirement": "Suggest suitable exercise",
+          "frame": "A. Câu dẫn cảm xúc + G. Provide Instruction / Suggestion",
+          "answer": "I'm happy to hear that you want to improve your health! First, why don't you start with light regular exercise such as brisk walking, jogging, or swimming for 30 minutes a day?",
+          "reason": "Regular outdoor exercise helps you keep fit, get into good shape, and strengthen your immune system safely without hurting your joints.",
+          "example": "You can jog in a local park every morning or swim twice a week after work."
+        },
+        {
+          "requirement": "Advise on healthy eating",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "Secondly, I believe you should cut down on fast food, sugary drinks, and fried snacks, and eat more fresh vegetables, fruit, and home-cooked meals.",
+          "reason": "Eating clean food plays an essential role in maintaining health because it provides natural vitamins without excess fat and sugar.",
+          "example": "Try bringing home-cooked rice, steamed chicken, and fresh salad to work instead of ordering burgers."
+        },
+        {
+          "requirement": "Share tips to stay motivated",
+          "frame": "G. Provide Instruction / Suggestion + H. Provide Opinion",
+          "answer": "Finally, to stay motivated, I think you should create a simple weekly timetable and invite a close friend to work out together.",
+          "reason": "Breaking a big weight-loss goal into small weekly steps helps you stay on the safe side, relieve stress, and enjoy the process with a like-minded friend.",
+          "example": "When I exercised with my brother last summer, we encouraged each other every day and never skipped a session."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "losing weight safely"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "keep fit and stay healthy",
+        "get into good shape",
+        "plays an essential role in maintaining our family's health",
+        "provides vitamins & prevents common illnesses",
+        "Creating a daily study timetable",
+        "stay on the safe side",
+        "like-minded people"
+      ],
+      "extraVocab": [
+        "[+] brisk walking",
+        "[+] cut down on",
+        "[+] steamed chicken"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "ufl12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 2.1: Causes and Effects of Water Pollution",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Water pollution has become an alarming environmental problem in many parts of the world, threatening both human health and nature.\"\n\nWrite an essay to an educated reader discussing the main causes of water pollution and its serious effects. Support your arguments with specific reasons and examples.",
+    "Mã trường": "UFL",
+    "Đợt thi": "12/2026",
+    "id": "ufl12-writing-task2-1",
+    "skill": "writing",
+    "school": "UFL",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
+    "title": "Task 2.1: Causes and Effects of Water Pollution",
+    "content": "Read the following statement:\n\n\"Water pollution has become an alarming environmental problem in many parts of the world, threatening both human health and nature.\"\n\nWrite an essay to an educated reader discussing the main causes of water pollution and its serious effects. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Effects",
+      "reusedSource": "Dạng 4 (Causes–Effects) + Bảng ý Môi trường + Khung B (Practical Solution cho câu kết)",
+      "intro": {
+        "debai": "water pollution",
+        "ld1": "untreated factory waste and everyday plastic litter",
+        "ld2": "serious human diseases and damage to aquatic ecosystems"
+      },
+      "body1": {
+        "focus": "Causes: Nước thải nhà máy chưa xử lý + rác thải nhựa, hóa chất sinh hoạt và thiếu ý thức",
+        "frame": "Mở: First and foremost, there are several major causes leading to water pollution | Ruột ĐOẠN 1 (dùng bối cảnh thành phố/sông ngòi) | Chốt: Clearly, these are the key causes of water pollution.",
+        "point": "A very important point to consider is that many factories release untreated dirty wastewater directly into rivers and lakes to save treatment costs. This means that dangerous chemicals quickly spread through local water sources. Another point I would like to make is that weak public awareness and everyday household habits also make the problem worse. This is because of the fact that many citizens throw plastic bags, food waste, and old oil into drains, while farmers overuse chemical fertilizers that wash into streams when it rains.",
+        "example": "For instance, in many big cities and industrial zones today, canals near factories turn black and smelly every dry season. As a result, clean freshwater becomes harder to find."
+      },
+      "body2": {
+        "focus": "Effects: Bệnh tật cho con người (da, tiêu hóa) + hủy hoại sinh vật thủy sinh và kinh tế địa phương",
+        "frame": "Mở: Secondly, there are many serious effects of this issue | Ruột ĐOẠN 2 (bối cảnh vĩ mô) | Chốt: It is clear that these consequences cannot be overlooked.",
+        "point": "In fact, polluted water directly harms human physical health. This happens because when residents drink, cook with, or wash in dirty water, they easily suffer from skin rashes, stomach illnesses, and other serious diseases. In addition, water pollution kills fish and destroys natural river and ocean habitats, which hurts local fishermen's income and food supply.",
+        "example": "For example, many rural communities near polluted rivers often face dead fish floating on the water and rising hospital costs. If this issue is ignored, it will cause severe clean-water shortages for future generations."
+      },
+      "conclusion": "In conclusion, water pollution is closely linked to industrial wastewater and careless plastic dumping, leading to serious health and ecological damage. Therefore, both citizens and local authorities need to take steady, practical actions to reduce water pollution in the long run.",
+      "reusedVocab": [
+        "weak public awareness and the lack of strict rules",
+        "damage the environment",
+        "suffer from health problems",
+        "natural habitats",
+        "raise the public's awareness of conserving water",
+        "local authorities and communities"
+      ],
+      "extraVocab": [
+        "[+] untreated wastewater",
+        "[+] chemical fertilizers",
+        "[+] clean-water shortages"
+      ]
+    }
+  }
+]
+

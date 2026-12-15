@@ -1,0 +1,127 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "ulis12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế ULIS 12/12/2026",
+    "Tiêu đề đề bài": "Task 1.1: Informal Email Recommending an Animal Magazine to a Friend",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend who loves animals and wants to read a good magazine about wildlife. Read part of the email:\n\n\"I am looking for an interesting magazine about animals and wildlife to read in my free time. Could you recommend a good animal magazine? What do you like most about it? Also, where can I buy or read it?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "ULIS",
+    "Đợt thi": "12/2026",
+    "id": "ulis12-writing-task1-1",
+    "skill": "writing",
+    "school": "ULIS",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế ULIS 12/12/2026",
+    "title": "Task 1.1: Informal Email Recommending an Animal Magazine to a Friend",
+    "content": "You have received an email from your English-speaking friend who loves animals and wants to read a good magazine about wildlife. Read part of the email:\n\n\"I am looking for an interesting magazine about animals and wildlife to read in my free time. Could you recommend a good animal magazine? What do you like most about it? Also, where can I buy or read it?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Recommend an Animal Magazine + Favorite Features + Where to Read/Buy",
+      "opening": {
+        "template": "Informal",
+        "fill": "a wonderful animal and wildlife magazine that I think you will love"
+      },
+      "body": [
+        {
+          "requirement": "Recommend a good animal magazine",
+          "frame": "A. Câu dẫn cảm xúc + G. Provide Instruction / Suggestion",
+          "answer": "I'm happy to hear you want to read more about wildlife! I believe you should check out 'National Geographic Kids & Wildlife', which is my favorite monthly animal magazine.",
+          "reason": "It is easy to read, well-written, and plays an essential role in helping readers broaden their mind about rare animals and nature protection.",
+          "example": "Last month's issue had a great story about sea turtles and forest birds in Southeast Asia."
+        },
+        {
+          "requirement": "Explain what you like most about it",
+          "frame": "D. Provide Information + H. Provide Opinion",
+          "answer": "What I love most about this magazine is its clear real-life photos and short, fascinating facts about animal habitats.",
+          "reason": "Reading it lets me unwind after school, improve my English vocabulary, and raise my awareness of environmental protection.",
+          "example": "Even reading just two short articles on Sunday morning feels like visiting a lively natural museum."
+        },
+        {
+          "requirement": "Tell where your friend can buy or read it",
+          "frame": "D. Provide Information + G. Provide Instruction / Suggestion",
+          "answer": "Please be advised that you can easily buy paper copies at big bookstores or read the digital version online for a low monthly fee.",
+          "reason": "Online reading is fast, convenient, and fits comfortably within a student's budget, while printed copies protect your eyes from blue-light strain.",
+          "example": "You can also check your local library, as many libraries keep free monthly copies."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "the animal magazine"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "broaden their mind",
+        "environmental protection",
+        "Please be advised that",
+        "fit comfortably within my budget",
+        "protect our eyes from blue-light strain"
+      ],
+      "extraVocab": [
+        "[+] wildlife magazine",
+        "[+] sea turtles",
+        "[+] monthly fee"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "ulis12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế ULIS 12/12/2026",
+    "Tiêu đề đề bài": "Task 2.1: Posting Personal Life on Social Media — Discuss Both Views",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Some people think sharing personal stories, photos, and opinions on social media is a great way to connect with others, while others believe people should keep their private lives off social media.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "Mã trường": "ULIS",
+    "Đợt thi": "12/2026",
+    "id": "ulis12-writing-task2-1",
+    "skill": "writing",
+    "school": "ULIS",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế ULIS 12/12/2026",
+    "title": "Task 2.1: Posting Personal Life on Social Media — Discuss Both Views",
+    "content": "Read the following statement:\n\n\"Some people think sharing personal stories, photos, and opinions on social media is a great way to connect with others, while others believe people should keep their private lives off social media.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:35:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Discuss both views",
+      "reusedSource": "Dạng 1 (Discuss both views) + Luận điểm #11 (An ninh mạng) + Mini-essay #3 (Peer Pressure)",
+      "intro": {
+        "debai": "posting personal information and photos on social media",
+        "ld1": "staying connected and sharing happy memories",
+        "ld2": "protecting personal privacy and avoiding online risks"
+      },
+      "body1": {
+        "focus": "View 1 (Ủng hộ chia sẻ): Giữ liên lạc bạn bè người thân ở xa + lưu giữ kỷ niệm, tìm bạn cùng sở thích",
+        "frame": "Mở: First and foremost, people should recognize why some support posting on social media | Ruột ĐOẠN 1 | Chốt: Clearly, this perspective has reasonable points.",
+        "point": "A very important point to consider is that sharing daily photos and life updates helps friends and relatives living far away stay close and care about each other. This means that social platforms make communication fast and convenient for busy people in modern society. Another point I would like to make is that posting hobbies or travel photos allows people to meet like-minded friends and save happy memories online. This is because of the fact that positive posts can inspire others and build a supportive online community.",
+        "example": "For instance, my brother moved to another city for university. Therefore, he decided to post short weekend updates on Facebook. As a result, he finally felt less lonely and stayed close to our family."
+      },
+      "body2": {
+        "focus": "View 2 (Ủng hộ giữ riêng tư — Chọn quan điểm này): Tránh lộ dữ liệu cá nhân/lừa đảo + tránh áp lực đồng trang lứa & phán xét",
+        "frame": "Mở: On the other hand, there are stronger arguments in support of keeping private lives off social media | Ruột ĐOẠN 2 | Chốt: It is clear that protecting personal privacy is a more practical choice.",
+        "point": "In fact, sharing private details such as home addresses, phone numbers, or family schedules online creates serious safety dangers. This happens because when users post personal details openly, cyber criminals can steal bank accounts, copy personal identities, or scam their relatives easily. In addition, constantly comparing posts on Facebook or TikTok creates terrible peer pressure and makes young people feel stressed.",
+        "example": "For example, I once knew a friend who posted her flight ticket and daily routine online, and someone used her photos to create a fake account. For this reason, I realized we must stay on the safe side and keep private details offline."
+      },
+      "conclusion": "In conclusion, although both views have reasonable points, I prefer keeping personal life mostly private on social media because it protects online safety and reduces mental pressure. Therefore, users should share carefully using privacy settings while tech platforms keep strengthening account security.",
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "meet like-minded people",
+        "Sharing private details online allows cyber criminals to steal bank accounts and personal identities easily",
+        "creates terrible peer pressure",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] privacy settings",
+        "[+] fake account",
+        "[+] life updates"
+      ]
+    }
+  }
+]
+

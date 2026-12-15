@@ -2,11 +2,11 @@
   "id": "education",
   "title": "Education, Campus & Learning",
   "vietnameseTitle": "Giáo dục, Khuôn viên Trường & Học tập",
-  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP cho Writing Task 2 & Speaking Part 1, 2, 3 (12 chủ đề cốt lõi, 78 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
+  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP cho Writing Task 2 & Speaking Part 1, 2, 3 (12 chủ đề cốt lõi, 82 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
   "icon": "GraduationCap",
   "centerNode": {
     "title": "Education & Learning Hub",
-    "subtitle": "78 Từ Vựng B2 Bám Đề – 12 Chủ Đề Cốt Lõi",
+    "subtitle": "82 Từ Vựng B2 Bám Đề – 12 Chủ Đề Cốt Lõi",
     "categoryBadge": "Topic Hub 1 (Cập nhật T11–T12/2026)"
   },
   "leftBranches": [
@@ -14,7 +14,7 @@
       "id": "edu-group-campus-higher-ed",
       "title": "Higher Ed, Teachers, Science, History & Student Pressure (Đại học, Giáo viên, Khoa học & Áp lực Học đường)",
       "viTitle": "Thành công, Khuôn viên Đại học, Giáo viên, Khoa học - Lịch sử & Áp lực Học sinh",
-      "badge": "Nhánh 1 (49 Từ Vựng Gốc + 8 Chủ Đề Cốt Lõi)",
+      "badge": "Nhánh 1 (53 Từ Vựng Gốc + 8 Chủ Đề Cốt Lõi)",
       "tags": [
         "Higher Ed",
         "Campus Dorm",
@@ -222,6 +222,22 @@
         {
           "word": "stay motivated",
           "meaning": "giữ vững động lực"
+        },
+        {
+          "word": "language textbooks",
+          "meaning": "sách giáo khoa ngoại ngữ"
+        },
+        {
+          "word": "training workshop",
+          "meaning": "hội thảo tập huấn kỹ năng"
+        },
+        {
+          "word": "guest speaker",
+          "meaning": "diễn giả khách mời chia sẻ kinh nghiệm"
+        },
+        {
+          "word": "hands-on activities",
+          "meaning": "hoạt động thực hành trực tiếp"
         }
       ],
       "children": [

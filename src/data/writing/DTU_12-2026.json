@@ -126,5 +126,130 @@
         "[+] interactive quizzes"
       ]
     }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "dtu12-writing-task1-2",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTU 05/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 1.2: Informal Email Sharing About Your Hobby and Giving Tips to Beginners",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend asking about your free-time hobbies. Read part of the email:\n\n\"In my next school project, I am writing about how young people spend their spare time. What is your favorite hobby? How did you start it? Also, what advice would you give to someone who wants to start this hobby?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "DTU",
+    "Đợt thi": "12/2026",
+    "id": "dtu12-writing-task1-2",
+    "skill": "writing",
+    "school": "DTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế DTU 05/12/2026 (Sáng)",
+    "title": "Task 1.2: Informal Email Sharing About Your Hobby and Giving Tips to Beginners",
+    "content": "You have received an email from your English-speaking friend asking about your free-time hobbies. Read part of the email:\n\n\"In my next school project, I am writing about how young people spend their spare time. What is your favorite hobby? How did you start it? Also, what advice would you give to someone who wants to start this hobby?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Provide Info about Favorite Hobby + How It Started + Advice for Beginners",
+      "opening": {
+        "template": "Informal",
+        "fill": "my favorite free-time hobby and some tips for beginners"
+      },
+      "body": [
+        {
+          "requirement": "Say what your favorite hobby is",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear about your project! I would like to let you know that my favorite hobby in my spare time is playing badminton.",
+          "reason": "It is fast, affordable, and beneficial to both my physical health and mental health, helping me relieve stress and reduce fatigue after classes.",
+          "example": "I usually play for an hour with my close friends at a small local court near my house."
+        },
+        {
+          "requirement": "Explain how you started this hobby",
+          "frame": "D. Provide Information",
+          "answer": "I started playing badminton three years ago when my older brother invited me to join his weekend games.",
+          "reason": "At first, I spent too much time on my phone, so my brother wanted me to get outside, stay fit, and meet like-minded people.",
+          "example": "After just two weeks of practicing basic hits in the park, I fell in love with it."
+        },
+        {
+          "requirement": "Give advice to someone who wants to start this hobby",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make for beginners. First, why don't you buy a light, affordable racket that fits comfortably within your budget?",
+          "reason": "Secondly, I believe you should start slowly with a friend or a local club and always warm up carefully to stay on the safe side.",
+          "example": "Playing just 30 minutes twice a week is enough to build energy without feeling too tired."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "my favorite hobby"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to let you know that",
+        "can relieve stress and reduce fatigue",
+        "meet like-minded people",
+        "fit comfortably within my budget",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] local court",
+        "[+] affordable racket",
+        "[+] warm up carefully"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "dtu12-writing-task2-2",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế DTU 05/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 2.2: What Affects People's Job Satisfaction",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Job satisfaction plays an important role in a worker's happiness and career success. However, different people value different things at work.\"\n\nWrite an essay to an educated reader discussing the main factors that affect people's job satisfaction. Support your arguments with specific reasons and examples.",
+    "Mã trường": "DTU",
+    "Đợt thi": "12/2026",
+    "id": "dtu12-writing-task2-2",
+    "skill": "writing",
+    "school": "DTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế DTU 05/12/2026 (Sáng)",
+    "title": "Task 2.2: What Affects People's Job Satisfaction",
+    "content": "Read the following statement:\n\n\"Job satisfaction plays an important role in a worker's happiness and career success. However, different people value different things at work.\"\n\nWrite an essay to an educated reader discussing the main factors that affect people's job satisfaction. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Agree or Disagree",
+      "reusedSource": "Dạng 2 (Khung mở rộng/2 yếu tố) + Mini-essay #4 (Workplace Stress & Burnout) + Khung A (Balance)",
+      "intro": {
+        "debai": "what affects people's job satisfaction",
+        "ld1": "fair income and career growth",
+        "ld2": "a supportive working environment and healthy work-life balance"
+      },
+      "body1": {
+        "focus": "Yếu tố vật chất & phát triển: Lương thưởng xứng đáng + cơ hội học hỏi thăng tiến",
+        "frame": "Mở: First and foremost, people should recognize that fair pay and clear career growth strongly affect job satisfaction | Ruột ĐOẠN 1 | Chốt: Clearly, financial stability brings undeniable motivation at work.",
+        "point": "A very important point to consider is that a good salary helps workers improve their living standard and support their families without daily money worries. This means that when employees feel fairly paid for their effort, they work harder and stay loyal to the company. Another point I would like to make is that clear training and promotion opportunities keep workers excited about their future. This is because of the fact that employees feel unhappy when they do the same boring tasks for years with no chance to learn new skills.",
+        "example": "For instance, my brother used to work at a small office with very low pay and no training. Therefore, he decided to upgrade his English and computer skills and move to a better company. As a result, he finally felt proud and satisfied with his job."
+      },
+      "body2": {
+        "focus": "Yếu tố tinh thần & môi trường: Môi trường thân thiện, sếp thấu hiểu + cân bằng công việc-cuộc sống",
+        "frame": "Mở: Secondly, there are further arguments in support of the idea that a positive workplace and work-life balance matter just as much | Ruột ĐOẠN 2 | Chốt: It is clear that mental comfort plays an important role in long-term happiness.",
+        "point": "In fact, friendly colleagues and understanding managers help employees feel respected and reduce workplace stress. This happens because when bosses give too many tight deadlines and force workers to work overtime every night, workers easily suffer from burnout and want to quit. In addition, flexible working hours allow employees to reach a healthy balance between work and family time.",
+        "example": "For example, I was once very tired during an internship with strict rules and unfriendly staff. For this reason, I realized that a warm team environment can make even hard work enjoyable."
+      },
+      "conclusion": "In conclusion, job satisfaction depends mainly on fair income, career growth, a supportive workplace, and work-life balance. Therefore, both employees and companies should work together to create healthy, rewarding workplaces.",
+      "reusedVocab": [
+        "improve people's living standard",
+        "reach a healthy balance between work and family time",
+        "meet tight deadlines",
+        "work overtime",
+        "companies and employers",
+        "supportive working environment"
+      ],
+      "extraVocab": [
+        "[+] fair pay",
+        "[+] promotion opportunities",
+        "[+] workplace burnout"
+      ]
+    }
   }
 ]

@@ -1,0 +1,1233 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "ajc12-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Topic 1: Mobile Phones",
+    "Nội dung chi tiết": "1. Do you often use a mobile phone? What do you usually use it for?\n2. Do you prefer making phone calls or sending text messages? Why?\n3. Are there any disadvantages of using mobile phones too much?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part1-1",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Ca 1)",
+    "title": "Topic 1: Mobile Phones",
+    "content": "1. Do you often use a mobile phone? What do you usually use it for?\n2. Do you prefer making phone calls or sending text messages? Why?\n3. Are there any disadvantages of using mobile phones too much?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Mobile Phones",
+      "reusedSource": "Trục Mental health & Peace & Privacy + Cụm đa năng (#8, #9, #18)",
+      "questions": [
+        {
+          "q": "1. Do you often use a mobile phone? What do you usually use it for?",
+          "pillar": "Mental health",
+          "answer": "Of course, I use my mobile phone every day for studying, checking messages, and relaxing in my free time.",
+          "reason": "A smartphone is fast and convenient for busy people in modern-day society, helping me make the most of new technology to look up lessons and relieve stress after class.",
+          "example": "Every evening after finishing my homework, I spend about thirty minutes chatting with my close friends and listening to music on Spotify."
+        },
+        {
+          "q": "2. Do you prefer making phone calls or sending text messages? Why?",
+          "pillar": "Peace & Privacy",
+          "answer": "Personally, I prefer sending text messages rather than making phone calls, except in urgent situations.",
+          "reason": "Texting protects my personal privacy, keeps quiet places peaceful, and lets me think things through calmly before giving a clear reply.",
+          "example": "Whenever I am studying at the university library or sitting on a crowded bus, I always send short text messages instead of calling out loud."
+        },
+        {
+          "q": "3. Are there any disadvantages of using mobile phones too much?",
+          "pillar": "Physical health",
+          "answer": "Certainly, spending too many hours on a mobile phone can harm both our physical health and real-life relationships.",
+          "reason": "Staring at a bright screen late at night causes eye strain and poor sleep, and it also reduces face-to-face interaction with family members at home.",
+          "example": "For example, when my younger brother plays phone games before bedtime, he often feels tired and loses concentration in class the next morning."
+        }
+      ],
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "make the most of new technology to improve productivity",
+        "relieve stress",
+        "personal privacy",
+        "think things through calmly",
+        "reduce face-to-face interaction",
+        "lose concentration"
+      ],
+      "extraVocab": [
+        "[+] text messages",
+        "[+] eye strain",
+        "[+] urgent situations"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "ajc12-speaking-part1-2",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Topic 2: Fashion",
+    "Nội dung chi tiết": "1. Are you interested in fashion? Why or why not?\n2. What kind of clothes do you usually wear in your daily life?\n3. Do you think people spend too much money on fashionable clothes today?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part1-2",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Ca 1)",
+    "title": "Topic 2: Fashion",
+    "content": "1. Are you interested in fashion? Why or why not?\n2. What kind of clothes do you usually wear in your daily life?\n3. Do you think people spend too much money on fashionable clothes today?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Fashion",
+      "reusedSource": "Trục Mental health + Bộ đề 2 (Weather) + Cụm đa năng (#21) + Câu luận điểm #10 (Mua sắm online)",
+      "questions": [
+        {
+          "q": "1. Are you interested in fashion? Why or why not?",
+          "pillar": "Mental health",
+          "answer": "Yes, I am fairly keen on simple fashion styles, although I care more about comfort than expensive brand names.",
+          "reason": "Wearing neat and clean clothes boosts my confidence, elevates my mood, and helps me make a good impression when meeting people.",
+          "example": "On weekends, I sometimes browse simple outfit ideas online with my sister and choose classic colors that never go out of style."
+        },
+        {
+          "q": "2. What kind of clothes do you usually wear in your daily life?",
+          "pillar": "Physical health",
+          "answer": "In my daily life, I usually wear casual clothes such as soft cotton T-shirts, comfortable jeans, and light sneakers.",
+          "reason": "Since Vietnam is boiling-hot and humid for most of the year, light clothes keep me cool and let me move easily, and simple items fit comfortably within my budget.",
+          "example": "I only put on a formal dress shirt and trousers on special occasions like weddings or important university presentations."
+        },
+        {
+          "q": "3. Do you think people spend too much money on fashionable clothes today?",
+          "pillar": "Peace & Privacy",
+          "answer": "Yes, I think many young people spend too much money chasing fast-changing fashion trends.",
+          "reason": "Shopping on e-commerce apps often tempts buyers to waste money on cheap trendy items just to copy friends on social media instead of saving for the future.",
+          "example": "One of my classmates orders new clothes almost every week online, even though half of them stay unused in her closet."
+        }
+      ],
+      "reusedVocab": [
+        "keen on",
+        "elevate my mood",
+        "boiling-hot and humid",
+        "fit comfortably within my budget",
+        "Shopping on e-commerce apps often tempts buyers to waste money on cheap items"
+      ],
+      "extraVocab": [
+        "[+] fashion trends",
+        "[+] casual clothes",
+        "[+] make a good impression"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "ajc12-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Choosing What to Buy for a First-Year University Student",
+    "Nội dung chi tiết": "Situation: Your friend is about to enter his/her first year at university and wants to buy one useful item to support his/her student life. There are three options:\n- A smartphone\n- A laptop\n- A motorbike\n\nWhich option would you advise your friend to choose and why?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part2-1",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Ca 1)",
+    "title": "Part 2 - Situation 1: Choosing What to Buy for a First-Year University Student",
+    "content": "Situation: Your friend is about to enter his/her first year at university and wants to buy one useful item to support his/her student life. There are three options:\n- A smartphone\n- A laptop\n- A motorbike\n\nWhich option would you advise your friend to choose and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My friend is about to start the first year at university and needs advice on choosing one useful item among three options: a smartphone, a laptop, or a motorbike.",
+      "chosen": {
+        "option": "A laptop",
+        "khen1Code": "KHEN-3",
+        "khen1Text": "In the first place, it is convenient and suitable because a simple student laptop is easy to carry to university classes, fits a student's budget, and helps my friend finish daily schoolwork smoothly.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Buying a laptop gives a first-year university student the most essential tool to increase knowledge and study effectively every day.",
+          "reason": "University students regularly need to type long essays, make presentation slides, join online courses, and make the most of new technology to improve productivity, which is much easier on a laptop than on a small phone.",
+          "example": "When my cousin entered his first year at university, his laptop helped him complete all his group projects on time and learn practical computer skills for his major."
+        },
+        "khen3Code": "KHEN-3",
+        "khen3Text": "Finally, it is a safe and practical investment to gain real study and work skills, build confidence in group projects, and get ready for a stable career after graduation."
+      },
+      "rejected": [
+        {
+          "option": "A motorbike",
+          "cheCode": "CHÊ-6",
+          "reason": "Riding a motorbike in busy city traffic every day can be dangerous, especially when it rains heavily, and it also costs a lot of money for fuel, repairs, and parking while public buses are much cheaper."
+        },
+        {
+          "option": "A smartphone",
+          "cheCode": "DEFAULT",
+          "reason": "A smartphone screen is too small for typing reports or preparing slides, and students can easily lose concentration because of constant social media notifications and mobile games."
+        }
+      ],
+      "reusedVocab": [
+        "make the most of new technology to improve productivity",
+        "increase knowledge",
+        "practical skills",
+        "build confidence",
+        "get ready for a stable career",
+        "lose concentration"
+      ],
+      "extraVocab": [
+        "[+] presentation slides",
+        "[+] student's budget",
+        "[+] group projects"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "ajc12-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Artificial Intelligence (AI)",
+    "Nội dung chi tiết": "Topic: Artificial Intelligence (AI) in modern life\nSuggestions:\n- Improving work and study efficiency (nâng cao hiệu quả học tập và làm việc)\n- Saving time and effort (tiết kiệm thời gian và công sức)\n- Causing job losses or over-dependence (gây mất việc làm hoặc quá phụ thuộc)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some common ways students use AI tools today?\n2. Do you think AI will replace human teachers in the future? Why or why not?\n3. How should schools and students use AI responsibly?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part3-1",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Ca 1)",
+    "title": "Part 3 - Topic 1: Artificial Intelligence (AI)",
+    "content": "Topic: Artificial Intelligence (AI) in modern life\nSuggestions:\n- Improving work and study efficiency (nâng cao hiệu quả học tập và làm việc)\n- Saving time and effort (tiết kiệm thời gian và công sức)\n- Causing job losses or over-dependence (gây mất việc làm hoặc quá phụ thuộc)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some common ways students use AI tools today?\n2. Do you think AI will replace human teachers in the future? Why or why not?\n3. How should schools and students use AI responsibly?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "technology",
+      "coreTopic": "Artificial Intelligence (AI) in modern life",
+      "mindmapPoints": [
+        {
+          "cue": "Improving work and study efficiency",
+          "wordForm": "V",
+          "sentence": "AI helps people improve their work and study efficiency.",
+          "expand": "because students can ask questions anytime, practice English speaking daily, and receive instant feedback on their grammar errors",
+          "impact": "has a positive effect on self-study and daily productivity"
+        },
+        {
+          "cue": "Saving time and effort",
+          "wordForm": "V",
+          "sentence": "Using AI tools helps busy workers save a lot of time and effort.",
+          "expand": "For example, office workers can summarize long reports, translate emails, or organize schedules in just a few seconds",
+          "impact": "beneficial to reaching a healthy balance between work and family time"
+        },
+        {
+          "cue": "Causing job losses or over-dependence",
+          "wordForm": "V",
+          "sentence": "Relying too much on AI can cause job losses and reduce independent thinking.",
+          "expand": "This is because some simple office jobs can be replaced by smart software, and students who copy AI answers stop letting their brain exercise",
+          "impact": "has negative effects on job security and real learning skills"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "1. What are some common ways students use AI tools today?",
+          "formula": "what",
+          "answer": "There are some common ways students use AI tools, such as checking English grammar, practicing speaking, and explaining difficult lessons.",
+          "reason": "AI tools are fast, affordable, and available 24/7 for learners who cannot afford expensive private tutors.",
+          "example": "For instance, many university students use AI chatbots to check vocabulary mistakes before submitting their writing homework."
+        },
+        {
+          "q": "2. Do you think AI will replace human teachers in the future? Why or why not?",
+          "formula": "do you think",
+          "answer": "No, I do not think AI can completely replace human teachers in the future.",
+          "reason": "Technology is a powerful study partner, but human teachers understand students' emotions, give warm encouragement, and teach important moral values through face-to-face interaction.",
+          "example": "When a student feels stressed before an exam, a caring teacher can listen and motivate them, while a computer program cannot."
+        },
+        {
+          "q": "3. How should schools and students use AI responsibly?",
+          "formula": "should/how",
+          "answer": "I think both individuals and schools have a role to play.",
+          "reason": "On a personal level, students should use AI only as a learning guide and double-check trusted sources instead of copying whole essays. At the same time, schools can support them by setting clear academic rules and teaching students how to use AI safely.",
+          "example": "Teachers can ask students to present their ideas orally in class so they truly understand what they wrote."
+        }
+      ],
+      "reusedVocab": [
+        "receive instant feedback on their grammar errors",
+        "make the most of new technology to improve productivity",
+        "reach a healthy balance between work and family time",
+        "allow their brain to exercise",
+        "Technology can never completely replace a devoted teacher",
+        "face-to-face interaction",
+        "checking trusted sources"
+      ],
+      "extraVocab": [
+        "[+] AI chatbots",
+        "[+] independent thinking",
+        "[+] academic rules"
+      ]
+    }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "ajc12-speaking-part1-3",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Topic 1: Films",
+    "Nội dung chi tiết": "1. Do you like watching films? Why or why not?\n2. What is your favorite kind of film?\n3. Do you prefer watching films alone at home or with friends at the cinema?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part1-3",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Ca 2)",
+    "title": "Topic 1: Films",
+    "content": "1. Do you like watching films? Why or why not?\n2. What is your favorite kind of film?\n3. Do you prefer watching films alone at home or with friends at the cinema?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Films",
+      "reusedSource": "Bộ đề 4 (Watching Movies) + Trục Mental health & Knowledge",
+      "questions": [
+        {
+          "q": "1. Do you like watching films? Why or why not?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Yes, I am a big fan of watching movies whenever I have free time.",
+          "reason": "Watching films helps me relax my mind, recharge my batteries, and gain a deeper understanding of different cultures and life stories.",
+          "example": "On Friday evenings, I usually watch a good film at home or go to the cinema near my house."
+        },
+        {
+          "q": "2. What is your favorite kind of film?",
+          "pillar": "Bộ đề gốc",
+          "answer": "My favorite kinds of films are comedies and short documentaries.",
+          "reason": "Comedies make me laugh out loud and relieve stress after a busy week, while documentaries are educational and help me broaden my horizons.",
+          "example": "Last weekend, I watched a touching nature documentary with my family and learned many new facts about ocean animals."
+        },
+        {
+          "q": "3. Do you prefer watching films alone at home or with friends at the cinema?",
+          "pillar": "Bộ đề gốc",
+          "answer": "It depends on my mood, but most of the time I prefer watching films with my friends at the cinema.",
+          "reason": "Going to the cinema lets us spend quality time together, share snacks, and talk happily about the story afterwards, though watching alone at home lets me pause the movie freely.",
+          "example": "Whenever a famous comedy comes out, my close friends and I book evening tickets together on Saturday."
+        }
+      ],
+      "reusedVocab": [
+        "I am a big fan of watching movies",
+        "relax my mind",
+        "recharge my batteries",
+        "broaden my horizons",
+        "make me laugh",
+        "spend quality time"
+      ],
+      "extraVocab": [
+        "[+] nature documentary",
+        "[+] share snacks",
+        "[+] pause the movie"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "ajc12-speaking-part2-2",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Part 2 - Situation 2: Choosing a Travel Destination with a Friend",
+    "Nội dung chi tiết": "Situation: You and your friend are planning to travel together for a short holiday. There are three options:\n- The countryside\n- A national park\n- An aquarium\n\nWhich place do you think is the best choice and why?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part2-2",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Ca 2)",
+    "title": "Part 2 - Situation 2: Choosing a Travel Destination with a Friend",
+    "content": "Situation: You and your friend are planning to travel together for a short holiday. There are three options:\n- The countryside\n- A national park\n- An aquarium\n\nWhich place do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My friend and I are planning to travel together for a short holiday and have to choose among three options: the countryside, a national park, or an aquarium.",
+      "chosen": {
+        "option": "The countryside",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable because visiting the countryside is easy to plan, affordable, and allows us to sit down, share fresh local food, and chat comfortably without any complicated preparation.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "Travelling to the countryside is advantageous to our mental health and helps us enjoy genuine peace away from city noise.",
+          "reason": "Green rice fields, fresh air, and quiet village roads make us feel refreshed and peaceful, allowing us to recharge our batteries after busy weeks of studying and working.",
+          "example": "Last summer, my friend and I spent two days at a peaceful homestay in Ninh Binh, cycling along village paths and eating fresh home-cooked meals together."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to help both of us forget about work pressure, refresh our minds, and take meaningful photos together."
+      },
+      "rejected": [
+        {
+          "option": "A national park",
+          "cheCode": "CHÊ-6",
+          "reason": "Walking along steep forest paths or staying outdoors in a national park can be tiring and dangerous, especially when it rains heavily or when insects appear."
+        },
+        {
+          "option": "An aquarium",
+          "cheCode": "DEFAULT",
+          "reason": "An aquarium is only a small indoor place where visitors finish looking at fish tanks in one or two hours, and the entrance tickets are quite pricey without offering a relaxing weekend break."
+        }
+      ],
+      "reusedVocab": [
+        "feel refreshed and peaceful",
+        "recharge my batteries",
+        "forget about work pressure",
+        "take meaningful photos together",
+        "peaceful rural area"
+      ],
+      "extraVocab": [
+        "[+] homestay",
+        "[+] village paths",
+        "[+] entrance tickets"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "ajc12-speaking-part3-2",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Part 3 - Topic 2: Factors to Consider When Applying for a Job",
+    "Nội dung chi tiết": "Topic: Factors to consider when applying for a job\nSuggestions:\n- Salary and benefits (lương và phúc lợi)\n- Working environment (môi trường làm việc)\n- Career development opportunities (cơ hội phát triển nghề nghiệp)\n- [Your own ideas]\n\nFollow-up questions:\n1. What skills do employers usually look for in young job applicants?\n2. Do you think a high salary is more important than a good working environment? Why or why not?\n3. How can university students prepare well before applying for their first job?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part3-2",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Ca 2)",
+    "title": "Part 3 - Topic 2: Factors to Consider When Applying for a Job",
+    "content": "Topic: Factors to consider when applying for a job\nSuggestions:\n- Salary and benefits (lương và phúc lợi)\n- Working environment (môi trường làm việc)\n- Career development opportunities (cơ hội phát triển nghề nghiệp)\n- [Your own ideas]\n\nFollow-up questions:\n1. What skills do employers usually look for in young job applicants?\n2. Do you think a high salary is more important than a good working environment? Why or why not?\n3. How can university students prepare well before applying for their first job?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "important factors when applying for a job",
+      "mindmapPoints": [
+        {
+          "cue": "Salary and benefits",
+          "wordForm": "Adj+N",
+          "sentence": "A fair salary and good benefits are essential when choosing a job.",
+          "expand": "because earning enough money helps workers cover daily living expenses, fit comfortably within their budget, and improve their living standard",
+          "impact": "has a positive effect on financial stability and family life"
+        },
+        {
+          "cue": "Working environment",
+          "wordForm": "Adj+N",
+          "sentence": "A friendly working environment brings comfort and motivation to employees.",
+          "expand": "For example, supportive bosses and helpful coworkers let people work calmly without too much workplace stress",
+          "impact": "beneficial to mental health and long-term loyalty"
+        },
+        {
+          "cue": "Career development opportunities",
+          "wordForm": "N",
+          "sentence": "Young workers can gain valuable career development opportunities at a good company.",
+          "expand": "This is because training workshops and real projects help employees learn new things and master deep professional skills",
+          "impact": "has positive effects on future promotion and personal growth"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "1. What skills do employers usually look for in young job applicants?",
+          "formula": "what",
+          "answer": "There are some key skills employers look for, such as communication skills, teamwork, computer skills, and a willingness to learn.",
+          "reason": "Hard work and a positive attitude are very important because companies want staff who can adjust and adapt to the work environment quickly.",
+          "example": "For instance, an applicant who can speak English clearly and work well in a team often stands out during an interview."
+        },
+        {
+          "q": "2. Do you think a high salary is more important than a good working environment? Why or why not?",
+          "formula": "do you think",
+          "answer": "No, I think both are important, and a good working environment matters just as much as a high salary.",
+          "reason": "If a job pays well but the boss demands too much overtime every day, workers will feel exhausted and later spend all that money on hospital bills.",
+          "example": "My friend left a high-paying sales job because of constant pressure and feels much happier now in a supportive office."
+        },
+        {
+          "q": "3. How can university students prepare well before applying for their first job?",
+          "formula": "should/how",
+          "answer": "I think both students and universities have a role to play.",
+          "reason": "On a personal level, students should join part-time internships, practice English, and build soft skills early. At the same time, universities can support them by offering practical career workshops and connecting students with local companies.",
+          "example": "Doing a two-month summer internship helps fresh graduates gain real experience instead of only knowing textbook theory."
+        }
+      ],
+      "reusedVocab": [
+        "improve people's living standard",
+        "fit comfortably within my budget",
+        "adjust and adapt to the social environment",
+        "Hard work is equally important",
+        "real company internships",
+        "spend all that money on hospital bills later"
+      ],
+      "extraVocab": [
+        "[+] supportive coworkers",
+        "[+] career workshops",
+        "[+] soft skills"
+      ]
+    }
+  },
+  {
+    "STT": "8",
+    "Mã câu hỏi": "ajc12-speaking-part1-4",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Topic 1: Cycling",
+    "Nội dung chi tiết": "1. Can you ride a bicycle? How often do you go cycling?\n2. What are the benefits of cycling?\n3. Would you prefer to cycle to school or work every day? Why or why not?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part1-4",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Chiều)",
+    "title": "Topic 1: Cycling",
+    "content": "1. Can you ride a bicycle? How often do you go cycling?\n2. What are the benefits of cycling?\n3. Would you prefer to cycle to school or work every day? Why or why not?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Cycling",
+      "reusedSource": "Trục Physical health & Mental health + Bộ đề 3 (Transport) + Bộ đề 2 (Weather)",
+      "questions": [
+        {
+          "q": "1. Can you ride a bicycle? How often do you go cycling?",
+          "pillar": "Physical health",
+          "answer": "Yes, I learned how to ride a bicycle when I was seven, and I usually go cycling two or three times a week.",
+          "reason": "Cycling is beneficial to my physical health because it helps me keep fit, strengthen my immune system, and feel more energetic.",
+          "example": "Every Sunday morning, I often cycle around a quiet park near my house with my younger brother."
+        },
+        {
+          "q": "2. What are the benefits of cycling?",
+          "pillar": "Physical health",
+          "answer": "Cycling brings great benefits for both our health, our wallet, and the environment.",
+          "reason": "First, it is cheap because we do not pay for petrol. Second, it is environmentally friendly and reduces air pollution while helping us relieve stress outdoors.",
+          "example": "After a tiring week of studying, a short evening bike ride always clears my head and elevates my mood."
+        },
+        {
+          "q": "3. Would you prefer to cycle to school or work every day? Why or why not?",
+          "pillar": "Peace & Privacy",
+          "answer": "I would love to cycle if my school or workplace is close, but it is hard to do every day for long distances.",
+          "reason": "Because the weather in Vietnam is often boiling-hot and humid or suddenly rainy, cycling on busy roads for a long time can make me tired and sweaty.",
+          "example": "On cool mornings, I enjoy riding a bike to nearby shops, while for far trips I take the bus or motorbike to stay on the safe side."
+        }
+      ],
+      "reusedVocab": [
+        "beneficial to my physical health",
+        "keep fit",
+        "strengthen my immune system",
+        "feel more energetic",
+        "reduce air pollution",
+        "relieve stress",
+        "boiling-hot and humid",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] petrol",
+        "[+] bike ride",
+        "[+] long distances"
+      ]
+    }
+  },
+  {
+    "STT": "9",
+    "Mã câu hỏi": "ajc12-speaking-part1-5",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Topic 2: Shopping",
+    "Nội dung chi tiết": "1. Do you like going shopping? Who do you usually go shopping with?\n2. Do you prefer shopping online or in traditional stores? Why?\n3. How do you avoid spending too much money when you go shopping?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part1-5",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Chiều)",
+    "title": "Topic 2: Shopping",
+    "content": "1. Do you like going shopping? Who do you usually go shopping with?\n2. Do you prefer shopping online or in traditional stores? Why?\n3. How do you avoid spending too much money when you go shopping?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Shopping",
+      "reusedSource": "Trục Social & Mental health + Cụm đa năng (#21, #24) + Câu luận điểm #10 (Mua sắm online)",
+      "questions": [
+        {
+          "q": "1. Do you like going shopping? Who do you usually go shopping with?",
+          "pillar": "Social",
+          "answer": "Yes, I quite enjoy going shopping from time to time, usually with my mother or my best friend.",
+          "reason": "Walking around stores together helps me relieve stress and spend quality time chatting, which strengthens our family and friendship bonds.",
+          "example": "On Saturday afternoons, my mom and I often visit a local supermarket near home to buy fresh food for the week."
+        },
+        {
+          "q": "2. Do you prefer shopping online or in traditional stores? Why?",
+          "pillar": "Peace & Privacy",
+          "answer": "For clothes and shoes, I prefer shopping in traditional stores rather than buying online.",
+          "reason": "Shopping on e-commerce apps often tempts buyers to waste money on cheap items that look nothing like the advertised photos, whereas in a store I can check the quality directly.",
+          "example": "Last month, I bought a jacket at a neighborhood shop after trying it on, so I did not have to worry about returning the wrong size."
+        },
+        {
+          "q": "3. How do you avoid spending too much money when you go shopping?",
+          "pillar": "Peace & Privacy",
+          "answer": "I always prepare a clear shopping list before leaving home and stick to a monthly budget.",
+          "reason": "Planning ahead helps me stay on the safe side and think things through calmly so that I only buy things that fit comfortably within my budget.",
+          "example": "Whenever I see a big discount sign on something I do not really need, I wait two days before deciding whether to buy it."
+        }
+      ],
+      "reusedVocab": [
+        "relieve stress",
+        "spend quality time",
+        "strengthen bonds",
+        "Shopping on e-commerce apps often tempts buyers to waste money on cheap items that look nothing like the advertised photos",
+        "stay on the safe side and think things through calmly",
+        "fit comfortably within my budget"
+      ],
+      "extraVocab": [
+        "[+] shopping list",
+        "[+] discount sign",
+        "[+] wrong size"
+      ]
+    }
+  },
+  {
+    "STT": "10",
+    "Mã câu hỏi": "ajc12-speaking-part2-3",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Part 2 - Situation 3: Choosing a Pet for a Family",
+    "Nội dung chi tiết": "Situation: Your family wants to keep a pet at home to bring joy to everyone. There are three options:\n- A dog\n- A cat\n- Fish\n\nWhich pet do you think is the best choice for your family and why?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part2-3",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Chiều)",
+    "title": "Part 2 - Situation 3: Choosing a Pet for a Family",
+    "content": "Situation: Your family wants to keep a pet at home to bring joy to everyone. There are three options:\n- A dog\n- A cat\n- Fish\n\nWhich pet do you think is the best choice for your family and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My family wants to keep a pet at home and has to choose among three options: a dog, a cat, or fish.",
+      "chosen": {
+        "option": "A cat",
+        "khen1Code": "KHEN-0",
+        "khen1Text": "In the first place, it is convenient and suitable because a cat is clean, quiet, easy to take care of inside an apartment or city house, and does not need long daily walks outdoors.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "Keeping a cat at home is advantageous to my family's mental health and brings warm companionship every day.",
+          "reason": "Playing with a gentle cat after school or work makes everyone feel happy and comfortable, helping us relieve stress and recharge our batteries without disturbing neighbors with loud barking.",
+          "example": "My aunt's family keeps a small yellow cat, and every evening her children love sitting on the sofa petting it while talking with their parents."
+        },
+        "khen3Code": "KHEN-0",
+        "khen3Text": "Finally, it is great for keeping our living space peaceful and reducing daily pressure, because a cat stays strictly indoors and fits our busy family routine easily."
+      },
+      "rejected": [
+        {
+          "option": "A dog",
+          "cheCode": "CUSTOM",
+          "reason": "A dog needs a big yard and long outdoor walks every morning and evening even when it rains heavily, and loud barking can easily bother neighbors and hurt our privacy."
+        },
+        {
+          "option": "Fish",
+          "cheCode": "DEFAULT",
+          "reason": "Although fish look pretty in a tank, family members cannot hold or play with them, and cleaning a glass fish tank regularly takes a lot of effort."
+        }
+      ],
+      "reusedVocab": [
+        "warm companionship",
+        "advantageous to my mental health",
+        "feel happy and comfortable",
+        "relieve stress",
+        "recharge our batteries",
+        "fit comfortably within my budget and daily routine"
+      ],
+      "extraVocab": [
+        "[+] loud barking",
+        "[+] glass fish tank",
+        "[+] indoor pet"
+      ]
+    }
+  },
+  {
+    "STT": "11",
+    "Mã câu hỏi": "ajc12-speaking-part3-3",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Part 3 - Topic 3: Having a Hobby",
+    "Nội dung chi tiết": "Topic: Benefits of having a hobby\nSuggestions:\n- Relieving stress (giảm căng thẳng)\n- Improving health and skills (cải thiện sức khỏe và kỹ năng)\n- Making new friends (kết bạn mới)\n- [Your own ideas]\n\nFollow-up questions:\n1. What hobbies are popular among young people in your country?\n2. Do you think people can turn a hobby into a full-time job? Why or why not?\n3. How can busy people find time for their hobbies?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part3-3",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Chiều)",
+    "title": "Part 3 - Topic 3: Having a Hobby",
+    "content": "Topic: Benefits of having a hobby\nSuggestions:\n- Relieving stress (giảm căng thẳng)\n- Improving health and skills (cải thiện sức khỏe và kỹ năng)\n- Making new friends (kết bạn mới)\n- [Your own ideas]\n\nFollow-up questions:\n1. What hobbies are popular among young people in your country?\n2. Do you think people can turn a hobby into a full-time job? Why or why not?\n3. How can busy people find time for their hobbies?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the benefits of having a hobby",
+      "mindmapPoints": [
+        {
+          "cue": "Relieving stress",
+          "wordForm": "V",
+          "sentence": "Having a hobby helps people relieve stress and unwind after work.",
+          "expand": "because in today's hectic world, spending time on music, reading, or cooking allows us to forget our worries and recharge our batteries",
+          "impact": "has a positive effect on mental health and daily happiness"
+        },
+        {
+          "cue": "Improving health and skills",
+          "wordForm": "V",
+          "sentence": "Practicing a hobby helps people improve their physical health and practical skills.",
+          "expand": "For example, outdoor sports like jogging or cycling help us keep fit, while learning guitar allows our brain to exercise creatively",
+          "impact": "beneficial to self-discovery and self-development"
+        },
+        {
+          "cue": "Making new friends",
+          "wordForm": "V",
+          "sentence": "Joining hobby activities helps people make new friends easily.",
+          "expand": "This is because joining a sports club or reading group lets us meet like-minded people who have a lot of things in common with us",
+          "impact": "has positive effects on our social life and sense of belonging"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "1. What hobbies are popular among young people in your country?",
+          "formula": "what",
+          "answer": "There are some popular hobbies among young people in Vietnam, such as playing badminton, taking photos, cooking, and reading books.",
+          "reason": "These hobbies are easy to start, fit comfortably within a student's budget, and can be shared happily with friends at weekends.",
+          "example": "For example, many university students gather at local courts in the evening to play badminton together after class."
+        },
+        {
+          "q": "2. Do you think people can turn a hobby into a full-time job? Why or why not?",
+          "formula": "do you think",
+          "answer": "Yes, I think some people can turn their hobby into a full-time job if they plan carefully and work hard.",
+          "reason": "Doing what you love brings great motivation and lets you follow your true passion, although turning a hobby into a business also carries financial risks without market experience.",
+          "example": "A friend of mine loved baking cakes on weekends and now runs a successful small online bakery."
+        },
+        {
+          "q": "3. How can busy people find time for their hobbies?",
+          "formula": "should/how",
+          "answer": "I think both individuals and companies have a role to play.",
+          "reason": "On a personal level, people should manage their daily schedule well and cut down on wasted phone screen time. At the same time, companies can support workers by offering reasonable working hours and organizing weekend sports clubs.",
+          "example": "Even spending twenty minutes reading a book or jogging before dinner helps busy workers keep a healthy daily balance."
+        }
+      ],
+      "reusedVocab": [
+        "In today's hectic world, it's important to find ways to unwind and relax",
+        "allows us to forget our worries",
+        "a gateway to self-discovery and self-development",
+        "allow their brain to exercise",
+        "meet like-minded people who have a lot of things in common with me",
+        "follow your true passion",
+        "managing their schedule"
+      ],
+      "extraVocab": [
+        "[+] online bakery",
+        "[+] sports clubs",
+        "[+] daily balance"
+      ]
+    }
+  },
+  {
+    "STT": "12",
+    "Mã câu hỏi": "ajc12-speaking-part1-6",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Topic 1: Daily Habits",
+    "Nội dung chi tiết": "1. Can you describe your typical daily routine?\n2. Is there any bad habit you would like to change? Why?\n3. Why is it important to have healthy daily habits?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part1-6",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế AJC 12/2026 (Ca 4)",
+    "title": "Topic 1: Daily Habits",
+    "content": "1. Can you describe your typical daily routine?\n2. Is there any bad habit you would like to change? Why?\n3. Why is it important to have healthy daily habits?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Daily Habits",
+      "reusedSource": "Trục Physical health & Mental health + Mẫu A-R-E #3 (Daily study timetable)",
+      "questions": [
+        {
+          "q": "1. Can you describe your typical daily routine?",
+          "pillar": "Physical health",
+          "answer": "On weekdays, I follow a simple daily routine so I can stay healthy and finish my schoolwork on time.",
+          "reason": "Following a daily study timetable helps me break large tasks into small steps, save time, and avoid unnecessary stress before exams.",
+          "example": "I usually wake up at 6:30 a.m., eat a quick breakfast at home, attend university classes, and exercise for thirty minutes in the evening."
+        },
+        {
+          "q": "2. Is there any bad habit you would like to change? Why?",
+          "pillar": "Mental health",
+          "answer": "Yes, I really want to stop staying up late scrolling through social media on my phone.",
+          "reason": "Checking videos after midnight makes me lack sleep, feel tired, and lose concentration during morning lectures.",
+          "example": "Lately, I have started putting my phone on a desk away from my bed before 11 p.m. so I can sleep soundly."
+        },
+        {
+          "q": "3. Why is it important to have healthy daily habits?",
+          "pillar": "Physical health",
+          "answer": "Certainly, healthy daily habits play an essential role in protecting both our body and our mind.",
+          "reason": "Eating balanced meals, sleeping enough, and exercising regularly strengthen our immune system, help us feel energetic, and let us reach a healthy balance between study and rest.",
+          "example": "When I drink enough water and walk every evening, I rarely catch common colds during busy exam weeks."
+        }
+      ],
+      "reusedVocab": [
+        "daily study timetable",
+        "break large tasks into small daily steps",
+        "lose concentration",
+        "plays an essential role in",
+        "strengthen my immune system",
+        "feel energetic",
+        "reach a healthy balance between work and family time"
+      ],
+      "extraVocab": [
+        "[+] stay up late",
+        "[+] sleep soundly",
+        "[+] balanced meals"
+      ]
+    }
+  },
+  {
+    "STT": "13",
+    "Mã câu hỏi": "ajc12-speaking-part1-7",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Topic 2: Travel Plans",
+    "Nội dung chi tiết": "1. Do you prefer planning your trips carefully or travelling without a strict plan?\n2. Where would you like to travel on your next holiday?\n3. What things do you usually prepare before going on a trip?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part1-7",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế AJC 12/2026 (Ca 4)",
+    "title": "Topic 2: Travel Plans",
+    "content": "1. Do you prefer planning your trips carefully or travelling without a strict plan?\n2. Where would you like to travel on your next holiday?\n3. What things do you usually prepare before going on a trip?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Travel Plans",
+      "reusedSource": "Trục Peace & Privacy + Knowledge + Bộ đề 2 (Landmarks/Cuisine) + Cụm đa năng (#21, #24)",
+      "questions": [
+        {
+          "q": "1. Do you prefer planning your trips carefully or travelling without a strict plan?",
+          "pillar": "Peace & Privacy",
+          "answer": "Personally, I prefer planning my trips carefully in advance rather than travelling without a plan.",
+          "reason": "Preparing early helps me stay on the safe side and think things through calmly to avoid sold-out rooms or extra costs, keeping the trip comfortably within my budget.",
+          "example": "Before any holiday, I always book bus tickets and check homestay reviews two weeks ahead."
+        },
+        {
+          "q": "2. Where would you like to travel on your next holiday?",
+          "pillar": "Knowledge",
+          "answer": "For my next holiday, I would love to travel to Da Lat or Hoi An with my close friends.",
+          "reason": "Both cities have pleasant weather, breathtaking scenery, and delicious local dishes, which helps us broaden our horizons and recharge our batteries.",
+          "example": "Next summer after final exams, we plan to spend three days there taking photos and trying street food together."
+        },
+        {
+          "q": "3. What things do you usually prepare before going on a trip?",
+          "pillar": "Peace & Privacy",
+          "answer": "Before every trip, I usually prepare my ID card, comfortable clothes, basic medicine, and a clear budget.",
+          "reason": "Checking the weather forecast and packing light clothes makes moving around much easier and ensures a smooth, stress-free journey.",
+          "example": "I always bring a light raincoat and comfortable sneakers so walking around tourist spots feels effortless."
+        }
+      ],
+      "reusedVocab": [
+        "stay on the safe side and think things through calmly to avoid unnecessary trouble",
+        "fit comfortably within my budget",
+        "breathtaking",
+        "broaden my horizons",
+        "recharge my batteries",
+        "pack light clothes"
+      ],
+      "extraVocab": [
+        "[+] weather forecast",
+        "[+] sold-out rooms",
+        "[+] tourist spots"
+      ]
+    }
+  },
+  {
+    "STT": "14",
+    "Mã câu hỏi": "ajc12-speaking-part3-4",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/2026 (Ca 4)",
+    "Tiêu đề đề bài": "Part 3 - Topic 4: Students' Pressure from School Exams",
+    "Nội dung chi tiết": "Topic: Students' pressure from school exams\nSuggestions:\n- Heavy homework and tight deadlines (bài tập nhiều và hạn nộp gấp)\n- Parents' high expectations (kỳ vọng cao của cha mẹ)\n- Fear of failure and low grades (nỗi sợ thất bại và điểm thấp)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some common signs that a student is under too much exam stress?\n2. Do you think school exams are the best way to test a student's ability? Why or why not?\n3. How can parents and schools help students reduce exam pressure?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part3-4",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế AJC 12/2026 (Ca 4)",
+    "title": "Part 3 - Topic 4: Students' Pressure from School Exams",
+    "content": "Topic: Students' pressure from school exams\nSuggestions:\n- Heavy homework and tight deadlines (bài tập nhiều và hạn nộp gấp)\n- Parents' high expectations (kỳ vọng cao của cha mẹ)\n- Fear of failure and low grades (nỗi sợ thất bại và điểm thấp)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some common signs that a student is under too much exam stress?\n2. Do you think school exams are the best way to test a student's ability? Why or why not?\n3. How can parents and schools help students reduce exam pressure?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "education",
+      "coreTopic": "students' pressure from school exams",
+      "mindmapPoints": [
+        {
+          "cue": "Heavy homework and tight deadlines",
+          "wordForm": "Adj+N",
+          "sentence": "Heavy homework and tight deadlines make students feel stressed and exhausted.",
+          "expand": "because learners have to stay up late revising many subjects at the same time without enough time to rest or play sports",
+          "impact": "has a negative effect on both physical and mental health"
+        },
+        {
+          "cue": "Parents' high expectations",
+          "wordForm": "N",
+          "sentence": "Students often suffer from pressure because of their parents' high expectations.",
+          "expand": "For example, some parents compare their children with top classmates and push them to get perfect scores in every test",
+          "impact": "harmful to family happiness and can widen the generation gap"
+        },
+        {
+          "cue": "Fear of failure and low grades",
+          "wordForm": "N",
+          "sentence": "Many students worry about failure and low grades before big exams.",
+          "expand": "This is because university entrance results and scholarships often depend heavily on one or two important test days",
+          "impact": "has negative effects on self-confidence and sleep quality"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "1. What are some common signs that a student is under too much exam stress?",
+          "formula": "what",
+          "answer": "There are some clear signs of exam stress, such as poor sleep, feeling tired, losing appetite, and getting angry easily.",
+          "reason": "When young people worry nonstop about tests, their mind cannot relax and they quickly lose concentration while studying.",
+          "example": "For instance, during final exam week, some students look pale and skip meals just to memorize notes."
+        },
+        {
+          "q": "2. Do you think school exams are the best way to test a student's ability? Why or why not?",
+          "formula": "do you think",
+          "answer": "No, I do not think written exams alone are the best way to measure a student's true ability.",
+          "reason": "Traditional tests often check memory rather than practical skills, whereas group projects, presentations, and class participation show creativity and teamwork much better.",
+          "example": "A shy student who gets nervous on a two-hour paper exam might actually perform wonderfully in a practical computer project."
+        },
+        {
+          "q": "3. How can parents and schools help students reduce exam pressure?",
+          "formula": "should/how",
+          "answer": "I think both families and schools have an important role to play.",
+          "reason": "On a personal level, parents should listen to their children with patience and encourage healthy rest instead of only asking about grades. At the same time, schools can support students by balancing homework loads and using group projects alongside final tests.",
+          "example": "Teaching students how to build a daily study timetable also helps them break large lessons into small, calm steps."
+        }
+      ],
+      "reusedVocab": [
+        "tight deadlines",
+        "widens the generation gap",
+        "lose concentration",
+        "practical skills",
+        "listen to their modern concerns with patience",
+        "daily study timetable",
+        "break large tasks into small daily steps"
+      ],
+      "extraVocab": [
+        "[+] exam stress",
+        "[+] low grades",
+        "[+] group projects"
+      ]
+    }
+  },
+  {
+    "STT": "15",
+    "Mã câu hỏi": "ajc12-speaking-part1-8",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Topic 1: Favorite Places in Your Hometown",
+    "Nội dung chi tiết": "1. What is your favorite place in your hometown? Why?\n2. What do people usually do when they visit this place?\n3. Has this place changed much over the past few years?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part1-8",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Ca 5)",
+    "title": "Topic 1: Favorite Places in Your Hometown",
+    "content": "1. What is your favorite place in your hometown? Why?\n2. What do people usually do when they visit this place?\n3. Has this place changed much over the past few years?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Favorite Places in Your Hometown",
+      "reusedSource": "Bộ đề 2 (Hometown) + Trục Mental health & Physical health",
+      "questions": [
+        {
+          "q": "What is your favorite place in your hometown? Why?",
+          "pillar": "Mental health",
+          "answer": "Of course, my favorite place in my hometown is the central riverside park near my house.",
+          "reason": "The scenery is picturesque with green trees and cool breezes, so going there is advantageous to my mental health and helps me feel refreshed and peaceful after a day of hard work.",
+          "example": "Every Sunday evening, I go there with my friends to walk around, drink iced tea, and enjoy the sunset."
+        },
+        {
+          "q": "What do people usually do when they visit this place?",
+          "pillar": "Physical health",
+          "answer": "Local people of all ages visit the park to exercise, relax, and spend quality time with family.",
+          "reason": "Jogging or playing badminton in the fresh air helps people keep fit, stay healthy, and strengthen bonds with their neighbors.",
+          "example": "In the early morning, older people do light exercises while young students jog or practice English together."
+        },
+        {
+          "q": "Has this place changed much over the past few years?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Yes, it has changed quite a lot and become much cleaner and more modern in recent years.",
+          "reason": "Local authorities upgraded the walking paths, added bright streetlights, and built a small playground so residents can enjoy a safer community space.",
+          "example": "Five years ago, it was quite dark and quiet at night, but now many families gather there every weekend."
+        }
+      ],
+      "reusedVocab": [
+        "picturesque",
+        "advantageous to my mental health",
+        "feel refreshed and peaceful",
+        "after a day of hard work",
+        "keep fit and stay healthy",
+        "spend quality time with family",
+        "a cleaner, safer community"
+      ],
+      "extraVocab": [
+        "[+] riverside park",
+        "[+] walking paths",
+        "[+] streetlights"
+      ]
+    }
+  },
+  {
+    "STT": "16",
+    "Mã câu hỏi": "ajc12-speaking-part1-9",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Topic 2: Pets",
+    "Nội dung chi tiết": "1. Do you like pets? Why or why not?\n2. What kind of pet is the most popular in your country?\n3. Do you think keeping a pet is good for children?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part1-9",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Ca 5)",
+    "title": "Topic 2: Pets",
+    "content": "1. Do you like pets? Why or why not?\n2. What kind of pet is the most popular in your country?\n3. Do you think keeping a pet is good for children?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Pets",
+      "reusedSource": "Câu luận điểm #18 (Nuôi thú cưng) + Trục Mental health & Physical health",
+      "questions": [
+        {
+          "q": "Do you like pets? Why or why not?",
+          "pillar": "Mental health",
+          "answer": "Certainly, I am a big fan of pets, especially small friendly dogs.",
+          "reason": "Keeping a household pet brings warm companionship every day and is advantageous to my mental health because playing with a pet helps me relieve stress and elevate my mood.",
+          "example": "My family has a cute brown dog at home, and he always runs to the door to welcome me after school."
+        },
+        {
+          "q": "What kind of pet is the most popular in your country?",
+          "pillar": "Social",
+          "answer": "In Vietnam, dogs and cats are definitely the most popular household pets.",
+          "reason": "Dogs are loyal and help guard the house, while cats are quiet, clean, and fit easily into small city apartments.",
+          "example": "When I walk in the park on weekends, I often see young people walking their dogs and chatting with other pet lovers."
+        },
+        {
+          "q": "Do you think keeping a pet is good for children?",
+          "pillar": "Knowledge",
+          "answer": "Yes, I think raising a pet is very good for children as long as parents guide them properly.",
+          "reason": "Taking care of an animal teaches kids practical life skills, kindness, and responsibility, while encouraging them to play outside instead of staring at phone screens.",
+          "example": "My little cousin feeds his cat every morning and has become much more patient and caring."
+        }
+      ],
+      "reusedVocab": [
+        "a big fan of",
+        "Keeping a household pet brings warm companionship every day",
+        "advantageous to my mental health",
+        "relieve stress",
+        "elevate my mood",
+        "practical life skills"
+      ],
+      "extraVocab": [
+        "[+] guard the house",
+        "[+] pet lovers",
+        "[+] caring"
+      ]
+    }
+  },
+  {
+    "STT": "17",
+    "Mã câu hỏi": "ajc12-speaking-part2-4",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Part 2 - Situation 4: Celebrating Parents' Wedding Anniversary",
+    "Nội dung chi tiết": "Situation: Your parents' wedding anniversary is coming up soon, and you want to celebrate this special day for them. There are three options:\n- Celebrating at home (tổ chức tiệc tại nhà)\n- Celebrating at a restaurant (tổ chức tại nhà hàng)\n- Buying tour tickets for them (mua vé đi du lịch cho bố mẹ)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part2-4",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Ca 5)",
+    "title": "Part 2 - Situation 4: Celebrating Parents' Wedding Anniversary",
+    "content": "Situation: Your parents' wedding anniversary is coming up soon, and you want to celebrate this special day for them. There are three options:\n- Celebrating at home (tổ chức tiệc tại nhà)\n- Celebrating at a restaurant (tổ chức tại nhà hàng)\n- Buying tour tickets for them (mua vé đi du lịch cho bố mẹ)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My parents' wedding anniversary is coming up soon, and I need to choose the best way to celebrate among three options: celebrating at home, celebrating at a restaurant, or buying tour tickets for them.",
+      "chosen": {
+        "option": "Celebrating at home",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable because everyone in my family can gather easily, share warm home-cooked food, and chat comfortably without any rush.",
+        "khen2Pillar": "Peace & Privacy",
+        "khen2ARE": {
+          "answer": "Celebrating at home offers total personal privacy, fits comfortably within my student budget, and shows my sincere love through personal effort.",
+          "reason": "Being in crowded, noisy public venues easily makes older parents feel overwhelmed, whereas cooking their favorite dishes and decorating the living room at home strengthens family bonds through warm face-to-face interaction.",
+          "example": "Last year, my sister and I cooked hotpot, baked a small cake, and looked through old family photos with our parents, and they felt over the moon."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to help all of us forget about work pressure, refresh our minds, and take meaningful family photos together."
+      },
+      "rejected": [
+        {
+          "option": "Celebrating at a restaurant",
+          "cheCode": "CHÊ-1",
+          "reason": "A formal dinner at an expensive restaurant costs too much money, and my parents often feel stiff and cannot talk as freely as at home."
+        },
+        {
+          "option": "Buying tour tickets for them",
+          "cheCode": "CUSTOM",
+          "reason": "Tour tickets are very costly for a student, and my parents are busy with work and might feel tired from long travel schedules instead of relaxing with the whole family."
+        }
+      ],
+      "reusedVocab": [
+        "share good food, and chat comfortably",
+        "crowded, noisy public venues",
+        "enjoy total personal privacy",
+        "fit comfortably within my budget",
+        "strengthen bonds within a family",
+        "feel over the moon",
+        "a formal dinner at an expensive restaurant costs too much money, and people often feel stiff and cannot talk as freely as at home"
+      ],
+      "extraVocab": [
+        "[+] home-cooked food",
+        "[+] wedding anniversary",
+        "[+] old family photos"
+      ]
+    }
+  },
+  {
+    "STT": "18",
+    "Mã câu hỏi": "ajc12-speaking-part3-5",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế AJC 12/12/2026 (Ca 5)",
+    "Tiêu đề đề bài": "Part 3 - Topic 5: Travelling to Disadvantaged or Remote Areas",
+    "Nội dung chi tiết": "Topic: Travelling to disadvantaged/remote areas\nSuggestions:\n- Challenge yourself (thử thách bản thân)\n- Relieve stress (giảm căng thẳng)\n- Learn new things (học hỏi những điều mới)\n- [Your own ideas]\n\nFollow-up questions:\n1. What difficulties might tourists face when travelling to remote areas?\n2. Do you think travelling to disadvantaged areas helps local communities? Why or why not?\n3. How can visitors travel safely and responsibly in remote areas?",
+    "Mã trường": "AJC",
+    "Đợt thi": "12/2026",
+    "id": "ajc12-speaking-part3-5",
+    "skill": "speaking",
+    "school": "AJC",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế AJC 12/12/2026 (Ca 5)",
+    "title": "Part 3 - Topic 5: Travelling to Disadvantaged or Remote Areas",
+    "content": "Topic: Travelling to disadvantaged/remote areas\nSuggestions:\n- Challenge yourself (thử thách bản thân)\n- Relieve stress (giảm căng thẳng)\n- Learn new things (học hỏi những điều mới)\n- [Your own ideas]\n\nFollow-up questions:\n1. What difficulties might tourists face when travelling to remote areas?\n2. Do you think travelling to disadvantaged areas helps local communities? Why or why not?\n3. How can visitors travel safely and responsibly in remote areas?",
+    "isNew": true,
+    "addedAt": "2026-12-15T18:45:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "travelling to disadvantaged or remote areas",
+      "mindmapPoints": [
+        {
+          "cue": "Challenge yourself",
+          "wordForm": "V",
+          "sentence": "Travelling to remote areas helps young people challenge themselves and become more independent.",
+          "expand": "because exploring mountain roads with basic facilities is a gateway to self-discovery and teaches us to solve daily problems calmly",
+          "impact": "good for personal growth and building confidence"
+        },
+        {
+          "cue": "Relieve stress",
+          "wordForm": "V",
+          "sentence": "Visiting peaceful remote places helps people relieve stress and unwind.",
+          "expand": "For example, leaving noisy big cities to breathe fresh mountain air and enjoy quiet nature allows us to forget our worries and recharge our batteries",
+          "impact": "beneficial to mental health and emotional balance"
+        },
+        {
+          "cue": "Learn new things",
+          "wordForm": "V",
+          "sentence": "Trips to disadvantaged regions allow visitors to learn new things and broaden their horizons.",
+          "expand": "This is because travelers can experience local customs, taste traditional dishes, and gain a deeper understanding of people living in rural areas",
+          "impact": "has positive effects on cultural knowledge and empathy"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What difficulties might tourists face when travelling to remote areas?",
+          "formula": "what",
+          "answer": "There are some common difficulties, such as bad roads, weak internet connection, and limited medical services.",
+          "reason": "Remote mountain villages often have sudden rain or cold weather at night, and finding clean hotels or pharmacies can be hard.",
+          "example": "When my cousin visited a highland village in Ha Giang, heavy rain blocked the road and his group had to stay an extra night at a local homestay."
+        },
+        {
+          "q": "Do you think travelling to disadvantaged areas helps local communities? Why or why not?",
+          "formula": "do you think",
+          "answer": "Yes, I think responsible tourism brings real economic benefits to local communities.",
+          "reason": "When visitors stay at local homestays, buy handmade crafts, and eat local food, it creates jobs and helps improve people's living standard.",
+          "example": "Many mountain families now earn steady income by hosting travelers and guiding eco-tours."
+        },
+        {
+          "q": "How can visitors travel safely and responsibly in remote areas?",
+          "formula": "should/how",
+          "answer": "I think both travelers and local authorities have a role to play.",
+          "reason": "On a personal level, visitors should prepare carefully, respect local customs, and avoid leaving plastic trash in nature. At the same time, local authorities can support them by upgrading safe roads, setting clear signs, and protecting natural habitats.",
+          "example": "Hiring a local guide and carrying a basic first-aid kit is a simple way to stay on the safe side."
+        }
+      ],
+      "reusedVocab": [
+        "is a gateway to self-discovery and self-development",
+        "solve daily problems independently",
+        "forget our worries",
+        "recharge my batteries",
+        "broaden my horizons",
+        "Tourism brings economic benefits and cultural exchanges",
+        "improve people's living standard",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] weak internet connection",
+        "[+] handmade crafts",
+        "[+] first-aid kit"
+      ]
+    }
+  }
+]
