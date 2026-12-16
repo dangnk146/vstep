@@ -443,7 +443,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     hubId: 'education',
     subtopicId: 'edu-difficulties-plans-competitions',
     strong: [
-      /\bovercoming\s+(?:life\s+)?difficulties\b/i,
+      /\bovercoming\s+(?:life\s+)?difficulties\b|\bcommon\s+difficulties\b/i,
       /\bpersonal\s+success\b/i,
       /\bmaking\s*&\s*changing\s+plans?\b|\bfuture\s+plans?\b/i,
       /\bparticipating\s+in\s+competitions?\b/i,

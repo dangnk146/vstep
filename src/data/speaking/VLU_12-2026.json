@@ -8074,5 +8074,65 @@
         "[+] mutual respect"
       ]
     }
+  },
+  {
+    "STT": "121",
+    "Mã câu hỏi": "vlu12-speaking-part1-57",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 8)",
+    "Tiêu đề đề bài": "Topic 57: Bags",
+    "Nội dung chi tiết": "1. Do you often use a bag when you go out?\n2. What do you usually carry inside your bag?\n3. Do you prefer cloth bags or plastic bags? Why?",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-speaking-part1-57",
+    "skill": "speaking",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Chiều - Ca 8)",
+    "title": "Topic 57: Bags",
+    "content": "1. Do you often use a bag when you go out?\n2. What do you usually carry inside your bag?\n3. Do you prefer cloth bags or plastic bags? Why?",
+    "isNew": true,
+    "addedAt": "2026-12-16T09:50:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Bags",
+      "reusedSource": "Cụm đa năng (#11, #18, #21) + Cụm Part 3 (#15 Reducing plastic use)",
+      "questions": [
+        {
+          "q": "Do you often use a bag when you go out?",
+          "pillar": "Peace & Privacy",
+          "answer": "Of course, I carry a light backpack or tote bag almost every time I leave the house.",
+          "reason": "Having a sturdy bag is fast and convenient for busy students because it keeps all my daily belongings neat and easy to reach.",
+          "example": "On weekdays, I use a dark backpack for university classes, and on weekends I switch to a small canvas bag."
+        },
+        {
+          "q": "What do you usually carry inside your bag?",
+          "pillar": "Peace & Privacy",
+          "answer": "I usually carry my wallet, phone charger, a reusable water bottle, notebooks, and a small umbrella.",
+          "reason": "Carrying these essentials helps me stay on the safe side in case of sudden rain or long study sessions at school.",
+          "example": "Whenever I have an afternoon class, I also pack my laptop and earphones inside my backpack."
+        },
+        {
+          "q": "Do you prefer cloth bags or plastic bags? Why?",
+          "pillar": "Knowledge",
+          "answer": "I strongly prefer cloth bags over single-use plastic bags.",
+          "reason": "Cloth bags are durable, easy to wash, and make a great contribution to environmental protection by reducing plastic waste.",
+          "example": "Whenever I go to the supermarket with my mom, we always bring two foldable cloth bags to carry fresh vegetables."
+        }
+      ],
+      "reusedVocab": [
+        "fast, convenient for busy people",
+        "stay on the safe side",
+        "make a contribution to",
+        "should be involved in environmental protection",
+        "reducing plastic use and recycling can help combat pollution"
+      ],
+      "extraVocab": [
+        "[+] tote bag",
+        "[+] foldable cloth bags",
+        "[+] single-use plastic bags"
+      ]
+    }
   }
 ]

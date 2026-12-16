@@ -124,5 +124,133 @@
         "[+] authentic videos"
       ]
     }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "hust12-writing-task1-2",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 15/12/2026",
+    "Tiêu đề đề bài": "Task 1.2: Informal Email to Jo About Training Together for an Ice Hockey Club",
+    "Nội dung chi tiết": "You have received an email from your friend Jo who wants to join an ice hockey club. Read part of the email:\n\n\"I really want to get fit enough to join our local ice hockey club next month! Would you like to train together with me? How should we plan our weekly exercise schedule? Also, what kind of food should we eat to stay healthy and build energy?\"\n\nWrite an informal email responding to Jo.",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-writing-task1-2",
+    "skill": "writing",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HUST 15/12/2026",
+    "title": "Task 1.2: Informal Email to Jo About Training Together for an Ice Hockey Club",
+    "content": "You have received an email from your friend Jo who wants to join an ice hockey club. Read part of the email:\n\n\"I really want to get fit enough to join our local ice hockey club next month! Would you like to train together with me? How should we plan our weekly exercise schedule? Also, what kind of food should we eat to stay healthy and build energy?\"\n\nWrite an informal email responding to Jo.",
+    "isNew": true,
+    "addedAt": "2026-12-16T09:50:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Accept Training Invitation + Suggest Weekly Schedule + Recommend Healthy Diet",
+      "opening": {
+        "template": "Informal",
+        "fill": "training together for the ice hockey club, our workout plan, and healthy food ideas"
+      },
+      "body": [
+        {
+          "requirement": "Confirm whether you want to train together with Jo",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm happy to hear about your goal to join the ice hockey club! Yes, I would love to train together with you because I also want to keep fit and get into good shape.",
+          "reason": "Working out with a close friend keeps us motivated, helps us relieve stress, and makes every session much more fun.",
+          "example": "It sounds like a fantastic opportunity for both of us to strengthen our immune system and build energy."
+        },
+        {
+          "requirement": "Suggest a weekly exercise schedule",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make for our schedule. Why don't we jog for 30 minutes on Monday, Wednesday, and Friday mornings, and do light strength exercises at the local gym on Saturday?",
+          "reason": "Creating a simple weekly timetable lets us improve physical fitness step by step while keeping Sunday as a rest day to stay on the safe side.",
+          "example": "We can meet at the park gate at 6:30 a.m. before school or work."
+        },
+        {
+          "requirement": "Advise on what food to eat",
+          "frame": "G. Provide Instruction / Suggestion + H. Provide Opinion",
+          "answer": "When it comes to food, I believe we should eat plenty of fresh vegetables, fruit, lean chicken, eggs, and whole grains while cutting down on fast food and sugary drinks.",
+          "reason": "Clean, balanced meals play an essential role in maintaining physical health because they provide natural vitamins and steady energy without excess fat.",
+          "example": "Drinking enough plain water and having a banana before jogging will keep us energetic throughout each workout."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "our fitness training plan"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "keep fit and stay healthy",
+        "get into good shape",
+        "It sounds like a fantastic opportunity",
+        "Creating a daily study timetable",
+        "stay on the safe side",
+        "plays an essential role in maintaining our family's health",
+        "provides vitamins & prevents common illnesses"
+      ],
+      "extraVocab": [
+        "[+] ice hockey club",
+        "[+] strength exercises",
+        "[+] lean chicken"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "hust12-writing-task2-2",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 15/12/2026",
+    "Tiêu đề đề bài": "Task 2.2: Impacts and Practical Solutions of Air Pollution",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Air pollution in major cities has reached worrying levels, causing serious impacts on public health and the natural environment.\"\n\nWrite an essay to an educated reader discussing the major impacts of air pollution and suggesting practical solutions to address this issue. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-writing-task2-2",
+    "skill": "writing",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HUST 15/12/2026",
+    "title": "Task 2.2: Impacts and Practical Solutions of Air Pollution",
+    "content": "Read the following statement:\n\n\"Air pollution in major cities has reached worrying levels, causing serious impacts on public health and the natural environment.\"\n\nWrite an essay to an educated reader discussing the major impacts of air pollution and suggesting practical solutions to address this issue. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-16T09:50:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Effects–Solutions) + Mini-essay #6 (Electric Vehicles & Exhaust Fumes) + Ruột Solutions + Khung B",
+      "intro": {
+        "debai": "air pollution in major cities",
+        "ld1": "serious respiratory illnesses and long-term environmental damage",
+        "ld2": "expanding green public transport and building eco-friendly daily habits"
+      },
+      "body1": {
+        "focus": "Impacts (Effects): Ảnh hưởng nặng đến sức khỏe hô hấp (trẻ em, người già) + hủy hoại môi trường & nóng lên toàn cầu",
+        "frame": "Mở: First and foremost, air pollution leads to several serious negative effects | Ruột ĐOẠN 1 (vĩ mô) | Chốt: Clearly, these are the key impacts of air pollution.",
+        "point": "A very important point to consider is that breathing dirty air filled with fine dust and harmful exhaust fumes directly damages human lungs and causes asthma, allergies, and heart disease. This means that children and older residents face higher hospital costs and a lower living standard. Another point I would like to make is that heavy carbon emissions from petrol vehicles and factories worsen global warming and damage green nature. This is because of the fact that polluted air traps heat and causes acid rain that harms trees, crops, and city buildings.",
+        "example": "For instance, in many big cities like Hanoi during winter rush hours, thick smog covers the streets and forces schools to cancel outdoor sports. As a result, citizens feel tired and worried about their daily health."
+      },
+      "body2": {
+        "focus": "Solutions: Cá nhân dùng xe buýt/xe điện, trồng cây xanh + chính quyền nâng cấp giao thông công cộng & kiểm soát khí thải nhà máy",
+        "frame": "Mở: In order to resolve such problems, both individuals and organizations should take practical measures | Ruột Solutions | Chốt: With steady effort from both sides, this problem can be reduced step by step.",
+        "point": "One primary solution would be that individuals should build greener daily habits, such as taking public buses or metro trains, switching to electric motorbikes, and planting more green trees around their homes. In addition, local authorities and governments need to invest in clean public transport networks, create more city parks, and apply strict emission rules on factories and construction sites. Above all, education plays a key role in tackling this issue, because citizens need to understand the real dangers of air pollution so that they can act responsibly.",
+        "example": "For example, encouraging commuters to switch to electric buses and metro lines immediately cuts exhaust fumes and traffic noise on crowded city roads."
+      },
+      "conclusion": "In conclusion, air pollution is closely linked to severe health risks and environmental harm, and it requires practical solutions from both citizens and governments. Therefore, both citizens and local authorities need to take steady, practical actions to reduce air pollution in the long run.",
+      "reusedVocab": [
+        "traditional gasoline vehicles have released a huge amount of harmful exhaust fumes, causing terrible air pollution and global warming",
+        "carbon emissions",
+        "improve people's living standard",
+        "Public transport reduces traffic congestion and carbon emissions",
+        "switch to electric cars",
+        "local authorities and communities",
+        "With steady effort from both sides"
+      ],
+      "extraVocab": [
+        "[+] fine dust",
+        "[+] thick smog",
+        "[+] strict emission rules"
+      ]
+    }
   }
 ]

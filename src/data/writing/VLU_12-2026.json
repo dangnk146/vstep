@@ -4780,5 +4780,132 @@
         "[+] rice fields"
       ]
     }
+  },
+  {
+    "STT": "76",
+    "Mã câu hỏi": "vlu12-writing-task1-39",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Task 1.39: Informal Email Advising a Friend on Planning a Class Party",
+    "Nội dung chi tiết": "You have received an email from your friend who is planning a class party and asks for your advice. Read part of the email:\n\n\"Our class is planning a fun end-of-term party next weekend! Where should we hold the party? What food and activities do you recommend so everyone enjoys it? Also, how should we split the budget fairly?\"\n\nWrite an informal email responding to your friend.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task1-39",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Sáng - Ca 2)",
+    "title": "Task 1.39: Informal Email Advising a Friend on Planning a Class Party",
+    "content": "You have received an email from your friend who is planning a class party and asks for your advice. Read part of the email:\n\n\"Our class is planning a fun end-of-term party next weekend! Where should we hold the party? What food and activities do you recommend so everyone enjoys it? Also, how should we split the budget fairly?\"\n\nWrite an informal email responding to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-16T09:50:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Suggest Venue + Food/Activities + Budget Tips for a Class Party",
+      "opening": {
+        "template": "Informal",
+        "fill": "some practical ideas for organizing your class party"
+      },
+      "body": [
+        {
+          "requirement": "Suggest a suitable venue for the class party",
+          "frame": "A. Câu dẫn cảm xúc + G. Provide Instruction / Suggestion",
+          "answer": "I'm happy to hear about your upcoming class party! Why don't you hold it at a cozy local buffet restaurant or a spacious café near campus?",
+          "reason": "It is easy for everyone to meet up, sit down, and chat comfortably without complicated cooking or cleaning afterward.",
+          "example": "A private room at a nearby casual restaurant also gives your class privacy to laugh and take photos."
+        },
+        {
+          "requirement": "Recommend food and activities",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "I believe you should order simple shared dishes like hotpot, spring rolls, and fresh fruit, and organize fun group games like trivia or karaoke.",
+          "reason": "Shared meals and lively games help classmates relieve stress after exams, build a strong sense of belonging, and create happy memories.",
+          "example": "A short photo slideshow of your class moments during the term is always a big hit."
+        },
+        {
+          "requirement": "Advise on splitting the budget fairly",
+          "frame": "G. Provide Instruction / Suggestion + H. Provide Opinion",
+          "answer": "From my point of view, you should collect a small, equal contribution from each student in advance so the total cost fits comfortably within everyone's budget.",
+          "reason": "Sharing a clear cost list in your class chat group helps everyone stay on the safe side and avoids awkward money issues.",
+          "example": "Around 150,000 VND per student is usually plenty for good food and drinks."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "planning your class party"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "Why don't you",
+        "I believe you should",
+        "can relieve stress",
+        "build a strong sense of belonging",
+        "fit comfortably within my budget",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] end-of-term party",
+        "[+] photo slideshow",
+        "[+] equal contribution"
+      ]
+    }
+  },
+  {
+    "STT": "77",
+    "Mã câu hỏi": "vlu12-writing-task2-38",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế VLU 14/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Task 2.38: Positive and Negative Effects of Modern Office Buildings Using Glass",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Nowadays, many modern office and commercial buildings are designed using a large amount of glass instead of traditional brick walls.\"\n\nWrite an essay to an educated reader discussing the positive and negative effects of modern work buildings that use a lot of glass. Support your arguments with specific reasons and examples.",
+    "Mã trường": "VLU",
+    "Đợt thi": "12/2026",
+    "id": "vlu12-writing-task2-38",
+    "skill": "writing",
+    "school": "VLU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế VLU 14/12/2026 (Sáng - Ca 2)",
+    "title": "Task 2.38: Positive and Negative Effects of Modern Office Buildings Using Glass",
+    "content": "Read the following statement:\n\n\"Nowadays, many modern office and commercial buildings are designed using a large amount of glass instead of traditional brick walls.\"\n\nWrite an essay to an educated reader discussing the positive and negative effects of modern work buildings that use a lot of glass. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-16T09:50:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Positive–Negative / Adv–Disadv) + Khung A (Balance) + Bảng ý Chi phí/Sức khỏe/Môi trường",
+      "intro": {
+        "debai": "modern office buildings made mostly of glass",
+        "ld1": "bright natural light and an inspiring modern appearance",
+        "ld2": "high air-conditioning costs, indoor heat, and reduced privacy"
+      },
+      "body1": {
+        "focus": "Positive effects: Tận dụng ánh sáng tự nhiên giúp tiết kiệm đèn ban ngày & tăng tinh thần làm việc + kiến trúc hiện đại đẹp mắt cho đô thị",
+        "frame": "Mở: On the one hand, modern glass office buildings bring a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make glass buildings appealing to companies and workers.",
+        "point": "A very important point to consider is that wide glass windows let plenty of natural sunlight into the office, which creates an open, airy workspace and reduces daytime lighting bills. This means that workers feel more energetic, relieve stress, and enjoy a nice city view during short breaks. Another point I would like to make is that sleek glass towers give cities a modern, professional image that attracts international companies and investors.",
+        "example": "For instance, my brother works on the 12th floor of a glass office tower in Ho Chi Minh City. Because the bright workspace lifted his mood every morning, he felt much more creative and productive than in his old dark office."
+      },
+      "body2": {
+        "focus": "Negative effects: Hấp thụ nhiệt nắng nóng tốn điện điều hòa + chi phí lau kính/bảo trì cao & thiếu riêng tư / phản chiếu ánh sáng chói",
+        "frame": "Mở: On the other hand, the disadvantages of glass work buildings are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that heat and energy waste can create serious drawbacks if ignored.",
+        "point": "In fact, in hot tropical countries like Vietnam, large glass walls trap sunlight and heat, forcing offices to run strong air conditioners all day long. This happens because heavy electricity use increases monthly bills and raises carbon emissions that harm the environment. In addition, glass exteriors cost a great deal of money and effort to clean safely, and open glass rooms can reduce personal privacy and cause glare on computer screens.",
+        "example": "For example, I once visited a glass office at noon in summer, and even with the AC running at full power, sitting near the window felt boiling-hot and made my eyes tired from bright glare."
+      },
+      "conclusion": "In conclusion, modern glass office buildings bring both pros and cons. While they offer bright workspaces and attractive modern designs, they also cause indoor heat, high energy costs, and glare. Therefore, architects and companies should use heat-resistant glass, blinds, and green rooftop plants to balance comfort with energy savings.",
+      "reusedVocab": [
+        "can relieve stress",
+        "feel more energetic",
+        "boiling-hot",
+        "carbon emissions",
+        "costs a great deal of money, time, and effort",
+        "personal privacy",
+        "companies and employers"
+      ],
+      "extraVocab": [
+        "[+] natural sunlight",
+        "[+] heat-resistant glass",
+        "[+] bright glare"
+      ]
+    }
   }
 ]

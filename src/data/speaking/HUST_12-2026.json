@@ -266,5 +266,274 @@
         "[+] vocational training"
       ]
     }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "hust12-speaking-part1-3",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 15/12/2026",
+    "Tiêu đề đề bài": "Topic 3: Common Difficulties",
+    "Nội dung chi tiết": "1. What common difficulties do you often face in your daily life or study?\n2. How do you usually overcome these difficulties?\n3. What have you learned from dealing with difficulties?",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-speaking-part1-3",
+    "skill": "speaking",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HUST 15/12/2026",
+    "title": "Topic 3: Common Difficulties",
+    "content": "1. What common difficulties do you often face in your daily life or study?\n2. How do you usually overcome these difficulties?\n3. What have you learned from dealing with difficulties?",
+    "isNew": true,
+    "addedAt": "2026-12-16T09:50:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Common Difficulties",
+      "reusedSource": "Trục Mental health & Knowledge + Mẫu A-R-E #3 (Timetable) + Cụm đa năng (#3, #24)",
+      "questions": [
+        {
+          "q": "What common difficulties do you often face in your daily life or study?",
+          "pillar": "Mental health",
+          "answer": "Currently, I am a student, so my biggest difficulty is managing tight exam deadlines and balancing study with part-time work.",
+          "reason": "When many assignments come at the same time, I easily feel stressed, tired, and worried about falling behind my classmates.",
+          "example": "Last month, I had three university presentations and a final English test in the very same week."
+        },
+        {
+          "q": "How do you usually overcome these difficulties?",
+          "pillar": "Mental health",
+          "answer": "I usually stay calm, create a daily study timetable, and ask my family or close friends for advice.",
+          "reason": "Breaking large tasks into small daily steps helps solve the problem step by step and lets me think things through calmly without feeling overwhelmed.",
+          "example": "Whenever I feel stuck on a hard assignment, I take a short walk in the park to refresh my mind and then finish one small section at a time."
+        },
+        {
+          "q": "What have you learned from dealing with difficulties?",
+          "pillar": "Knowledge",
+          "answer": "Dealing with challenges has taught me to be more patient, independent, and confident in solving daily problems.",
+          "reason": "Every difficulty gives me valuable experience and helps me adjust and adapt better to new situations in both study and future work.",
+          "example": "After surviving last semester's busy exam season, I now start preparing my notes two weeks early."
+        }
+      ],
+      "reusedVocab": [
+        "Currently, I am a",
+        "Creating a daily study timetable helps solve the problem of missing deadlines",
+        "Break large tasks into small daily steps",
+        "think things through calmly",
+        "adjust and adapt to the social environment",
+        "provide knowledge and experience in"
+      ],
+      "extraVocab": [
+        "[+] falling behind",
+        "[+] exam season",
+        "[+] feel stuck"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "hust12-speaking-part1-4",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 15/12/2026",
+    "Tiêu đề đề bài": "Topic 4: Weekend Plans & Changing Plans",
+    "Nội dung chi tiết": "1. What do you usually plan to do on weekends?\n2. Have you ever had to change your plans at the last minute? Why?\n3. How do you feel when your plans change unexpectedly?",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-speaking-part1-4",
+    "skill": "speaking",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HUST 15/12/2026",
+    "title": "Topic 4: Weekend Plans & Changing Plans",
+    "content": "1. What do you usually plan to do on weekends?\n2. Have you ever had to change your plans at the last minute? Why?\n3. How do you feel when your plans change unexpectedly?",
+    "isNew": true,
+    "addedAt": "2026-12-16T09:50:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Weekend Plans & Changing Plans",
+      "reusedSource": "Bộ đề 1 (Leisure & Family) + Trục Mental health + Cụm đa năng (#24)",
+      "questions": [
+        {
+          "q": "What do you usually plan to do on weekends?",
+          "pillar": "Mental health",
+          "answer": "On weekends, I usually plan to sleep in a bit, play badminton with friends, and cook a nice dinner with my family.",
+          "reason": "These simple plans are advantageous to my mental health because they help me put my feet up, recharge my batteries, and strengthen family bonds.",
+          "example": "Every Saturday afternoon, I meet my close friends at a local court and then grab iced coffee together."
+        },
+        {
+          "q": "Have you ever had to change your plans at the last minute? Why?",
+          "pillar": "Mental health",
+          "answer": "Yes, quite a few times, mostly because of sudden heavy rain or urgent school deadlines.",
+          "reason": "Weather in Vietnam can be quite changeable, so outdoor picnics or trips sometimes have to be moved indoors to stay on the safe side.",
+          "example": "Last Sunday, my friends and I planned to go cycling around the lake, but a heavy storm came, so we went to a cozy café to play board games instead."
+        },
+        {
+          "q": "How do you feel when your plans change unexpectedly?",
+          "pillar": "Mental health",
+          "answer": "At first I feel a little disappointed, but I quickly stay calm and look for a fun backup plan.",
+          "reason": "Getting angry does not solve the problem, whereas staying flexible helps me keep a positive mood and still enjoy my free time.",
+          "example": "Even when our outdoor trip was canceled, chatting and laughing at a café still made the weekend memorable."
+        }
+      ],
+      "reusedVocab": [
+        "advantageous to my mental health",
+        "put my feet up",
+        "recharge my batteries",
+        "strengthen bonds within a family",
+        "stay on the safe side",
+        "solve the problem"
+      ],
+      "extraVocab": [
+        "[+] sleep in",
+        "[+] at the last minute",
+        "[+] backup plan"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "hust12-speaking-part2-2",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 15/12/2026",
+    "Tiêu đề đề bài": "Part 2 - Situation 2: Getting Travel Information for a Trip to Singapore",
+    "Nội dung chi tiết": "Situation: You are planning a trip to Singapore and want to gather useful travel information beforehand. There are three options:\n- Reading a tourism guidebook (đọc sách hướng dẫn du lịch)\n- Searching on the internet (tìm kiếm thông tin trên mạng)\n- Asking someone who has visited Singapore before (hỏi người đã từng đi Singapore)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-speaking-part2-2",
+    "skill": "speaking",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HUST 15/12/2026",
+    "title": "Part 2 - Situation 2: Getting Travel Information for a Trip to Singapore",
+    "content": "Situation: You are planning a trip to Singapore and want to gather useful travel information beforehand. There are three options:\n- Reading a tourism guidebook (đọc sách hướng dẫn du lịch)\n- Searching on the internet (tìm kiếm thông tin trên mạng)\n- Asking someone who has visited Singapore before (hỏi người đã từng đi Singapore)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-16T09:50:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I am planning a trip to Singapore and need to choose the best way to get travel information among three options: reading a tourism guidebook, searching on the internet, or asking someone who has visited Singapore before.",
+      "chosen": {
+        "option": "Asking someone who has visited Singapore before",
+        "khen1Code": "KHEN-0",
+        "khen1Text": "In the first place, it is convenient and suitable because talking to a friend or relative who has already been to Singapore is completely free, easy to start right away, and gives me honest, practical advice tailored to my budget.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Asking an experienced traveller helps me gain real, trustworthy tips and avoid common tourist mistakes.",
+          "reason": "Unlike paid ads online, someone who has actually visited can tell me exact metro routes, affordable local food spots, and honest warnings so I can stay on the safe side and fit comfortably within my budget.",
+          "example": "Before my cousin flew to Singapore last summer, her close friend shared a list of cheap hawker food courts and MRT card tips that saved her nearly half her travel budget."
+        },
+        "khen3Code": "KHEN-0",
+        "khen3Text": "Finally, it is great for reducing travel worry and strengthening friendship. Everything stays clearly explained, allowing me to feel safe, confident, and excited before departure."
+      },
+      "rejected": [
+        {
+          "option": "Reading a tourism guidebook",
+          "cheCode": "CUSTOM",
+          "reason": "Printed tourism guidebooks cost money to buy, can be heavy to carry, and often contain outdated ticket prices, restaurant hours, or transport rules."
+        },
+        {
+          "option": "Searching on the internet",
+          "cheCode": "DEFAULT",
+          "reason": "Although the internet has plenty of articles, too many conflicting reviews and sponsored ads can easily confuse travellers and waste hours checking which sources are actually trustworthy."
+        }
+      ],
+      "reusedVocab": [
+        "stay on the safe side",
+        "fit comfortably within my budget",
+        "broaden my horizons",
+        "fast, convenient for busy people",
+        "great for reducing mental pressure"
+      ],
+      "extraVocab": [
+        "[+] hawker food courts",
+        "[+] outdated prices",
+        "[+] sponsored ads"
+      ]
+    }
+  },
+  {
+    "STT": "8",
+    "Mã câu hỏi": "hust12-speaking-part3-2",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 15/12/2026",
+    "Tiêu đề đề bài": "Part 3 - Topic 2: Effectiveness of Older Leaders",
+    "Nội dung chi tiết": "Topic: Older people make effective leaders\nSuggestions:\n- More experience (nhiều kinh nghiệm hơn)\n- Deeper knowledge (kiến thức sâu rộng hơn)\n- Higher responsibility (tinh thần trách nhiệm cao hơn)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some disadvantages of having an older leader?\n2. Do you think older leaders can adapt well to new technology? Why or why not?\n3. What qualities does a good leader need in modern workplaces?",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-speaking-part3-2",
+    "skill": "speaking",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế HUST 15/12/2026",
+    "title": "Part 3 - Topic 2: Effectiveness of Older Leaders",
+    "content": "Topic: Older people make effective leaders\nSuggestions:\n- More experience (nhiều kinh nghiệm hơn)\n- Deeper knowledge (kiến thức sâu rộng hơn)\n- Higher responsibility (tinh thần trách nhiệm cao hơn)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some disadvantages of having an older leader?\n2. Do you think older leaders can adapt well to new technology? Why or why not?\n3. What qualities does a good leader need in modern workplaces?",
+    "isNew": true,
+    "addedAt": "2026-12-16T09:50:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "why older people make effective leaders",
+      "mindmapPoints": [
+        {
+          "cue": "More experience",
+          "wordForm": "N",
+          "sentence": "Older leaders have rich practical experience from many years of working.",
+          "expand": "because they have already faced tough business crises, so they can think things through calmly and solve problems without panicking",
+          "impact": "good for guiding teams safely through difficult periods"
+        },
+        {
+          "cue": "Deeper knowledge",
+          "wordForm": "Adj+N",
+          "sentence": "Older managers possess deep professional knowledge and wide social networks.",
+          "expand": "For example, they understand industry rules, customer habits, and can mentor fresh graduates with clear, useful guidance",
+          "impact": "beneficial to company growth and young staff development"
+        },
+        {
+          "cue": "Higher responsibility",
+          "wordForm": "Adj+N",
+          "sentence": "Older leaders usually show a strong sense of responsibility and patience.",
+          "expand": "This is because they care about long-term stability and team reputation rather than chasing quick, risky short-term results",
+          "impact": "positive effects on workplace trust and team loyalty"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are some disadvantages of having an older leader?",
+          "formula": "what",
+          "answer": "There are some drawbacks, such as being slower to accept fresh ideas and having a generation gap with young workers.",
+          "reason": "Some older managers prefer traditional strict rules and old paperwork, which can slow down innovation and make young staff feel hesitant to speak up.",
+          "example": "In some traditional offices, older bosses still refuse flexible remote work even when digital tools work smoothly."
+        },
+        {
+          "q": "Do you think older leaders can adapt well to new technology? Why or why not?",
+          "formula": "do you think",
+          "answer": "Yes, I think older leaders can adapt to new technology as long as they stay open to learning.",
+          "reason": "Although it may take them a bit longer to master AI or modern apps than young people, training workshops and support from younger teammates help them keep pace with modern science.",
+          "example": "My uncle is 55 years old and manages a small company, and he learned to use online accounting and Zoom meetings smoothly after a short course."
+        },
+        {
+          "q": "What qualities does a good leader need in modern workplaces?",
+          "formula": "what",
+          "answer": "There are some essential qualities, such as strong communication skills, fairness, and willingness to listen.",
+          "reason": "Regardless of age, a good leader motivates staff, gives clear guidance, and respects employees' work-life balance so everyone feels valued.",
+          "example": "A manager who listens patiently during team meetings builds a strong sense of belonging and boosts team productivity."
+        }
+      ],
+      "reusedVocab": [
+        "think things through calmly",
+        "solve the problem",
+        "proper guidance",
+        "widens the generation gap",
+        "keep pace with the fast-paced development of modern science",
+        "reach a healthy balance between work and family time",
+        "build a strong sense of belonging"
+      ],
+      "extraVocab": [
+        "[+] business crises",
+        "[+] mentor fresh graduates",
+        "[+] slow down innovation"
+      ]
+    }
   }
 ]

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T11:45:38.259Z",
-  "totalSpeakingQuestions": 660,
+  "generatedAt": "2026-12-16T02:51:25.932Z",
+  "totalSpeakingQuestions": 665,
   "hubCount": 5,
   "hubs": {
     "education": {
@@ -2904,10 +2904,10 @@
         "Preserve cultural identity & strengthen familial and societal bonds (Gìn giữ bản sắc truyền thống và thắt chặt tình cảm gắn kết xã hội)"
       ],
       "stats": {
-        "total": 360,
-        "part1": 182,
-        "part2": 91,
-        "part3": 87
+        "total": 365,
+        "part1": 185,
+        "part2": 92,
+        "part3": 88
       },
       "questions": {
         "part1": [
@@ -3533,6 +3533,15 @@
             "content": "1. Do you like reading books? Why or why not?\n2. What kind of books do you usually read?\n3. Do you think it is important for children to read books?"
           },
           {
+            "id": "vlu12-speaking-part1-57",
+            "school": "VLU",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Bags",
+            "rawTitle": "Topic 57: Bags",
+            "content": "1. Do you often use a bag when you go out?\n2. What do you usually carry inside your bag?\n3. Do you prefer cloth bags or plastic bags? Why?"
+          },
+          {
             "id": "dtu12-speaking-part1-2",
             "school": "DTU",
             "batch": "12/2026",
@@ -3567,6 +3576,24 @@
             "title": "Neighborhood",
             "rawTitle": "Topic 1: Neighborhood",
             "content": "1. Can you describe the neighborhood where you live?\n2. Do you get on well with your neighbors?\n3. What would you like to improve in your neighborhood?"
+          },
+          {
+            "id": "hust12-speaking-part1-3",
+            "school": "HUST",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Common Difficulties",
+            "rawTitle": "Topic 3: Common Difficulties",
+            "content": "1. What common difficulties do you often face in your daily life or study?\n2. How do you usually overcome these difficulties?\n3. What have you learned from dealing with difficulties?"
+          },
+          {
+            "id": "hust12-speaking-part1-4",
+            "school": "HUST",
+            "batch": "12/2026",
+            "part": "part1",
+            "title": "Weekend Plans & Changing Plans",
+            "rawTitle": "Topic 4: Weekend Plans & Changing Plans",
+            "content": "1. What do you usually plan to do on weekends?\n2. Have you ever had to change your plans at the last minute? Why?\n3. How do you feel when your plans change unexpectedly?"
           },
           {
             "id": "vlu11-speaking-part1-1",
@@ -4894,6 +4921,15 @@
             "content": "Situation: Your child's teacher is planning an end-of-year activity for the class and asks parents for suggestions. There are three options:\n- Going on a park picnic together (đi dã ngoại ở công viên)\n- Organizing a class talent show at school (tổ chức buổi biểu diễn tài năng tại lớp)\n- Taking a trip to a museum (đi tham quan bảo tàng)\n\nWhich option do you think is the best choice and why?"
           },
           {
+            "id": "hust12-speaking-part2-2",
+            "school": "HUST",
+            "batch": "12/2026",
+            "part": "part2",
+            "title": "Getting Travel Information for a Trip to Singapore",
+            "rawTitle": "Part 2 - Situation 2: Getting Travel Information for a Trip to Singapore",
+            "content": "Situation: You are planning a trip to Singapore and want to gather useful travel information beforehand. There are three options:\n- Reading a tourism guidebook (đọc sách hướng dẫn du lịch)\n- Searching on the internet (tìm kiếm thông tin trên mạng)\n- Asking someone who has visited Singapore before (hỏi người đã từng đi Singapore)\n\nWhich option do you think is the best choice and why?"
+          },
+          {
             "id": "vlu11-speaking-part2-1",
             "school": "VLU",
             "batch": "11/2026",
@@ -5704,6 +5740,15 @@
             "title": "Part 3 - Topic 4: Benefits of Keeping Pets",
             "rawTitle": "Part 3 - Topic 4: Benefits of Keeping Pets",
             "content": "Topic: Benefits of keeping pets\nSuggestions:\n- Relieving stress and loneliness (giảm căng thẳng và cô đơn)\n- Encouraging physical exercise (khuyến khích vận động thể chất)\n- Teaching responsibility and empathy (dạy tính trách nhiệm và lòng yêu thương)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the disadvantages or challenges of keeping a pet in a big city?\n2. Do you think children should grow up with a household pet? Why?\n3. What responsibilities should pet owners have in public places?"
+          },
+          {
+            "id": "hust12-speaking-part3-2",
+            "school": "HUST",
+            "batch": "12/2026",
+            "part": "part3",
+            "title": "Part 3 - Topic 2: Effectiveness of Older Leaders",
+            "rawTitle": "Part 3 - Topic 2: Effectiveness of Older Leaders",
+            "content": "Topic: Older people make effective leaders\nSuggestions:\n- More experience (nhiều kinh nghiệm hơn)\n- Deeper knowledge (kiến thức sâu rộng hơn)\n- Higher responsibility (tinh thần trách nhiệm cao hơn)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some disadvantages of having an older leader?\n2. Do you think older leaders can adapt well to new technology? Why or why not?\n3. What qualities does a good leader need in modern workplaces?"
           },
           {
             "id": "vlu11-speaking-part3-5",
