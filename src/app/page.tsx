@@ -220,7 +220,7 @@ export default function Home() {
   return (
     <section
       aria-label="Trang chủ VSTEP Prep - Tết Nguyên Đán"
-      className="fixed inset-x-0 top-0 bottom-12 z-40 flex flex-col items-center justify-center overflow-hidden overscroll-none p-2.5 sm:p-5 lg:p-7 pt-[calc(env(safe-area-inset-top)+0.625rem)] text-center animate-fade-in bg-gradient-to-br from-[#b4dffb] via-[#d7effe] to-[#b4dffb] dark:from-[#081122] dark:via-[#0f1f3a] dark:to-[#081122]"
+      className="fixed inset-x-0 top-0 bottom-12 z-40 flex flex-col items-center justify-center overflow-hidden overscroll-none p-2.5 sm:p-5 lg:p-7 pt-[calc(env(safe-area-inset-top)+0.625rem)] text-center animate-fade-in bg-[#f5f5f7] dark:bg-[#0f0f11]"
     >
       {/* Full-canvas Key Visual Crimson Red Tết Card framed by bright spring sky */}
       <div className="tet-hero-card relative z-10 flex h-full w-full flex-col items-center justify-center overflow-hidden rounded-[22px] sm:rounded-[30px] px-5 py-6 sm:px-12 sm:py-10 text-amber-50">
