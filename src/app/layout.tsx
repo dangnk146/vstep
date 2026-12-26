@@ -21,13 +21,11 @@ const geistMono = Geist_Mono({
 const tetDisplay = Oswald({
   variable: "--font-tet-display",
   subsets: ["latin", "vietnamese"],
-  weight: ["600", "700"],
 });
 
 const tetScript = Dancing_Script({
   variable: "--font-tet-script",
   subsets: ["latin", "vietnamese"],
-  weight: ["600", "700"],
 });
 
 export const metadata: Metadata = {
