@@ -16,7 +16,7 @@
     "group": "Đề thi thực tế ULIS 12/12/2026",
     "title": "Topic 1: Using Emails",
     "content": "1. Do you often use email? What do you use it for?\n2. Do you prefer sending emails or text messages? Why?\n3. What do you think about spam emails?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-15T18:35:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -74,7 +74,7 @@
     "group": "Đề thi thực tế ULIS 12/12/2026",
     "title": "Part 2 - Situation 1: Choosing a Location for a Company Trip",
     "content": "Situation: Your company is planning a weekend outing for all employees to relax and bond. There are three location options:\n- A riverbank area (khu vực bờ sông)\n- A theme park (công viên giải trí)\n- A rural countryside area (vùng nông thôn yên bình)\n\nWhich option do you think is the best choice and why?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-15T18:35:00+07:00",
     "hint": {
       "part": "speaking-part2",
@@ -124,7 +124,7 @@
     "Phần thi": "speaking-part3",
     "Bộ đề / Nhóm chủ đề": "Đề thi thực tế ULIS 12/12/2026",
     "Tiêu đề đề bài": "Part 3 - Topic 1: Benefits of Training Workshops",
-    "Nội dung chi tiết": "Topic: Benefits of training workshops for students and workers\nSuggestions:\n- Learning practical skills (học kỹ năng thực tế)\n- Meeting experts and networking (gặp chuyên gia và mở rộng quan hệ)\n- Boosting confidence and work productivity (tăng sự tự tin và hiệu suất)\n- [Your own ideas]\n\nFollow-up questions:\n1. What makes a training workshop successful and interesting?\n2. Do you prefer online workshops or in-person workshops? Why?\n3. How can schools and companies encourage more people to join workshops?",
+    "Nội dung chi tiết": "Topic: Benefits of training workshops for students and workers\nSuggestions:\n- Learning practical skills\n- Meeting experts and networking\n- Boosting confidence and work productivity\n- [Your own ideas]\n\nFollow-up questions:\n1. What makes a training workshop successful and interesting?\n2. Do you prefer online workshops or in-person workshops? Why?\n3. How can schools and companies encourage more people to join workshops?",
     "Mã trường": "ULIS",
     "Đợt thi": "12/2026",
     "id": "ulis12-speaking-part3-1",
@@ -134,8 +134,8 @@
     "part": "part3",
     "group": "Đề thi thực tế ULIS 12/12/2026",
     "title": "Part 3 - Topic 1: Benefits of Training Workshops",
-    "content": "Topic: Benefits of training workshops for students and workers\nSuggestions:\n- Learning practical skills (học kỹ năng thực tế)\n- Meeting experts and networking (gặp chuyên gia và mở rộng quan hệ)\n- Boosting confidence and work productivity (tăng sự tự tin và hiệu suất)\n- [Your own ideas]\n\nFollow-up questions:\n1. What makes a training workshop successful and interesting?\n2. Do you prefer online workshops or in-person workshops? Why?\n3. How can schools and companies encourage more people to join workshops?",
-    "isNew": true,
+    "content": "Topic: Benefits of training workshops for students and workers\nSuggestions:\n- Learning practical skills\n- Meeting experts and networking\n- Boosting confidence and work productivity\n- [Your own ideas]\n\nFollow-up questions:\n1. What makes a training workshop successful and interesting?\n2. Do you prefer online workshops or in-person workshops? Why?\n3. How can schools and companies encourage more people to join workshops?",
+    "isNew": false,
     "addedAt": "2026-12-15T18:35:00+07:00",
     "hint": {
       "part": "speaking-part3",
@@ -205,4 +205,3 @@
     }
   }
 ]
-

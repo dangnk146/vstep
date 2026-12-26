@@ -1,0 +1,256 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "tvu12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TVU 19/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Task 1.1: Replying to a Friend About Your Hometown and Places to Visit in Summer",
+    "Nội dung chi tiết": "You have received an email from your friend who wants to visit your hometown this summer. Read part of the email below:\n\n\"I am planning a summer trip and I would love to visit your hometown! Could you tell me a little bit about your hometown? Also, which interesting places should I visit there during the summer, and what local food or activities would you recommend?\"\n\nWrite an email replying to your friend.",
+    "Mã trường": "TVU",
+    "Đợt thi": "12/2026",
+    "id": "tvu12-writing-task1-1",
+    "skill": "writing",
+    "school": "TVU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế TVU 19/12/2026 (Ca 1)",
+    "title": "Task 1.1: Replying to a Friend About Your Hometown and Places to Visit in Summer",
+    "content": "You have received an email from your friend who wants to visit your hometown this summer. Read part of the email below:\n\n\"I am planning a summer trip and I would love to visit your hometown! Could you tell me a little bit about your hometown? Also, which interesting places should I visit there during the summer, and what local food or activities would you recommend?\"\n\nWrite an email replying to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Introduce Hometown + Suggest Summer Attractions, Food & Activities",
+      "opening": {
+        "template": "Informal",
+        "fill": "my hometown and the best places to visit this summer"
+      },
+      "body": [
+        {
+          "requirement": "Introduce your hometown briefly",
+          "frame": "K. Informal Chunks (I am genuinely thrilled to hear...) + D. Provide Information",
+          "answer": "I am genuinely thrilled to hear that you are planning to visit my hometown this summer! My hometown is a peaceful coastal town in the South of Vietnam, well known for its green rivers, friendly people, and delicious cuisine.",
+          "reason": "The local people are very kind and hospitable, and the relaxed atmosphere makes it a wonderful place to relieve stress and recharge your batteries.",
+          "example": "Unlike noisy big cities, my town has fresh air and quiet tree-lined roads that are great for evening walks."
+        },
+        {
+          "requirement": "Suggest interesting places to visit in summer",
+          "frame": "G. Provide Instruction / Suggestion (There are two suggestions... / I believe you should...)",
+          "answer": "There are two places I believe you should definitely visit: our local eco-tourism fruit garden and the nearby sandy beach.",
+          "reason": "In summer, the fruit gardens are full of fresh tropical fruits and cool shade, while swimming at the beach helps you beat the boiling-hot weather.",
+          "example": "We can take a small boat along the shaded canal in the morning and watch the sunset at the beach in the late afternoon."
+        },
+        {
+          "requirement": "Recommend local food and packing tips",
+          "frame": "K. Informal Chunks (When it comes to food/travel...)",
+          "answer": "When it comes to local food, you certainly shouldn't miss our traditional noodle soup and grilled seafood, because the flavors are absolutely authentic.",
+          "reason": "Trying local specialties will broaden your cultural experience without costing too much money.",
+          "example": "Also, don't forget to pack light clothes, sunglasses, and sunscreen because we will do a lot of walking outdoors."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your summer trip to my hometown"
+      },
+      "reusedVocab": [
+        "I am genuinely thrilled to hear that you are planning to visit my hometown!",
+        "When it comes to, you certainly shouldn't miss",
+        "The flavors are absolutely authentic",
+        "don't forget to pack light clothes",
+        "kind, helpful, compassionate, friendly, hospitable",
+        "relieve stress",
+        "boiling-hot"
+      ],
+      "extraVocab": [
+        "[+] tropical fruits",
+        "[+] grilled seafood",
+        "[+] shaded canal"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "tvu12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TVU 19/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Task 2.1: Advantages and Disadvantages of Social Networking Sites",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Social networking sites such as Facebook, Instagram, and TikTok have become a huge part of everyday life for millions of people around the world.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of social networking sites. Support your arguments with specific reasons and examples.",
+    "Mã trường": "TVU",
+    "Đợt thi": "12/2026",
+    "id": "tvu12-writing-task2-1",
+    "skill": "writing",
+    "school": "TVU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế TVU 19/12/2026 (Ca 1)",
+    "title": "Task 2.1: Advantages and Disadvantages of Social Networking Sites",
+    "content": "Read the following statement:\n\n\"Social networking sites such as Facebook, Instagram, and TikTok have become a huge part of everyday life for millions of people around the world.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of social networking sites. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Mini-essay #3 (Peer Pressure) + Luận điểm #11 (An ninh mạng) + Cụm đa năng (#14, #18)",
+      "intro": {
+        "debai": "using social networking sites",
+        "ld1": "stay connected easily and broaden their knowledge",
+        "ld2": "wasting time, peer pressure, and online privacy risks"
+      },
+      "body1": {
+        "focus": "Advantages: Kết nối nhanh chóng với bạn bè/gia đình ở xa + cập nhật tin tức, tham gia nhóm học tập mở mang kiến thức",
+        "frame": "Mở: On the one hand, social networking sites bring a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make social media appealing to millions of users.",
+        "point": "A very important point to consider is that social networking sites are fast and convenient for busy people in modern-day society to stay connected. This means that people can chat, make free video calls, and share daily moments with family and friends anywhere in the world. Another point I would like to make is that these platforms help users broaden their mind and learn new skills. This is because of the fact that many educational groups and teachers share free English lessons, job news, and useful study tips online.",
+        "example": "For instance, my brother was preparing for his VSTEP exam while working full-time. Therefore, he decided to join an online English study group on Facebook to practice speaking with like-minded learners. As a result, he finally improved his vocabulary and passed his test with a good score. If he had not used that study group, he would not have found such helpful free resources."
+      },
+      "body2": {
+        "focus": "Disadvantages: Lãng phí thời gian, gây áp lực đồng trang lứa và giảm giao tiếp trực tiếp + nguy cơ lộ thông tin cá nhân, lừa đảo mạng",
+        "frame": "Mở: On the other hand, the disadvantages of social networking sites are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that overuse and online risks can create serious drawbacks if ignored.",
+        "point": "In fact, spending too much time scrolling through Facebook or TikTok easily leads to peer pressure, stress, and less face-to-face interaction. This happens because when young users constantly compare their normal lives with luxury photos online, it easily leads to insecurity and unhappiness. In addition, sharing private details online or clicking strange links allows cyber criminals to steal personal accounts and money.",
+        "example": "For example, I was spending over four hours every night watching short videos last semester. For this reason, I got to sleep very late, lost concentration in class, and felt tired all day. If I had not set a daily screen-time limit, I would not have been able to fix my study routine."
+      },
+      "conclusion": "In conclusion, social networking sites bring both pros and cons. While people can benefit from fast communication and useful learning communities, they also need to handle time-wasting, peer pressure, and privacy risks. Therefore, both users and tech platforms should work together to encourage safe and balanced online habits.",
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "broaden their mind",
+        "like-minded people",
+        "peer pressure",
+        "feel insecure",
+        "reduce face-to-face interaction",
+        "Sharing private details online or clicking strange links allows cyber criminals to steal bank accounts and personal identities easily"
+      ],
+      "extraVocab": [
+        "[+] study tips",
+        "[+] screen-time limit",
+        "[+] free video calls"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "tvu12-writing-task1-2",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TVU 19/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 1.2: Replying to a Foreign Friend Coming to Visit Your City",
+    "Nội dung chi tiết": "You have received an email from a foreign friend who is coming to visit your city next month. Read part of the email below:\n\n\"I have finally booked my flight to visit your city next month! I'm so excited to see you again. Could you tell me what the weather will be like when I arrive, how I can get from the airport to the city center, and where we should go together during my first two days?\"\n\nWrite an email replying to your foreign friend.",
+    "Mã trường": "TVU",
+    "Đợt thi": "12/2026",
+    "id": "tvu12-writing-task1-2",
+    "skill": "writing",
+    "school": "TVU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế TVU 19/12/2026 (Ca 2)",
+    "title": "Task 1.2: Replying to a Foreign Friend Coming to Visit Your City",
+    "content": "You have received an email from a foreign friend who is coming to visit your city next month. Read part of the email below:\n\n\"I have finally booked my flight to visit your city next month! I'm so excited to see you again. Could you tell me what the weather will be like when I arrive, how I can get from the airport to the city center, and where we should go together during my first two days?\"\n\nWrite an email replying to your foreign friend.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Welcome Foreign Friend + Provide Weather, Transport Info & Sightseeing Plan",
+      "opening": {
+        "template": "Informal",
+        "fill": "your upcoming trip to my city and some helpful tips before you arrive"
+      },
+      "body": [
+        {
+          "requirement": "Describe the weather next month and what to pack",
+          "frame": "K. Informal Chunks (I am genuinely thrilled to hear...) + D. Provide Information",
+          "answer": "I am genuinely thrilled to hear that you have booked your flight to visit my city! Next month, the weather here will be warm and pleasant during the day, with a cool breeze in the evening.",
+          "reason": "Knowing the weather helps you pack comfortably and enjoy walking around without feeling too hot or cold.",
+          "example": "Don't forget to pack light clothes, comfortable walking shoes, and a thin jacket for the evening."
+        },
+        {
+          "requirement": "Explain how to get from the airport to the city center",
+          "frame": "G. Provide Instruction / Suggestion (I believe you should...)",
+          "answer": "To get from the airport to the city center, I believe you should take a trusted ride-hailing taxi or let me come pick you up directly at the arrival gate.",
+          "reason": "It is fast, safe, and convenient after a long flight, and it helps you stay on the safe side without worrying about language barriers.",
+          "example": "Just send me your flight number and arrival time, and it will only take about 30 minutes to reach your hotel."
+        },
+        {
+          "requirement": "Suggest where to go together during the first two days",
+          "frame": "G. Suggestion (Why don't we...?) + K. Informal Chunks (When it comes to food...)",
+          "answer": "During your first two days, why don't we visit the city's famous historical museum and central market on Day 1, and explore the riverside park on Day 2?",
+          "reason": "These places will give you a deeper understanding of our local culture and history while letting us relax and catch up.",
+          "example": "When it comes to food, you certainly shouldn't miss Pho and iced Vietnamese coffee — the flavors are absolutely authentic."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your visit to my city"
+      },
+      "reusedVocab": [
+        "I am genuinely thrilled to hear",
+        "don't forget to pack light clothes",
+        "When it comes to, you certainly shouldn't miss",
+        "The flavors are absolutely authentic",
+        "I believe you should",
+        "Why don't you",
+        "stay on the safe side",
+        "gain a deeper understanding of people, culture, and tradition"
+      ],
+      "extraVocab": [
+        "[+] arrival gate",
+        "[+] ride-hailing taxi",
+        "[+] walking shoes"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "tvu12-writing-task2-2",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TVU 19/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 2.2: Advantages and Disadvantages of Remote Working",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Thanks to modern technology, more and more companies allow their employees to work remotely from home instead of commuting to the office every day.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of remote working. Support your arguments with specific reasons and examples.",
+    "Mã trường": "TVU",
+    "Đợt thi": "12/2026",
+    "id": "tvu12-writing-task2-2",
+    "skill": "writing",
+    "school": "TVU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế TVU 19/12/2026 (Ca 2)",
+    "title": "Task 2.2: Advantages and Disadvantages of Remote Working",
+    "content": "Read the following statement:\n\n\"Thanks to modern technology, more and more companies allow their employees to work remotely from home instead of commuting to the office every day.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of remote working. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Speaking Part 3 Chunks (#10, #11, #12 Remote work) + Cụm đa năng (#8, #10)",
+      "intro": {
+        "debai": "remote working from home",
+        "ld1": "enjoy flexibility, save commuting time, and improve work-life balance",
+        "ld2": "feeling isolated, communication difficulties, and blurred work-life boundaries"
+      },
+      "body1": {
+        "focus": "Advantages: Linh hoạt thời gian, tiết kiệm thời gian và tiền đi lại mỗi ngày + dễ chăm sóc gia đình và làm việc trong không gian yên tĩnh",
+        "frame": "Mở: On the one hand, remote working brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make working from home appealing to many modern employees.",
+        "point": "A very important point to consider is that remote working offers great flexibility and reduces commuting stress. This means that employees save time, money, and effort by not sitting in heavy traffic every morning, and they can make the most of new technology to improve productivity in a quiet home space. Another point I would like to make is that working from home helps people reach a healthy balance between work and family time. This is because of the fact that parents can cook fresh meals and spend more time with their children right after finishing their tasks.",
+        "example": "For instance, my brother was spending two hours on congested roads every day to reach his office. Therefore, he decided to apply for a remote software job last year. As a result, he finally saved a lot of fuel money and had enough time to exercise and eat dinner with our family every evening. If he had not switched to remote work, he would not have felt so energetic and relaxed."
+      },
+      "body2": {
+        "focus": "Disadvantages: Dễ cảm thấy cô đơn và khó phối hợp nhóm qua mạng + ranh giới công việc và nghỉ ngơi bị xóa nhòa",
+        "frame": "Mở: On the other hand, the disadvantages of remote working are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that isolation and poor teamwork can create serious drawbacks if ignored.",
+        "point": "In fact, remote working can create challenges in collaboration and lead to loneliness. This happens because when colleagues lack face-to-face interaction, it easily leads to misunderstandings and weaker team spirit. In addition, working at home often blurs the line between work and personal rest, as many employees check work emails late at night or get distracted by household chores.",
+        "example": "For example, I was studying and doing a remote internship from my bedroom for three months. For this reason, I got to sit alone in front of my laptop all day and started feeling stressed and disconnected from my teammates. If I had not scheduled regular video calls and set clear working hours, I would not have been able to stay productive."
+      },
+      "conclusion": "In conclusion, remote working brings both pros and cons. While employees can benefit from flexibility and lower commuting costs, they also need to handle isolation and blurred work-life boundaries. Therefore, both companies and workers should work together to set clear working schedules and maintain regular team communication.",
+      "reusedVocab": [
+        "offers flexibility and reduces commuting stress",
+        "may enhance productivity but also create challenges in collaboration and communication",
+        "can blur work-life balance and lead to isolation",
+        "reach a healthy balance between work and family time",
+        "make the most of new technology to improve productivity",
+        "face-to-face interaction"
+      ],
+      "extraVocab": [
+        "[+] congested roads",
+        "[+] household chores",
+        "[+] working hours"
+      ]
+    }
+  }
+]

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Dancing_Script, Geist, Geist_Mono, Oswald } from "next/font/google";
 import { Suspense } from "react";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import Sidebar from "@/components/Sidebar";
+import { TetGlobalDecor } from "@/components/TetGlobalDecor";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,6 +16,18 @@ const geistSans = Geist({
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+});
+
+const tetDisplay = Oswald({
+  variable: "--font-tet-display",
+  subsets: ["latin", "vietnamese"],
+  weight: ["600", "700"],
+});
+
+const tetScript = Dancing_Script({
+  variable: "--font-tet-script",
+  subsets: ["latin", "vietnamese"],
+  weight: ["600", "700"],
 });
 
 export const metadata: Metadata = {
@@ -30,7 +43,7 @@ export default function RootLayout({
   return (
     <html
       lang="vi"
-      className={`${geistSans.variable} ${geistMono.variable} h-[100dvh] overflow-hidden antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${tetDisplay.variable} ${tetScript.variable} h-[100dvh] overflow-hidden antialiased`}
       suppressHydrationWarning
     >
       <body
@@ -39,6 +52,7 @@ export default function RootLayout({
       >
         <ThemeProvider>
           <div className="flex h-full w-full flex-col overflow-hidden">
+            <TetGlobalDecor />
             <Suspense fallback={null}>
               <Sidebar />
             </Suspense>

@@ -1,0 +1,268 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "qnu12-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế QNU 20/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 1: Your House",
+    "Nội dung chi tiết": "1. How many rooms does your house have?\n2. Which room in your house is your favorite? Why?\n3. What do you usually do in that room?",
+    "Mã trường": "QNU",
+    "Đợt thi": "12/2026",
+    "id": "qnu12-speaking-part1-1",
+    "skill": "speaking",
+    "school": "QNU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế QNU 20/12/2026 (Sáng)",
+    "title": "Topic 1: Your House",
+    "content": "1. How many rooms does your house have?\n2. Which room in your house is your favorite? Why?\n3. What do you usually do in that room?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Your House",
+      "reusedSource": "Trục Peace & Privacy + Mental health + Bộ đề 1 (Leisure & Family)",
+      "questions": [
+        {
+          "q": "How many rooms does your house have?",
+          "pillar": "Peace & Privacy",
+          "answer": "My family's house is a cozy two-story home with six rooms in total: a living room, a kitchen, three bedrooms, and a small study room.",
+          "reason": "It is not too big, so it is easy to clean and feels very warm and comfortable for our family of four.",
+          "example": "There is also a small front yard where my mom grows green plants and colorful flowers."
+        },
+        {
+          "q": "Which room in your house is your favorite? Why?",
+          "pillar": "Peace & Privacy",
+          "answer": "My favorite room is definitely my own bedroom on the second floor.",
+          "reason": "It offers a quiet, cozy environment where I can enjoy total personal privacy without any distractions, helping me truly slow down and feel peaceful.",
+          "example": "It has a large window overlooking the trees, a comfortable bed, and a neat wooden desk for my laptop and books."
+        },
+        {
+          "q": "What do you usually do in that room?",
+          "pillar": "Mental health",
+          "answer": "In my bedroom, I usually study for my exams, read books, and listen to soft music to recharge my batteries.",
+          "reason": "Having my own quiet space helps me concentrate better on my studies and elevate my mood after a tiring day.",
+          "example": "Every night before going to sleep, I read a few pages of an English novel for about 20 minutes."
+        }
+      ],
+      "reusedVocab": [
+        "offers a quiet, cozy environment where people can enjoy total personal privacy without any distractions",
+        "feel refreshed and peaceful",
+        "recharge my batteries",
+        "elevate my mood",
+        "help concentrate"
+      ],
+      "extraVocab": [
+        "[+] two-story home",
+        "[+] front yard",
+        "[+] wooden desk"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "qnu12-speaking-part1-2",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế QNU 20/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Topic 2: Hometown",
+    "Nội dung chi tiết": "1. Where is your hometown located?\n2. What do you like most about your hometown?\n3. Is there anything you dislike about your hometown?",
+    "Mã trường": "QNU",
+    "Đợt thi": "12/2026",
+    "id": "qnu12-speaking-part1-2",
+    "skill": "speaking",
+    "school": "QNU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế QNU 20/12/2026 (Sáng)",
+    "title": "Topic 2: Hometown",
+    "content": "1. Where is your hometown located?\n2. What do you like most about your hometown?\n3. Is there anything you dislike about your hometown?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Hometown",
+      "reusedSource": "Bộ đề 2 (Hometown & Weather) + Trục Mental health",
+      "questions": [
+        {
+          "q": "Where is your hometown located?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I was born and grew up in Quy Nhon, a peaceful coastal city located in the Central region of Vietnam.",
+          "reason": "It is famous for its clean blue beaches, fresh seafood, and slow, relaxing pace of life.",
+          "example": "My parents and relatives still live there, and I always return home during Tet and summer holidays."
+        },
+        {
+          "q": "What do you like most about your hometown?",
+          "pillar": "Bộ đề gốc",
+          "answer": "What I like most about my hometown is the friendly, hospitable people and the diverse, flavorful local cuisine.",
+          "reason": "Everyone greets neighbors warmly, and the local dishes are both delicious and affordable, which makes me feel truly happy whenever I come back.",
+          "example": "Whenever I visit home, I immediately eat a bowl of fish-cake noodle soup and take an evening walk along the breezy beach."
+        },
+        {
+          "q": "Is there anything you dislike about your hometown?",
+          "pillar": "Bộ đề gốc",
+          "answer": "The only thing I dislike is that job opportunities for young graduates are still quite limited compared to big cities.",
+          "reason": "Because there are fewer large international companies, many young people have to move to Ho Chi Minh City or Hanoi to build their careers.",
+          "example": "For example, several of my high school friends had to move far from home after graduating to find jobs in technology and finance."
+        }
+      ],
+      "reusedVocab": [
+        "I was born and grew up in, which is located in",
+        "kind, helpful, compassionate, friendly, hospitable",
+        "diverse, flavorful, unique, lots of delicious dishes",
+        "limited job opportunities",
+        "peaceful"
+      ],
+      "extraVocab": [
+        "[+] coastal city",
+        "[+] pace of life",
+        "[+] breezy beach"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "qnu12-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế QNU 20/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Choosing a Farewell Gift for a Foreign Teacher",
+    "Nội dung chi tiết": "Situation: Your foreign English teacher is returning to their home country next week, and your class wants to buy a farewell gift. There are three options:\n- A lotus painting (một bức tranh hoa sen)\n- Vietnamese coffee (cà phê Việt Nam)\n- A handmade bag (một chiếc túi thủ công)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "QNU",
+    "Đợt thi": "12/2026",
+    "id": "qnu12-speaking-part2-1",
+    "skill": "speaking",
+    "school": "QNU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế QNU 20/12/2026 (Sáng)",
+    "title": "Part 2 - Situation 1: Choosing a Farewell Gift for a Foreign Teacher",
+    "content": "Situation: Your foreign English teacher is returning to their home country next week, and your class wants to buy a farewell gift. There are three options:\n- A lotus painting (một bức tranh hoa sen)\n- Vietnamese coffee (cà phê Việt Nam)\n- A handmade bag (một chiếc túi thủ công)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My foreign English teacher is returning to their home country next week, and my class has to choose a farewell gift among three options: a lotus painting, Vietnamese coffee, or a handmade bag.",
+      "chosen": {
+        "option": "A handmade bag",
+        "khen1Code": "KHEN-2",
+        "khen1Text": "In the first place, a handmade bag is convenient and suitable because it is easy to find in local craft shops, fits our class budget, and our teacher can easily pack it in a suitcase and use it every day.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "A Vietnamese handmade bag combines practical daily use with rich traditional cultural value.",
+          "reason": "Unlike food that runs out quickly or heavy frames that are hard to carry on a plane, a light embroidered bag shows local craftsmanship and helps our teacher remember Vietnamese culture wherever they go.",
+          "example": "Last year, my friend gave a hand-embroidered tote bag to her British lecturer, and the teacher loved using it to carry books to class."
+        },
+        "khen3Code": "KHEN-2",
+        "khen3Text": "Finally, it is a warm and meaningful keepsake that reminds our teacher of our gratitude and sincere friendship for many years to come."
+      },
+      "rejected": [
+        {
+          "option": "A lotus painting",
+          "cheCode": "CUSTOM",
+          "reason": "A framed lotus painting is large, heavy, and easy to break inside luggage during an international flight, which makes it inconvenient for the teacher to carry home."
+        },
+        {
+          "option": "Vietnamese coffee",
+          "cheCode": "CUSTOM",
+          "reason": "Vietnamese coffee will be used up after a few weeks, and we are not sure if the teacher enjoys strong coffee or can drink caffeine for health reasons."
+        }
+      ],
+      "reusedVocab": [
+        "easy to find in local shops, fits our budget",
+        "a warm and meaningful keepsake that reminds the person of our care and sincere friendship for many years to come",
+        "culture, and tradition"
+      ],
+      "extraVocab": [
+        "[+] farewell gift",
+        "[+] hand-embroidered tote bag",
+        "[+] international flight"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "qnu12-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế QNU 20/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Benefits of Travelling",
+    "Nội dung chi tiết": "Topic: Benefits of travelling\nSuggestions:\n- Relieving stress\n- Broadening cultural knowledge\n- Making new friends\n- [Your own ideas]\n\nFollow-up questions:\n1. What factors should people consider before choosing a travel destination?\n2. Do you think domestic travel is better than international travel?\n3. How can tourism bring benefits to local communities?",
+    "Mã trường": "QNU",
+    "Đợt thi": "12/2026",
+    "id": "qnu12-speaking-part3-1",
+    "skill": "speaking",
+    "school": "QNU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế QNU 20/12/2026 (Sáng)",
+    "title": "Part 3 - Topic 1: Benefits of Travelling",
+    "content": "Topic: Benefits of travelling\nSuggestions:\n- Relieving stress\n- Broadening cultural knowledge\n- Making new friends\n- [Your own ideas]\n\nFollow-up questions:\n1. What factors should people consider before choosing a travel destination?\n2. Do you think domestic travel is better than international travel?\n3. How can tourism bring benefits to local communities?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the benefits of travelling",
+      "mindmapPoints": [
+        {
+          "cue": "Relieving stress",
+          "wordForm": "V",
+          "sentence": "Travelling helps people relieve stress effectively.",
+          "expand": "because stepping away from tight deadlines and busy city noise allows us to unwind, breathe fresh air, and recharge our batteries",
+          "impact": "good for mental health and has a positive effect on work energy"
+        },
+        {
+          "cue": "Broadening cultural knowledge",
+          "wordForm": "V",
+          "sentence": "Travelling helps people broaden their cultural knowledge.",
+          "expand": "For example, visiting historical landmarks, joining local festivals, and tasting traditional dishes give us a deeper understanding of different customs and ways of life",
+          "impact": "beneficial to personal growth and general knowledge"
+        },
+        {
+          "cue": "Making new friends",
+          "wordForm": "V",
+          "sentence": "Travelling gives people great chances to make new friends.",
+          "expand": "This is because joining group tours or staying at friendly homestays lets us meet like-minded travellers and hospitable local residents",
+          "impact": "positive effects on our social network and communication skills"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What factors should people consider before choosing a travel destination?",
+          "formula": "what",
+          "answer": "There are some key factors to consider, such as travel budget, seasonal weather, and personal safety.",
+          "reason": "Checking these details in advance helps travellers stay on the safe side and avoid unexpected expenses or bad storms.",
+          "example": "For example, before booking a trip to Central Vietnam, I always check the rainy season forecast so we can enjoy the beach."
+        },
+        {
+          "q": "Do you think domestic travel is better than international travel?",
+          "formula": "do you think",
+          "answer": "Yes, I think domestic travel is often more convenient and affordable for most families, though international travel is also exciting.",
+          "reason": "Travelling inside your own country fits comfortably within your budget, requires no visa or language barrier, and supports local businesses directly.",
+          "example": "Vietnam has everything from cool mountains in Da Lat to beautiful beaches in Quy Nhon and Phu Quoc."
+        },
+        {
+          "q": "How can tourism bring benefits to local communities?",
+          "formula": "should/how",
+          "answer": "I think tourism boosts economic development and creates jobs when both tourists and local authorities manage it responsibly.",
+          "reason": "Visitors spend money on local hotels, restaurants, and handmade gifts, which improves local living standards. At the same time, local authorities should protect natural landscapes and traditional culture.",
+          "example": "For instance, community homestays in Sapa help local ethnic families earn stable income while sharing their unique culture."
+        }
+      ],
+      "reusedVocab": [
+        "can relieve stress",
+        "unwind and relax",
+        "recharge my batteries",
+        "broaden my horizons",
+        "gain a deeper understanding of people, culture, and tradition",
+        "meet like-minded people",
+        "boost economic development",
+        "improve people's living standard"
+      ],
+      "extraVocab": [
+        "[+] rainy season forecast",
+        "[+] domestic travel",
+        "[+] community homestays"
+      ]
+    }
+  }
+]

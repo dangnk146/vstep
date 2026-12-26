@@ -1,0 +1,625 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "hcmue12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HCMUE 19/12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Task 1.1: Informal Email Replying to a Friend Joining Your Singing Competition",
+    "Nội dung chi tiết": "You have received an email from your friend who agreed to join a singing competition you are organizing. Read part of the email:\n\n\"I am so glad to join your singing competition next month! Should I sing a ballad or a rock song for the contest? Also, where will the competition be held, and where should I stay while I am in town?\"\n\nWrite an informal email replying to your friend.",
+    "Mã trường": "HCMUE",
+    "Đợt thi": "12/2026",
+    "id": "hcmue12-writing-task1-1",
+    "skill": "writing",
+    "school": "HCMUE",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HCMUE 19/12/2026 (Sáng - Ca 1)",
+    "title": "Task 1.1: Informal Email Replying to a Friend Joining Your Singing Competition",
+    "content": "You have received an email from your friend who agreed to join a singing competition you are organizing. Read part of the email:\n\n\"I am so glad to join your singing competition next month! Should I sing a ballad or a rock song for the contest? Also, where will the competition be held, and where should I stay while I am in town?\"\n\nWrite an informal email replying to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Suggest Song Genre (Ballad vs Rock) + Provide Venue Details + Recommend Place to Stay",
+      "opening": {
+        "template": "Informal",
+        "fill": "our upcoming singing competition, my song advice, and where you can stay"
+      },
+      "body": [
+        {
+          "requirement": "Advise whether to sing a ballad or a rock song",
+          "frame": "A. Câu dẫn cảm xúc + G. Suggestion + H. Provide Opinion",
+          "answer": "I'm so happy to hear that you agreed to join our singing competition! From my point of view, I believe you should choose a gentle ballad rather than a rock song.",
+          "reason": "Your voice is warm and emotional, and a ballad with a soft melody and touching lyrics will easily move the judges and audience.",
+          "example": "You sang a classic pop ballad at our school party last year and everyone loved it!"
+        },
+        {
+          "requirement": "Tell them where the competition will be held",
+          "frame": "D. Provide Information",
+          "answer": "I would like to let you know that the competition will be held in the Main Hall of our Youth Cultural Center on Sunday evening at 7:00 p.m.",
+          "reason": "It is right in the city center, easy to reach, and equipped with a modern sound system and comfortable seating.",
+          "example": "We will have a short sound check at 4:00 p.m. so you can practice on stage calmly."
+        },
+        {
+          "requirement": "Suggest where they should stay",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "When it comes to accommodation, why don't you stay right at my house instead of paying for a hotel?",
+          "reason": "My family has a quiet, cozy guest room only ten minutes away from the venue, which saves money and lets us chat comfortably before the show.",
+          "example": "My mom will cook your favorite home-cooked meal so you feel relaxed and energetic before performing."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "the singing competition"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "From my point of view, I think that",
+        "soft, gentle, soothing melody",
+        "convey meaningful/inspiring/touching message",
+        "I would like to let you know that",
+        "Why don't you",
+        "quiet, cozy environment"
+      ],
+      "extraVocab": [
+        "[+] sound check",
+        "[+] guest room",
+        "[+] move the judges"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "hcmue12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HCMUE 19/12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Task 2.1: Arranged Marriages vs Love Marriages",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In some cultures, arranged marriages chosen by parents are still common, while in modern society most young people prefer love marriages where they choose their own partners.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HCMUE",
+    "Đợt thi": "12/2026",
+    "id": "hcmue12-writing-task2-1",
+    "skill": "writing",
+    "school": "HCMUE",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HCMUE 19/12/2026 (Sáng - Ca 1)",
+    "title": "Task 2.1: Arranged Marriages vs Love Marriages",
+    "content": "Read the following statement:\n\n\"In some cultures, arranged marriages chosen by parents are still common, while in modern society most young people prefer love marriages where they choose their own partners.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Discuss both views",
+      "reusedSource": "Dạng 1 (Discuss both views) + Câu luận điểm #12 (Hôn nhân tình yêu vs sắp đặt) & #15 (Mâu thuẫn gia đình)",
+      "intro": {
+        "debai": "arranged marriages versus love marriages",
+        "ld1": "build genuine emotional understanding and personal happiness",
+        "ld2": "allow couples to take responsibility for their own future"
+      },
+      "body1": {
+        "focus": "Quan điểm 1 (Arranged marriages): Cha mẹ nhiều kinh nghiệm, cân bằng nền tảng gia đình và tài chính, nhận được sự ủng hộ từ hai bên",
+        "frame": "Mở: First and foremost, people should recognize why some support arranged marriages | Ruột ĐOẠN 1 | Chốt: Clearly, this traditional perspective has some reasonable points.",
+        "point": "A very important point to consider is that parents have rich life experience and carefully consider a partner's family background, education, and financial stability. This means that couples in arranged marriages often share similar traditions and values, which can prevent practical disagreements. Another point I would like to make is that arranged marriages usually receive strong blessing and support from both families. This is because of the fact that parents feel happy with the match and are willing to help the young couple when difficulties arise.",
+        "example": "For instance, my grandparents had an arranged marriage over fifty years ago. Because both families came from the same neighborhood and shared similar lifestyles, they supported each other steadily through hard times."
+      },
+      "body2": {
+        "focus": "Quan điểm 2 (Love marriages — quan điểm ủng hộ): Hôn nhân dựa trên tình yêu thật sự, tự thấu hiểu trước khi cưới, tránh ép buộc gây đổ vỡ",
+        "frame": "Mở: On the other hand, there are stronger arguments in support of love marriages | Ruột ĐOẠN 2 | Chốt: It is clear that marrying out of genuine love is a happier and more practical choice today.",
+        "point": "In fact, marrying someone out of genuine love and mutual understanding builds a warmer, happier home than following an arranged marriage forced by parents. This happens because when young people date first, they have time to truly understand each other's personality, habits, and life goals through face-to-face interaction. In addition, choosing one's own partner respects individual freedom and reduces family conflicts caused by forcing traditional views on young adults.",
+        "example": "For example, my older cousin dated his girlfriend for three years before getting married, and they already knew how to share housework and solve arguments calmly. If they had been forced to marry strangers, they would not have felt so emotionally close."
+      },
+      "conclusion": "In conclusion, although arranged marriages offer family guidance and stability, I strongly prefer love marriages because genuine love and mutual understanding are essential for a happy home. Ideally, young people should choose their own partner while still listening respectfully to their parents' advice.",
+      "reusedVocab": [
+        "Marrying someone out of genuine love and mutual understanding builds a happier home than following an arranged marriage forced by parents",
+        "Family conflicts often happen when parents force traditional views on teenagers",
+        "help us truly understand each other through face-to-face interaction",
+        "Sharing daily housework"
+      ],
+      "extraVocab": [
+        "[+] financial stability",
+        "[+] mutual understanding",
+        "[+] family blessing"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "hcmue12-writing-task1-2",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HCMUE 19/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Task 1.2: Informal Email About Your Favorite Magazine",
+    "Nội dung chi tiết": "You have received an email from your English-speaking friend asking about your reading habits and favorite magazine. Read part of the email:\n\n\"I'm doing a small survey on what people like to read! What type of magazine do you like best? Have you ever bought it before? Also, do you prefer reading online magazines or printed magazines, and why?\"\n\nWrite an informal email replying to your friend.",
+    "Mã trường": "HCMUE",
+    "Đợt thi": "12/2026",
+    "id": "hcmue12-writing-task1-2",
+    "skill": "writing",
+    "school": "HCMUE",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HCMUE 19/12/2026 (Sáng - Ca 2)",
+    "title": "Task 1.2: Informal Email About Your Favorite Magazine",
+    "content": "You have received an email from your English-speaking friend asking about your reading habits and favorite magazine. Read part of the email:\n\n\"I'm doing a small survey on what people like to read! What type of magazine do you like best? Have you ever bought it before? Also, do you prefer reading online magazines or printed magazines, and why?\"\n\nWrite an informal email replying to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Favorite Magazine Type + Past Purchase Experience + Online vs Printed Preference",
+      "opening": {
+        "template": "Informal",
+        "fill": "my favorite magazine and whether I prefer reading online or printed copies"
+      },
+      "body": [
+        {
+          "requirement": "State what type of magazine you like best",
+          "frame": "D. Provide Information",
+          "answer": "I would like to let you know that my favorite type of magazine is travel and lifestyle magazines, especially National Geographic Traveler.",
+          "reason": "Reading travel articles broadens my horizons, gives me a deeper understanding of different cultures, and helps me relax after a busy week.",
+          "example": "I love looking at the colorful photos of mountains, beaches, and local street food around the world."
+        },
+        {
+          "requirement": "Say whether you have bought it before",
+          "frame": "D. Provide Information",
+          "answer": "Yes, I have bought printed issues several times at my local bookstore, especially special summer editions.",
+          "reason": "The paper quality is great and each issue fits comfortably within my budget as a small monthly treat.",
+          "example": "Last month, I bought an issue about hidden coastal towns in Vietnam and kept it on my bookshelf."
+        },
+        {
+          "requirement": "Compare online vs printed magazines and state preference",
+          "frame": "H. Provide Opinion",
+          "answer": "From my point of view, I prefer printed magazines for weekend relaxation, although online magazines are very convenient on weekdays.",
+          "reason": "Digital magazines are easy to carry on my phone and updated daily, but printed magazines protect my eyes from blue-light strain and let me unwind without phone distractions.",
+          "example": "Reading a real magazine with a cup of hot tea on Sunday morning makes me feel peaceful and refreshed."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "my favorite magazine"
+      },
+      "reusedVocab": [
+        "I would like to let you know that",
+        "broaden my horizons",
+        "deeper understanding of people, culture, and tradition",
+        "fit comfortably within my budget",
+        "From my point of view, I think that",
+        "Digital e-books are easy to carry on trips, but printed books protect our eyes from blue-light strain"
+      ],
+      "extraVocab": [
+        "[+] printed issues",
+        "[+] special editions",
+        "[+] monthly treat"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "hcmue12-writing-task2-2",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HCMUE 19/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Task 2.2: Benefits of Family Members Sharing Housework",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In modern families, all family members—including parents and children—should share daily household chores rather than leaving all the work to one person.\"\n\nWrite an essay to an educated reader discussing the benefits of family members sharing housework. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HCMUE",
+    "Đợt thi": "12/2026",
+    "id": "hcmue12-writing-task2-2",
+    "skill": "writing",
+    "school": "HCMUE",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HCMUE 19/12/2026 (Sáng - Ca 2)",
+    "title": "Task 2.2: Benefits of Family Members Sharing Housework",
+    "content": "Read the following statement:\n\n\"In modern families, all family members—including parents and children—should share daily household chores rather than leaving all the work to one person.\"\n\nWrite an essay to an educated reader discussing the benefits of family members sharing housework. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Agree or Disagree",
+      "reusedSource": "Dạng 2 (Benefits only) + Câu luận điểm #14 (Chia sẻ việc nhà) + Cụm đa năng (#9, #10, #23)",
+      "intro": {
+        "debai": "family members sharing daily housework",
+        "ld1": "reduce stress on mothers and strengthen family bonds",
+        "ld2": "teach children essential life skills and responsibility"
+      },
+      "body1": {
+        "focus": "Lợi ích 1: Giảm gánh nặng/căng thẳng cho người mẹ + tăng gắn kết và trò chuyện trực tiếp giữa các thành viên",
+        "frame": "Mở: First and foremost, people should recognize that sharing housework reduces stress and strengthens family bonds | Ruột ĐOẠN 1 | Chốt: Clearly, dividing chores fairly brings undeniable value in modern family life.",
+        "point": "A very important point to consider is that sharing daily housework prevents mothers from carrying the entire family burden alone. This means that both parents can finish chores faster after work, relieve stress and fatigue, and reach a healthy balance between work and family time. Another point I would like to make is that doing chores together builds a strong sense of belonging and warmth at home. This is because of the fact that cooking dinner or cleaning the house together creates natural face-to-face interaction instead of everyone staring at separate smartphones.",
+        "example": "For instance, my mom used to look exhausted every evening after working full-time and cooking alone. Therefore, my dad, my brother, and I decided to divide the washing, sweeping, and cooking. As a result, we finished everything in thirty minutes and spent more happy time chatting together. If we had not shared housework, our family would not have felt so relaxed and close."
+      },
+      "body2": {
+        "focus": "Lợi ích 2: Rèn kỹ năng sống tự lập và tinh thần trách nhiệm cho con cái ngay từ nhỏ",
+        "frame": "Mở: Secondly, there are further arguments in support of the idea that sharing chores teaches children practical life skills | Ruột ĐOẠN 2 | Chốt: It is clear that involving children in daily chores plays an important role in their future independence.",
+        "point": "In fact, children who help with simple chores like washing dishes, folding clothes, or tidying their bedrooms learn to be responsible and independent early. This happens because when kids practice daily tasks at home, they appreciate their parents' hard work and know how to take care of themselves later in life. In addition, working together as a family team teaches young people cooperation and time management.",
+        "example": "For example, I was taught to cook basic meals and do my own laundry in high school. For this reason, when I moved to the city for university, I easily managed my daily routine and saved money instead of buying unhealthy fast food. If I had not helped with housework at home, I would not have been able to live independently so smoothly."
+      },
+      "conclusion": "In conclusion, I strongly believe that sharing housework brings clear benefits, mainly because it reduces parental stress, strengthens family bonds, and teaches children vital life skills. Therefore, every family should assign age-appropriate chores fairly so that everyone contributes to a happier home.",
+      "reusedVocab": [
+        "Sharing daily housework teaches children practical life skills and prevents mothers from carrying the entire family burden alone",
+        "can relieve stress and reduce fatigue",
+        "reach a healthy balance between work and family time",
+        "build a strong sense of belonging and help us truly understand each other through face-to-face interaction",
+        "spend quality time with family"
+      ],
+      "extraVocab": [
+        "[+] household chores",
+        "[+] age-appropriate chores",
+        "[+] live independently"
+      ]
+    }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "hcmue12-writing-task1-3",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HCMUE 20/12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Task 1.3: Informal Email Replying to Tom About Finding a Part-Time Job in Australia",
+    "Nội dung chi tiết": "You have received an email from your friend Tom in Australia offering to help you find a part-time job while you study there. Read part of the email:\n\n\"I heard you are looking for a part-time job in Australia, and I'd love to help! What type of job do you want to do? Could you tell me about your work experience, qualifications, and skills? Also, why do you want to take a part-time job while studying?\"\n\nWrite an informal email replying to Tom.",
+    "Mã trường": "HCMUE",
+    "Đợt thi": "12/2026",
+    "id": "hcmue12-writing-task1-3",
+    "skill": "writing",
+    "school": "HCMUE",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HCMUE 20/12/2026 (Sáng - Ca 1)",
+    "title": "Task 1.3: Informal Email Replying to Tom About Finding a Part-Time Job in Australia",
+    "content": "You have received an email from your friend Tom in Australia offering to help you find a part-time job while you study there. Read part of the email:\n\n\"I heard you are looking for a part-time job in Australia, and I'd love to help! What type of job do you want to do? Could you tell me about your work experience, qualifications, and skills? Also, why do you want to take a part-time job while studying?\"\n\nWrite an informal email replying to Tom.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Desired Part-Time Job + Detail Experience/Qualifications/Skills + Explain Motivation",
+      "opening": {
+        "template": "Informal",
+        "fill": "the part-time job I am looking for in Australia and my background"
+      },
+      "body": [
+        {
+          "requirement": "State what type of part-time job you want",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm so happy to hear that you are willing to help me! I would like to find a part-time job as a café barista, restaurant server, or bookstore assistant near my university.",
+          "reason": "These jobs offer flexible evening or weekend shifts that fit comfortably with my class schedule.",
+          "example": "Working 15 to 20 hours a week would be ideal so I can still focus well on my studies."
+        },
+        {
+          "requirement": "Describe your experience, qualifications, and skills",
+          "frame": "D. Provide Information",
+          "answer": "I would like to give you information on my background: I am a third-year university student with a B2 English certificate, and I worked part-time at a busy coffee shop in Vietnam for one year.",
+          "reason": "I am friendly, punctual, and good at customer service, teamwork, and handling cash orders calmly during rush hours.",
+          "example": "I also know basic computer skills and always learn new tasks quickly."
+        },
+        {
+          "requirement": "Explain why you want a part-time job",
+          "frame": "H. Provide Opinion + A-R-E",
+          "answer": "I want a part-time job mainly to cover my daily living expenses, improve my spoken English, and gain real working experience.",
+          "reason": "Working in a new environment teaches me to manage my own money independently and meet friendly local people.",
+          "example": "Earning extra income will also reduce financial worry for my parents back home."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "finding a part-time job in Australia"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I would like to give you information on",
+        "Living or working in a new environment teaches young people to manage their own money",
+        "gain real working experience",
+        "creating constant financial worry for the whole family"
+      ],
+      "extraVocab": [
+        "[+] flexible shifts",
+        "[+] customer service",
+        "[+] cover living expenses"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "hcmue12-writing-task2-3",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HCMUE 20/12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Task 2.3: Advantages of Children's Independence from Parents",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Many parents today encourage their children to become independent from a young age rather than relying on their parents for every decision.\"\n\nWrite an essay to an educated reader discussing the advantages of children's independence from parents. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HCMUE",
+    "Đợt thi": "12/2026",
+    "id": "hcmue12-writing-task2-3",
+    "skill": "writing",
+    "school": "HCMUE",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HCMUE 20/12/2026 (Sáng - Ca 1)",
+    "title": "Task 2.3: Advantages of Children's Independence from Parents",
+    "content": "Read the following statement:\n\n\"Many parents today encourage their children to become independent from a young age rather than relying on their parents for every decision.\"\n\nWrite an essay to an educated reader discussing the advantages of children's independence from parents. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Agree or Disagree",
+      "reusedSource": "Dạng 2 (Benefits only) + Câu luận điểm #6 (Sống tự lập) & #14 (Việc nhà) + Cụm đa năng (#3, #7, #24)",
+      "intro": {
+        "debai": "children becoming independent from their parents",
+        "ld1": "build strong problem-solving skills and self-confidence",
+        "ld2": "adapt smoothly to adult life and reduce pressure on parents"
+      },
+      "body1": {
+        "focus": "Lợi ích 1: Rèn kỹ năng tự giải quyết vấn đề, quản lý thời gian/tiền bạc và tự tin ra quyết định",
+        "frame": "Mở: First and foremost, people should recognize that independence helps children build essential life skills and confidence | Ruột ĐOẠN 1 | Chốt: Clearly, learning to stand on their own feet brings undeniable value in modern life.",
+        "point": "A very important point to consider is that independent children learn how to manage their own time, pocket money, and daily duties without waiting for parents to remind them. This means that they become better at thinking things through calmly and solving everyday problems on their own. Another point I would like to make is that making small personal choices builds strong self-confidence and responsibility. This is because of the fact that even when kids make a small mistake, they learn a valuable lesson and grow more mature.",
+        "example": "For instance, my brother was allowed to pack his own schoolbag, manage a small weekly allowance, and choose his after-school club from middle school. As a result, he finally became very organized and confident when entering university. If my parents had controlled every tiny decision, he would not have been so self-reliant."
+      },
+      "body2": {
+        "focus": "Lợi ích 2: Dễ dàng thích nghi khi sống xa nhà/đi làm + giảm áp lực chăm sóc quá mức cho cha mẹ",
+        "frame": "Mở: Secondly, there are further arguments in support of the idea that early independence prepares children for the real world and helps parents | Ruột ĐOẠN 2 | Chốt: It is clear that encouraging independence plays an important role for both children and families.",
+        "point": "In fact, independent young people adjust and adapt to new social environments—such as university dorms or first jobs—much more smoothly than overprotected peers. This happens because when they already know how to cook, budget, and communicate respectfully, they feel less anxious away from home. In addition, parents feel less stressed and have more time to rest and focus on their own careers and health.",
+        "example": "For example, I started commuting by bus and managing my own study timetable in grade 10. For this reason, I got to adapt quickly to college life without feeling homesick or overwhelmed. If I had depended on my parents for everything, I would not have been able to handle adult responsibilities calmly."
+      },
+      "conclusion": "In conclusion, I strongly believe that children's independence brings clear advantages, mainly because it builds problem-solving skills, confidence, and smooth adaptation to adulthood. Therefore, parents should offer warm guidance while gradually giving children room to make their own decisions.",
+      "reusedVocab": [
+        "Living or working in a new environment teaches young people to manage their own money and solve daily problems independently",
+        "think things through calmly",
+        "adjust and adapt to the social environment",
+        "Creating a daily study timetable",
+        "offering clear guidance and useful support"
+      ],
+      "extraVocab": [
+        "[+] weekly allowance",
+        "[+] self-reliant",
+        "[+] overprotected peers"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "hcmue12-writing-task1-4",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HCMUE 20/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Task 1.4: Informal Email Replying to Lucy's Concert Ticket Invitation",
+    "Nội dung chi tiết": "You have received an email from your friend Lucy who won two tickets to a music concert and invited you to go with her. Read part of the email:\n\n\"Guess what? I just won two tickets to our favorite band's concert next Saturday night, and I really want you to come with me! Are you free to go? How should we get to the concert hall, and would you like to grab dinner together before the show?\"\n\nWrite an informal email replying to Lucy.",
+    "Mã trường": "HCMUE",
+    "Đợt thi": "12/2026",
+    "id": "hcmue12-writing-task1-4",
+    "skill": "writing",
+    "school": "HCMUE",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HCMUE 20/12/2026 (Sáng - Ca 2)",
+    "title": "Task 1.4: Informal Email Replying to Lucy's Concert Ticket Invitation",
+    "content": "You have received an email from your friend Lucy who won two tickets to a music concert and invited you to go with her. Read part of the email:\n\n\"Guess what? I just won two tickets to our favorite band's concert next Saturday night, and I really want you to come with me! Are you free to go? How should we get to the concert hall, and would you like to grab dinner together before the show?\"\n\nWrite an informal email replying to Lucy.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Congratulate & Accept Concert Invitation + Suggest Transport + Arrange Pre-Concert Dinner",
+      "opening": {
+        "template": "Informal",
+        "fill": "your amazing concert tickets and our plans for next Saturday night"
+      },
+      "body": [
+        {
+          "requirement": "Congratulate Lucy and confirm you are free to join",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm over the moon to hear that you won two concert tickets! Congratulations, and of course I am free next Saturday night—I would love to go with you!",
+          "reason": "I am a big fan of their music, and going to a live concert is the best way to let my hair down, relieve stress, and recharge my batteries after my exams.",
+          "example": "Thank you so much for thinking of me—I promise to treat you to dinner in return!"
+        },
+        {
+          "requirement": "Suggest how to get to the concert hall",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "Why don't we take the public bus or share a taxi to the concert hall together?",
+          "reason": "Parking around the stadium is always crowded and expensive on concert nights, so going without our own motorbikes saves time and avoids traffic stress.",
+          "example": "We should leave by 5:30 p.m. to arrive early, stay on the safe side, and take some fun photos outside."
+        },
+        {
+          "requirement": "Respond to grabbing dinner before the show",
+          "frame": "D. Provide Information + G. Suggestion",
+          "answer": "Yes, I would love to grab dinner together before the show! There is a cozy noodle and grill restaurant just five minutes' walk from the concert hall.",
+          "reason": "Having a warm meal beforehand will give us plenty of energy to sing and cheer all evening.",
+          "example": "Let's meet at the restaurant at 6:00 p.m.—and don't forget to wear comfortable sneakers since we will be standing a lot!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "the concert next Saturday"
+      },
+      "reusedVocab": [
+        "feel over the moon",
+        "a big fan of",
+        "let my hair down",
+        "relieve stress",
+        "recharge my batteries",
+        "Why don't you",
+        "stay on the safe side",
+        "take meaningful photos together"
+      ],
+      "extraVocab": [
+        "[+] live concert",
+        "[+] treat you to dinner",
+        "[+] comfortable sneakers"
+      ]
+    }
+  },
+  {
+    "STT": "8",
+    "Mã câu hỏi": "hcmue12-writing-task2-4",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HCMUE 20/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Task 2.4: Advantages and Disadvantages of Public Transport",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Many cities are encouraging residents to use public transport such as buses and metro trains instead of private cars and motorbikes.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of public transport. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HCMUE",
+    "Đợt thi": "12/2026",
+    "id": "hcmue12-writing-task2-4",
+    "skill": "writing",
+    "school": "HCMUE",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HCMUE 20/12/2026 (Sáng - Ca 2)",
+    "title": "Task 2.4: Advantages and Disadvantages of Public Transport",
+    "content": "Read the following statement:\n\n\"Many cities are encouraging residents to use public transport such as buses and metro trains instead of private cars and motorbikes.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of public transport. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Bộ đề 3 (Transport) + Chunk Part 3 (#16) + Mini-essay #6 (Exhaust fumes)",
+      "intro": {
+        "debai": "using public transport in modern cities",
+        "ld1": "save money, reduce traffic congestion, and protect the environment",
+        "ld2": "lack flexibility and feel crowded or uncomfortable during rush hours"
+      },
+      "body1": {
+        "focus": "Advantages: Tiết kiệm chi phí (xăng, gửi xe, bảo dưỡng) + giảm kẹt xe & khí thải ô nhiễm",
+        "frame": "Mở: On the one hand, public transport brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these economic and environmental benefits make public transport appealing to many citizens.",
+        "point": "A very important point to consider is that public buses and trains are very affordable and stress-free. This means that commuters can save money on fuel, parking fees, and vehicle maintenance, while using travel time to read or rest instead of fighting traffic. Another point I would like to make is that public transport reduces traffic congestion and carbon emissions. This is because of the fact that one full bus or metro train can replace dozens of private cars and motorbikes, keeping city air much cleaner.",
+        "example": "For instance, my brother used to spend a lot of money on petrol and feel exhausted riding through rainy rush hours. Therefore, he decided to buy a cheap monthly metro pass. As a result, he finally saved money and arrived at work feeling calm. If he had not switched to public transport, he would not have enjoyed such stress-free commuting."
+      },
+      "body2": {
+        "focus": "Disadvantages: Thiếu linh hoạt giờ giấc/tuyến đường + đông đúc, kém riêng tư và dễ trễ giờ cao điểm",
+        "frame": "Mở: On the other hand, the disadvantages of public transport are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that limited convenience and overcrowding can discourage people from leaving private vehicles at home.",
+        "point": "In fact, public transport is less flexible than private vehicles because passengers must follow fixed routes and schedules. This happens because when buses arrive late or do not stop near small alleys, busy workers easily miss important meetings. In addition, buses and trains during peak hours are often overcrowded, noisy, and lack personal privacy and comfort.",
+        "example": "For example, I was taking a bus to an important morning exam last year, and the bus got stuck in heavy traffic and arrived twenty minutes late. For this reason, I felt very anxious and almost missed the test. If cities do not upgrade public routes and punctuality, many residents will keep using private motorbikes."
+      },
+      "conclusion": "In conclusion, public transport brings both pros and cons. While it saves money and reduces air pollution, it still faces issues of overcrowding and fixed schedules. Therefore, local authorities should invest in cleaner, more frequent buses and metro lines so citizens can enjoy convenient green travel.",
+      "reusedVocab": [
+        "reduce fuel, parking fees, vehicle maintenance",
+        "Public transport reduces traffic congestion and carbon emissions",
+        "stress-free travel",
+        "Convenient and flexible",
+        "personal privacy and comfort",
+        "upgrading public facilities"
+      ],
+      "extraVocab": [
+        "[+] fixed routes",
+        "[+] monthly metro pass",
+        "[+] punctuality"
+      ]
+    }
+  },
+  {
+    "STT": "9",
+    "Mã câu hỏi": "hcmue12-writing-task1-5",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HCMUE 20/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 1.5: Informal Email Giving Advice to a Friend Travelling During a Gap Year",
+    "Nội dung chi tiết": "You have received an email from your friend who is taking a gap year to travel before starting university. Read part of the email:\n\n\"I'm about to start my gap year travelling around Southeast Asia! What useful travel skills do you think I should learn? How can I manage my time well while travelling? Also, how should I prepare myself before returning for the new university semester?\"\n\nWrite an informal email replying to your friend.",
+    "Mã trường": "HCMUE",
+    "Đợt thi": "12/2026",
+    "id": "hcmue12-writing-task1-5",
+    "skill": "writing",
+    "school": "HCMUE",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HCMUE 20/12/2026 (Chiều)",
+    "title": "Task 1.5: Informal Email Giving Advice to a Friend Travelling During a Gap Year",
+    "content": "You have received an email from your friend who is taking a gap year to travel before starting university. Read part of the email:\n\n\"I'm about to start my gap year travelling around Southeast Asia! What useful travel skills do you think I should learn? How can I manage my time well while travelling? Also, how should I prepare myself before returning for the new university semester?\"\n\nWrite an informal email replying to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Suggest Travel Skills + Advise Time Management While Travelling + Advise Preparing for New Semester",
+      "opening": {
+        "template": "Informal",
+        "fill": "your exciting gap year trip, useful travel skills, and preparing for the new semester"
+      },
+      "body": [
+        {
+          "requirement": "Suggest useful travel skills to learn",
+          "frame": "K. Informal Chunks + G. Suggestion",
+          "answer": "It sounds like a fantastic opportunity that will bring you a lot of valuable experience! Firstly, I believe you should learn basic budgeting, map reading, and simple local phrases for each country.",
+          "reason": "Knowing how to manage your money and communicate politely helps you stay on the safe side and solve daily problems independently.",
+          "example": "Using a simple expense app on your phone will help every trip fit comfortably within your budget."
+        },
+        {
+          "requirement": "Advise how to manage time while travelling",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "When it comes to managing time, why don't you plan only two main sights per day and leave free hours to rest?",
+          "reason": "Packing too many places into one schedule makes you exhausted, whereas a balanced pace lets you truly enjoy local culture and recharge your batteries.",
+          "example": "Writing a short travel journal every evening is also a lovely way to organize your memories."
+        },
+        {
+          "requirement": "Advise how to prepare for the new semester",
+          "frame": "G. Provide Instruction / Suggestion + A-R-E #3",
+          "answer": "Before the new semester begins, I suggest returning home at least two weeks early to reset your sleep routine and review your course reading list.",
+          "reason": "Creating a simple study timetable before classes start helps you adjust smoothly from holiday mode back to academic life without stress.",
+          "example": "Preparing your textbooks and notebooks early will make you feel confident on your first day back!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your gap year adventure"
+      },
+      "reusedVocab": [
+        "It sounds like a fantastic opportunity that will bring you a lot of valuable experience",
+        "Living or working in a new environment teaches young people to manage their own money and solve daily problems independently",
+        "stay on the safe side",
+        "fit comfortably within my budget",
+        "recharge my batteries",
+        "Creating a daily study timetable"
+      ],
+      "extraVocab": [
+        "[+] gap year",
+        "[+] travel journal",
+        "[+] reset your sleep routine"
+      ]
+    }
+  },
+  {
+    "STT": "10",
+    "Mã câu hỏi": "hcmue12-writing-task2-5",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HCMUE 20/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 2.5: Causes and Effects of Work-Related Stress",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Work-related stress has become one of the most common problems for employees in modern society, affecting both individuals and companies.\"\n\nWrite an essay to an educated reader discussing the main causes and effects of work-related stress. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HCMUE",
+    "Đợt thi": "12/2026",
+    "id": "hcmue12-writing-task2-5",
+    "skill": "writing",
+    "school": "HCMUE",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HCMUE 20/12/2026 (Chiều)",
+    "title": "Task 2.5: Causes and Effects of Work-Related Stress",
+    "content": "Read the following statement:\n\n\"Work-related stress has become one of the most common problems for employees in modern society, affecting both individuals and companies.\"\n\nWrite an essay to an educated reader discussing the main causes and effects of work-related stress. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Effects",
+      "reusedSource": "Dạng 4 (Causes–Effects) + Mini-essay #4 (Workplace Stress & Burnout) + Cụm đa năng (#9, #10)",
+      "intro": {
+        "debai": "work-related stress in modern workplaces",
+        "ld1": "heavy workloads, tight deadlines, and fear of job loss",
+        "ld2": "serious health problems, lower productivity, and family conflicts"
+      },
+      "body1": {
+        "focus": "Causes: Khối lượng công việc quá tải, deadline gấp + nỗi lo mất việc & kiểm tra email ngoài giờ làm",
+        "frame": "Mở: First and foremost, there are several major causes leading to work-related stress | Ruột ĐOẠN 1 | Chốt: Clearly, these intense workplace pressures are the key causes of employee stress.",
+        "point": "A very important point to consider is that in modern companies, bosses often give too many tasks and demand employees to meet tight deadlines. This means that workers feel forced to skip lunch, work overtime, and still check work emails late at night. Another point I would like to make is that high competition and fear of losing their jobs put constant mental pressure on staff. This is because of the fact that many employees worry about paying monthly bills and supporting their families if they are replaced during company layoffs.",
+        "example": "For instance, my brother worked at a busy sales company where managers sent urgent messages even on Sunday nights. Therefore, he kept working twelve hours a day without proper breaks. As a result, he finally suffered from severe burnout."
+      },
+      "body2": {
+        "focus": "Effects: Hại sức khỏe thể chất & tinh thần (mất ngủ, bệnh tim) + giảm năng suất & rạn nứt quan hệ gia đình",
+        "frame": "Mở: Secondly, there are many serious effects of this issue on workers and their families | Ruột ĐOẠN 2 | Chốt: It is clear that these negative consequences cannot be overlooked.",
+        "point": "In fact, long-term workplace stress directly damages both physical and mental health, causing headaches, sleepless nights, anxiety, and heart disease. This happens because when people work endlessly without rest, their immune system weakens and they end up spending their hard-earned money on hospital bills. In addition, exhausted workers easily lose concentration at the office and become impatient at home, which harms their relationship with family members.",
+        "example": "For example, many office workers feel too tired to cook healthy meals or talk with their children after work. If this issue is ignored, it will cause widespread burnout and hurt both family happiness and company performance."
+      },
+      "conclusion": "In conclusion, work-related stress is closely linked to heavy workloads and job insecurity, and it leads to serious health issues and damaged family life. Therefore, both employees and companies need to set clear work-life limits and encourage regular breaks to protect workers' well-being.",
+      "reusedVocab": [
+        "In modern companies, bosses often give too many tasks and demand employees to meet tight deadlines",
+        "skip lunch, work overtime, and still check work emails late at night",
+        "reach a healthy balance between work and family time",
+        "suffer from health problems",
+        "managing daily stress and taking regular breaks",
+        "providing flexible policies"
+      ],
+      "extraVocab": [
+        "[+] severe burnout",
+        "[+] job insecurity",
+        "[+] sleepless nights"
+      ]
+    }
+  }
+]

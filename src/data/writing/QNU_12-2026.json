@@ -1,0 +1,129 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "qnu12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế QNU 20/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 1.1: Replying to a Friend About a 5-Day Beach Tour",
+    "Nội dung chi tiết": "You have received an email from your friend inviting you to join a 5-day beach tour together. Read part of the email below:\n\n\"I am planning a 5-day beach tour and I really hope you can join me! First, which month would be best for you to go? Second, would you prefer staying at a 4-star hotel or a cozy local homestay? Finally, what activities do you like doing most when we are at the beach?\"\n\nWrite an email replying to your friend.",
+    "Mã trường": "QNU",
+    "Đợt thi": "12/2026",
+    "id": "qnu12-writing-task1-1",
+    "skill": "writing",
+    "school": "QNU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế QNU 20/12/2026 (Sáng)",
+    "title": "Task 1.1: Replying to a Friend About a 5-Day Beach Tour",
+    "content": "You have received an email from your friend inviting you to join a 5-day beach tour together. Read part of the email below:\n\n\"I am planning a 5-day beach tour and I really hope you can join me! First, which month would be best for you to go? Second, would you prefer staying at a 4-star hotel or a cozy local homestay? Finally, what activities do you like doing most when we are at the beach?\"\n\nWrite an email replying to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Accept Tour Invitation + State Preferred Month, Accommodation & Beach Activities",
+      "opening": {
+        "template": "Informal",
+        "fill": "your invitation to join the 5-day beach tour"
+      },
+      "body": [
+        {
+          "requirement": "Say which month is best for you to go",
+          "frame": "A. Câu dẫn cảm xúc (I'm happy to hear...) + D. Provide Information",
+          "answer": "I'm so happy to hear about your 5-day beach tour plan! For me, July would be the best month to go.",
+          "reason": "My university final exams finish at the end of June, and July usually has sunny, pleasant beach weather without heavy storms.",
+          "example": "I will be completely free during the second week of July, so we can relax without worrying about any study deadlines."
+        },
+        {
+          "requirement": "Choose between a 4-star hotel and a homestay",
+          "frame": "H. Provide Opinion (From my point of view, I think that...)",
+          "answer": "From my point of view, I think that staying at a cozy local homestay is much better than a 4-star hotel.",
+          "reason": "A homestay fits comfortably within our student budget, offers a warm, friendly atmosphere, and lets us experience local life and home-cooked seafood.",
+          "example": "We can even ask the friendly homestay host to recommend hidden local beaches and authentic street food stalls."
+        },
+        {
+          "requirement": "Describe what you like doing at the beach",
+          "frame": "D. Provide Information + G. Suggestion (Why don't we...?)",
+          "answer": "At the beach, I love swimming in the early morning, walking along the sand at sunset, and playing beach volleyball.",
+          "reason": "These outdoor activities are great for both physical health and mental health, helping us relieve stress and recharge our batteries.",
+          "example": "Why don't we also have a small seafood barbecue by the shore on our last night and take lots of fun photos?"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "our 5-day beach tour"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "From my point of view, I think that",
+        "Why don't you",
+        "fit comfortably within my budget",
+        "relieve stress",
+        "recharge my batteries",
+        "friendly, hospitable"
+      ],
+      "extraVocab": [
+        "[+] beach volleyball",
+        "[+] seafood barbecue",
+        "[+] homestay host"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "qnu12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế QNU 20/12/2026 (Sáng)",
+    "Tiêu đề đề bài": "Task 2.1: Developing Alternative Energy as Fossil Fuels Run Out — Positive or Negative Development?",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Fossil fuels such as coal, oil, and natural gas are running out quickly, so researchers and governments around the world are investing heavily in developing alternative energy sources like solar and wind power.\"\n\nWrite an essay to an educated reader discussing whether this trend is a positive or negative development. Support your arguments with specific reasons and examples.",
+    "Mã trường": "QNU",
+    "Đợt thi": "12/2026",
+    "id": "qnu12-writing-task2-1",
+    "skill": "writing",
+    "school": "QNU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế QNU 20/12/2026 (Sáng)",
+    "title": "Task 2.1: Developing Alternative Energy as Fossil Fuels Run Out — Positive or Negative Development?",
+    "content": "Read the following statement:\n\n\"Fossil fuels such as coal, oil, and natural gas are running out quickly, so researchers and governments around the world are investing heavily in developing alternative energy sources like solar and wind power.\"\n\nWrite an essay to an educated reader discussing whether this trend is a positive or negative development. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Positive or Negative) + Speaking Part 3 Chunk #17 (Solar & Wind Power) + Mini-essay #6 (Electric Vehicles) + Cụm đa năng (#2, #5, #11)",
+      "intro": {
+        "debai": "developing alternative energy sources to replace fossil fuels",
+        "ld1": "protect the environment and ensure long-term energy security",
+        "ld2": "high initial setup costs and dependence on weather conditions"
+      },
+      "body1": {
+        "focus": "Positive impacts (Chính): Giảm mạnh khí thải gây ô nhiễm không khí và biến đổi khí hậu + nguồn năng lượng tái tạo bền vững, tạo thêm việc làm xanh",
+        "frame": "Mở: On the one hand, developing alternative energy brings a lot of advantages in several ways | Ruột ĐOẠN 1 (bối cảnh vĩ mô) | Chốt: Clearly, these environmental and economic benefits make renewable energy a strongly positive development.",
+        "point": "A very important point to consider is that clean energy sources like solar and wind power reduce dependence on fossil fuels and make a huge contribution to environmental protection. This means that factories and power stations release far less carbon emissions and harmful fumes, helping cities enjoy cleaner air and slowing down global warming. Another point I would like to make is that renewable energy is sustainable and boosts economic development. This is because of the fact that sunlight and wind never run out, and building green energy farms creates thousands of new jobs for engineers and local workers.",
+        "example": "For instance, in many sunny coastal provinces of Vietnam today, wind turbines and rooftop solar panels already supply clean electricity to thousands of households and factories. As a result, families can save money on monthly power bills while keeping the local air fresh and clean."
+      },
+      "body2": {
+        "focus": "Negative points / Challenges: Chi phí lắp đặt ban đầu cao + sản lượng điện phụ thuộc vào thời tiết (nắng, gió)",
+        "frame": "Mở: On the other hand, some short-term challenges of alternative energy are undeniable | Ruột ĐOẠN 2 (bối cảnh vĩ mô) | Chốt: However, these drawbacks can be overcome as technology improves.",
+        "point": "In fact, switching to renewable energy requires a significant initial investment. This happens because installing large solar farms, wind turbines, and energy storage batteries costs a great deal of money, which can be difficult for developing countries. In addition, solar and wind power depend heavily on daily weather conditions, so electricity supply may drop on cloudy or windless days.",
+        "example": "For example, many small factories hesitate to install rooftop solar panels because they worry about the upfront cost and unstable power during the rainy season. However, as battery technology becomes cheaper and more efficient, these technical problems are gradually being solved."
+      },
+      "conclusion": "In conclusion, developing alternative energy is clearly a positive development overall. Although it involves high setup costs and weather challenges at first, its long-term benefits for clean air, energy security, and economic growth far outweigh these drawbacks. Therefore, governments and researchers should continue investing in clean energy for a greener future.",
+      "reusedVocab": [
+        "Energy sources like solar and wind power reduce dependence on fossil fuels, but initial setup costs can be high",
+        "installing solar panels requires a significant investment",
+        "make a contribution to",
+        "environmental protection",
+        "boost economic development",
+        "carbon emissions",
+        "costs a great deal of money"
+      ],
+      "extraVocab": [
+        "[+] renewable energy",
+        "[+] energy security",
+        "[+] wind turbines"
+      ]
+    }
+  }
+]

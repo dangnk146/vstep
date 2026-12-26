@@ -2,11 +2,11 @@
   "id": "technology",
   "title": "Technology, Social Media & AI",
   "vietnameseTitle": "Công nghệ, Mạng xã hội & Trí tuệ nhân tạo",
-  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP cho Writing Task 2 & Speaking Part 1, 2, 3 (9 chủ đề cốt lõi, 60 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
+  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP cho Writing Task 2 & Speaking Part 1, 2, 3 (9 chủ đề cốt lõi, 64 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
   "icon": "Laptop",
   "centerNode": {
     "title": "Technology & Digital Hub",
-    "subtitle": "60 Từ Vựng B2 Bám Đề – 9 Chủ Đề Cốt Lõi",
+    "subtitle": "64 Từ Vựng B2 Bám Đề – 9 Chủ Đề Cốt Lõi",
     "categoryBadge": "Topic Hub 3 (Cập nhật T11–T12/2026)"
   },
   "leftBranches": [
@@ -584,6 +584,22 @@
         {
           "word": "online scams",
           "meaning": "lừa đảo qua mạng"
+        },
+        {
+          "word": "elderly tech adoption",
+          "meaning": "người lớn tuổi tiếp cận và sử dụng công nghệ (đề VLU/HUST T12)"
+        },
+        {
+          "word": "digital literacy",
+          "meaning": "kỹ năng sử dụng công nghệ số cơ bản"
+        },
+        {
+          "word": "translation support",
+          "meaning": "hỗ trợ dịch thuật nhanh qua ứng dụng công nghệ (đề VLU T12)"
+        },
+        {
+          "word": "cybersecurity awareness",
+          "meaning": "nhận thức về an toàn và bảo mật mạng (đề VLU T12)"
         }
       ],
       "children": [

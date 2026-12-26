@@ -142,7 +142,7 @@
     "group": "Đề thi thực tế HUST 15/12/2026",
     "title": "Task 1.2: Informal Email to Jo About Training Together for an Ice Hockey Club",
     "content": "You have received an email from your friend Jo who wants to join an ice hockey club. Read part of the email:\n\n\"I really want to get fit enough to join our local ice hockey club next month! Would you like to train together with me? How should we plan our weekly exercise schedule? Also, what kind of food should we eat to stay healthy and build energy?\"\n\nWrite an informal email responding to Jo.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-16T09:50:00+07:00",
     "hint": {
       "part": "writing-task1",
@@ -213,7 +213,7 @@
     "group": "Đề thi thực tế HUST 15/12/2026",
     "title": "Task 2.2: Impacts and Practical Solutions of Air Pollution",
     "content": "Read the following statement:\n\n\"Air pollution in major cities has reached worrying levels, causing serious impacts on public health and the natural environment.\"\n\nWrite an essay to an educated reader discussing the major impacts of air pollution and suggesting practical solutions to address this issue. Support your arguments with specific reasons and examples.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-16T09:50:00+07:00",
     "hint": {
       "part": "writing-task2",
@@ -250,6 +250,383 @@
         "[+] fine dust",
         "[+] thick smog",
         "[+] strict emission rules"
+      ]
+    }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "hust12-writing-task1-3",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 15/12/2026 (Chiều - Ca 1)",
+    "Tiêu đề đề bài": "Task 1.3: Informal Email Telling a Friend About Your Current Job",
+    "Nội dung chi tiết": "You have received an email from your close friend asking about your current job. Read part of the email:\n\n\"It's been a while since we last caught up! I heard you started a new job recently. What is your current job and where do you work? What do you find most interesting about it? Also, what are your colleagues and daily schedule like?\"\n\nWrite an informal email replying to your friend.",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-writing-task1-3",
+    "skill": "writing",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HUST 15/12/2026 (Chiều - Ca 1)",
+    "title": "Task 1.3: Informal Email Telling a Friend About Your Current Job",
+    "content": "You have received an email from your close friend asking about your current job. Read part of the email:\n\n\"It's been a while since we last caught up! I heard you started a new job recently. What is your current job and where do you work? What do you find most interesting about it? Also, what are your colleagues and daily schedule like?\"\n\nWrite an informal email replying to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Current Job Details + Explain Interesting Aspects + Describe Colleagues & Schedule",
+      "opening": {
+        "template": "Informal",
+        "fill": "my current job, what makes it exciting, and my daily routine at work"
+      },
+      "body": [
+        {
+          "requirement": "Introduce your current job and workplace",
+          "frame": "D. Provide Information",
+          "answer": "I would like to let you know that I am currently working as a junior software tester (or marketing assistant) at a growing tech company near my house.",
+          "reason": "The office is close to home, which saves daily commuting time, and the salary fits comfortably within my living expenses.",
+          "example": "I started three months ago and feel really grateful to have found such a practical first job."
+        },
+        {
+          "requirement": "Explain what is most interesting about the job",
+          "frame": "D. Provide Information + H. Provide Opinion",
+          "answer": "What I find most interesting is that every project brings fresh challenges and lets me learn new digital skills every week.",
+          "reason": "Making the most of modern technology keeps my work lively, broadens my mind, and helps me build real experience for a stable career.",
+          "example": "Last week, I helped launch a new mobile app update and felt over the moon seeing positive reviews from users."
+        },
+        {
+          "requirement": "Describe your colleagues and daily schedule",
+          "frame": "D. Provide Information + K. Informal Chunks",
+          "answer": "My colleagues are super kind, supportive, and always ready to help when I face difficulties, and we work from 8:30 a.m. to 5:30 p.m. from Monday to Friday.",
+          "reason": "Having weekends completely free helps me reach a healthy balance between work and family time.",
+          "example": "Life was a bit hectic during my first two weeks, but things got much smoother once I settled into the team!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "my new job"
+      },
+      "reusedVocab": [
+        "I would like to let you know that",
+        "close to home, which saves daily travel time",
+        "make the most of new technology",
+        "broaden their mind",
+        "feel over the moon",
+        "reach a healthy balance between work and family time",
+        "Life can be quite hectic at first, but things always get smoother with time"
+      ],
+      "extraVocab": [
+        "[+] software tester",
+        "[+] app update",
+        "[+] settled into the team"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "hust12-writing-task2-3",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 15/12/2026 (Chiều - Ca 1)",
+    "Tiêu đề đề bài": "Task 2.3: Advantages and Disadvantages of Elderly People Using Technology",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Nowadays, more and more elderly people are using smartphones and the internet in their daily lives.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of elderly people using technology. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-writing-task2-3",
+    "skill": "writing",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HUST 15/12/2026 (Chiều - Ca 1)",
+    "title": "Task 2.3: Advantages and Disadvantages of Elderly People Using Technology",
+    "content": "Read the following statement:\n\n\"Nowadays, more and more elderly people are using smartphones and the internet in their daily lives.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of elderly people using technology. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Câu luận điểm #11 (An ninh mạng) + Cụm đa năng (#18, #19, #22) + Khung A Balance",
+      "intro": {
+        "debai": "elderly people using smartphones and the internet",
+        "ld1": "stay connected with family and access convenient daily services",
+        "ld2": "face online scams, health strain, and reduced outdoor exercise"
+      },
+      "body1": {
+        "focus": "Advantages: Giữ liên lạc với con cháu qua video call (giảm cô đơn) + đọc tin tức, tra cứu sức khỏe và đặt dịch vụ tiện lợi",
+        "frame": "Mở: On the one hand, using technology brings a lot of advantages for elderly people | Ruột ĐOẠN 1 | Chốt: Clearly, smartphones and the internet make senior citizens' lives happier and more convenient.",
+        "point": "A very important point to consider is that smartphones allow older people to stay closely connected with their children and grandchildren through free video calls and family chat groups. This means that seniors feel less lonely and enjoy better mental health even when their family lives far away. Another point I would like to make is that the internet is fast and convenient for daily needs such as reading news, watching health exercise videos, and booking medical appointments online. This is because of the fact that seniors can raise their awareness of healthy lifestyles and keep their brains active without leaving home.",
+        "example": "For instance, my grandmother used to feel lonely at home after retiring. Therefore, my brother decided to teach her how to use Zalo video calls and YouTube gardening videos. As a result, she finally talks with us every evening and feels much more cheerful. If she had not learned to use a smartphone, she would not have stayed so socially connected."
+      },
+      "body2": {
+        "focus": "Disadvantages: Nguy cơ bị lừa đảo mạng/đánh cắp tài khoản ngân hàng + hại mắt, ít vận động thể chất",
+        "frame": "Mở: On the other hand, the disadvantages of elderly people using the internet are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that online security risks and eye strain can create serious problems if seniors lack proper guidance.",
+        "point": "In fact, older users often lack digital safety knowledge, making them easy targets for online scams and fake news. This happens because when they click strange links or share private bank details online, cyber criminals can steal their hard-earned savings easily. In addition, staring at bright phone screens for hours can harm their eyesight, disturb their sleep, and reduce daily outdoor walking.",
+        "example": "For example, my neighbor's grandfather almost transferred money to a fake caller who sent a phishing link on social media. For this reason, his family had to sit down and teach him basic cyber safety rules. If families do not guide older relatives carefully, technology can bring financial loss and health trouble."
+      },
+      "conclusion": "In conclusion, elderly people using technology brings both pros and cons. While it reduces loneliness and adds daily convenience, it also exposes seniors to online scams and eye strain. Therefore, younger family members should guide older relatives patiently so they can enjoy technology safely.",
+      "reusedVocab": [
+        "fast, convenient for busy people",
+        "raise public awareness of healthy lifestyle and diseases",
+        "allow their brain to exercise",
+        "Sharing private details online or clicking strange links allows cyber criminals to steal bank accounts and personal identities easily",
+        "limiting daily screen time and checking trusted sources",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] online scams",
+        "[+] phishing link",
+        "[+] eye strain"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "hust12-writing-task1-4",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 15/12/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Task 1.4: Informal Email Replying to a Friend Who Cannot Pick You Up at the Airport",
+    "Nội dung chi tiết": "You are flying to visit your friend, who just emailed to apologize because they have a sudden test and cannot pick you up at the airport. Read part of the email:\n\n\"I'm so sorry I can't meet you at the airport tomorrow because my professor just scheduled a sudden test! Will you be okay taking the train to the city center by yourself? Where should we meet later—maybe a quiet cafe? Also, what kind of local food would you like to eat when we catch up?\"\n\nWrite an informal email replying to your friend.",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-writing-task1-4",
+    "skill": "writing",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HUST 15/12/2026 (Chiều - Ca 2)",
+    "title": "Task 1.4: Informal Email Replying to a Friend Who Cannot Pick You Up at the Airport",
+    "content": "You are flying to visit your friend, who just emailed to apologize because they have a sudden test and cannot pick you up at the airport. Read part of the email:\n\n\"I'm so sorry I can't meet you at the airport tomorrow because my professor just scheduled a sudden test! Will you be okay taking the train to the city center by yourself? Where should we meet later—maybe a quiet cafe? Also, what kind of local food would you like to eat when we catch up?\"\n\nWrite an informal email replying to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Reassure Friend About Airport Train + Agree on Quiet Cafe Meetup + Share Food Preference",
+      "opening": {
+        "template": "Informal",
+        "fill": "my arrival plan tomorrow, where we can meet, and what food I'd love to eat"
+      },
+      "body": [
+        {
+          "requirement": "Reassure friend about the test and confirm taking the train",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "Please don't worry at all about your sudden test—your studies always come first, and I wish you the best of luck! I will be totally fine taking the airport train to the city center by myself.",
+          "reason": "The express train is fast, cheap, and convenient, and I already checked the route map on my phone so I can stay on the safe side.",
+          "example": "My flight lands at 2:00 p.m., so I should reach the central station around 3:30 p.m."
+        },
+        {
+          "requirement": "Confirm meeting at a quiet cafe",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "Meeting at a quiet, cozy cafe near the central station sounds wonderful!",
+          "reason": "After a long flight and your stressful test, sitting in a peaceful space without loud noise will let us put our feet up, relax, and chat comfortably.",
+          "example": "Just text me the name of your favorite cafe once your exam finishes, and I will wait for you there with an iced coffee."
+        },
+        {
+          "requirement": "Say what food you want to eat",
+          "frame": "D. Provide Information + K. Informal Chunks",
+          "answer": "When it comes to food, I would love to try authentic local street food—especially a warm bowl of traditional noodles and fresh spring rolls!",
+          "reason": "Trying local dishes is my favorite way to experience a new city and recover my energy after travelling.",
+          "example": "I'm not picky at all, so take me to whichever local eatery you love most!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "meeting up tomorrow"
+      },
+      "reusedVocab": [
+        "fast, convenient for busy people",
+        "stay on the safe side",
+        "quiet, cozy environment",
+        "put my feet up",
+        "chat comfortably",
+        "When it comes to food, you certainly shouldn't miss"
+      ],
+      "extraVocab": [
+        "[+] express train",
+        "[+] central station",
+        "[+] local eatery"
+      ]
+    }
+  },
+  {
+    "STT": "8",
+    "Mã câu hỏi": "hust12-writing-task2-4",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 15/12/2026 (Chiều - Ca 2)",
+    "Tiêu đề đề bài": "Task 2.4: Effects of Parents Working from Home on Their Relationship with Children",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"More parents are choosing to work from home today, which brings both positive and negative effects on their relationship with their children.\"\n\nWrite an essay to an educated reader discussing the positive and negative effects of parents working from home on their relationship with their children. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-writing-task2-4",
+    "skill": "writing",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HUST 15/12/2026 (Chiều - Ca 2)",
+    "title": "Task 2.4: Effects of Parents Working from Home on Their Relationship with Children",
+    "content": "Read the following statement:\n\n\"More parents are choosing to work from home today, which brings both positive and negative effects on their relationship with their children.\"\n\nWrite an essay to an educated reader discussing the positive and negative effects of parents working from home on their relationship with their children. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Chunks Part 3 (#10, #12) + Cụm đa năng (#10, #23) + Khung A Balance",
+      "intro": {
+        "debai": "parents working from home and its effects on their relationship with children",
+        "ld1": "spend more daily quality time together and guide children closely",
+        "ld2": "blur work-life boundaries and cause frustration when work is interrupted"
+      },
+      "body1": {
+        "focus": "Positive effects: Có thêm thời gian ăn cơm, trò chuyện trực tiếp, kèm con học & giảm cảm giác thiếu vắng cha mẹ",
+        "frame": "Mở: On the one hand, parents working from home brings a lot of positive effects for parent-child relationships | Ruột ĐOẠN 1 | Chốt: Clearly, being physically present at home helps strengthen family bonds.",
+        "point": "A very important point to consider is that skipping daily traffic commutes lets parents spend more quality time with their children, such as eating warm meals together and picking them up from school. This means that kids feel deeply loved and supported through regular face-to-face interaction. Another point I would like to make is that parents can easily supervise their children's study habits and guide them away from excessive screen time. This is because of the fact that parents are right there to answer homework questions and notice emotional changes early.",
+        "example": "For instance, my brother used to leave home at 7 a.m. and return at 8 p.m., barely seeing his young son. Therefore, he decided to work remotely three days a week. As a result, he finally eats lunch with his son and reads bedtime stories together. If he had not worked from home, they would not have grown so close."
+      },
+      "body2": {
+        "focus": "Negative effects: Mờ ranh giới công việc–gia đình, dễ cáu gắt khi bị con làm phiền lúc họp online + trẻ cảm thấy bị bỏ rơi dù cha mẹ ở ngay bên cạnh",
+        "frame": "Mở: On the other hand, the negative effects of remote work on family life are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that mixing office stress with home space can create tension between parents and children.",
+        "point": "In fact, working from home can blur work-life balance because parents still answer urgent emails or join online meetings in the living room. This happens because when young children naturally want to play or talk while a parent faces a tight deadline, parents may lose patience and shout at them. In addition, children may feel confused or ignored when their parents are physically at home yet glued to a laptop screen all evening.",
+        "example": "For example, my cousin felt upset because his mom worked overtime on her laptop at the dinner table every night. For this reason, their family had to set a separate home office room and strict 'no-work evening' hours. If parents do not keep clear boundaries, remote work can actually hurt family warmth."
+      },
+      "conclusion": "In conclusion, parents working from home brings both positive and negative effects on their children. While it increases daily presence and guidance, it can also cause stress if work takes over family time. Therefore, parents should set clear working hours and create a separate workspace so they can truly focus on their children after work.",
+      "reusedVocab": [
+        "offers flexibility and reduces commuting stress",
+        "reach a healthy balance between work and family time",
+        "spend quality time with family",
+        "build a strong sense of belonging and help us truly understand each other through face-to-face interaction",
+        "can blur work-life balance",
+        "managing their schedule and setting work-life limits"
+      ],
+      "extraVocab": [
+        "[+] bedtime stories",
+        "[+] lose patience",
+        "[+] separate workspace"
+      ]
+    }
+  },
+  {
+    "STT": "9",
+    "Mã câu hỏi": "hust12-writing-task1-5",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 17/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 1.5: Formal Email Replying to Masy's Service Complaint and Explaining Refund Process",
+    "Nội dung chi tiết": "You work in the customer service department of a company. You have received a complaint email from a customer named Masy who is unhappy with a service she recently purchased and has requested a full refund.\n\nWrite a formal email replying to Ms. Masy in which you:\n- apologize sincerely for the poor service experience\n- briefly explain the cause of the problem and confirm her full refund approval\n- clearly explain the step-by-step refund process and timeline.",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-writing-task1-5",
+    "skill": "writing",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HUST 17/12/2026 (Chiều)",
+    "title": "Task 1.5: Formal Email Replying to Masy's Service Complaint and Explaining Refund Process",
+    "content": "You work in the customer service department of a company. You have received a complaint email from a customer named Masy who is unhappy with a service she recently purchased and has requested a full refund.\n\nWrite a formal email replying to Ms. Masy in which you:\n- apologize sincerely for the poor service experience\n- briefly explain the cause of the problem and confirm her full refund approval\n- clearly explain the step-by-step refund process and timeline.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Formal",
+      "purpose": "Apologize for Poor Service + Explain Cause & Approve Refund + Outline Step-by-Step Refund Process",
+      "opening": {
+        "template": "Formal",
+        "fill": "express our sincere apologies regarding your recent service experience and explain the refund process"
+      },
+      "body": [
+        {
+          "requirement": "Apologize sincerely for the poor service",
+          "frame": "A. Phản hồi + I. Formal Reply",
+          "answer": "First of all, I appreciate your feedback and would like to offer our sincere apologies for the disappointing service you encountered last week.",
+          "reason": "We always aim to provide reliable quality, and we deeply regret the inconvenience this issue has caused you.",
+          "example": "Your feedback helps us solve the problem and improve our staff training immediately."
+        },
+        {
+          "requirement": "Explain the cause briefly and confirm refund approval",
+          "frame": "F. Explanation + I. Formal Reply",
+          "answer": "Regarding the cause of the delay, our booking system suffered a sudden technical error during peak hours. Please be advised that your request for a 100% full refund has been approved.",
+          "reason": "We take full responsibility for this mistake and want to make sure you do not suffer any financial loss.",
+          "example": "As a small gesture of goodwill, we would also like to offer you a 20% discount voucher for any future service."
+        },
+        {
+          "requirement": "Explain the step-by-step refund process and timeline",
+          "frame": "I. Formal Reply + D. Provide Information",
+          "answer": "As to the refund process, please follow three simple steps: first, reply to this email with your order number and bank account details; second, our finance team will verify your details within 24 hours; and third, the full amount will be transferred back to your account within 3 to 5 working days.",
+          "reason": "Following these clear steps ensures your payment is processed accurately and safely.",
+          "example": "You will also receive an official confirmation receipt by email as soon as the transfer is completed."
+        }
+      ],
+      "closing": {
+        "template": "Formal",
+        "topic": "your refund process"
+      },
+      "reusedVocab": [
+        "First of all, I would like to inform you that",
+        "Regarding",
+        "As to your next concern",
+        "Please be advised that",
+        "solve the problem",
+        "If you have any further questions about, please do not hesitate to contact me again"
+      ],
+      "extraVocab": [
+        "[+] full refund",
+        "[+] technical error",
+        "[+] working days"
+      ]
+    }
+  },
+  {
+    "STT": "10",
+    "Mã câu hỏi": "hust12-writing-task2-5",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HUST 17/12/2026 (Chiều)",
+    "Tiêu đề đề bài": "Task 2.5: Education Is Our Passport to the Future",
+    "Nội dung chi tiết": "Read the following quotation:\n\n\"Education is our passport to the future, for tomorrow belongs to those who prepare for it today.\"\n\nWrite an essay to an educated reader discussing this statement and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HUST",
+    "Đợt thi": "12/2026",
+    "id": "hust12-writing-task2-5",
+    "skill": "writing",
+    "school": "HUST",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HUST 17/12/2026 (Chiều)",
+    "title": "Task 2.5: Education Is Our Passport to the Future",
+    "content": "Read the following quotation:\n\n\"Education is our passport to the future, for tomorrow belongs to those who prepare for it today.\"\n\nWrite an essay to an educated reader discussing this statement and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Agree or Disagree",
+      "reusedSource": "Dạng 2 (Agree or Disagree) + Cụm đa năng (#1, #4, #6, #14, #15) + Chunk Part 3 (#1, #7)",
+      "intro": {
+        "debai": "the belief that education is our passport to a successful future",
+        "ld1": "equip young people with essential knowledge and career opportunities",
+        "ld2": "build lifelong thinking skills and social progress"
+      },
+      "body1": {
+        "focus": "Luận điểm 1: Giáo dục trang bị kiến thức chuyên môn, ngoại ngữ & kỹ năng công nghệ giúp mở rộng cơ hội nghề nghiệp và nâng cao mức sống",
+        "frame": "Mở: First and foremost, people should recognize that education provides the practical knowledge and skills needed for a bright career | Ruột ĐOẠN 1 | Chốt: Clearly, investing in education today opens the door to better opportunities tomorrow.",
+        "point": "A very important point to consider is that education plays an essential role in helping students keep pace with the fast-paced development of modern science and technology. This means that well-educated graduates can find stable, well-paid jobs and improve their living standard. Another point I would like to make is that preparing through study today prevents workers from being easily replaced in a competitive job market. This is because of the fact that employers always value candidates who train diligently and bring strong communication and problem-solving skills.",
+        "example": "For instance, my brother came from a modest family and studied IT and English seriously throughout university. Therefore, he earned a scholarship and landed a great job at an international firm. As a result, he finally changed his life and supported our parents. If he had not prepared hard through education, he would not have achieved such a bright future."
+      },
+      "body2": {
+        "focus": "Luận điểm 2: Giáo dục mở mang tư duy, rèn đạo đức/khả năng thích nghi xã hội và thúc đẩy sự phát triển chung của đất nước",
+        "frame": "Mở: Secondly, there are further arguments in support of the idea that education shapes personal character and drives social development | Ruột ĐOẠN 2 | Chốt: It is clear that lifelong learning plays an important role for both individuals and society.",
+        "point": "In fact, education is not only about passing exams—it is a gateway to self-discovery that broadens our minds and teaches us how to think critically and adapt to new environments. This happens because educated citizens make wiser health, financial, and environmental choices in daily life. In addition, a well-educated workforce boosts economic development and builds a safer, fairer community for future generations.",
+        "example": "For example, I was shy and lacked direction in high school, but studying at university taught me teamwork, time management, and independent thinking. For this reason, I feel confident preparing for my future career today. If young people ignore learning, they will struggle to keep up with tomorrow's world."
+      },
+      "conclusion": "In conclusion, I strongly agree that education is our passport to the future, mainly because it creates career opportunities, builds critical life skills, and drives social progress. Therefore, both students and schools should invest steady effort in practical, lifelong learning today.",
+      "reusedVocab": [
+        "plays an essential role in",
+        "keep pace with the fast-paced development of modern science",
+        "improve people's living standard",
+        "boost economic development",
+        "broaden their mind",
+        "is a gateway to self-discovery and self-development",
+        "People who train diligently are more likely to do well in their field"
+      ],
+      "extraVocab": [
+        "[+] competitive job market",
+        "[+] think critically",
+        "[+] lifelong learning"
       ]
     }
   }

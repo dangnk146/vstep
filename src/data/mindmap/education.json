@@ -2,11 +2,11 @@
   "id": "education",
   "title": "Education, Campus & Learning",
   "vietnameseTitle": "Giáo dục, Khuôn viên Trường & Học tập",
-  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP cho Writing Task 2 & Speaking Part 1, 2, 3 (12 chủ đề cốt lõi, 82 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
+  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP cho Writing Task 2 & Speaking Part 1, 2, 3 (12 chủ đề cốt lõi, 86 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
   "icon": "GraduationCap",
   "centerNode": {
     "title": "Education & Learning Hub",
-    "subtitle": "82 Từ Vựng B2 Bám Đề – 12 Chủ Đề Cốt Lõi",
+    "subtitle": "86 Từ Vựng B2 Bám Đề – 12 Chủ Đề Cốt Lõi",
     "categoryBadge": "Topic Hub 1 (Cập nhật T11–T12/2026)"
   },
   "leftBranches": [
@@ -965,6 +965,22 @@
         {
           "word": "language barriers",
           "meaning": "rào cản ngôn ngữ"
+        },
+        {
+          "word": "AI-assisted learning",
+          "meaning": "học tập có sự hỗ trợ của trí tuệ nhân tạo (đề VLU/CTU T12)"
+        },
+        {
+          "word": "online teaching",
+          "meaning": "giảng dạy trực tuyến qua nền tảng số (đề VLU T12)"
+        },
+        {
+          "word": "multiple textbook sets",
+          "meaning": "sử dụng nhiều bộ sách giáo khoa khác nhau (đề FTU T12)"
+        },
+        {
+          "word": "historical exhibitions",
+          "meaning": "triển lãm lịch sử tại bảo tàng (đề CTU T12)"
         }
       ],
       "children": [

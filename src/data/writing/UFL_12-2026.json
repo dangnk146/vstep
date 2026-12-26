@@ -16,7 +16,7 @@
     "group": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
     "title": "Task 1.1: Informal Email Advising a Friend on Safe Weight Loss, Exercise, and Healthy Eating",
     "content": "You have received an email from your English-speaking friend who wants to lose weight safely. Read part of the email:\n\n\"I have gained quite a lot of weight recently and really want to lose weight safely before summer. What kind of exercise should I do? How should I change my daily diet to eat more healthily? Also, do you have any tips to help me stay motivated?\"\n\nWrite an informal email responding to your friend.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-15T18:30:00+07:00",
     "hint": {
       "part": "writing-task1",
@@ -87,7 +87,7 @@
     "group": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
     "title": "Task 2.1: Causes and Effects of Water Pollution",
     "content": "Read the following statement:\n\n\"Water pollution has become an alarming environmental problem in many parts of the world, threatening both human health and nature.\"\n\nWrite an essay to an educated reader discussing the main causes of water pollution and its serious effects. Support your arguments with specific reasons and examples.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-15T18:30:00+07:00",
     "hint": {
       "part": "writing-task2",
@@ -127,4 +127,3 @@
     }
   }
 ]
-

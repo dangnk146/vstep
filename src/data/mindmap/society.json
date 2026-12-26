@@ -2,11 +2,11 @@
   "id": "society",
   "title": "Society, Charity & Environment",
   "vietnameseTitle": "Xã hội, Từ thiện, Đời sống & Môi trường",
-  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP Speaking & Writing (22 chủ đề cốt lõi, 154 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
+  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP Speaking & Writing (22 chủ đề cốt lõi, 161 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
   "icon": "Users",
   "centerNode": {
     "title": "Society & Environment Hub",
-    "subtitle": "154 Từ Vựng B2 Bám Đề – 22 Chủ Đề Cốt Lõi",
+    "subtitle": "161 Từ Vựng B2 Bám Đề – 22 Chủ Đề Cốt Lõi",
     "categoryBadge": "Topic Hub 5 (Cập nhật T11–T12/2026)"
   },
   "leftBranches": [
@@ -220,6 +220,18 @@
         {
           "word": "cultural exchange",
           "meaning": "giao lưu và chia sẻ văn hóa"
+        },
+        {
+          "word": "cohabitation before marriage",
+          "meaning": "sống thử trước hôn nhân (đề T12)"
+        },
+        {
+          "word": "traditional festivals",
+          "meaning": "lễ hội truyền thống địa phương (xu hướng đề VLU T12)"
+        },
+        {
+          "word": "fame and privacy",
+          "meaning": "danh tiếng và sự riêng tư của người nổi tiếng (đề VLU/HNUE T12)"
         }
       ],
       "children": [
@@ -1697,6 +1709,22 @@
         {
           "word": "noise pollution",
           "meaning": "ô nhiễm tiếng ồn đô thị"
+        },
+        {
+          "word": "alternative energy",
+          "meaning": "năng lượng thay thế (thay cho nhiên liệu hóa thạch — đề QNU T12)"
+        },
+        {
+          "word": "fossil fuels",
+          "meaning": "nhiên liệu hóa thạch (than đá, dầu mỏ, khí đốt)"
+        },
+        {
+          "word": "single-use plastic",
+          "meaning": "nhựa dùng một lần (gây ô nhiễm rác thải nhựa — đề VLU T12)"
+        },
+        {
+          "word": "modern glass buildings",
+          "meaning": "các tòa nhà kính hiện đại (xu hướng đề VLU T12)"
         }
       ],
       "children": [

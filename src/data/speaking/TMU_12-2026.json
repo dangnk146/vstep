@@ -1,0 +1,209 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "tmu12-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TMU 12/2026",
+    "Tiêu đề đề bài": "Topic 1: Private Schools vs State Schools",
+    "Nội dung chi tiết": "1. Do you prefer private schools or state schools?\n2. Which type of school did you attend when you were younger, and why?\n3. What do you think makes a good school?",
+    "Mã trường": "TMU",
+    "Đợt thi": "12/2026",
+    "id": "tmu12-speaking-part1-1",
+    "skill": "speaking",
+    "school": "TMU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế TMU 12/2026",
+    "title": "Topic 1: Private Schools vs State Schools",
+    "content": "1. Do you prefer private schools or state schools?\n2. Which type of school did you attend when you were younger, and why?\n3. What do you think makes a good school?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Private Schools vs State Schools",
+      "reusedSource": "Trục Knowledge + KHEN-3/KHEN-4 + Cụm đa năng (#20, #21)",
+      "questions": [
+        {
+          "q": "Do you prefer private schools or state schools?",
+          "pillar": "Knowledge",
+          "answer": "Personally, I prefer state schools for most families, although private schools also have their own strengths.",
+          "reason": "State schools have affordable tuition fees that fit comfortably within an average family's budget, and they still have experienced, devoted teachers.",
+          "example": "Many top public high schools in Vietnam have very high academic standards without putting financial pressure on parents."
+        },
+        {
+          "q": "Which type of school did you attend when you were younger, and why?",
+          "pillar": "Social",
+          "answer": "When I was younger, I attended a state school right near my house.",
+          "reason": "My parents chose it because it was close to home, saved daily travel time, and had a friendly learning environment where I could meet many local friends.",
+          "example": "It took me only ten minutes to cycle to school every morning, and I still keep in touch with my classmates today."
+        },
+        {
+          "q": "What do you think makes a good school?",
+          "pillar": "Knowledge",
+          "answer": "I believe a good school needs both caring teachers and modern learning facilities.",
+          "reason": "Supportive teachers provide clear guidance for students' personal growth, while classrooms equipped with state-of-the-art facilities and quiet libraries help students focus and learn practical skills.",
+          "example": "For example, a school with good science labs and sports clubs helps students develop both their minds and physical health."
+        }
+      ],
+      "reusedVocab": [
+        "fit comfortably within my budget",
+        "close to home, which saves daily travel time",
+        "provide guidance for personal growth",
+        "be equipped with state-of-the-art facilities and modern teaching tools",
+        "friendly learning environment"
+      ],
+      "extraVocab": [
+        "[+] state schools",
+        "[+] affordable tuition fees",
+        "[+] science labs"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "tmu12-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TMU 12/2026",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Choosing the Best Way to Attract Tourists to Your Country",
+    "Nội dung chi tiết": "Situation: Your local tourism department wants to promote Vietnam to international visitors. There are three options:\n- Promoting via the Internet (quảng bá qua Internet và mạng xã hội)\n- Writing travel content in magazines and blogs (viết bài quảng bá du lịch trên báo/tạp chí)\n- Running TV advertisements (chạy quảng cáo trên truyền hình)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "TMU",
+    "Đợt thi": "12/2026",
+    "id": "tmu12-speaking-part2-1",
+    "skill": "speaking",
+    "school": "TMU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế TMU 12/2026",
+    "title": "Part 2 - Situation 1: Choosing the Best Way to Attract Tourists to Your Country",
+    "content": "Situation: Your local tourism department wants to promote Vietnam to international visitors. There are three options:\n- Promoting via the Internet (quảng bá qua Internet và mạng xã hội)\n- Writing travel content in magazines and blogs (viết bài quảng bá du lịch trên báo/tạp chí)\n- Running TV advertisements (chạy quảng cáo trên truyền hình)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My local tourism department wants to attract more international tourists to my country, and I have to choose the best way among three options: promoting via the Internet, writing travel content, or running TV advertisements.",
+      "chosen": {
+        "option": "Promoting via the Internet",
+        "khen1Code": "KHEN-0",
+        "khen1Text": "In the first place, promoting via the Internet is convenient and suitable because it is fast, easy to start right away, and can reach millions of young and busy travellers around the world in seconds.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Using the Internet allows tourism campaigns to make the most of new technology, share vivid videos, and boost economic development.",
+          "reason": "Travellers today always search on YouTube, TikTok, and travel websites before booking a trip, so short videos of breathtaking landmarks and delicious local food easily catch their attention and broaden their knowledge about Vietnam.",
+          "example": "For example, a two-minute video of Ha Long Bay and Vietnamese street food on TikTok can get millions of views overnight and inspire foreign tourists to visit."
+        },
+        "khen3Code": "KHEN-0",
+        "khen3Text": "Finally, it fits comfortably within the department's budget and allows easy updates and direct feedback from viewers."
+      },
+      "rejected": [
+        {
+          "option": "Running TV advertisements",
+          "cheCode": "CUSTOM",
+          "reason": "Running international TV advertisements costs a great deal of money, and many young people today rarely watch traditional television."
+        },
+        {
+          "option": "Writing travel content",
+          "cheCode": "DEFAULT",
+          "reason": "Although writing travel articles sounds informative, long text articles reach fewer people than engaging online videos, and this option has received little agreement when compared to full Internet promotion."
+        }
+      ],
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "make the most of new technology",
+        "boost economic development",
+        "breathtaking",
+        "fit comfortably within my budget",
+        "costs a great deal of money"
+      ],
+      "extraVocab": [
+        "[+] tourism campaigns",
+        "[+] short videos",
+        "[+] traditional television"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "tmu12-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TMU 12/2026",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Ways to Reduce Crime",
+    "Nội dung chi tiết": "Topic: Ways to reduce crime\nSuggestions:\n- Stricter laws\n- Better education\n- Community support\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the main causes of crime in modern cities?\n2. Do you think stricter punishment alone can stop people from committing crimes?\n3. How can families and schools help prevent young people from breaking the law?",
+    "Mã trường": "TMU",
+    "Đợt thi": "12/2026",
+    "id": "tmu12-speaking-part3-1",
+    "skill": "speaking",
+    "school": "TMU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế TMU 12/2026",
+    "title": "Part 3 - Topic 1: Ways to Reduce Crime",
+    "content": "Topic: Ways to reduce crime\nSuggestions:\n- Stricter laws\n- Better education\n- Community support\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the main causes of crime in modern cities?\n2. Do you think stricter punishment alone can stop people from committing crimes?\n3. How can families and schools help prevent young people from breaking the law?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "effective ways to reduce crime",
+      "mindmapPoints": [
+        {
+          "cue": "Stricter laws",
+          "wordForm": "Adj+N",
+          "sentence": "Having stricter laws helps reduce crime rates.",
+          "expand": "because clear rules and fair punishments make people think carefully before breaking the law or harming others",
+          "impact": "good for public safety and has a positive effect on social order"
+        },
+        {
+          "cue": "Better education",
+          "wordForm": "Adj+N",
+          "sentence": "Better education plays an essential role in preventing crime.",
+          "expand": "For example, when young people receive good schooling and job training, they can find stable employment and earn an honest living instead of turning to illegal acts",
+          "impact": "beneficial to long-term social stability and living standards"
+        },
+        {
+          "cue": "Community support",
+          "wordForm": "N",
+          "sentence": "Strong community support can reduce crime in local neighborhoods.",
+          "expand": "This is because when neighbors watch out for each other, share information with local police, and help struggling families, criminals have fewer chances to act",
+          "impact": "positive effects on building a cleaner, safer community"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are the main causes of crime in modern cities?",
+          "formula": "what",
+          "answer": "There are some main causes of crime, such as unemployment, poverty, and a lack of proper family guidance.",
+          "reason": "When people cannot find jobs to support themselves or when teenagers grow up without parental care, they can easily copy bad habits and make wrong choices.",
+          "example": "For instance, some young people drop out of school early and get involved in theft because they need quick money."
+        },
+        {
+          "q": "Do you think stricter punishment alone can stop people from committing crimes?",
+          "formula": "do you think",
+          "answer": "No, I don't think stricter punishment alone is enough to solve the problem completely.",
+          "reason": "While laws are necessary, society also needs to fix root causes like poverty and poor education so people do not feel pushed into crime.",
+          "example": "For example, teaching job skills to former prisoners helps them find real work and avoid breaking the law again."
+        },
+        {
+          "q": "How can families and schools help prevent young people from breaking the law?",
+          "formula": "should/how",
+          "answer": "I think both families and schools have an important role to play in guiding young people.",
+          "reason": "On a personal level, parents should spend quality time talking with their children and teaching moral values. At the same time, schools can support them by teaching life skills and organizing healthy after-school clubs.",
+          "example": "For instance, joining a school sports or volunteer club keeps teenagers busy and surrounded by positive friends."
+        }
+      ],
+      "reusedVocab": [
+        "plays an essential role in",
+        "a cleaner, safer community",
+        "lack proper guidance and self-control, which easily leads to bad behaviors",
+        "solve the problem",
+        "spend quality time",
+        "teach important values & life skills"
+      ],
+      "extraVocab": [
+        "[+] crime rates",
+        "[+] honest living",
+        "[+] root causes"
+      ]
+    }
+  }
+]

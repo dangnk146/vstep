@@ -16,7 +16,7 @@
     "group": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
     "title": "Topic 1: Habits",
     "content": "1. Do you have any good daily habits? What are they?\n2. Are there any bad habits you want to change? Why?\n3. Do you think it is easy to build a new healthy habit?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-15T18:30:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -77,7 +77,7 @@
     "group": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
     "title": "Topic 2: Social Media",
     "content": "1. Which social media platforms do you use most often?\n2. How much time do you spend on social media every day?\n3. What are the benefits and drawbacks of using social media?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-15T18:30:00+07:00",
     "hint": {
       "part": "speaking-part1",
@@ -137,7 +137,7 @@
     "group": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
     "title": "Part 2 - Situation 1: Choosing a Company to Work For",
     "content": "Situation: You have just graduated from university and are deciding which type of company to apply to. There are three options:\n- A foreign company (công ty nước ngoài)\n- A family-run company (công ty gia đình)\n- A long-established local company (công ty lâu năm)\n\nWhich option do you think is the best choice and why?",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-15T18:30:00+07:00",
     "hint": {
       "part": "speaking-part2",
@@ -187,7 +187,7 @@
     "Phần thi": "speaking-part3",
     "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
     "Tiêu đề đề bài": "Part 3 - Topic 1: Causes and Effects of Traffic Jams",
-    "Nội dung chi tiết": "Topic: Traffic jams in big cities\nSuggestions:\n- Too many private vehicles (quá nhiều phương tiện cá nhân)\n- Poor road infrastructure and narrow streets (hạ tầng đường sá kém)\n- Wasting time and causing air pollution (lãng phí thời gian và gây ô nhiễm không khí)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the main causes of traffic jams in your city?\n2. Do you think using public transport can solve traffic congestion? Why?\n3. What should the government and citizens do to reduce traffic jams?",
+    "Nội dung chi tiết": "Topic: Traffic jams in big cities\nSuggestions:\n- Too many private vehicles\n- Poor road infrastructure and narrow streets\n- Wasting time and causing air pollution\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the main causes of traffic jams in your city?\n2. Do you think using public transport can solve traffic congestion? Why?\n3. What should the government and citizens do to reduce traffic jams?",
     "Mã trường": "UFL",
     "Đợt thi": "12/2026",
     "id": "ufl12-speaking-part3-1",
@@ -197,8 +197,8 @@
     "part": "part3",
     "group": "Đề thi thực tế UFL 13/12/2026 (Sáng)",
     "title": "Part 3 - Topic 1: Causes and Effects of Traffic Jams",
-    "content": "Topic: Traffic jams in big cities\nSuggestions:\n- Too many private vehicles (quá nhiều phương tiện cá nhân)\n- Poor road infrastructure and narrow streets (hạ tầng đường sá kém)\n- Wasting time and causing air pollution (lãng phí thời gian và gây ô nhiễm không khí)\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the main causes of traffic jams in your city?\n2. Do you think using public transport can solve traffic congestion? Why?\n3. What should the government and citizens do to reduce traffic jams?",
-    "isNew": true,
+    "content": "Topic: Traffic jams in big cities\nSuggestions:\n- Too many private vehicles\n- Poor road infrastructure and narrow streets\n- Wasting time and causing air pollution\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the main causes of traffic jams in your city?\n2. Do you think using public transport can solve traffic congestion? Why?\n3. What should the government and citizens do to reduce traffic jams?",
+    "isNew": false,
     "addedAt": "2026-12-15T18:30:00+07:00",
     "hint": {
       "part": "speaking-part3",
@@ -267,4 +267,3 @@
     }
   }
 ]
-

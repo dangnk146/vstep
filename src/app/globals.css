@@ -3,39 +3,41 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #f8fafc;
+  /* Tết Key Visual — Light Mode (Nền trời xuân xanh nhạt trong trẻo, thẻ trắng sạch, điểm nhấn Đỏ Son & Vàng Mai) */
+  --background: #f2f8fd;
   --foreground: #0f172a;
   --card: #ffffff;
   --card-foreground: #0f172a;
-  --border: #e2e8f0;
-  --primary: #0284c7; /* Sky Blue - clean, beautiful, academic */
+  --border: #dbe7f3;
+  --primary: #be261f; /* Đỏ Son Tết chuẩn Key Visual — tươi sáng, sắc nét */
   --primary-foreground: #ffffff;
-  --muted: #f1f5f9;
-  --muted-foreground: #64748b;
-  --accent: #f0f9ff;
-  --accent-foreground: #0369a1;
-  --ring: #38bdf8;
-  --selection-bg: #bae6fd;
+  --muted: #e9f2fa;
+  --muted-foreground: #52657a;
+  --accent: #fef2f2;
+  --accent-foreground: #b91c1c;
+  --ring: #f59e0b;
+  --selection-bg: #fde68a;
   --selection-foreground: #0f172a;
-  --selection-match-bg: rgba(2, 132, 199, 0.2);
+  --selection-match-bg: rgba(190, 38, 31, 0.16);
 }
 
 .dark {
-  --background: #090d16;
+  /* Tết Key Visual — Dark Mode (Nền trời đêm xanh lam sâu sạch sẽ, nổi bật Đỏ Son & Hoa Mai Vàng) */
+  --background: #0b1320;
   --foreground: #f8fafc;
-  --card: #111827;
+  --card: #121d2f;
   --card-foreground: #f8fafc;
-  --border: #1f2937;
-  --primary: #0ea5e9; /* Sky Blue - glowing in dark mode */
+  --border: #22324c;
+  --primary: #dc2626; /* Đỏ Son Tết rực sáng trên nền đêm xanh sâu */
   --primary-foreground: #ffffff;
-  --muted: #1f2937;
-  --muted-foreground: #9ca3af;
-  --accent: #1e293b;
-  --accent-foreground: #38bdf8;
-  --ring: #0284c7;
-  --selection-bg: #0369a1;
+  --muted: #1a2840;
+  --muted-foreground: #94a3b8;
+  --accent: #1d2a42;
+  --accent-foreground: #fde68a;
+  --ring: #f59e0b;
+  --selection-bg: #991b1b;
   --selection-foreground: #ffffff;
-  --selection-match-bg: rgba(14, 165, 233, 0.3);
+  --selection-match-bg: rgba(251, 191, 36, 0.25);
 }
 
 @theme inline {
@@ -64,9 +66,31 @@ body {
 
 body {
   background-color: var(--background);
+  background-image: linear-gradient(155deg, #dff1fd 0%, #f1f8fe 48%, #dff1fd 100%);
+  background-attachment: fixed;
   color: var(--foreground);
   font-family: var(--font-sans), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dark body {
+  background-image: linear-gradient(155deg, #081122 0%, #0f1f3a 50%, #081122 100%);
+}
+
+/* Global Tết Key Visual Card Styling across all subpages (clean readable surface + subtle crimson/gold festive frame) */
+main#vstep-main-content [class*="bg-card"][class*="border"] {
+  border-color: rgba(190, 38, 31, 0.16);
+  box-shadow:
+    inset 0 2px 0 rgba(253, 224, 71, 0.35),
+    0 6px 20px rgba(153, 27, 27, 0.05),
+    0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.dark main#vstep-main-content [class*="bg-card"][class*="border"] {
+  border-color: rgba(253, 224, 71, 0.2);
+  box-shadow:
+    inset 0 1px 0 rgba(254, 243, 199, 0.14),
+    0 8px 24px rgba(0, 0, 0, 0.38);
 }
 
 /* Text Selection Styling (Light & Dark theme) */
@@ -138,25 +162,60 @@ body {
   }
 }
 
-/* Custom Gradient Theme: High contrast Sky Blue to Deep Purple in Light mode, glowing in Dark mode */
+/* Custom Gradient Theme: Đỏ Son Tết & Vàng Kem Ánh Kim */
 .bg-vstep-gradient {
-  background: linear-gradient(135deg, #0369a1 0%, #6d28d9 100%);
+  background: linear-gradient(135deg, #c92a22 0%, #9e1c17 100%);
 }
 
 .dark .bg-vstep-gradient {
-  background: linear-gradient(135deg, #38bdf8 0%, #c084fc 100%);
+  background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
 }
 
 .text-vstep-gradient {
-  background: linear-gradient(135deg, #0369a1 0%, #6d28d9 100%);
+  background: linear-gradient(180deg, #fff7d6 0%, #fde68a 55%, #f5cb69 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
-.dark .text-vstep-gradient {
-  background: linear-gradient(135deg, #38bdf8 0%, #c084fc 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+.font-tet-display {
+  font-family: var(--font-tet-display), var(--font-sans), sans-serif;
+}
+
+.font-tet-script {
+  font-family: var(--font-tet-script), cursive, serif;
+}
+
+/* Tết Key Visual Crimson Hero Card with subtle cloud/wave sheen */
+.tet-hero-card {
+  background:
+    radial-gradient(ellipse 70% 55% at 25% 15%, rgba(255, 215, 130, 0.16), transparent 62%),
+    radial-gradient(ellipse 60% 50% at 85% 85%, rgba(120, 12, 12, 0.35), transparent 65%),
+    linear-gradient(145deg, #c92b23 0%, #b3221c 52%, #9a1a16 100%);
+  box-shadow:
+    0 24px 60px rgba(153, 27, 27, 0.28),
+    0 8px 20px rgba(15, 23, 42, 0.12),
+    inset 0 1px 0 rgba(255, 236, 179, 0.35);
+}
+
+.dark .tet-hero-card {
+  background:
+    radial-gradient(ellipse 70% 55% at 25% 15%, rgba(253, 224, 71, 0.14), transparent 62%),
+    radial-gradient(ellipse 60% 50% at 85% 85%, rgba(69, 10, 10, 0.5), transparent 65%),
+    linear-gradient(145deg, #b9241d 0%, #991b1b 52%, #7f1515 100%);
+  box-shadow:
+    0 26px 68px rgba(0, 0, 0, 0.58),
+    0 0 0 1px rgba(253, 224, 71, 0.22),
+    inset 0 1px 0 rgba(255, 236, 179, 0.26);
+}
+
+/* Cream-Gold Tết Plaque (matching "TẾT NGUYÊN ĐÁN" banner in reference) */
+.tet-plaque {
+  background: linear-gradient(180deg, #fff9e3 0%, #ffefbc 55%, #fae096 100%);
+  border: 2px solid #f7d983;
+  box-shadow:
+    0 6px 20px rgba(90, 12, 10, 0.28),
+    inset 0 0 0 2px #b9241d,
+    inset 0 0 0 4px #fff7d6;
 }
 
 /* Animations */
@@ -282,70 +341,69 @@ body {
   }
 }
 
-/* Brushed Metallic Silver (Light) -> Sleek Dark Chrome Metallic (Dark, zero white glare) */
+/* Crisp White Silver with subtle emerald hover (Light) -> Sleek Dark Slate with emerald trim (Dark) */
 .btn-metallic-silver {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(145deg, #ffffff 0%, #f1f5f9 50%, #e2e8f0 100%);
+  background: linear-gradient(145deg, #ffffff 0%, #f8fafc 55%, #f1f5f9 100%);
   border: 1px solid #cbd5e1;
   color: #0f172a;
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.95),
-    inset 0 -1px 0 rgba(148, 163, 184, 0.35),
-    0 3px 12px rgba(15, 23, 42, 0.12);
+    0 2px 10px rgba(15, 23, 42, 0.08);
 }
 
 .btn-metallic-silver:active {
-  background: linear-gradient(145deg, #e2e8f0 0%, #cbd5e1 100%);
+  background: linear-gradient(145deg, #f1f5f9 0%, #e2e8f0 100%);
 }
 
 @media (hover: hover) {
   .btn-metallic-silver:hover {
-    background: linear-gradient(145deg, #f8fafc 0%, #e2e8f0 55%, #cbd5e1 100%);
-    border-color: #94a3b8;
+    background: linear-gradient(145deg, #ffffff 0%, #f0fdf4 60%, #dcfce7 100%);
+    border-color: #22c55e;
     color: #0f172a;
     box-shadow:
       inset 0 1px 0 rgba(255, 255, 255, 0.95),
-      0 4px 14px rgba(15, 23, 42, 0.18);
+      0 4px 14px rgba(22, 163, 74, 0.16);
   }
 }
 
 .dark .btn-metallic-silver {
-  background: linear-gradient(145deg, #1e293b 0%, #111827 52%, #1e293b 100%);
-  border: 1px solid rgba(148, 163, 184, 0.42);
+  background: linear-gradient(145deg, #18232f 0%, #111821 52%, #16202c 100%);
+  border: 1px solid rgba(52, 211, 153, 0.32);
   color: #f1f5f9;
   box-shadow:
-    inset 0 1px 0 rgba(226, 232, 240, 0.22),
-    inset 0 -1px 0 rgba(0, 0, 0, 0.55),
-    0 4px 16px rgba(0, 0, 0, 0.48);
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.5),
+    0 4px 16px rgba(0, 0, 0, 0.42);
 }
 
 .dark .btn-metallic-silver:active {
-  background: linear-gradient(145deg, #334155 0%, #1e293b 100%);
-  border-color: rgba(203, 213, 225, 0.65);
-  color: #f8fafc;
+  background: linear-gradient(145deg, #1f2e3d 0%, #16202c 100%);
+  border-color: rgba(52, 211, 153, 0.6);
+  color: #ffffff;
 }
 
 @media (hover: hover) {
   .dark .btn-metallic-silver:hover {
-    background: linear-gradient(145deg, #334155 0%, #1e293b 55%, #273449 100%);
-    border-color: rgba(203, 213, 225, 0.65);
-    color: #f8fafc;
+    background: linear-gradient(145deg, #1f303e 0%, #16232f 55%, #1c2c38 100%);
+    border-color: rgba(74, 222, 128, 0.62);
+    color: #ffffff;
     box-shadow:
-      inset 0 1px 0 rgba(226, 232, 240, 0.32),
-      0 4px 18px rgba(15, 23, 42, 0.6);
+      inset 0 1px 0 rgba(187, 247, 208, 0.16),
+      0 4px 18px rgba(34, 197, 94, 0.2);
   }
 }
 
-/* Metallic Negative Utility Pill (Fullscreen / Close) */
+/* Crisp Utility Pill (Fullscreen / Close) */
 .btn-negative-pill {
   position: relative;
   overflow: hidden;
   background: linear-gradient(145deg, #0f172a 0%, #1e293b 100%);
-  border: 1px solid rgba(148, 163, 184, 0.45);
+  border: 1px solid rgba(52, 211, 153, 0.4);
   color: #f8fafc;
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
     0 1px 4px rgba(15, 23, 42, 0.16);
 }
 
@@ -356,32 +414,33 @@ body {
 }
 
 .dark .btn-negative-pill {
-  background: linear-gradient(145deg, #273449 0%, #111827 100%);
-  border: 1px solid rgba(148, 163, 184, 0.5);
-  color: #f1f5f9;
+  background: linear-gradient(145deg, #1e2936 0%, #111821 100%);
+  border: 1px solid rgba(74, 222, 128, 0.42);
+  color: #f8fafc;
   box-shadow:
-    inset 0 1px 0 rgba(226, 232, 240, 0.24),
-    0 1px 6px rgba(0, 0, 0, 0.4);
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    0 1px 6px rgba(0, 0, 0, 0.45);
 }
 
-/* Primary VSTEP Sky-Blue Metallic Hero Button (Light & Dark Theme) */
+/* Primary VSTEP Tết Vàng Kem – Đỏ Son Hero Button (nổi bật trên nền đỏ son) */
 .btn-vstep-hero {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, #245b86 0%, #0284c7 52%, #0ea5e9 100%);
-  border: 1px solid rgba(186, 230, 253, 0.65);
-  color: #ffffff;
+  background: linear-gradient(180deg, #fff7d6 0%, #fde68a 58%, #f5c961 100%);
+  border: 1px solid rgba(255, 250, 230, 0.9);
+  color: #9e1c17;
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.45),
-    0 4px 16px rgba(2, 132, 199, 0.32);
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 6px 18px rgba(80, 10, 10, 0.3);
 }
 
 .dark .btn-vstep-hero {
-  background: linear-gradient(135deg, #0369a1 0%, #0284c7 50%, #38bdf8 100%);
-  border-color: rgba(125, 211, 252, 0.55);
+  background: linear-gradient(180deg, #fef3c7 0%, #fcd34d 58%, #f59e0b 100%);
+  border-color: rgba(254, 243, 199, 0.85);
+  color: #7f1515;
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.35),
-    0 4px 20px rgba(14, 165, 233, 0.4);
+    inset 0 1px 0 rgba(255, 255, 255, 0.7),
+    0 6px 20px rgba(0, 0, 0, 0.42);
 }
 
 .btn-vstep-hero::after {
@@ -426,6 +485,34 @@ body {
 .animate-mascot-blink {
   transform-origin: center;
   animation: mascotBlink 4.8s ease-in-out infinite;
+}
+
+/* Tết Hoa Mai gentle spring breeze */
+@keyframes maiSway {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(1.8deg); }
+}
+
+@keyframes maiSwayReverse {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(-1.8deg); }
+}
+
+.animate-mai-sway {
+  transform-origin: top left;
+  animation: maiSway 6.5s ease-in-out infinite;
+}
+
+.animate-mai-sway-right {
+  transform-origin: top right;
+  animation: maiSwayReverse 7.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-mai-sway,
+  .animate-mai-sway-right {
+    animation: none;
+  }
 }
 
 /* Custom Scrollbar */

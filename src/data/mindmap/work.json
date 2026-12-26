@@ -2,11 +2,11 @@
   "id": "work",
   "title": "Work, Career, Job Hugging & Skills",
   "vietnameseTitle": "Công việc, Sự nghiệp, Bám việc & Kỹ năng",
-  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP Speaking & Writing (10 chủ đề cốt lõi, 72 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
+  "description": "Mindmap từ vựng B2 bám sát đề thi VSTEP Speaking & Writing (10 chủ đề cốt lõi, 76 cụm từ B2 chuẩn xác — cập nhật T11–T12/2026).",
   "icon": "Briefcase",
   "centerNode": {
     "title": "Work & Career Hub",
-    "subtitle": "72 Từ Vựng B2 Bám Đề – 10 Chủ Đề Cốt Lõi",
+    "subtitle": "76 Từ Vựng B2 Bám Đề – 10 Chủ Đề Cốt Lõi",
     "categoryBadge": "Topic Hub 4 (Cập nhật T11–T12/2026)"
   },
   "leftBranches": [
@@ -710,6 +710,22 @@
         {
           "word": "job candidate",
           "meaning": "ứng viên xin việc"
+        },
+        {
+          "word": "female leadership",
+          "meaning": "vai trò lãnh đạo của phụ nữ (xu hướng đề FTU/HUST T12)"
+        },
+        {
+          "word": "multitasking ability",
+          "meaning": "khả năng xử lý đa nhiệm cùng lúc"
+        },
+        {
+          "word": "internship experience",
+          "meaning": "kinh nghiệm thực tập thực tế (đề CTU T12)"
+        },
+        {
+          "word": "tight deadlines",
+          "meaning": "hạn chót công việc gấp gáp"
         }
       ],
       "children": [

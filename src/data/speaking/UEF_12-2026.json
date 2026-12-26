@@ -1,0 +1,271 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "uef12-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UEF 12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Topic 1: Friends",
+    "Nội dung chi tiết": "1. Do you have many friends or just a few close friends?\n2. What do you usually do when you spend time with your friends?\n3. What qualities do you think make a good friend?",
+    "Mã trường": "UEF",
+    "Đợt thi": "12/2026",
+    "id": "uef12-speaking-part1-1",
+    "skill": "speaking",
+    "school": "UEF",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UEF 12/2026 (Ca 2)",
+    "title": "Topic 1: Friends",
+    "content": "1. Do you have many friends or just a few close friends?\n2. What do you usually do when you spend time with your friends?\n3. What qualities do you think make a good friend?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Friends",
+      "reusedSource": "Bộ đề 1 (Leisure & Family) + Trục Mental health (Social network)",
+      "questions": [
+        {
+          "q": "Do you have many friends or just a few close friends?",
+          "pillar": "Social",
+          "answer": "I have many casual acquaintances at school, but I prefer keeping a small circle of three or four truly close friends.",
+          "reason": "Having a few sincere friends is good for my mental health because we have a lot of things in common, trust each other completely, and can openly share our thoughts.",
+          "example": "My best friend and I have known each other since high school, and we still talk almost every week."
+        },
+        {
+          "q": "What do you usually do when you spend time with your friends?",
+          "pillar": "Bộ đề gốc",
+          "answer": "When we meet up, we usually go out for meals, chat at a cozy coffee shop, watch movies, or play badminton together.",
+          "reason": "Spending quality time with friends helps us relieve stress, recharge our batteries, and strengthen our friendship after busy weekdays.",
+          "example": "Last Sunday, we went to the cinema to watch a comedy and then had hotpot together near our university."
+        },
+        {
+          "q": "What qualities do you think make a good friend?",
+          "pillar": "Social",
+          "answer": "I think honesty, kindness, and being a good listener are the most important qualities of a good friend.",
+          "reason": "A true friend is understanding, supportive, and always beside you when you face difficulties, not just during happy moments.",
+          "example": "When I failed an important test last year, my best friend listened patiently and helped me review my lessons for the next exam."
+        }
+      ],
+      "reusedVocab": [
+        "have a lot of things in common",
+        "openly and respectfully share/express thoughts and emotions",
+        "going out for meals, watching movies, playing sports",
+        "spend quality time",
+        "understanding / supportive",
+        "always beside me when I face difficulties"
+      ],
+      "extraVocab": [
+        "[+] small circle of friends",
+        "[+] casual acquaintances",
+        "[+] good listener"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "uef12-speaking-part1-2",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UEF 12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Topic 2: Good Memories",
+    "Nội dung chi tiết": "1. What is one of your happiest childhood memories?\n2. How do you usually keep your good memories?\n3. Why are good memories important in life?",
+    "Mã trường": "UEF",
+    "Đợt thi": "12/2026",
+    "id": "uef12-speaking-part1-2",
+    "skill": "speaking",
+    "school": "UEF",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UEF 12/2026 (Ca 2)",
+    "title": "Topic 2: Good Memories",
+    "content": "1. What is one of your happiest childhood memories?\n2. How do you usually keep your good memories?\n3. Why are good memories important in life?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Good Memories",
+      "reusedSource": "Bộ đề 1 (Family) + Bộ đề 2 (Tet / Summer vacation) + Trục Mental health",
+      "questions": [
+        {
+          "q": "What is one of your happiest childhood memories?",
+          "pillar": "Mental health",
+          "answer": "One of my happiest childhood memories is celebrating Tet holiday at my grandparents' house in the countryside.",
+          "reason": "The whole family reunited, cooked traditional food together, and laughed warmly, which made me feel over the moon and deeply loved.",
+          "example": "I still clearly remember staying up late on New Year's Eve watching fireworks and receiving lucky money from my grandparents."
+        },
+        {
+          "q": "How do you usually keep your good memories?",
+          "pillar": "Mental health",
+          "answer": "I usually keep my good memories by taking photos on my phone and writing short notes in a personal diary.",
+          "reason": "Looking back at old photos is fast, convenient, and instantly brings back warm feelings and happy past moments.",
+          "example": "I keep a special photo album on my laptop for every family trip and birthday party we have had together."
+        },
+        {
+          "q": "Why are good memories important in life?",
+          "pillar": "Mental health",
+          "answer": "Good memories are very important because they are advantageous to our mental health and give us strength during hard times.",
+          "reason": "Remembering happy moments with loved ones elevates our mood, relieves stress, and reminds us of what truly matters in life.",
+          "example": "Whenever I feel stressed before big exams, looking at photos of my summer trip with friends always cheers me up."
+        }
+      ],
+      "reusedVocab": [
+        "Tet holiday (biggest public holiday, family reunion)",
+        "feel over the moon and peaceful",
+        "bring back good past memories",
+        "advantageous to my mental health",
+        "elevate my mood",
+        "cheer/pump me up"
+      ],
+      "extraVocab": [
+        "[+] lucky money",
+        "[+] personal diary",
+        "[+] photo album"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "uef12-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UEF 12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Choosing Student Accommodation",
+    "Nội dung chi tiết": "Situation: You are starting university in a big city and need to choose a place to live. There are three options:\n- A university dormitory (ký túc xá đại học)\n- A private rented house (thuê nhà riêng)\n- Living with family (sống cùng gia đình)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "UEF",
+    "Đợt thi": "12/2026",
+    "id": "uef12-speaking-part2-1",
+    "skill": "speaking",
+    "school": "UEF",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UEF 12/2026 (Ca 2)",
+    "title": "Part 2 - Situation 1: Choosing Student Accommodation",
+    "content": "Situation: You are starting university in a big city and need to choose a place to live. There are three options:\n- A university dormitory (ký túc xá đại học)\n- A private rented house (thuê nhà riêng)\n- Living with family (sống cùng gia đình)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I am starting university in a big city and I have to choose the best accommodation among three options: a university dormitory, a private rented house, or living with family.",
+      "chosen": {
+        "option": "A university dormitory",
+        "khen1Code": "KHEN-3",
+        "khen1Text": "In the first place, staying in a university dormitory is convenient and suitable because it is right on campus, which saves daily travel time, and the monthly rent is very cheap and easy for my family to afford.",
+        "khen2Pillar": "Social",
+        "khen2ARE": {
+          "answer": "Living in a dormitory is good for my social network and helps me become more independent.",
+          "reason": "I can meet like-minded students from different provinces, study together for exams, and learn how to manage my own money and solve daily problems independently.",
+          "example": "My older brother stayed in his university dormitory for two years, made lifelong friends, and could walk to the library and classrooms in just five minutes."
+        },
+        "khen3Code": "KHEN-3",
+        "khen3Text": "Finally, it is a safe, well-managed, and practical environment with 24-hour security where students can focus on studying and build confidence."
+      },
+      "rejected": [
+        {
+          "option": "A private rented house",
+          "cheCode": "CHÊ-3",
+          "reason": "Renting a private house costs too much money for rent, electricity, and water bills, which will create constant financial worry for my parents."
+        },
+        {
+          "option": "Living with family",
+          "cheCode": "CHÊ-8",
+          "reason": "If my family lives far from the university, travelling two hours on congested roads every day will leave me with no energy left to study or join campus clubs."
+        }
+      ],
+      "reusedVocab": [
+        "close to home, which saves daily travel time",
+        "living or tuition costs are easy for the family to afford",
+        "meet like-minded people",
+        "manage their own money and solve daily problems independently",
+        "the high tuition fees or luxury rent will force parents to borrow money, creating constant financial worry for the whole family",
+        "traveling two or three hours on congested roads every day will leave us with no energy left to study"
+      ],
+      "extraVocab": [
+        "[+] on campus",
+        "[+] 24-hour security",
+        "[+] utility bills"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "uef12-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UEF 12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Benefits of Traditional Culture",
+    "Nội dung chi tiết": "Topic: Benefits of traditional culture\nSuggestions:\n- Preserving national identity\n- Teaching moral values\n- Attracting cultural tourism\n- [Your own ideas]\n\nFollow-up questions:\n1. Why are some young people losing interest in traditional culture today?\n2. Do you think traditional festivals should be adapted to suit modern life?\n3. How can schools and local communities help preserve traditional culture?",
+    "Mã trường": "UEF",
+    "Đợt thi": "12/2026",
+    "id": "uef12-speaking-part3-1",
+    "skill": "speaking",
+    "school": "UEF",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế UEF 12/2026 (Ca 2)",
+    "title": "Part 3 - Topic 1: Benefits of Traditional Culture",
+    "content": "Topic: Benefits of traditional culture\nSuggestions:\n- Preserving national identity\n- Teaching moral values\n- Attracting cultural tourism\n- [Your own ideas]\n\nFollow-up questions:\n1. Why are some young people losing interest in traditional culture today?\n2. Do you think traditional festivals should be adapted to suit modern life?\n3. How can schools and local communities help preserve traditional culture?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the benefits of traditional culture",
+      "mindmapPoints": [
+        {
+          "cue": "Preserving national identity",
+          "wordForm": "V",
+          "sentence": "Traditional culture plays an essential role in preserving national identity.",
+          "expand": "because unique customs, traditional clothes like Ao Dai, and folk music help people feel proud of their roots and build a strong sense of belonging",
+          "impact": "good for national unity and has a positive effect on social pride"
+        },
+        {
+          "cue": "Teaching moral values",
+          "wordForm": "V",
+          "sentence": "Traditional culture helps teach important moral values to younger generations.",
+          "expand": "For example, celebrating Tet and Mid-Autumn Festival reminds children to respect their grandparents, love their families, and help neighbors",
+          "impact": "beneficial to children's character development and family bonds"
+        },
+        {
+          "cue": "Attracting cultural tourism",
+          "wordForm": "V",
+          "sentence": "Traditional culture helps attract international cultural tourism.",
+          "expand": "This is because foreign visitors love exploring ancient craft villages, local festivals, and authentic traditional cuisine",
+          "impact": "positive effects on economic development and local living standards"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Why are some young people losing interest in traditional culture today?",
+          "formula": "what",
+          "answer": "There are some main reasons, such as busy modern lifestyles and the strong influence of foreign entertainment on social media.",
+          "reason": "Many young people spend hours watching K-pop, Western movies, or TikTok trends, so they sometimes find old traditions slow or less exciting.",
+          "example": "For instance, very few teenagers today know how to sing folk songs or make traditional handmade toys."
+        },
+        {
+          "q": "Do you think traditional festivals should be adapted to suit modern life?",
+          "formula": "do you think",
+          "answer": "Yes, I think keeping the core meaning while updating how we organize festivals is a smart and practical idea.",
+          "reason": "Making festivals cleaner, safer, and more interactive helps young people enjoy them without losing their original cultural value.",
+          "example": "For example, organizing eco-friendly lantern walks and sharing festival stories through creative short videos attracts many students."
+        },
+        {
+          "q": "How can schools and local communities help preserve traditional culture?",
+          "formula": "should/how",
+          "answer": "I think both schools and local communities have a vital role to play in keeping traditions alive.",
+          "reason": "On a school level, teachers should organize field trips to museums and craft villages so students can experience culture hands-on. At the same time, local authorities can support traditional artisans and host annual cultural fairs.",
+          "example": "For instance, letting students try making pottery or wrapping Chung cakes at school makes traditional culture fun and memorable."
+        }
+      ],
+      "reusedVocab": [
+        "plays an essential role in",
+        "build a strong sense of belonging",
+        "teach important values & life skills",
+        "Tourism brings economic benefits and cultural exchanges",
+        "boost economic development",
+        "improve people's living standard"
+      ],
+      "extraVocab": [
+        "[+] national identity",
+        "[+] craft villages",
+        "[+] traditional artisans"
+      ]
+    }
+  }
+]

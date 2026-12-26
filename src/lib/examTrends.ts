@@ -121,7 +121,8 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
       /\btelecommut/i,
       /\bwork(?:ing)?\s+in\s+public\s+(?:places?|spaces?)\b/i,
       /\bco[-\s]?working\b/i,
-      /\bmodern\s+office\s+buildings?\b/i,
+      /\bmodern\s+(?:office\s+|glass\s+)?buildings?\b/i,
+      /\bglass\s+buildings?\b/i,
       /\bcoffee\s+shop.*work/i,
     ],
   },
@@ -172,8 +173,9 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     strong: [
       /\bsoft\s+skills?\b/i,
       /\bskills?\s+(?:development\s+)?course\b/i,
-      /\bleadership\b/i,
-      /\bolder\s+leaders?\b/i,
+      /\bleadership\b|\bfemale\s+leaders?\b|\bwomen\s+.*leaders?\b/i,
+      /\bolder\s+leaders?\b|\binternships?\b/i,
+      /\bresponsibility\s+skills?\b/i,
       /\btraining\s+workshops?\b/i,
       /\bjob\s+candidate\b/i,
       /\bteamwork\b/i,
@@ -190,7 +192,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     subtopicId: 'work-balance-stress',
     strong: [
       /\bwork[-\s]?life\s+balance\b/i,
-      /\bworkplace\s+stress\b/i,
+      /\bwork(?:place|[-\s]?related)\s+stress\b|\bdeadlines?\b/i,
       /\bjob\s+stress\b/i,
       /\bworking\s+conditions?\b/i,
       /\boverwork\b/i,
@@ -306,12 +308,12 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     hubId: 'technology',
     subtopicId: 'tech-internet-addiction',
     strong: [
-      /\binternet\s+(?:overuse|addiction|use|usage)\b/i,
+      /\binternet\s+(?:overuse|addiction|use|usage)\b|\busing\s+the\s+internet\b|\bgoing\s+online\b/i,
       /^(?:topic\s+\d+:\s*)?internet$/i,
       /\bcompulsive\s+internet\b/i,
       /\bscreen\s+time\b/i,
       /\bexcessive\s+time\s+on\s+electronic\s+devices\b/i,
-      /\bchildren\s+using\s+(?:smartphones?|mobile\s+phones?|electronic\s+devices?)/i,
+      /\bchildren\s+(?:using|spending\s+.*using)\s+(?:smartphones?|mobile\s+phones?|electronic\s+devices?|computers?)/i,
       /\baddicted\s+to\s+(?:phones?|internet|games?|video\s+games?)\b/i,
       /\bcomputer\s+games?\b|\bvideo\s+games?\b|\bgaming\b/i,
       /\bmodern\s+technology\b|\binventions?\b|\btelevision\b|\bwatching\s+tv\b/i,
@@ -323,7 +325,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     hubId: 'education',
     subtopicId: 'edu-online-ai-phones',
     strong: [
-      /\bonline\s+learning\b/i,
+      /\bonline\s+(?:learning|teaching|teachers?)\b/i,
       /\be[-\s]?learning\b|\bdistance\s+learning\b|\bvirtual\s+class/i,
       /\bartificial\s+intelligence.*(?:education|students?|learning|school|classroom)/i,
       /\b(?:education|students?|learning|school|classroom).*\bAI\b/i,
@@ -348,7 +350,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     strong: [
       /\bforeign\s+language/i,
       /\blearn(?:ing)?\s+(?:a\s+)?(?:new\s+|second\s+)?language/i,
-      /\blearn(?:ing)?\s+english\b/i,
+      /\blearn(?:ing)?\s+english\b|\bimprove\s+english\s+skills?\b/i,
       /\benglish\s+(?:learning|study|speaking|language)\b/i,
       /\bmultilingual|\bbilingual\b/i,
       /\blanguage\s+learning\b/i,
@@ -395,7 +397,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
       /\bcultural\s+heritage\b|\bnational\s+(?:culture|history)\b/i,
       /\bhistoric\s+pagoda\b|\bhistorical\s+(?:sites?|places?)\b/i,
       /\bpreserving\s+(?:traditional\s+)?culture\b|\bpromote\s+and\s+preserve\s+national\s+culture\b/i,
-      /\barts?\s+and\s+crafts?\b|\bdrawing\b|\bphotography\b|\bpainting\b|\bcinema\b|\bfilms?\b|\bmovies?\b/i,
+      /\barts?\s+and\s+crafts?\b|\bdrawing\b|\bphotography\b|\btaking\s+photos?\b|\bpainting\b|\bcinema\b|\bfilms?\b|\bmovies?\b|\bcartoons?\b/i,
     ],
   },
   {
@@ -423,7 +425,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     hubId: 'education',
     subtopicId: 'edu-extracurricular-music-skills',
     strong: [
-      /\bmusical\s+instruments?\b|\bmusic\s+education\b|\blistening\s+to\s+music\b|\bmusic\b/i,
+      /\bmusical\s+instruments?\b|\bmusic\s+education\b|\blistening\s+to\s+music\b|\bmusic\b|\bsinging\b/i,
       /\bextracurricular\b/i,
       /\bcourse\s+for\s+self[-\s]?development\b|\bself[-\s]?development\b/i,
       /\bcreative\s+activities\b|\bsummer\s+camp\b/i,
@@ -444,7 +446,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     subtopicId: 'edu-difficulties-plans-competitions',
     strong: [
       /\bovercoming\s+(?:life\s+)?difficulties\b|\bcommon\s+difficulties\b/i,
-      /\bpersonal\s+success\b/i,
+      /\bpersonal\s+(?:success|achievements?)\b/i,
       /\bmaking\s*&\s*changing\s+plans?\b|\bfuture\s+plans?\b/i,
       /\bparticipating\s+in\s+competitions?\b/i,
     ],
@@ -457,7 +459,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     strong: [
       /\bfast\s+food\b/i,
       /\bjunk\s+food\b/i,
-      /\bprocessed\s+food\b|\bsugary\s+drinks?\b|\bmilk\s+tea\b|\bgreen\s+tea\b|\bbeverages?\b|\bdrinking\s+habits?\b/i,
+      /\bprocessed\s+food\b|\bsugary\s+drinks?\b|\bmilk\s+tea\b|\bgreen\s+tea\b|\bcoffee\b|\bbeverages?\b|\bdrinking\s+habits?\b/i,
     ],
   },
   {
@@ -489,14 +491,14 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     subtopicId: 'health-staying-calm',
     strong: [
       /\bstay(?:ing)?\s+calm\b/i,
-      /\bmental\s+health\b|\bmanage\s+stress\b|\brelax(?:ation|ing)\b|\btaking\s+breaks?\b|\bbeing\s+alone\b|\bhappiness\b|\bsleep(?:ing)?\s+habits?\b/i,
+      /\bmental\s+health\b|\bmanage\s+stress\b|\brelax(?:ation|ing)\b|\btaking\s+breaks?\b|\bbeing\s+alone\b|\bhappiness\b|\bhappy\s+moments?\b|\bfeelings?\b|\bsleep(?:ing)?\s+habits?\b/i,
     ],
   },
   {
     hubId: 'health',
     subtopicId: 'health-healthy-lifestyle',
     strong: [
-      /\bhealthy\s+(?:lifestyle|food|habits?)\b|\bstay(?:ing)?\s+healthy\b|\beating\s+habits?\b|\bbad\s+habits?\b/i,
+      /\bhealthy\s+(?:lifestyle|living|food|habits?)\b|\bstay(?:ing)?\s+healthy\b|\beating\s+habits?\b|\bbad\s+habits?\b|^(?:topic\s+\d+:\s*)?health$/i,
       /\bvegetarian\b|\bbalanced\s+diet\b|\bbreakfast\b|\bdiet\b|\bnutrition\b/i,
       /\bmedical\s+check[-\s]?ups?\b|\bsickness\b|\bwhen\s+(?:you\s+are\s+)?sick\b|\bbeing\s+sick\b|\bhealth\s+care\b|\bhospital\s+upgrades?\b/i,
     ],
@@ -516,7 +518,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     subtopicId: 'soc-electric-vehicles',
     strong: [
       /\belectric\s+vehicles?\b|\bEVs?\b|\belectric\s+cars?\b/i,
-      /\bgreen\s+energy\b|\brenewable\s+energy\b/i,
+      /\bgreen\s+energy\b|\brenewable\s+energy\b|\balternative\s+energy\b|\bfossil\s+fuels?\b/i,
     ],
   },
   {
@@ -550,7 +552,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     strong: [
       /\burbanization\b|\burban\s+life\b|\bcity\s+(?:life|living)\b|\bbig\s+cities\b/i,
       /\bcountryside\b|\brural\s+living\b|\bhometown\b/i,
-      /\bapartment\s+living\b|\bliving\s+in\s+an?\s+apartment\b|\bhouse\s+vs\s+apartment\b|\b(?:purchasing|buying)\s+a\s+house\b|\bneighborhood\b|\bneighbours?\b|\bneighbors?\b|\bnoise\b|\bnoisy\s+places?\b|\baccommodation\b/i,
+      /\bapartment\s+living\b|\bliving\s+in\s+an?\s+apartment\b|\bhouse\s+vs\s+apartment\b|\b(?:purchasing|buying)\s+a\s+house\b|\byour\s+house\b|\bneighborhood\b|\bneighbours?\b|\bneighbors?\b|\bnoise\b|\bnoisy\s+places?\b|\baccommodation\b/i,
     ],
     exclude: /\bmountain\s+climbing|student\s+accommodation|university|group\s+trip\b/i,
   },
@@ -567,7 +569,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     strong: [
       /\bmountain\s+climbing\s+trip\b|\bplanning\s+a\s+(?:summer\s+)?holiday\s+trip\b/i,
       /\btravel\s+(?:tour|info(?:rmation)?|itinerary)\b|\bhosting\s+a\s+foreign\s+friend\b|\bvisiting\s+friend\b/i,
-      /\btrip\s+to\s+singapore\b|\baccommodation\s+for\s+a\s+.*trip\b|\bgroup\s+trip\b/i,
+      /\btrip\s+to\s+singapore\b|\baccommodation\s+for\s+a\s+.*trip\b|\bgroup\s+trip\b|\bsummer\s+(?:travel\s+)?destination\b/i,
     ],
   },
   {
@@ -582,9 +584,9 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     hubId: 'society',
     subtopicId: 'soc-family-marriage-life',
     strong: [
-      /\bnuclear\s+famil|\bextended\s+famil|\bmarriage\b|\bmarrying\b|\bstaying\s+single\b|\bsingle\s+life\b/i,
+      /\bnuclear\s+famil|\bextended\s+famil|\bmarriages?\b|\bmarrying\b|\bstaying\s+single\b|\bsingle\s+life\b|\bcohabitation\b/i,
       /\bgetting\s+married\b|\bdelaying\s+marriage\b|\bdivorce\b|\bdomestic\s+relationships?\b|\bfamily\s+(?:life|bonding|members?|roles?)\b|\bfamily\s*&|^(?:topic\s+\d+:\s*)?family$/i,
-      /\bparents?\s+and\s+teenagers?\b|\bconflicts?\s+between\s+parents?\b/i,
+      /\bparents?\s+and\s+teenagers?\b|\bconflicts?\s+between\s+parents?\b|\bchildhood\b|\bgood\s+memories\b/i,
     ],
   },
   {
@@ -609,7 +611,7 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
   {
     hubId: 'society',
     subtopicId: 'soc-pets-responsibility',
-    strong: [/\bpets?\b|\bkeeping\s+(?:household\s+)?pets?\b|\bpet\s+ownership\b|\bdogs?\s+and\s+cats?\b|\banimals?\b/i],
+    strong: [/\bpets?\b|\bkeeping\s+(?:household\s+)?pets?\b|\bpet\s+ownership\b|\bdogs?\s+and\s+cats?\b|\banimals?\b|\bbirds?\b/i],
   },
   {
     hubId: 'society',
@@ -641,21 +643,21 @@ const THEMATIC_SUBTOPIC_RULES: ClassificationRule[] = [
     hubId: 'society',
     subtopicId: 'soc-gifts-family-friends',
     strong: [
-      /\bbirthday\s+gift\b|\bcultural\s+gift\b|\bgift\s+for\s+(?:a\s+)?(?:sick\s+friend|mother|father|friend|child|wedding|exchange\s+student)\b|\bchoosing\s+a\s+gift\b|\bgift[-\s]?giving\b/i,
+      /\bbirthday\s+gift\b|\bcultural\s+gift\b|\bvietnamese\s+gift\b|\bgift\s+for\s+(?:a\s+)?(?:sick\s+friend|mother|father|friend|child|wedding|exchange\s+student)\b|\bchoosing\s+a\s+gift\b|\bgift[-\s]?giving\b/i,
     ],
   },
   {
     hubId: 'society',
     subtopicId: 'soc-kids-and-creative',
     strong: [
-      /\bniece\b|\bnephew\b|\bbabysitting\b|\beducational\s+day\s+out\s+for\s+a\s+young\b|\byoung\s+pupils?\b|\bcreative\s+class/i,
+      /\bniece\b|\bnephew\b|\bbabysitting\b|\btake\s+children\s+out\b|\beducational\s+day\s+out\s+for\s+a\s+young\b|\byoung\s+pupils?\b|\bcreative\s+class/i,
     ],
   },
   {
     hubId: 'society',
     subtopicId: 'soc-parties-events',
     strong: [
-      /\bbirthday\s+party\b|\byear[-\s]?end\s+party\b|\bfreshmen\s+welcome\s+event\b|\borganizing\s+(?:a\s+)?(?:party|event|wedding)\b|\bcelebrating\s+a\s+.*party\b/i,
+      /\bbirthday\b|\bbirthday\s+party\b|\byear[-\s]?end\s+party\b|\bfreshmen\s+welcome\s+event\b|\borganizing\s+(?:a\s+)?(?:party|event|wedding)\b|\bcelebrating\s+a\s+.*party\b/i,
     ],
   },
   {
@@ -725,7 +727,7 @@ const LETTER_SUBTOPIC_RULES: ClassificationRule[] = [
     subtopicId: 'letter-advice-invitation',
     strong: [
       /\badvis(?:e|ing)\b|\badvice\b|\brecommend(?:ing|ation)?\b|\bsuggest(?:ion|ing)?\b/i,
-      /\binvit(?:e|ing|ation)\b|\bitinerary\b|\btravel\s+plan\b|\bconcert\s+invitation\b|\bcharity\s+gala\b|\bweight\s+loss\b|\bguiding\s+a\s+friend\b|\bplanning\s+for\s+a\s+foreign\s+friend/i,
+      /\binvit(?:e|ing|ation)\b|\bitinerary\b|\btravel\s+plan\b|\bweekend\s+trip\s+plans?\b|\bconcert\s+invitation\b|\bcharity\s+gala\b|\bweight\s+loss\b|\bguiding\s+a\s+friend\b|\bplanning\s+for\s+a\s+foreign\s+friend/i,
     ],
   },
   {
@@ -734,7 +736,7 @@ const LETTER_SUBTOPIC_RULES: ClassificationRule[] = [
     strong: [
       /\bprovide\s+info(?:rmation)?\b|\bgive\s+info(?:rmation)?\b|\binform(?:ing|ation)?\b/i,
       /\bintroduc(?:e|ing)\b|\bdescribing\b|\bshare\s+personal\b|\bsharing\s+experience\b|\bconfirm(?:ing)?\s+(?:availability|sunday)\b|\bhanding\s+over\s+work\b|\breplying\s+to\b|\bformal\s+reply\b|\bcongratulat/i,
-      /\bupdate\b|\bdirections?\b|\bnew\s+house\b|\b(?:new\s+)?hobby\b|\bfree[-\s]?time\b/i,
+      /\bupdate\b|\bdirections?\b|\bnew\s+house\b|\bnew\s+school\s+year\b|\bfeedback\b|\b(?:new\s+)?hobby\b|\bfree[-\s]?time\b/i,
     ],
   },
 ];

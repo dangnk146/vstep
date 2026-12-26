@@ -1,0 +1,540 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "hnue12-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Topic 1: Favorite Season",
+    "Nội dung chi tiết": "1. What is your favorite season of the year? Why?\n2. What do you usually do during that season?\n3. Does the weather affect your mood and daily activities?",
+    "Mã trường": "HNUE",
+    "Đợt thi": "12/2026",
+    "id": "hnue12-speaking-part1-1",
+    "skill": "speaking",
+    "school": "HNUE",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 1)",
+    "title": "Topic 1: Favorite Season",
+    "content": "1. What is your favorite season of the year? Why?\n2. What do you usually do during that season?\n3. Does the weather affect your mood and daily activities?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Favorite Season",
+      "reusedSource": "Bộ đề 2 (Hometown & Weather) + Trục Mental health & Physical health",
+      "questions": [
+        {
+          "q": "What is your favorite season of the year? Why?",
+          "pillar": "Bộ đề gốc",
+          "answer": "My favorite season of the year is autumn because the weather is cool, pleasant, and comfortable.",
+          "reason": "Unlike boiling-hot summers or freezing-cold winters, autumn air makes me feel refreshed and peaceful, and it is also the season of the Mid-Autumn Festival and the new academic year.",
+          "example": "In October, I love walking along tree-lined streets in the late afternoon without sweating or feeling tired."
+        },
+        {
+          "q": "What do you usually do during that season?",
+          "pillar": "Mental health",
+          "answer": "During autumn, I usually go on a picnic in the park, jog outdoors, or sit at a street cafe with my close friends.",
+          "reason": "Outdoor activities in cool weather are advantageous to my mental health and physical health because they help me keep fit, recharge my batteries, and spend quality time with friends.",
+          "example": "Last autumn, my friends and I had a weekend picnic by the lake, took lots of photos, and shared mooncakes together."
+        },
+        {
+          "q": "Does the weather affect your mood and daily activities?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Yes, the weather has a big impact on my emotions, moods, and daily productivity.",
+          "reason": "Pleasant, sunny weather lifts up my mood and makes me feel happy and more energetic, whereas gloomy or rainy days often make me feel down, lazy, and less productive.",
+          "example": "On rainy Mondays, I prefer staying indoors reading books and drinking hot tea instead of going out."
+        }
+      ],
+      "reusedVocab": [
+        "cool, pleasant",
+        "boiling-hot",
+        "freezing-cold",
+        "Mid-autumn festival",
+        "go on a picnic",
+        "lift up people's mood",
+        "feel down / lazy / unproductive",
+        "recharge my batteries"
+      ],
+      "extraVocab": [
+        "[+] tree-lined streets",
+        "[+] mooncakes",
+        "[+] daily productivity"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "hnue12-speaking-part1-2",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Topic 2: Eating Out and Favorite Restaurant",
+    "Nội dung chi tiết": "1. How often do you eat out with your family or friends?\n2. What is your favorite restaurant? Why do you like it?\n3. Do you prefer eating at home or eating at a restaurant?",
+    "Mã trường": "HNUE",
+    "Đợt thi": "12/2026",
+    "id": "hnue12-speaking-part1-2",
+    "skill": "speaking",
+    "school": "HNUE",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 1)",
+    "title": "Topic 2: Eating Out and Favorite Restaurant",
+    "content": "1. How often do you eat out with your family or friends?\n2. What is your favorite restaurant? Why do you like it?\n3. Do you prefer eating at home or eating at a restaurant?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Eating Out and Favorite Restaurant",
+      "reusedSource": "Bộ đề 1 (Leisure & Family) + Trục Mental health & Peace & Privacy + Cụm đa năng (#21)",
+      "questions": [
+        {
+          "q": "How often do you eat out with your family or friends?",
+          "pillar": "Social",
+          "answer": "I usually eat out with my friends or family about once or twice a week, mostly on weekends.",
+          "reason": "Going out for meals is good for my social network because we can sit down, share delicious dishes, and strengthen bonds after a busy week of studying and working.",
+          "example": "Every Saturday evening, my best friends and I meet at a small noodle or hotpot shop near our campus."
+        },
+        {
+          "q": "What is your favorite restaurant? Why do you like it?",
+          "pillar": "Mental health",
+          "answer": "My favorite restaurant is a cozy Vietnamese family restaurant near my house that serves traditional dishes.",
+          "reason": "Its cuisine is diverse and flavorful, the staff are friendly and hospitable, and the prices fit comfortably within my budget without sacrificing quality.",
+          "example": "Whenever my family celebrates a birthday, we order grilled fish and vegetable soup there because everyone loves the authentic taste."
+        },
+        {
+          "q": "Do you prefer eating at home or eating at a restaurant?",
+          "pillar": "Peace & Privacy",
+          "answer": "On normal days, I prefer eating at home rather than going to a restaurant.",
+          "reason": "Eating at home offers a quiet, cozy environment with personal privacy, and home-cooked meals are cleaner, healthier, and much cheaper than dining out.",
+          "example": "My mom cooks fresh vegetables and steamed fish every evening, so we can talk freely without noisy crowds around us."
+        }
+      ],
+      "reusedVocab": [
+        "going out for meals",
+        "strengthen bonds within a family",
+        "diverse, flavorful",
+        "friendly, hospitable",
+        "fit comfortably within my budget without sacrificing quality",
+        "offers a quiet, cozy environment"
+      ],
+      "extraVocab": [
+        "[+] home-cooked meals",
+        "[+] authentic taste",
+        "[+] traditional dishes"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "hnue12-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Choosing a Venue for a Family Event",
+    "Nội dung chi tiết": "Situation: Your family is planning to hold a special family event this weekend. There are three venue options:\n- A family member's house (nhà một người thân trong gia đình)\n- A resort (khu nghỉ dưỡng)\n- A picnic area (khu dã ngoại ngoài trời)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "HNUE",
+    "Đợt thi": "12/2026",
+    "id": "hnue12-speaking-part2-1",
+    "skill": "speaking",
+    "school": "HNUE",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 1)",
+    "title": "Part 2 - Situation 1: Choosing a Venue for a Family Event",
+    "content": "Situation: Your family is planning to hold a special family event this weekend. There are three venue options:\n- A family member's house (nhà một người thân trong gia đình)\n- A resort (khu nghỉ dưỡng)\n- A picnic area (khu dã ngoại ngoài trời)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My family is planning to hold a special family event this weekend, and I have to choose the best venue among three options: a family member's house, a resort, or a picnic area.",
+      "chosen": {
+        "option": "A family member's house",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable because it is easy for all relatives to meet up, so everyone can sit down, cook and share good food, and chat comfortably without any complicated preparation.",
+        "khen2Pillar": "Peace & Privacy",
+        "khen2ARE": {
+          "answer": "Holding the event at a relative's house gives my family total privacy, comfort, and safety for both elderly grandparents and young children.",
+          "reason": "Being in crowded public places can make older family members feel tired, whereas a home setting offers a quiet, cozy environment where everyone can relax, talk openly, and fit comfortably within the family budget.",
+          "example": "Last Tet, my whole extended family gathered at my uncle's house to cook traditional dishes and sing karaoke together, and everyone felt over the moon."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to help all of us forget about work pressure, refresh our minds, and take meaningful family photos together."
+      },
+      "rejected": [
+        {
+          "option": "A resort",
+          "cheCode": "CHÊ-1",
+          "reason": "Booking rooms and a formal meal at an expensive resort costs too much money, and resorts are often far from the city, making travel tiring for grandparents."
+        },
+        {
+          "option": "A picnic area",
+          "cheCode": "CHÊ-6",
+          "reason": "Holding an event outdoors at a picnic area is inconvenient and risky if it suddenly rains heavily or gets boiling-hot, and carrying all the food and chairs is very tiring."
+        }
+      ],
+      "reusedVocab": [
+        "easy to meet up, so everyone can sit down, share good food, and chat comfortably",
+        "offers a quiet, cozy environment where people can enjoy total personal privacy",
+        "fit comfortably within my budget",
+        "feel over the moon",
+        "costs too much money",
+        "rains heavily"
+      ],
+      "extraVocab": [
+        "[+] extended family",
+        "[+] elderly grandparents",
+        "[+] home setting"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "hnue12-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Benefits of Travelling",
+    "Nội dung chi tiết": "Topic: Benefits of travelling\nSuggestions:\n- New skills\n- New experiences\n- Cultural knowledge\n- [Your own ideas]\n\nFollow-up questions:\n1. What kinds of problems might people face when travelling abroad?\n2. Do you think travelling alone is better than travelling in a group?\n3. How can tourists travel responsibly to protect local destinations?",
+    "Mã trường": "HNUE",
+    "Đợt thi": "12/2026",
+    "id": "hnue12-speaking-part3-1",
+    "skill": "speaking",
+    "school": "HNUE",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 1)",
+    "title": "Part 3 - Topic 1: Benefits of Travelling",
+    "content": "Topic: Benefits of travelling\nSuggestions:\n- New skills\n- New experiences\n- Cultural knowledge\n- [Your own ideas]\n\nFollow-up questions:\n1. What kinds of problems might people face when travelling abroad?\n2. Do you think travelling alone is better than travelling in a group?\n3. How can tourists travel responsibly to protect local destinations?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the benefits of travelling",
+      "mindmapPoints": [
+        {
+          "cue": "New skills",
+          "wordForm": "Adj+N",
+          "sentence": "Travelling brings valuable new skills to people.",
+          "expand": "because when people visit a new place, they learn how to plan a budget, solve daily problems independently, and communicate with strangers in different languages",
+          "impact": "good for personal growth and has a positive effect on self-confidence"
+        },
+        {
+          "cue": "New experiences",
+          "wordForm": "Adj+N",
+          "sentence": "Travelling gives people exciting new experiences.",
+          "expand": "For example, travellers can try local street food, explore breathtaking natural landmarks, and escape from their daily routine to unwind and relax",
+          "impact": "beneficial to mental health and helps people recharge their batteries"
+        },
+        {
+          "cue": "Cultural knowledge",
+          "wordForm": "N",
+          "sentence": "People can gain rich cultural knowledge when they travel.",
+          "expand": "This is because meeting local residents and visiting historical sites helps them broaden their horizons and obtain a deeper understanding of different customs and traditions",
+          "impact": "positive effects on general knowledge and cultural exchanges"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What kinds of problems might people face when travelling abroad?",
+          "formula": "what",
+          "answer": "There are some common problems when travelling abroad, such as language barriers, culture shock, and unexpected high costs.",
+          "reason": "Not knowing the local language makes it hard to ask for directions or order food, and losing a passport or wallet can cause a lot of stress.",
+          "example": "For instance, when my cousin visited Thailand for the first time, he got lost on the train because he could not read the local signs."
+        },
+        {
+          "q": "Do you think travelling alone is better than travelling in a group?",
+          "formula": "do you think",
+          "answer": "No, I don't think travelling alone is always better; it depends on each person's preference, though I personally prefer travelling with a small group of friends.",
+          "reason": "While solo travel offers freedom and flexibility, travelling in a group helps share hotel costs, stay on the safe side, and strengthen relationships.",
+          "example": "When I travel with my friends, we can take photos for each other and help one another if someone gets sick."
+        },
+        {
+          "q": "How can tourists travel responsibly to protect local destinations?",
+          "formula": "should/how",
+          "answer": "I think both individual tourists and local authorities have a role to play in protecting tourist destinations.",
+          "reason": "On a personal level, tourists should respect local rules, avoid littering, and support local shops. At the same time, local authorities can support them by upgrading public facilities and controlling crowds.",
+          "example": "For example, visitors can bring reusable water bottles to the beach instead of throwing away plastic cups."
+        }
+      ],
+      "reusedVocab": [
+        "solve daily problems independently",
+        "unwind and relax",
+        "broaden my horizons",
+        "gain a deeper understanding of people, culture, and tradition",
+        "Tourism brings economic benefits and cultural exchanges",
+        "stay on the safe side",
+        "strengthen relationships",
+        "upgrading public facilities and controlling crowds"
+      ],
+      "extraVocab": [
+        "[+] language barriers",
+        "[+] solo travel",
+        "[+] reusable water bottles"
+      ]
+    }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "hnue12-speaking-part1-3",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Topic 3: Saving Money",
+    "Nội dung chi tiết": "1. Do you usually save money?\n2. When was the last time you overspent?\n3. Why is saving money important for young people?",
+    "Mã trường": "HNUE",
+    "Đợt thi": "12/2026",
+    "id": "hnue12-speaking-part1-3",
+    "skill": "speaking",
+    "school": "HNUE",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 2)",
+    "title": "Topic 3: Saving Money",
+    "content": "1. Do you usually save money?\n2. When was the last time you overspent?\n3. Why is saving money important for young people?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Saving Money",
+      "reusedSource": "Trục Mental health + Luận điểm #6 & #10 (Quản lý tiền, mua sắm online) + Cụm đa năng (#21, #24)",
+      "questions": [
+        {
+          "q": "Do you usually save money?",
+          "pillar": "Mental health",
+          "answer": "Yes, I always try to save a small part of my monthly allowance or salary.",
+          "reason": "Having some savings helps me stay on the safe side, reduce financial stress, and feel more peaceful about unexpected expenses.",
+          "example": "Every month, I put about 20 percent of my income into a separate bank account before spending on anything else."
+        },
+        {
+          "q": "When was the last time you overspent?",
+          "pillar": "Mental health",
+          "answer": "The last time I overspent was during a big online sale last month.",
+          "reason": "Shopping on e-commerce apps often tempts buyers to waste money on cheap items that they do not really need.",
+          "example": "I ended up buying two pairs of shoes and several shirts late at night, and later I regretted spending too much."
+        },
+        {
+          "q": "Why is saving money important for young people?",
+          "pillar": "Knowledge",
+          "answer": "Saving money is very important because it teaches young people to manage their own money independently and prepare for the future.",
+          "reason": "When young people build good saving habits early, they can afford useful courses, handle emergencies, and improve their living standard later in life.",
+          "example": "For example, my older sister saved money from her part-time job to pay for her English course and laptop."
+        }
+      ],
+      "reusedVocab": [
+        "stay on the safe side",
+        "Shopping on e-commerce apps often tempts buyers to waste money on cheap items",
+        "manage their own money",
+        "improve people's living standard"
+      ],
+      "extraVocab": [
+        "[+] monthly allowance",
+        "[+] unexpected expenses",
+        "[+] separate bank account"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "hnue12-speaking-part1-4",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Topic 4: Using the Internet",
+    "Nội dung chi tiết": "1. Do you use the Internet often?\n2. What do you usually use the Internet for?\n3. How does the Internet affect your daily life?",
+    "Mã trường": "HNUE",
+    "Đợt thi": "12/2026",
+    "id": "hnue12-speaking-part1-4",
+    "skill": "speaking",
+    "school": "HNUE",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 2)",
+    "title": "Topic 4: Using the Internet",
+    "content": "1. Do you use the Internet often?\n2. What do you usually use the Internet for?\n3. How does the Internet affect your daily life?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Using the Internet",
+      "reusedSource": "Trục Knowledge & Mental health + Cụm đa năng (#1, #8, #18)",
+      "questions": [
+        {
+          "q": "Do you use the Internet often?",
+          "pillar": "Knowledge",
+          "answer": "Yes, I use the Internet every single day on my smartphone and laptop.",
+          "reason": "The Internet plays an essential role in my daily life because it is fast and convenient for busy students and workers in modern-day society.",
+          "example": "I usually spend around three to four hours online every day for both studying and relaxing."
+        },
+        {
+          "q": "What do you usually use the Internet for?",
+          "pillar": "Knowledge",
+          "answer": "I mainly use the Internet to search for study materials, practice English, and listen to music in my free time.",
+          "reason": "It helps me broaden my horizons, make the most of new technology to improve productivity, and stay connected with my family and friends.",
+          "example": "Every evening, I watch English videos on YouTube and chat with my mom on Zalo after finishing my homework."
+        },
+        {
+          "q": "How does the Internet affect your daily life?",
+          "pillar": "Mental health",
+          "answer": "Overall, the Internet makes my life much easier, although spending too much time online can make me feel tired.",
+          "reason": "On the positive side, it helps me relieve stress and save time; however, scrolling through social media late at night can reduce my sleep quality and concentration.",
+          "example": "Therefore, I always try to turn off my phone 30 minutes before going to bed to protect my eyes and sleep better."
+        }
+      ],
+      "reusedVocab": [
+        "plays an essential role in",
+        "fast, convenient for busy people in modern-day society",
+        "broaden my horizons",
+        "make the most of new technology to improve productivity",
+        "can relieve stress"
+      ],
+      "extraVocab": [
+        "[+] study materials",
+        "[+] sleep quality",
+        "[+] turn off my phone"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "hnue12-speaking-part2-2",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Part 2 - Situation 2: Choosing a Pet for Your Family",
+    "Nội dung chi tiết": "Situation: Your family wants to keep a pet at home. There are three options:\n- A cat (một con mèo)\n- A dog (một con chó)\n- A fish (nuôi cá cảnh)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "HNUE",
+    "Đợt thi": "12/2026",
+    "id": "hnue12-speaking-part2-2",
+    "skill": "speaking",
+    "school": "HNUE",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 2)",
+    "title": "Part 2 - Situation 2: Choosing a Pet for Your Family",
+    "content": "Situation: Your family wants to keep a pet at home. There are three options:\n- A cat (một con mèo)\n- A dog (một con chó)\n- A fish (nuôi cá cảnh)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My family wants to keep a pet at home, and I have to choose the best pet among three options: a cat, a dog, or a fish.",
+      "chosen": {
+        "option": "A cat",
+        "khen1Code": "KHEN-0",
+        "khen1Text": "In the first place, keeping a cat is convenient and suitable because it is super easy to take care of right away without requiring complicated daily walks or a huge yard.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "A cat brings warm companionship every day and is advantageous to our whole family's mental health.",
+          "reason": "Cats are clean, quiet, and affectionate, so playing with a cat helps us relieve stress, elevate our mood, and feel peaceful after a day of hard work or study.",
+          "example": "My aunt keeps a small tabby cat at home, and every evening it sits quietly beside her on the sofa while she reads books or watches TV."
+        },
+        "khen3Code": "KHEN-0",
+        "khen3Text": "Finally, it is great for reducing mental pressure and fits comfortably within our family's budget and daily routine."
+      },
+      "rejected": [
+        {
+          "option": "A dog",
+          "cheCode": "CUSTOM",
+          "reason": "A dog needs daily outdoor walks, barks loudly, and requires much more time and space, which is hard for busy family members living in the city."
+        },
+        {
+          "option": "A fish",
+          "cheCode": "DEFAULT",
+          "reason": "Although keeping a fish looks nice, you cannot hold or play with it, cleaning the tank regularly takes effort, and this option has received little agreement from people around me."
+        }
+      ],
+      "reusedVocab": [
+        "super easy to start right away without requiring any complicated preparation",
+        "brings warm companionship every day",
+        "advantageous to my mental health",
+        "relieve stress",
+        "elevate my mood",
+        "fit comfortably within my budget and daily routine"
+      ],
+      "extraVocab": [
+        "[+] daily outdoor walks",
+        "[+] clean and quiet",
+        "[+] cleaning the tank"
+      ]
+    }
+  },
+  {
+    "STT": "8",
+    "Mã câu hỏi": "hnue12-speaking-part3-2",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Part 3 - Topic 2: Electric Vehicles",
+    "Nội dung chi tiết": "Topic: Electric vehicles\nSuggestions:\n- Reducing air pollution\n- Lower fuel costs\n- Quieter city streets\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the main difficulties of switching to electric vehicles today?\n2. Do you think electric vehicles will completely replace gasoline cars in the future?\n3. What should governments and car companies do to encourage people to use electric vehicles?",
+    "Mã trường": "HNUE",
+    "Đợt thi": "12/2026",
+    "id": "hnue12-speaking-part3-2",
+    "skill": "speaking",
+    "school": "HNUE",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 2)",
+    "title": "Part 3 - Topic 2: Electric Vehicles",
+    "content": "Topic: Electric vehicles\nSuggestions:\n- Reducing air pollution\n- Lower fuel costs\n- Quieter city streets\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the main difficulties of switching to electric vehicles today?\n2. Do you think electric vehicles will completely replace gasoline cars in the future?\n3. What should governments and car companies do to encourage people to use electric vehicles?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "transport",
+      "coreTopic": "the benefits of electric vehicles",
+      "mindmapPoints": [
+        {
+          "cue": "Reducing air pollution",
+          "wordForm": "V",
+          "sentence": "Electric vehicles help reduce air pollution significantly.",
+          "expand": "because they run on rechargeable batteries instead of fossil fuels, so they do not release harmful exhaust fumes into the air",
+          "impact": "good for public health and has a positive effect on environmental protection"
+        },
+        {
+          "cue": "Lower fuel costs",
+          "wordForm": "Adj+N",
+          "sentence": "Electric vehicles bring lower fuel costs for drivers.",
+          "expand": "For example, charging an electric motorbike or car at home is much cheaper than buying petrol every week, and electric engines need less maintenance",
+          "impact": "beneficial to families who want to save money on daily travel"
+        },
+        {
+          "cue": "Quieter city streets",
+          "wordForm": "Adj+N",
+          "sentence": "Electric vehicles help create quieter city streets.",
+          "expand": "This is because electric motors run very smoothly without loud engine noise during rush hour",
+          "impact": "positive effects on residents' mental health and living quality"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are the main difficulties of switching to electric vehicles today?",
+          "formula": "what",
+          "answer": "There are some main difficulties, such as high buying prices, long charging times, and a lack of public charging stations.",
+          "reason": "Many families find electric cars too expensive at first, and drivers worry about running out of battery on long trips.",
+          "example": "For example, in small towns or rural areas, it is still hard to find a fast charging point along the highway."
+        },
+        {
+          "q": "Do you think electric vehicles will completely replace gasoline cars in the future?",
+          "formula": "do you think",
+          "answer": "Yes, I think electric vehicles will gradually replace most gasoline cars in the next twenty to thirty years.",
+          "reason": "Fossil fuels are running out, air pollution is getting worse, and battery technology is becoming cheaper and faster to charge every year.",
+          "example": "In Vietnam today, more and more students and taxi drivers are already switching to electric motorbikes and electric taxis."
+        },
+        {
+          "q": "What should governments and car companies do to encourage people to use electric vehicles?",
+          "formula": "should/how",
+          "answer": "I think both governments and car companies need to work together to make electric vehicles easier to use.",
+          "reason": "Local authorities should build more charging stations and offer tax discounts, while car companies should improve battery life and lower vehicle prices.",
+          "example": "For instance, installing charging points at apartments, shopping malls, and universities would make people feel much more confident buying one."
+        }
+      ],
+      "reusedVocab": [
+        "harmful exhaust fumes, causing terrible air pollution",
+        "run on rechargeable batteries instead of fossil fuels",
+        "traffic noise is greatly reduced",
+        "reduce dependence on fossil fuels",
+        "environmental protection"
+      ],
+      "extraVocab": [
+        "[+] charging stations",
+        "[+] battery life",
+        "[+] rush hour"
+      ]
+    }
+  }
+]

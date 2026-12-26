@@ -16,7 +16,7 @@
     "group": "Đề thi thực tế ULIS 12/12/2026",
     "title": "Task 1.1: Informal Email Recommending an Animal Magazine to a Friend",
     "content": "You have received an email from your English-speaking friend who loves animals and wants to read a good magazine about wildlife. Read part of the email:\n\n\"I am looking for an interesting magazine about animals and wildlife to read in my free time. Could you recommend a good animal magazine? What do you like most about it? Also, where can I buy or read it?\"\n\nWrite an informal email responding to your friend.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-15T18:35:00+07:00",
     "hint": {
       "part": "writing-task1",
@@ -85,7 +85,7 @@
     "group": "Đề thi thực tế ULIS 12/12/2026",
     "title": "Task 2.1: Posting Personal Life on Social Media — Discuss Both Views",
     "content": "Read the following statement:\n\n\"Some people think sharing personal stories, photos, and opinions on social media is a great way to connect with others, while others believe people should keep their private lives off social media.\"\n\nWrite an essay to an educated reader discussing both views and giving your own opinion. Support your arguments with specific reasons and examples.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-15T18:35:00+07:00",
     "hint": {
       "part": "writing-task2",
@@ -124,4 +124,3 @@
     }
   }
 ]
-

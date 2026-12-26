@@ -1,0 +1,198 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "hnue12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Task 1.1: Replying to Your Sibling About Organizing Your Birthday Party",
+    "Nội dung chi tiết": "Your birthday is coming soon, and you have received an email from your brother/sister who wants to help organize your birthday party. Read part of the email below:\n\n\"Happy early birthday! I really want to help you organize a memorable birthday party this year. Where would you like to celebrate it — at home or somewhere outside? Also, I haven't bought your birthday present yet. What kind of gift would you like to receive? Let me know so I can prepare everything in time!\"\n\nWrite an email replying to your brother/sister.",
+    "Mã trường": "HNUE",
+    "Đợt thi": "12/2026",
+    "id": "hnue12-writing-task1-1",
+    "skill": "writing",
+    "school": "HNUE",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 1)",
+    "title": "Task 1.1: Replying to Your Sibling About Organizing Your Birthday Party",
+    "content": "Your birthday is coming soon, and you have received an email from your brother/sister who wants to help organize your birthday party. Read part of the email below:\n\n\"Happy early birthday! I really want to help you organize a memorable birthday party this year. Where would you like to celebrate it — at home or somewhere outside? Also, I haven't bought your birthday present yet. What kind of gift would you like to receive? Let me know so I can prepare everything in time!\"\n\nWrite an email replying to your brother/sister.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Provide Info + Express Preference (Birthday Party Venue & Gift)",
+      "opening": {
+        "template": "Informal",
+        "fill": "my upcoming birthday party and what I would love for my gift"
+      },
+      "body": [
+        {
+          "requirement": "Thank your sibling and say where you want to celebrate your birthday",
+          "frame": "A. Câu dẫn cảm xúc (I'm happy to hear...) + H. Provide Opinion (I think that...)",
+          "answer": "I'm so happy to hear that you want to help organize my birthday party! I think that celebrating at home with our family and a few close friends is the best choice.",
+          "reason": "Hosting the party at home offers a quiet, cozy environment where we can sit down, share good food, and talk freely without spending too much money.",
+          "example": "We can cook a simple hotpot together in the living room, play some light music, and cut the birthday cake around 7:30 PM."
+        },
+        {
+          "requirement": "Tell your sibling what gift you would like to receive",
+          "frame": "D. Provide Information (I would like to let you know that...)",
+          "answer": "About the birthday present, I would like to let you know that I would really love a good pair of headphones or a nice English novel.",
+          "reason": "Both items are practical, fit comfortably within your budget, and help me relax and listen to music or read books in my free time.",
+          "example": "I have been wanting wireless headphones so I can listen to English podcasts on the bus without being disturbed by traffic noise."
+        },
+        {
+          "requirement": "Suggest how to prepare together",
+          "frame": "G. Provide Instruction / Suggestion (Why don't we...?)",
+          "answer": "Why don't we go to the supermarket together this Saturday morning to buy fresh ingredients and a small cake?",
+          "reason": "Preparing together will save time and strengthen our sibling bond before the party.",
+          "example": "Just let me know what time you are free on Saturday so I can wait for you."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "my birthday party"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "I think that",
+        "I would like to let you know that",
+        "Why don't you",
+        "offers a quiet, cozy environment",
+        "fit comfortably within my budget",
+        "strengthen bonds within a family"
+      ],
+      "extraVocab": [
+        "[+] wireless headphones",
+        "[+] fresh ingredients",
+        "[+] birthday cake"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "hnue12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Task 2.1: Advantages and Disadvantages of Becoming a Famous Person",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Many young people today dream of becoming famous singers, actors, or social media influencers. However, fame brings both great rewards and serious pressures.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of becoming a famous person. Support your arguments with specific reasons and examples.",
+    "Mã trường": "HNUE",
+    "Đợt thi": "12/2026",
+    "id": "hnue12-writing-task2-1",
+    "skill": "writing",
+    "school": "HNUE",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 1)",
+    "title": "Task 2.1: Advantages and Disadvantages of Becoming a Famous Person",
+    "content": "Read the following statement:\n\n\"Many young people today dream of becoming famous singers, actors, or social media influencers. However, fame brings both great rewards and serious pressures.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of becoming a famous person. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Trục Peace & Privacy + Cụm đa năng (#2, #4, #10)",
+      "intro": {
+        "debai": "becoming a famous person",
+        "ld1": "earn a high income and make a positive contribution to society",
+        "ld2": "losing personal privacy and facing heavy mental pressure"
+      },
+      "body1": {
+        "focus": "Advantages: Thu nhập cao nâng cao mức sống + sức ảnh hưởng lớn giúp làm từ thiện và truyền cảm hứng cho cộng đồng",
+        "frame": "Mở: On the one hand, becoming a famous person brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make fame appealing to many young people.",
+        "point": "A very important point to consider is that famous people can easily improve their living standard with high income and better career opportunities. This means that they can earn large amounts of money from shows, advertisements, and brand deals to support their families comfortably. Another point I would like to make is that celebrities can make a meaningful contribution to society. This is because of the fact that millions of fans listen to them, so they can raise public awareness of charity work, education, or environmental protection.",
+        "example": "For instance, my brother was following a famous Vietnamese singer who regularly builds schools for poor children in mountainous areas. Therefore, he decided to join the singer's volunteer group last summer. As a result, he finally helped raise money for books and warm clothes for local students. If that singer had not been famous, he would not have been able to inspire so many young people."
+      },
+      "body2": {
+        "focus": "Disadvantages: Mất quyền riêng tư hoàn toàn + chịu áp lực tinh thần nặng nề từ dư luận và bình luận tiêu cực trên mạng",
+        "frame": "Mở: On the other hand, the disadvantages of becoming a famous person are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that losing privacy and facing public pressure can create serious drawbacks.",
+        "point": "In fact, celebrities often lose their personal privacy and struggle to reach a healthy balance between work and family time. This happens because when reporters and fans follow them everywhere and take photos of their daily lives, it easily leads to constant stress and exhaustion. In addition, famous people frequently face harsh criticism and fake rumors on social media, which directly harms their mental health.",
+        "example": "For example, many well-known actors and influencers often face online hate comments even over small personal mistakes. If this pressure is ignored, it will cause serious anxiety and make them feel lonely despite having millions of followers."
+      },
+      "conclusion": "In conclusion, becoming a famous person brings both pros and cons. While celebrities can enjoy financial success and inspire the public, they also have to deal with the loss of privacy and heavy mental pressure. Therefore, anyone who dreams of fame should stay grounded and protect their mental well-being.",
+      "reusedVocab": [
+        "improve people's living standard",
+        "make a contribution to",
+        "raise public awareness",
+        "reach a healthy balance between work and family time",
+        "lose personal privacy",
+        "environmental protection"
+      ],
+      "extraVocab": [
+        "[+] brand deals",
+        "[+] harsh criticism",
+        "[+] fake rumors"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "hnue12-writing-task1-2",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Task 1.2: Replying to an English Classmate Inviting You to Stay at Their Seaside Home",
+    "Nội dung chi tiết": "You have received an email from your English classmate inviting you to spend a few days at their seaside home with their family. Read part of the email below:\n\n\"My family and I would love to invite you to come and stay at our house by the sea next month! What do you think about this invitation? When you stay with us, would you prefer having a private guest room or sharing a room with my sister? Also, besides swimming at the beach, what other activities would you like to do while you are here?\"\n\nWrite an email replying to your English classmate.",
+    "Mã trường": "HNUE",
+    "Đợt thi": "12/2026",
+    "id": "hnue12-writing-task1-2",
+    "skill": "writing",
+    "school": "HNUE",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế HNUE 12/2026 (Sáng - Ca 2)",
+    "title": "Task 1.2: Replying to an English Classmate Inviting You to Stay at Their Seaside Home",
+    "content": "You have received an email from your English classmate inviting you to spend a few days at their seaside home with their family. Read part of the email below:\n\n\"My family and I would love to invite you to come and stay at our house by the sea next month! What do you think about this invitation? When you stay with us, would you prefer having a private guest room or sharing a room with my sister? Also, besides swimming at the beach, what other activities would you like to do while you are here?\"\n\nWrite an email replying to your English classmate.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Accept Invitation + State Room Preference & Suggest Activities",
+      "opening": {
+        "template": "Informal",
+        "fill": "your kind invitation to visit your seaside home next month"
+      },
+      "body": [
+        {
+          "requirement": "Say what you think about the invitation",
+          "frame": "K. Informal Chunks (I am genuinely thrilled to hear...) + A. Câu dẫn cảm xúc",
+          "answer": "I am genuinely thrilled to hear that you and your family are inviting me to stay at your seaside home next month! I would love to accept your invitation.",
+          "reason": "After a busy semester of studying, a short trip to the sea will help me relieve stress, recharge my batteries, and experience local family life.",
+          "example": "I have never stayed in a coastal town before, so I am really looking forward to meeting your parents and seeing the ocean every morning."
+        },
+        {
+          "requirement": "Choose between a private room or sharing with their sister",
+          "frame": "H. Provide Opinion (From my point of view, I think that...)",
+          "answer": "Regarding the room, I would prefer having a private guest room if it is not too much trouble for your family.",
+          "reason": "Having a quiet, cozy space of my own gives me personal privacy to rest well and call my parents in the evening without disturbing your sister.",
+          "example": "Of course, I still look forward to chatting and spending time with your sister during meals and daytime trips."
+        },
+        {
+          "requirement": "Mention other activities you want to do besides swimming",
+          "frame": "D. Provide Information (I would like to...) + G. Suggestion (Why don't we...?)",
+          "answer": "Besides swimming, I would love to visit a local seafood market, walk around the town, and cook a traditional Vietnamese dish for your family.",
+          "reason": "Exploring local food and places will broaden my horizons and help us build great memories together.",
+          "example": "Why don't we also watch the sunset on the beach and take some nice group photos?"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "my upcoming visit"
+      },
+      "reusedVocab": [
+        "I am genuinely thrilled to hear",
+        "From my point of view, I think that",
+        "Why don't you",
+        "can relieve stress",
+        "recharge my batteries",
+        "offers a quiet, cozy environment",
+        "broaden my horizons"
+      ],
+      "extraVocab": [
+        "[+] seaside home",
+        "[+] private guest room",
+        "[+] local seafood market"
+      ]
+    }
+  }
+]

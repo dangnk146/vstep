@@ -1,0 +1,484 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "tvu12-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TVU 19/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Topic 1: Watching Cartoons",
+    "Nội dung chi tiết": "1. Did you like watching cartoons when you were a child?\n2. What is your favorite cartoon? Why do you like it?\n3. Do you think adults can still enjoy watching cartoons?",
+    "Mã trường": "TVU",
+    "Đợt thi": "12/2026",
+    "id": "tvu12-speaking-part1-1",
+    "skill": "speaking",
+    "school": "TVU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế TVU 19/12/2026 (Ca 1)",
+    "title": "Topic 1: Watching Cartoons",
+    "content": "1. Did you like watching cartoons when you were a child?\n2. What is your favorite cartoon? Why do you like it?\n3. Do you think adults can still enjoy watching cartoons?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Watching Cartoons",
+      "reusedSource": "Bộ đề 4 (Watching Movies) + Trục Mental health",
+      "questions": [
+        {
+          "q": "Did you like watching cartoons when you were a child?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Yes, I was a big fan of watching cartoons every day after school when I was a child.",
+          "reason": "Cartoons were colorful, funny, and relaxing, so they made me laugh out loud and became a beloved part of my childhood.",
+          "example": "Every afternoon at 5 PM, my younger brother and I sat in front of the TV eating snacks and watching Tom and Jerry together."
+        },
+        {
+          "q": "What is your favorite cartoon? Why do you like it?",
+          "pillar": "Mental health",
+          "answer": "My favorite cartoon is Doraemon because it is both entertaining and meaningful.",
+          "reason": "Besides helping me unwind and relieve stress, the stories teach important life values about sincere friendship, kindness, and teamwork.",
+          "example": "Even now, when I feel tired after studying, I still watch a short Doraemon episode online to elevate my mood."
+        },
+        {
+          "q": "Do you think adults can still enjoy watching cartoons?",
+          "pillar": "Mental health",
+          "answer": "Yes, I definitely think adults can still enjoy watching animated movies and cartoons.",
+          "reason": "In today's hectic world, light-hearted cartoons allow adults to put their feet up, forget work pressure, and bring back happy childhood memories.",
+          "example": "Many of my university friends still go to the cinema at the weekend to watch Pixar or Studio Ghibli animated films together."
+        }
+      ],
+      "reusedVocab": [
+        "a big fan of",
+        "became a beloved part of my childhood",
+        "make me laugh",
+        "relieve stress",
+        "elevate my mood",
+        "teach important values & life skills",
+        "put my feet up",
+        "bring back good past memories"
+      ],
+      "extraVocab": [
+        "[+] animated movies",
+        "[+] light-hearted",
+        "[+] childhood memories"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "tvu12-speaking-part1-2",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TVU 19/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Topic 2: Listening to Music",
+    "Nội dung chi tiết": "1. Do you like listening to music?\n2. What kind of music do you like best? Why?\n3. When and where do you usually listen to music?",
+    "Mã trường": "TVU",
+    "Đợt thi": "12/2026",
+    "id": "tvu12-speaking-part1-2",
+    "skill": "speaking",
+    "school": "TVU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế TVU 19/12/2026 (Ca 1)",
+    "title": "Topic 2: Listening to Music",
+    "content": "1. Do you like listening to music?\n2. What kind of music do you like best? Why?\n3. When and where do you usually listen to music?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Listening to Music",
+      "reusedSource": "Bộ đề 3 (Transport & Music) + Trục Mental health & Physical health",
+      "questions": [
+        {
+          "q": "Do you like listening to music?",
+          "pillar": "Bộ đề gốc",
+          "answer": "Yes, I am really keen on listening to music in my free time.",
+          "reason": "Music is advantageous to my mental health because it helps me kick back, relieve stress, and cheer me up whenever I feel tired.",
+          "example": "I listen to my favorite playlist on Spotify almost every evening after finishing my study."
+        },
+        {
+          "q": "What kind of music do you like best? Why?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I like pop ballads and soft instrumental music the most.",
+          "reason": "Ballads have a gentle, soothing melody and touching lyrics that convey meaningful messages, while Lofi instrumental tracks help me concentrate better while reading.",
+          "example": "When I feel down, I often play acoustic ballads in my bedroom to feel peaceful and refreshed."
+        },
+        {
+          "q": "When and where do you usually listen to music?",
+          "pillar": "Physical health",
+          "answer": "I usually listen to music on the bus to school, at home in the evening, and when I exercise in the park.",
+          "reason": "Upbeat songs motivate me to push through a hard workout, and listening on the bus turns boring travel time into a relaxing break.",
+          "example": "Every morning, I put on my earphones and jog for 20 minutes to energetic pop music."
+        }
+      ],
+      "reusedVocab": [
+        "keen on",
+        "kick back",
+        "cheer/pump me up",
+        "soft, gentle, soothing",
+        "convey meaningful/inspiring/touching message",
+        "help concentrate (instrumental / Lofi music)",
+        "motivate & push through a hard workout"
+      ],
+      "extraVocab": [
+        "[+] acoustic ballads",
+        "[+] upbeat songs",
+        "[+] favorite playlist"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "tvu12-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TVU 19/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Choosing a Summer Travel Destination in Vietnam",
+    "Nội dung chi tiết": "Situation: You and your friends are planning a short summer holiday in Vietnam. There are three destination options:\n- Da Lat (Đà Lạt)\n- Can Tho (Cần Thơ)\n- Vung Tau (Vũng Tàu)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "TVU",
+    "Đợt thi": "12/2026",
+    "id": "tvu12-speaking-part2-1",
+    "skill": "speaking",
+    "school": "TVU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế TVU 19/12/2026 (Ca 1)",
+    "title": "Part 2 - Situation 1: Choosing a Summer Travel Destination in Vietnam",
+    "content": "Situation: You and your friends are planning a short summer holiday in Vietnam. There are three destination options:\n- Da Lat (Đà Lạt)\n- Can Tho (Cần Thơ)\n- Vung Tau (Vũng Tàu)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My friends and I are planning a short summer holiday in Vietnam, and I have to choose the best destination among three options: Da Lat, Can Tho, or Vung Tau.",
+      "chosen": {
+        "option": "Da Lat",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, Da Lat is convenient and suitable because it has cool, pleasant weather all summer long, affordable homestays, and cozy cafes where my friends and I can sit down, share warm local food, and chat comfortably.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "Visiting Da Lat is advantageous to our mental health because it offers a peaceful escape from the boiling-hot summer heat in the city.",
+          "reason": "Walking through pine forests, visiting flower gardens, and enjoying fresh mountain air make us feel refreshed, relieve stress, and strengthen bonds within our friend group.",
+          "example": "Last summer, my friends and I spent three days in Da Lat drinking hot soy milk at the night market and watching the sunrise over the hills, and we felt over the moon."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to help all of us forget about study pressure, recharge our batteries, and take breathtaking photos together."
+      },
+      "rejected": [
+        {
+          "option": "Vung Tau",
+          "cheCode": "CUSTOM",
+          "reason": "Vung Tau gets extremely crowded and noisy during summer weekends, hotel prices increase sharply, and the boiling-hot beach sun can easily make us feel tired."
+        },
+        {
+          "option": "Can Tho",
+          "cheCode": "DEFAULT",
+          "reason": "Although Can Tho has interesting floating markets, the summer weather there is quite hot and humid, and this destination has received little agreement from my friends who want a cool mountain break."
+        }
+      ],
+      "reusedVocab": [
+        "cool, pleasant",
+        "boiling-hot and humid",
+        "advantageous to my mental health",
+        "feel refreshed and peaceful",
+        "strengthen bonds",
+        "breathtaking",
+        "recharge my batteries"
+      ],
+      "extraVocab": [
+        "[+] pine forests",
+        "[+] night market",
+        "[+] floating markets"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "tvu12-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TVU 19/12/2026 (Ca 1)",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: Negative Effects of Social Media",
+    "Nội dung chi tiết": "Topic: Negative effects of social media\nSuggestions:\n- Wasting time\n- Causing peer pressure\n- Reducing face-to-face interaction\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the signs that someone is addicted to social media?\n2. Do you think teenagers are affected by social media more than adults?\n3. How can people use social media in a healthier and more balanced way?",
+    "Mã trường": "TVU",
+    "Đợt thi": "12/2026",
+    "id": "tvu12-speaking-part3-1",
+    "skill": "speaking",
+    "school": "TVU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế TVU 19/12/2026 (Ca 1)",
+    "title": "Part 3 - Topic 1: Negative Effects of Social Media",
+    "content": "Topic: Negative effects of social media\nSuggestions:\n- Wasting time\n- Causing peer pressure\n- Reducing face-to-face interaction\n- [Your own ideas]\n\nFollow-up questions:\n1. What are the signs that someone is addicted to social media?\n2. Do you think teenagers are affected by social media more than adults?\n3. How can people use social media in a healthier and more balanced way?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "technology",
+      "coreTopic": "the negative effects of social media",
+      "mindmapPoints": [
+        {
+          "cue": "Wasting time",
+          "wordForm": "V",
+          "sentence": "Using social media too much causes people to waste a lot of time.",
+          "expand": "because scrolling through short videos on TikTok or Facebook is very addictive, making students delay their homework and lose concentration",
+          "impact": "harmful to study results and daily productivity"
+        },
+        {
+          "cue": "Causing peer pressure",
+          "wordForm": "V",
+          "sentence": "Social media often causes serious peer pressure among young users.",
+          "expand": "For example, when teenagers see friends posting photos of expensive clothes or luxury vacations, they feel insecure and unhappy with their own lives",
+          "impact": "harmful to young people's mental health and self-confidence"
+        },
+        {
+          "cue": "Reducing face-to-face interaction",
+          "wordForm": "V",
+          "sentence": "Overusing social media reduces real face-to-face interaction.",
+          "expand": "This is because family members and friends stare at their phones during meals instead of talking and listening to each other",
+          "impact": "negative effects on family bonds and real-life communication skills"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are the signs that someone is addicted to social media?",
+          "formula": "what",
+          "answer": "There are some clear signs, such as checking the phone every few minutes, staying up very late scrolling online, and feeling anxious without the Internet.",
+          "reason": "Addicted users often ignore their homework, skip outdoor exercise, and lose interest in talking with people around them.",
+          "example": "For instance, some students cannot even eat a 20-minute dinner without watching short videos on their phones."
+        },
+        {
+          "q": "Do you think teenagers are affected by social media more than adults?",
+          "formula": "do you think",
+          "answer": "Yes, I think teenagers are much more affected by social media than adults.",
+          "reason": "Many teenagers lack self-control and life experience, so they easily compare themselves with online influencers and feel strong peer pressure.",
+          "example": "For example, high school students often worry too much about getting likes and comments on their photos."
+        },
+        {
+          "q": "How can people use social media in a healthier and more balanced way?",
+          "formula": "should/how",
+          "answer": "I think both individuals and families or tech platforms have a role to play.",
+          "reason": "On a personal level, people should limit daily screen time and spend more time playing sports or meeting friends in person. At the same time, schools and tech companies can support them by setting screen-time reminders and promoting safe online habits.",
+          "example": "For example, turning off non-urgent notifications while studying helps me stay focused and finish tasks on time."
+        }
+      ],
+      "reusedVocab": [
+        "lose concentration",
+        "peer pressure",
+        "feel insecure",
+        "reduce face-to-face interaction",
+        "lack proper guidance and self-control",
+        "limiting daily screen time",
+        "improving online safety"
+      ],
+      "extraVocab": [
+        "[+] short videos",
+        "[+] screen-time reminders",
+        "[+] non-urgent notifications"
+      ]
+    }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "tvu12-speaking-part1-3",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TVU 19/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Topic 3: Parties",
+    "Nội dung chi tiết": "1. Do you enjoy going to parties?\n2. What kind of parties do you like best? Why?\n3. Do you prefer small parties with close friends or big parties with many people?",
+    "Mã trường": "TVU",
+    "Đợt thi": "12/2026",
+    "id": "tvu12-speaking-part1-3",
+    "skill": "speaking",
+    "school": "TVU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế TVU 19/12/2026 (Ca 2)",
+    "title": "Topic 3: Parties",
+    "content": "1. Do you enjoy going to parties?\n2. What kind of parties do you like best? Why?\n3. Do you prefer small parties with close friends or big parties with many people?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Parties",
+      "reusedSource": "Trục Mental health (Social network) & Peace & Privacy + Bộ đề 1 (Family/Friends)",
+      "questions": [
+        {
+          "q": "Do you enjoy going to parties?",
+          "pillar": "Social",
+          "answer": "Yes, I enjoy going to cozy parties from time to time, especially on special occasions.",
+          "reason": "Attending parties is good for my social network because I can catch up with friends, share delicious food, and relieve stress after a busy week.",
+          "example": "Last month, I went to my classmate's birthday party at a small cafe and had a wonderful evening laughing and taking photos."
+        },
+        {
+          "q": "What kind of parties do you like best? Why?",
+          "pillar": "Mental health",
+          "answer": "I like warm family dinners and small birthday parties at home the most.",
+          "reason": "They make me feel happy, comfortable, and peaceful because everyone can talk openly and strengthen bonds without loud music or stress.",
+          "example": "During Tet or my parents' birthdays, we cook hotpot together in the living room and play fun card games."
+        },
+        {
+          "q": "Do you prefer small parties with close friends or big parties with many people?",
+          "pillar": "Peace & Privacy",
+          "answer": "I definitely prefer small parties with close friends rather than big, crowded parties.",
+          "reason": "Being in crowded, noisy venues easily makes me feel overwhelmed, whereas a small gathering offers a cozy environment where we can have meaningful conversations.",
+          "example": "With five or six close friends, everyone has a chance to talk and no one feels left out."
+        }
+      ],
+      "reusedVocab": [
+        "good for my social network",
+        "relieve stress",
+        "strengthen bonds",
+        "feel happy and comfortable",
+        "crowded, noisy public venues easily makes people feel overwhelmed",
+        "offers a quiet, cozy environment"
+      ],
+      "extraVocab": [
+        "[+] special occasions",
+        "[+] catch up with friends",
+        "[+] feel left out"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "tvu12-speaking-part2-2",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TVU 19/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Part 2 - Situation 2: Choosing the Best Way to Improve English Skills",
+    "Nội dung chi tiết": "Situation: You want to improve your English communication skills before graduating from university. There are three options:\n- Joining an English club (tham gia câu lạc bộ tiếng Anh)\n- Taking an online course (học khóa tiếng Anh trực tuyến)\n- Practicing with a native speaker (luyện tập với người bản xứ)\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "TVU",
+    "Đợt thi": "12/2026",
+    "id": "tvu12-speaking-part2-2",
+    "skill": "speaking",
+    "school": "TVU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế TVU 19/12/2026 (Ca 2)",
+    "title": "Part 2 - Situation 2: Choosing the Best Way to Improve English Skills",
+    "content": "Situation: You want to improve your English communication skills before graduating from university. There are three options:\n- Joining an English club (tham gia câu lạc bộ tiếng Anh)\n- Taking an online course (học khóa tiếng Anh trực tuyến)\n- Practicing with a native speaker (luyện tập với người bản xứ)\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I want to improve my English communication skills before graduating from university, and I have to choose the best way among three options: joining an English club, taking an online course, or practicing with a native speaker.",
+      "chosen": {
+        "option": "Joining an English club",
+        "khen1Code": "KHEN-4",
+        "khen1Text": "In the first place, joining an English club is convenient and suitable because it fits comfortably within my student budget and gives me a friendly, active environment to practice speaking face-to-face every week.",
+        "khen2Pillar": "Social",
+        "khen2ARE": {
+          "answer": "Joining an English club is good for both my communication skills and my social network.",
+          "reason": "At the club, I can meet like-minded students who share the same goal, discuss real-life topics together, and build confidence without feeling afraid of making mistakes.",
+          "example": "Last semester, I joined my university's weekend English club, and after three months of group discussions and games, I became much more fluent and made five close friends."
+        },
+        "khen3Code": "KHEN-4",
+        "khen3Text": "Finally, it is an inspiring learning environment where students can practice hands-on speaking skills and feel fully confident when applying for jobs."
+      },
+      "rejected": [
+        {
+          "option": "Practicing with a native speaker",
+          "cheCode": "CHÊ-3",
+          "reason": "Hiring a private native speaker costs too much money for a university student, and it can be hard to find a trustworthy teacher who matches my busy schedule."
+        },
+        {
+          "option": "Taking an online course",
+          "cheCode": "DEFAULT",
+          "reason": "Although an online course is flexible, studying alone in front of a screen easily makes learners lose concentration and get fewer chances for natural face-to-face speaking."
+        }
+      ],
+      "reusedVocab": [
+        "fit comfortably within my budget",
+        "meet like-minded people who have a lot of things in common with me",
+        "face-to-face interaction",
+        "an inspiring learning environment",
+        "feel fully confident when applying for jobs",
+        "lose concentration"
+      ],
+      "extraVocab": [
+        "[+] group discussions",
+        "[+] making mistakes",
+        "[+] private tutor"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "tvu12-speaking-part3-2",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TVU 19/12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Part 3 - Topic 2: Benefits of Owning a Pet",
+    "Nội dung chi tiết": "Topic: Benefits of owning a pet\nSuggestions:\n- Warm companionship\n- Relieving stress\n- Encouraging daily exercise\n- [Your own ideas]\n\nFollow-up questions:\n1. What responsibilities do people have when they decide to own a pet?\n2. Do you think keeping pets is good for young children?\n3. Should apartment buildings allow residents to keep pets?",
+    "Mã trường": "TVU",
+    "Đợt thi": "12/2026",
+    "id": "tvu12-speaking-part3-2",
+    "skill": "speaking",
+    "school": "TVU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế TVU 19/12/2026 (Ca 2)",
+    "title": "Part 3 - Topic 2: Benefits of Owning a Pet",
+    "content": "Topic: Benefits of owning a pet\nSuggestions:\n- Warm companionship\n- Relieving stress\n- Encouraging daily exercise\n- [Your own ideas]\n\nFollow-up questions:\n1. What responsibilities do people have when they decide to own a pet?\n2. Do you think keeping pets is good for young children?\n3. Should apartment buildings allow residents to keep pets?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "health",
+      "coreTopic": "the benefits of owning a pet",
+      "mindmapPoints": [
+        {
+          "cue": "Warm companionship",
+          "wordForm": "Adj+N",
+          "sentence": "Keeping a household pet brings warm companionship every day.",
+          "expand": "because pets greet their owners happily when they come home, helping people who live alone feel less lonely and more loved",
+          "impact": "good for emotional well-being and has a positive effect on happiness"
+        },
+        {
+          "cue": "Relieving stress",
+          "wordForm": "V",
+          "sentence": "Owning a pet helps people relieve stress effectively.",
+          "expand": "For example, playing with a playful dog or petting a quiet cat after a long day at work elevates our mood and helps us forget daily worries",
+          "impact": "beneficial to mental health and helps people recharge their batteries"
+        },
+        {
+          "cue": "Encouraging daily exercise",
+          "wordForm": "V",
+          "sentence": "Taking care of a pet encourages people to do daily exercise.",
+          "expand": "This is because dog owners need to walk their pets in the park every morning or evening, which helps them keep fit and stay healthy",
+          "impact": "positive effects on physical health and active daily routines"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What responsibilities do people have when they decide to own a pet?",
+          "formula": "what",
+          "answer": "There are some important responsibilities, such as feeding pets properly, taking them to the vet for vaccinations, and cleaning up after them in public areas.",
+          "reason": "Pets depend completely on their owners for food, health care, and love, so people should think carefully before adopting one.",
+          "example": "For example, dog owners should always bring small bags when walking their dogs in the park to keep shared spaces clean."
+        },
+        {
+          "q": "Do you think keeping pets is good for young children?",
+          "formula": "do you think",
+          "answer": "Yes, I think keeping a friendly pet is very good for young children.",
+          "reason": "Taking care of an animal teaches children kindness, patience, and responsibility, while also reducing their screen time at home.",
+          "example": "For instance, my little cousin feeds his family's puppy every morning and has become much more caring and responsible."
+        },
+        {
+          "q": "Should apartment buildings allow residents to keep pets?",
+          "formula": "should/how",
+          "answer": "I think apartment buildings can allow small pets as long as both residents and building managers follow clear rules.",
+          "reason": "On a personal level, pet owners should keep their pets quiet, vaccinated, and clean in shared hallways. At the same time, building managers can set fair pet policies so all neighbors feel comfortable.",
+          "example": "For example, requiring owners to use leashes in elevators helps everyone stay on the safe side."
+        }
+      ],
+      "reusedVocab": [
+        "Keeping a household pet brings warm companionship every day provided that owners clean up after their animals in public areas",
+        "can relieve stress",
+        "elevate my mood",
+        "keep fit and stay healthy",
+        "keeping shared spaces clean",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] vaccinations",
+        "[+] adopting a pet",
+        "[+] use leashes"
+      ]
+    }
+  }
+]

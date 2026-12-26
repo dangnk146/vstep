@@ -1,0 +1,628 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "ftu12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Task 1.1: Informal Email Sharing Weekend Trip Plans with a Friend",
+    "Nội dung chi tiết": "You are planning a short weekend trip with some friends and want to share your plan with a close friend and ask for their opinion.\n\nWrite an informal email to your friend in which you:\n- tell them where you plan to go and who will join the trip\n- describe the main activities you want to do during the weekend\n- ask for their opinion and suggestions to make the trip even better.",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-writing-task1-1",
+    "skill": "writing",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 1)",
+    "title": "Task 1.1: Informal Email Sharing Weekend Trip Plans with a Friend",
+    "content": "You are planning a short weekend trip with some friends and want to share your plan with a close friend and ask for their opinion.\n\nWrite an informal email to your friend in which you:\n- tell them where you plan to go and who will join the trip\n- describe the main activities you want to do during the weekend\n- ask for their opinion and suggestions to make the trip even better.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Share Weekend Trip Plan + Describe Activities + Ask for Friend's Opinion",
+      "opening": {
+        "template": "Informal",
+        "fill": "my plans for our upcoming weekend trip and to ask for your ideas"
+      },
+      "body": [
+        {
+          "requirement": "Share destination and companions",
+          "frame": "D. Provide Information",
+          "answer": "I would like to let you know that four of our university friends and I are planning a two-day trip to Ninh Binh this Saturday.",
+          "reason": "It is close to Hanoi, fits comfortably within our budget, and offers fresh air and picturesque mountains away from the noisy city.",
+          "example": "We plan to stay at a cozy local homestay near the rice fields so everyone can chat comfortably."
+        },
+        {
+          "requirement": "Describe main weekend activities",
+          "frame": "D. Provide Information",
+          "answer": "During the weekend, we plan to take a peaceful boat ride, cycle through small villages, and enjoy local dishes together.",
+          "reason": "These simple activities help us relieve stress, recharge our batteries, and take meaningful photos together after a busy month.",
+          "example": "On Saturday evening, we want to have a small BBQ dinner at the homestay."
+        },
+        {
+          "requirement": "Ask for friend's opinion and suggestions",
+          "frame": "C. Question + B. Request",
+          "answer": "I have a few questions about our plan: what do you think of this destination, and do you want to join us?",
+          "reason": "You have travelled to Ninh Binh before, so your practical tips will help us stay on the safe side and enjoy the best spots.",
+          "example": "If you don't mind, could you suggest any must-try local food or quiet places we should visit?"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "our weekend trip"
+      },
+      "reusedVocab": [
+        "I would like to let you know that",
+        "fit comfortably within my budget",
+        "relieve stress and reduce fatigue",
+        "recharge my batteries",
+        "take meaningful photos together",
+        "stay on the safe side",
+        "if you don't mind, could you tell me"
+      ],
+      "extraVocab": [
+        "[+] cozy local homestay",
+        "[+] boat ride",
+        "[+] must-try local food"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "ftu12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Task 2.1: Advantages and Disadvantages of Working from Home",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"In recent years, working from home has become increasingly popular thanks to modern technology and flexible company policies.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of working from home. Support your arguments with specific reasons and examples.",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-writing-task2-1",
+    "skill": "writing",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 1)",
+    "title": "Task 2.1: Advantages and Disadvantages of Working from Home",
+    "content": "Read the following statement:\n\n\"In recent years, working from home has become increasingly popular thanks to modern technology and flexible company policies.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of working from home. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Chunks Part 3 (#10, #11, #12) + Cụm đa năng (#8, #10, #23) + Khung A Balance",
+      "intro": {
+        "debai": "working from home",
+        "ld1": "save commuting time and reach a better balance between work and family",
+        "ld2": "reduce face-to-face teamwork and blur personal boundaries"
+      },
+      "body1": {
+        "focus": "Advantages: Tiết kiệm thời gian/chi phí đi lại, giảm áp lực kẹt xe + linh hoạt lịch trình chăm sóc gia đình",
+        "frame": "Mở: On the one hand, working from home brings a lot of advantages in several ways | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make working from home appealing to many people.",
+        "point": "A very important point to consider is that remote work offers flexibility and reduces daily commuting stress. This means that employees do not have to waste hours in heavy traffic jams or spend extra money on fuel and eating out. Another point I would like to make is that working at home helps people reach a healthy balance between work and family time. This is because of the fact that workers can manage their own schedule, cook healthy meals, and take care of their children more easily.",
+        "example": "For instance, my brother used to spend two hours a day riding to his office in Hanoi. Therefore, he decided to switch to a remote IT job. As a result, he finally had time to exercise every morning and have dinner with our parents. If he had not worked from home, he would not have felt so energetic and relaxed."
+      },
+      "body2": {
+        "focus": "Disadvantages: Dễ cô lập, thiếu tương tác trực tiếp + khó tách biệt công việc và nghỉ ngơi (mất tập trung)",
+        "frame": "Mở: On the other hand, the disadvantages of working from home are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that poor boundaries and isolation can create serious drawbacks if ignored.",
+        "point": "In fact, working remotely can reduce face-to-face interaction and create challenges in team collaboration and communication. This happens because when colleagues only send text messages instead of talking in person, misunderstandings happen easily and workers feel lonely. In addition, staying at home all day can blur work-life balance and make it hard to stay focused without a quiet workspace.",
+        "example": "For example, I was working on a group project from my bedroom last semester and kept checking messages late at night. For this reason, I got to feel exhausted and less productive. If I had not set clear working hours, I would not have been able to finish my tasks calmly."
+      },
+      "conclusion": "In conclusion, working from home brings both pros and cons. While it saves commuting time and increases flexibility, it can also cause isolation and blur work-life boundaries. Therefore, both employees and companies should set clear schedules and combine remote work with regular office meetings.",
+      "reusedVocab": [
+        "offers flexibility and reduces commuting stress",
+        "reach a healthy balance between work and family time",
+        "create challenges in collaboration and communication",
+        "can blur work-life balance and lead to isolation",
+        "face-to-face interaction",
+        "make the most of new technology to improve productivity"
+      ],
+      "extraVocab": [
+        "[+] heavy traffic jams",
+        "[+] quiet workspace",
+        "[+] regular office meetings"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "ftu12-writing-task1-2",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Task 1.2: Informal Email Advising a Friend Visiting Hanoi on Transport",
+    "Nội dung chi tiết": "You have received an email from your foreign friend who is coming to Vietnam for a 2-month course in Hanoi. Read part of the email:\n\n\"I am so excited to visit Hanoi next month for my 2-month course! Could you tell me what the most common types of public transport in Hanoi are? Also, when I arrive at Noi Bai Airport, should I take a taxi or a public bus to get to your house?\"\n\nWrite an informal email replying to your friend.",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-writing-task1-2",
+    "skill": "writing",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 2)",
+    "title": "Task 1.2: Informal Email Advising a Friend Visiting Hanoi on Transport",
+    "content": "You have received an email from your foreign friend who is coming to Vietnam for a 2-month course in Hanoi. Read part of the email:\n\n\"I am so excited to visit Hanoi next month for my 2-month course! Could you tell me what the most common types of public transport in Hanoi are? Also, when I arrive at Noi Bai Airport, should I take a taxi or a public bus to get to your house?\"\n\nWrite an informal email replying to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Welcome Friend + Explain Hanoi Public Transport + Advise Taxi vs Bus from Noi Bai Airport",
+      "opening": {
+        "template": "Informal",
+        "fill": "public transport in Hanoi and the best way to travel from Noi Bai Airport to my house"
+      },
+      "body": [
+        {
+          "requirement": "Express excitement about the 2-month course",
+          "frame": "K. Informal Chunks (Bạn ghé thăm + Chúc mừng)",
+          "answer": "I am genuinely thrilled to hear that you are coming to Hanoi for a two-month course! It sounds like a fantastic opportunity that will bring you a lot of valuable experience.",
+          "reason": "We will finally have time to meet face to face, explore the city, and try delicious local food like Pho.",
+          "example": "Don't forget to pack comfortable shoes because we will do a lot of walking around the Old Quarter."
+        },
+        {
+          "requirement": "Explain the most common public transport in Hanoi",
+          "frame": "D. Provide Information",
+          "answer": "I would like to give you information on public transport in Hanoi. The most common option is the public bus network, along with new elevated metro lines and ride-hailing motorbike apps.",
+          "reason": "Public buses are very cheap, air-conditioned, and cover almost every street in the city, which fits comfortably within a student's budget.",
+          "example": "You can buy a cheap monthly bus pass and use a phone app to check bus routes easily."
+        },
+        {
+          "requirement": "Advise whether to take a taxi or a bus from Noi Bai Airport to your house",
+          "frame": "G. Provide Instruction / Suggestion + H. Provide Opinion",
+          "answer": "From my point of view, I believe you should take a taxi from Noi Bai Airport to my house rather than a bus.",
+          "reason": "Although the airport bus is cheaper, you will feel tired after a long flight and carry heavy suitcases, so a taxi is much faster, safer, and drops you right at my front gate.",
+          "example": "Just book a metered taxi or use the Grab app at the arrival gate so you know the exact price beforehand and stay on the safe side."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your trip to Hanoi"
+      },
+      "reusedVocab": [
+        "I am genuinely thrilled to hear that you are planning to visit my hometown",
+        "It sounds like a fantastic opportunity that will bring you a lot of valuable experience",
+        "I would like to give you information on",
+        "fit comfortably within my budget",
+        "From my point of view, I think that",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] elevated metro lines",
+        "[+] heavy suitcases",
+        "[+] metered taxi"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "ftu12-writing-task2-2",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Task 2.2: Benefits of Using More Than One Set of Textbooks in Education",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Using more than one set of textbooks in schools allows teachers to design creative lessons and helps meet the unique learning needs of different students.\"\n\nWrite an essay to an educated reader discussing the benefits of using multiple sets of textbooks and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-writing-task2-2",
+    "skill": "writing",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 2)",
+    "title": "Task 2.2: Benefits of Using More Than One Set of Textbooks in Education",
+    "content": "Read the following statement:\n\n\"Using more than one set of textbooks in schools allows teachers to design creative lessons and helps meet the unique learning needs of different students.\"\n\nWrite an essay to an educated reader discussing the benefits of using multiple sets of textbooks and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Agree or Disagree",
+      "reusedSource": "Dạng 2 (Agree/Disagree + Benefits) + Ruột ĐOẠN 1 & ĐOẠN 2 + Cụm đa năng (#14, #15, #20)",
+      "intro": {
+        "debai": "using more than one set of textbooks in education",
+        "ld1": "encourage creative teaching methods",
+        "ld2": "meet the diverse learning needs of students"
+      },
+      "body1": {
+        "focus": "Lợi ích 1: Khuyến khích giáo viên thiết kế bài giảng sáng tạo + cạnh tranh nâng cao chất lượng sách",
+        "frame": "Mở: First and foremost, people should recognize that using multiple sets of textbooks encourages creative teaching and improves educational quality | Ruột ĐOẠN 1 | Chốt: Clearly, having several textbook choices brings undeniable value in modern schools.",
+        "point": "A very important point to consider is that teachers are no longer forced to follow one rigid book, so they can select the clearest explanations and most engaging activities for their classes. This means that lessons become livelier and keep students interested in learning. Another point I would like to make is that competition among different publishers motivates authors to update knowledge and design better illustrations. This is because of the fact that schools will naturally choose books that provide accurate, practical knowledge and modern teaching tools.",
+        "example": "For instance, my brother used to find history boring when his school only used one old textbook. Therefore, his teacher decided to combine stories and maps from two new textbook sets. As a result, he finally understood historical events easily and scored much higher. If his school had not used varied textbooks, he would not have enjoyed the subject."
+      },
+      "body2": {
+        "focus": "Lợi ích 2: Đáp ứng trình độ và nhu cầu vùng miền khác nhau + nêu quan điểm ủng hộ (cần kiểm định chất lượng)",
+        "frame": "Mở: Secondly, there are further arguments in support of the idea that diverse textbooks better meet students' unique needs | Ruột ĐOẠN 2 | Chốt: It is clear that flexible textbook choices play an important role, provided that schools keep costs affordable.",
+        "point": "In fact, students in big cities and rural areas often have different backgrounds, interests, and learning speeds. This happens because when schools can pick a textbook set suited to their students' level, weaker learners do not feel overwhelmed while faster learners can broaden their minds with extra exercises. In addition, I strongly support this policy as long as the Ministry of Education sets clear quality standards and keeps book prices reasonable for families.",
+        "example": "For example, I was studying English in a class with mixed levels, and our teacher picked a textbook with clear visual dialogues and practical topics. For this reason, I got to practice speaking more confidently every day. If I had not studied with a suitable book, I would not have been able to improve so fast."
+      },
+      "conclusion": "In conclusion, I strongly agree that using more than one set of textbooks brings clear benefits, mainly because it supports creative teaching and fits diverse student needs. Therefore, schools and education authorities should work together to select high-quality, affordable books for every classroom.",
+      "reusedVocab": [
+        "broaden their mind",
+        "provide knowledge and experience in",
+        "modern teaching tools",
+        "fit comfortably within my budget",
+        "offering clear guidance and useful support"
+      ],
+      "extraVocab": [
+        "[+] rigid book",
+        "[+] diverse learning needs",
+        "[+] quality standards"
+      ]
+    }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "ftu12-writing-task1-3",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 3)",
+    "Tiêu đề đề bài": "Task 1.3: Informal Email Replying to a Foreign Friend About Travelling to Scotland",
+    "Nội dung chi tiết": "You have received an email from your foreign friend inviting you to travel to Scotland together during the upcoming holiday. Read part of the email:\n\n\"I am planning a one-week trip to Scotland next month and would love for you to come along! Are you free to join me? What places or activities in Scotland are you most excited about? Also, what kind of accommodation and budget should we plan for?\"\n\nWrite an informal email replying to your friend.",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-writing-task1-3",
+    "skill": "writing",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 3)",
+    "title": "Task 1.3: Informal Email Replying to a Foreign Friend About Travelling to Scotland",
+    "content": "You have received an email from your foreign friend inviting you to travel to Scotland together during the upcoming holiday. Read part of the email:\n\n\"I am planning a one-week trip to Scotland next month and would love for you to come along! Are you free to join me? What places or activities in Scotland are you most excited about? Also, what kind of accommodation and budget should we plan for?\"\n\nWrite an informal email replying to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Accept Travel Invitation + Share Desired Places/Activities + Suggest Accommodation & Budget",
+      "opening": {
+        "template": "Informal",
+        "fill": "travelling to Scotland together next month"
+      },
+      "body": [
+        {
+          "requirement": "Confirm whether you are free to join",
+          "frame": "A. Câu dẫn cảm xúc + D. Provide Information",
+          "answer": "I'm so happy to hear about your trip to Scotland! Yes, I am completely free after my final exams next month, so I would love to join you.",
+          "reason": "Travelling with a close friend is a great way to recharge my batteries, relieve stress, and broaden my horizons about a new country.",
+          "example": "It sounds like a fantastic opportunity for us to spend quality time together."
+        },
+        {
+          "requirement": "Share places and activities you are excited about",
+          "frame": "D. Provide Information + H. Provide Opinion",
+          "answer": "When it comes to sightseeing, I am really excited to visit Edinburgh Castle, walk through the old streets, and see the picturesque Scottish Highlands.",
+          "reason": "Exploring historic landmarks and local culture gives us a deeper understanding of Scottish history and tradition.",
+          "example": "I also want to try traditional local dishes and take meaningful photos together by the lakes."
+        },
+        {
+          "requirement": "Suggest accommodation and budget",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "Why don't we stay in a clean, cozy hostel or guesthouse near the city center instead of an expensive hotel?",
+          "reason": "Sharing a modest guesthouse fits comfortably within a student's budget and leaves more money for train tickets and sightseeing.",
+          "example": "We should book our rooms and train passes early online so we can get good discounts and stay on the safe side."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "our trip to Scotland"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "recharge my batteries",
+        "broaden my horizons",
+        "It sounds like a fantastic opportunity",
+        "deeper understanding of people, culture, and tradition",
+        "fit comfortably within my budget",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] historic landmarks",
+        "[+] cozy hostel",
+        "[+] train passes"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "ftu12-writing-task2-3",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 3)",
+    "Tiêu đề đề bài": "Task 2.3: Impacts of Tourism Development in Tourist Cities",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Tourism development has transformed many cities into popular travel destinations, bringing significant changes to local economies, culture, and the environment.\"\n\nWrite an essay to an educated reader discussing the positive and negative impacts of tourism development in tourist cities. Support your arguments with specific reasons and examples.",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-writing-task2-3",
+    "skill": "writing",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 3)",
+    "title": "Task 2.3: Impacts of Tourism Development in Tourist Cities",
+    "content": "Read the following statement:\n\n\"Tourism development has transformed many cities into popular travel destinations, bringing significant changes to local economies, culture, and the environment.\"\n\nWrite an essay to an educated reader discussing the positive and negative impacts of tourism development in tourist cities. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Chunks Part 3 (#13, #14) + Cụm đa năng (#4, #5) + Khung A/B Đô thị & Du lịch",
+      "intro": {
+        "debai": "tourism development in tourist cities",
+        "ld1": "boost local economic development and improve living standards",
+        "ld2": "cause environmental pollution, overcrowding, and higher living costs"
+      },
+      "body1": {
+        "focus": "Positive impacts: Tạo việc làm, tăng thu nhập, cải thiện hạ tầng + giao lưu văn hóa",
+        "frame": "Mở: On the one hand, tourism development brings a lot of advantages to tourist cities | Ruột ĐOẠN 1 (đô thị) | Chốt: Clearly, these economic and cultural benefits make tourism vital for many cities.",
+        "point": "A very important point to consider is that tourism boosts economic development and creates thousands of jobs in hotels, restaurants, and local transport. This means that residents can earn higher incomes and improve their living standard, while local authorities have more funds to upgrade roads and parks. Another point I would like to make is that tourism encourages cultural exchanges and helps preserve local traditions. This is because of the fact that visitors love buying local handicrafts and learning about historical landmarks.",
+        "example": "For instance, in popular Vietnamese coastal cities like Da Nang and Hoi An, growing tourism has turned quiet towns into clean, modern cities with better public services. As a result, many local families now run successful homestays and cafés."
+      },
+      "body2": {
+        "focus": "Negative impacts: Ô nhiễm rác thải, kẹt xe quá tải + giá cả leo thang ảnh hưởng người dân địa phương",
+        "frame": "Mở: On the other hand, the negative impacts of rapid tourism growth are undeniable | Ruột ĐOẠN 2 (vĩ mô) | Chốt: It is clear that uncontrolled tourism can harm both nature and local daily life.",
+        "point": "In fact, too many tourists at the same time cause heavy traffic congestion, noise, and environmental damage. This happens because when crowds leave plastic waste on beaches and tourist buses release exhaust fumes, natural habitats are quickly polluted. In addition, rapid tourism pushes up the prices of food, land, and housing, making daily life harder for ordinary local residents.",
+        "example": "For example, many residents in crowded tourist cities complain about noisy streets, dirty beaches, and rising rent during peak holiday seasons. If this issue is ignored, it will destroy the very beauty that attracts visitors."
+      },
+      "conclusion": "In conclusion, tourism development brings both pros and cons. While it boosts the economy and cultural exchange, it can also damage the environment and raise living costs. Therefore, local authorities and tourists must work together to control crowds, keep shared spaces clean, and develop sustainable tourism.",
+      "reusedVocab": [
+        "Tourism brings economic benefits and cultural exchanges",
+        "boost economic development",
+        "improve people's living standard",
+        "cause environmental damage; increased tourist activities may damage natural habitats",
+        "respecting public rules and keeping shared spaces clean",
+        "upgrading public facilities and controlling crowds"
+      ],
+      "extraVocab": [
+        "[+] local handicrafts",
+        "[+] peak holiday seasons",
+        "[+] sustainable tourism"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "ftu12-writing-task1-4",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 4)",
+    "Tiêu đề đề bài": "Task 1.4: Informal Email Inviting a Guest Speaker to Your Event",
+    "Nội dung chi tiết": "You are organizing a youth seminar or club event and want to invite a friend who is experienced in the field to be a guest speaker.\n\nWrite an informal email to your friend in which you:\n- introduce the event, its date, time, and location\n- explain what topic you would like them to share and why they are the ideal speaker\n- ask them to confirm their availability and let you know if they need any support.",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-writing-task1-4",
+    "skill": "writing",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 4)",
+    "title": "Task 1.4: Informal Email Inviting a Guest Speaker to Your Event",
+    "content": "You are organizing a youth seminar or club event and want to invite a friend who is experienced in the field to be a guest speaker.\n\nWrite an informal email to your friend in which you:\n- introduce the event, its date, time, and location\n- explain what topic you would like them to share and why they are the ideal speaker\n- ask them to confirm their availability and let you know if they need any support.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Invite Friend as Guest Speaker + Share Event Details & Topic + Confirm Availability",
+      "opening": {
+        "template": "Informal",
+        "fill": "an exciting student event my club is organizing and to invite you as our guest speaker"
+      },
+      "body": [
+        {
+          "requirement": "Introduce the event, date, time, and location",
+          "frame": "D. Provide Information",
+          "answer": "I would like to let you know that our university English club is hosting a workshop called 'Career Skills for Fresh Graduates' next Saturday from 9:00 a.m. to 11:30 a.m. in Hall B2.",
+          "reason": "Around eighty students will join to learn practical skills and prepare for their future jobs.",
+          "example": "The hall is equipped with a projector, microphones, and air conditioning so everyone will feel comfortable."
+        },
+        {
+          "requirement": "Explain the speaking topic and why they are ideal",
+          "frame": "B. Request + H. Provide Opinion",
+          "answer": "Firstly, I would appreciate it if you could give a 20-minute talk about job interviews and time management at work.",
+          "reason": "You have rich practical experience and great communication skills, so your real stories will inspire students and broaden their minds.",
+          "example": "Many fresh graduates struggle because university focuses too much on theory, so your honest advice will be super valuable."
+        },
+        {
+          "requirement": "Ask for confirmation and check needed support",
+          "frame": "C. Question + B. Request",
+          "answer": "Could you let me know by Wednesday if you are free to join us?",
+          "reason": "We want to prepare the event schedule and send you the exact agenda in advance.",
+          "example": "Also, please tell me if you need a laptop, slides setup, or a ride to our campus—we are happy to arrange everything."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "our club workshop"
+      },
+      "reusedVocab": [
+        "I would like to let you know that",
+        "Firstly, I would appreciate it if you could",
+        "broaden their mind",
+        "provide knowledge and experience in",
+        "Many fresh graduates struggle to find jobs because university lessons focus too much on theory",
+        "Could you tell me if"
+      ],
+      "extraVocab": [
+        "[+] guest speaker",
+        "[+] career skills",
+        "[+] event schedule"
+      ]
+    }
+  },
+  {
+    "STT": "8",
+    "Mã câu hỏi": "ftu12-writing-task2-4",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 4)",
+    "Tiêu đề đề bài": "Task 2.4: Advantages and Disadvantages of Young Children Learning a Musical Instrument",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Nowadays, many parents encourage their young children to learn to play a musical instrument such as the piano, guitar, or violin.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of learning to play a musical instrument for young children. Support your arguments with specific reasons and examples.",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-writing-task2-4",
+    "skill": "writing",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 4)",
+    "title": "Task 2.4: Advantages and Disadvantages of Young Children Learning a Musical Instrument",
+    "content": "Read the following statement:\n\n\"Nowadays, many parents encourage their young children to learn to play a musical instrument such as the piano, guitar, or violin.\"\n\nWrite an essay to an educated reader discussing the advantages and disadvantages of learning to play a musical instrument for young children. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Positive or Negative",
+      "reusedSource": "Dạng 3 (Adv–Disadv) + Mẫu A-R-E #17 (Học nhạc cụ) + Bộ đề 3 (Music) + Khung A Balance",
+      "intro": {
+        "debai": "young children learning to play a musical instrument",
+        "ld1": "exercise their brains, build patience, and relieve stress",
+        "ld2": "cost families a lot of money and create extra study pressure"
+      },
+      "body1": {
+        "focus": "Advantages: Rèn trí não, sự tập trung, kiên nhẫn + giải tỏa căng thẳng, tránh dán mắt vào điện thoại",
+        "frame": "Mở: On the one hand, learning a musical instrument brings a lot of advantages for young children | Ruột ĐOẠN 1 | Chốt: Clearly, these benefits make music lessons appealing to many parents.",
+        "point": "A very important point to consider is that playing an instrument allows children's brains to exercise creatively and improves their memory and focus. This means that kids learn to be patient through daily practice, which also boosts their school performance. Another point I would like to make is that music is advantageous to children's mental health and keeps them away from smartphone screens. This is because of the fact that playing melodies helps kids relax, express emotions, and build confidence when performing in front of others.",
+        "example": "For instance, my younger brother used to spend hours watching random videos on his tablet. Therefore, my parents decided to let him learn the guitar for 30 minutes a day. As a result, he finally became calmer, more focused, and happier. If he had not learned guitar, he would not have developed such good discipline."
+      },
+      "body2": {
+        "focus": "Disadvantages: Chi phí mua nhạc cụ & học phí cao + áp lực lịch học dày đặc nếu bị cha mẹ ép buộc",
+        "frame": "Mở: On the other hand, the disadvantages of music lessons for young kids are undeniable | Ruột ĐOẠN 2 | Chốt: It is clear that high costs and parental pressure can create serious drawbacks if ignored.",
+        "point": "In fact, buying a good piano or violin and paying for private tutors costs a great deal of money and time. This happens because not every family can afford extra classes, creating financial worry for parents. In addition, if parents force children to practice for hours every day, kids may feel exhausted, lose free playtime, and end up hating music.",
+        "example": "For example, I was forced to attend extra weekend classes when I was young and had almost no time to play outside with friends. For this reason, I got to feel stressed and tired. If parents do not respect their child's real interest, music lessons can become a heavy burden."
+      },
+      "conclusion": "In conclusion, learning a musical instrument brings both pros and cons for young children. While it boosts brain development and confidence, it can also be costly and stressful if forced. Therefore, parents should choose affordable instruments and let children learn at a fun, balanced pace.",
+      "reusedVocab": [
+        "allow their brain to exercise",
+        "Learning guitar allows your brain to exercise creatively",
+        "advantageous to my mental health",
+        "costs a great deal of money, time, and effort",
+        "creating constant financial worry for the whole family",
+        "balancing study, work, and personal time"
+      ],
+      "extraVocab": [
+        "[+] private tutors",
+        "[+] daily practice",
+        "[+] balanced pace"
+      ]
+    }
+  },
+  {
+    "STT": "9",
+    "Mã câu hỏi": "ftu12-writing-task1-5",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 5)",
+    "Tiêu đề đề bài": "Task 1.5: Informal Email Advising an English Friend on a Poster Presentation",
+    "Nội dung chi tiết": "You have received an email from your English friend who is preparing a poster presentation for a class assignment. Read part of the email:\n\n\"I have to make a poster presentation next week, and I'm still not sure how to start! What interesting topic do you think I should choose? Also, where should I look for reliable information and images for my poster?\"\n\nWrite an informal email giving advice to your friend.",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-writing-task1-5",
+    "skill": "writing",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 5)",
+    "title": "Task 1.5: Informal Email Advising an English Friend on a Poster Presentation",
+    "content": "You have received an email from your English friend who is preparing a poster presentation for a class assignment. Read part of the email:\n\n\"I have to make a poster presentation next week, and I'm still not sure how to start! What interesting topic do you think I should choose? Also, where should I look for reliable information and images for my poster?\"\n\nWrite an informal email giving advice to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Suggest Poster Topic + Recommend Reliable Information Sources + Give Quick Design Tips",
+      "opening": {
+        "template": "Informal",
+        "fill": "some ideas for your upcoming poster presentation and where to find good information"
+      },
+      "body": [
+        {
+          "requirement": "Suggest an interesting topic to choose",
+          "frame": "G. Provide Instruction / Suggestion",
+          "answer": "There are two suggestions that I would like to make for your topic. Why don't you choose either 'Simple Ways Students Can Reduce Plastic Waste' or 'Traditional Vietnamese Street Food'?",
+          "reason": "Both topics are easy to understand, visually colorful, and directly connected to everyday life, so your classmates will stay interested.",
+          "example": "You can organize the poster into three short sections with clear bullet points instead of long paragraphs."
+        },
+        {
+          "requirement": "Recommend where to look for reliable information",
+          "frame": "G. Provide Instruction / Suggestion + H. Provide Opinion",
+          "answer": "When it comes to looking for information, I believe you should check your school library books, trusted news websites like BBC or National Geographic, and educational YouTube channels.",
+          "reason": "Checking trusted sources ensures your facts are accurate and helps you avoid wrong details from random social media posts.",
+          "example": "For clean, free photos and icons, websites like Unsplash or Canva templates are fast and convenient for busy students."
+        },
+        {
+          "requirement": "Give a brief encouraging tip for presenting",
+          "frame": "K. Informal Chunks + A-R-E #3",
+          "answer": "Don't worry too much—just create a simple daily timetable to finish the design two days early and practice speaking for five minutes.",
+          "reason": "Preparing calmly in small steps reduces mental pressure and helps you present with full confidence.",
+          "example": "If you want, send me a photo of your draft poster and I will happily give you feedback!"
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "your poster presentation"
+      },
+      "reusedVocab": [
+        "There are two suggestions that I would like to make",
+        "Why don't you",
+        "I believe you should",
+        "checking trusted sources",
+        "fast, convenient for busy people",
+        "Creating a daily study timetable"
+      ],
+      "extraVocab": [
+        "[+] poster presentation",
+        "[+] bullet points",
+        "[+] draft poster"
+      ]
+    }
+  },
+  {
+    "STT": "10",
+    "Mã câu hỏi": "ftu12-writing-task2-5",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 5)",
+    "Tiêu đề đề bài": "Task 2.5: Are Textbooks the Most Important Tool in the Language Classroom?",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Some people believe that textbooks are the most important tool in the language classroom, while others think that teachers should rely more on real-life materials and interactive activities.\"\n\nWrite an essay to an educated reader discussing this statement and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-writing-task2-5",
+    "skill": "writing",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 5)",
+    "title": "Task 2.5: Are Textbooks the Most Important Tool in the Language Classroom?",
+    "content": "Read the following statement:\n\n\"Some people believe that textbooks are the most important tool in the language classroom, while others think that teachers should rely more on real-life materials and interactive activities.\"\n\nWrite an essay to an educated reader discussing this statement and giving your own opinion. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Discuss both views",
+      "reusedSource": "Dạng 1 (Discuss both views) + Mini-essay #5 (AI & Language) + Cụm đa năng (#8, #20) + Khung A Balance",
+      "intro": {
+        "debai": "whether textbooks are the most important tool in the language classroom",
+        "ld1": "give learners a clear step-by-step foundation",
+        "ld2": "combine textbooks with real-life speaking activities and modern technology"
+      },
+      "body1": {
+        "focus": "Quan điểm 1 (Ủng hộ SGK): Lộ trình ngữ pháp/từ vựng bài bản, tiết kiệm thời gian và dễ ôn thi",
+        "frame": "Mở: First and foremost, people should recognize why some support textbooks as the main tool in language classes | Ruột ĐOẠN 1 | Chốt: Clearly, this perspective has reasonable points.",
+        "point": "A very important point to consider is that textbooks organize grammar, vocabulary, reading, and listening in a clear order from easy to difficult. This means that beginners do not feel lost and can build their skills step by step. Another point I would like to make is that standard textbooks save teachers' preparation time and allow students to review lessons easily at home. This is because of the fact that every student has the same exercises and reliable explanations.",
+        "example": "For instance, my brother struggled to learn English from random online clips. Therefore, he decided to follow a structured B1–B2 textbook in class. As a result, he finally fixed his basic grammar mistakes and passed his university exam. If he had not used a clear textbook, he would not have built such a solid base."
+      },
+      "body2": {
+        "focus": "Quan điểm 2 (Cần hoạt động thực tế & công nghệ — quan điểm cá nhân cân bằng): SGK không đủ để giao tiếp tự nhiên",
+        "frame": "Mở: On the other hand, there are stronger arguments in support of combining textbooks with interactive activities and real-life materials | Ruột ĐOẠN 2 | Chốt: It is clear that using diverse tools alongside a textbook is a more practical choice.",
+        "point": "In fact, a language is meant for real communication, yet printed textbooks often contain stiff dialogues and cannot give instant speaking feedback. This happens because when students only fill in textbook blanks without talking face to face or listening to real podcasts, they feel shy when meeting foreigners. In addition, modern teaching tools like videos, role-play games, and AI speaking apps help students practice naturally and keep pace with everyday expressions.",
+        "example": "For example, I was able to read textbook grammar well, but I froze whenever I had to speak English. For this reason, I got to join an English speaking club and watch short daily news videos. If I had only relied on my textbook, I would not have been able to speak fluently."
+      },
+      "conclusion": "In conclusion, although textbooks provide an essential foundation, I believe they are not the only or most important tool in a language classroom. Combining a good textbook with real-life communication and modern technology is the most effective way for students to master a language.",
+      "reusedVocab": [
+        "modern teaching tools",
+        "practice English speaking daily",
+        "receive instant feedback",
+        "face-to-face interaction",
+        "keep pace with",
+        "make the most of new technology to improve productivity"
+      ],
+      "extraVocab": [
+        "[+] stiff dialogues",
+        "[+] role-play games",
+        "[+] solid base"
+      ]
+    }
+  }
+]

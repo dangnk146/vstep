@@ -1,0 +1,129 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "tmu12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TMU 12/2026",
+    "Tiêu đề đề bài": "Task 1.1: Formal Email Explaining Your Background and Reasons for Coming to Work Abroad",
+    "Nội dung chi tiết": "You are planning to move abroad to work for an international company. You have received an email from the company's Human Resources Manager asking for more details before finalizing your work arrangement. Read part of the email below:\n\n\"We are pleased to welcome you to our team next month. Before we complete your paperwork, could you please tell us a little more about your educational and working background? Also, why did you decide to come and work in our country? Finally, please let us know if you need any support with accommodation or local information upon arrival.\"\n\nWrite an email responding to the HR Manager.",
+    "Mã trường": "TMU",
+    "Đợt thi": "12/2026",
+    "id": "tmu12-writing-task1-1",
+    "skill": "writing",
+    "school": "TMU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế TMU 12/2026",
+    "title": "Task 1.1: Formal Email Explaining Your Background and Reasons for Coming to Work Abroad",
+    "content": "You are planning to move abroad to work for an international company. You have received an email from the company's Human Resources Manager asking for more details before finalizing your work arrangement. Read part of the email below:\n\n\"We are pleased to welcome you to our team next month. Before we complete your paperwork, could you please tell us a little more about your educational and working background? Also, why did you decide to come and work in our country? Finally, please let us know if you need any support with accommodation or local information upon arrival.\"\n\nWrite an email responding to the HR Manager.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Formal",
+      "purpose": "Reply to Inquiry + Provide Background, Work Motivation & Request Arrival Support",
+      "opening": {
+        "template": "Formal",
+        "fill": "provide details about my background and my reasons for coming to work in your country"
+      },
+      "body": [
+        {
+          "requirement": "Provide information about your educational and working background",
+          "frame": "I. [Formal] Thư Trả lời Thông tin (First of all, I would like to inform you that...)",
+          "answer": "First of all, I would like to inform you that I graduated in Computer Science from the University of Information Technology and have two years of experience working as a junior software developer.",
+          "reason": "My previous role provided me with practical knowledge and experience in teamwork, project management, and making the most of new technology to improve productivity.",
+          "example": "Last year, I helped my team build a customer management website that reduced daily processing time for our company."
+        },
+        {
+          "requirement": "Explain why you decided to come and work in their country",
+          "frame": "I. [Formal] Thư Trả lời Thông tin (Regarding...)",
+          "answer": "Regarding my decision to work in your country, I see it as a valuable opportunity to broaden my horizons, learn from international experts, and improve my living standard.",
+          "reason": "Living and working in a new environment will also help me adjust and adapt to a professional global workplace and keep pace with modern technology.",
+          "example": "I have long admired your country's friendly work culture and strong innovation in the tech industry."
+        },
+        {
+          "requirement": "State whether you need support with accommodation or local information",
+          "frame": "I. (As to your next concern...) + B. Request (I would appreciate it if you could...)",
+          "answer": "As to your next concern, I would appreciate it if you could recommend a safe, affordable apartment near the office.",
+          "reason": "Staying close to work will save daily travel time and help me settle in smoothly during my first month.",
+          "example": "Any advice on opening a local bank account or buying a public transport card would also be very helpful."
+        }
+      ],
+      "closing": {
+        "template": "Formal",
+        "topic": "my background and arrival arrangements"
+      },
+      "reusedVocab": [
+        "First of all, I would like to inform you that",
+        "Regarding",
+        "As to your next concern",
+        "I would appreciate it if you could",
+        "provide knowledge and experience in",
+        "make the most of new technology to improve productivity",
+        "adjust and adapt to the social environment",
+        "improve people's living standard"
+      ],
+      "extraVocab": [
+        "[+] junior software developer",
+        "[+] settle in smoothly",
+        "[+] public transport card"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "tmu12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế TMU 12/2026",
+    "Tiêu đề đề bài": "Task 2.1: Reasons and Practical Measures to Improve Memory",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Recent studies show that mental exercise, physical exercise, and a healthy lifestyle all play an important role in improving human memory. However, many people today complain that they forget things more easily than before.\"\n\nWrite an essay to an educated reader discussing the reasons why people's memory is declining and suggesting practical measures to improve memory. Support your arguments with specific reasons and examples.",
+    "Mã trường": "TMU",
+    "Đợt thi": "12/2026",
+    "id": "tmu12-writing-task2-1",
+    "skill": "writing",
+    "school": "TMU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế TMU 12/2026",
+    "title": "Task 2.1: Reasons and Practical Measures to Improve Memory",
+    "content": "Read the following statement:\n\n\"Recent studies show that mental exercise, physical exercise, and a healthy lifestyle all play an important role in improving human memory. However, many people today complain that they forget things more easily than before.\"\n\nWrite an essay to an educated reader discussing the reasons why people's memory is declining and suggesting practical measures to improve memory. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Causes-Solutions",
+      "reusedSource": "Dạng 4 (Causes–Solutions) + Trục Physical health & Mental health + Cụm đa năng (#17, #19) + Khung B",
+      "intro": {
+        "debai": "poor memory and forgetfulness in modern life",
+        "ld1": "stressful lifestyles, lack of sleep, and over-reliance on smartphones",
+        "ld2": "combining mental exercise, regular physical activity, and healthy daily habits"
+      },
+      "body1": {
+        "focus": "Causes: Áp lực công việc/thiếu ngủ làm não mệt mỏi + phụ thuộc quá mức vào điện thoại nên não ít được rèn luyện",
+        "frame": "Mở: First and foremost, there are several major causes leading to poor memory in modern life | Ruột ĐOẠN 1 | Chốt: Clearly, these are the key causes of declining memory today.",
+        "point": "A very important point to consider is that modern lifestyles are stressful and many people lack healthy sleeping and eating habits. This means that staying up late, skipping meals, and worrying about tight deadlines make the brain exhausted and unable to store information well. Another point I would like to make is that people depend too much on smartphones and search engines for every small detail. This is because of the fact that when we never try to remember phone numbers, dates, or reading notes, we stop allowing our brain to exercise.",
+        "example": "For instance, my brother was staying up until 2 AM every night scrolling on his phone and eating fast food during exam season. Therefore, he decided to rely only on last-minute notes. As a result, he finally forgot key formulas during his test and felt very disappointed. If he had not neglected his sleep and mental focus, he would not have struggled so much to remember his lessons."
+      },
+      "body2": {
+        "focus": "Solutions: Cá nhân rèn luyện trí não (đọc sách, chơi nhạc cụ/cờ) + tập thể dục đều đặn và ngủ đủ giấc + nhà trường/cộng đồng nâng cao nhận thức về lối sống lành mạnh",
+        "frame": "Mở: In order to resolve such problems, both individuals and organizations should take practical measures | Ruột Solutions | Chốt: With steady effort from both sides, memory problems can be reduced step by step.",
+        "point": "One primary solution would be that individuals should practice both mental and physical exercise every day, such as reading books, learning a musical instrument, jogging for 30 minutes, and sleeping eight hours a night. Doing regular physical exercise improves blood flow to the brain and helps people feel more energetic, while reading or playing chess allows their brain to exercise creatively. In addition, schools and local communities need to raise public awareness of healthy lifestyles and build affordable sports spaces for everyone.",
+        "example": "Above all, education plays a key role in tackling this issue, because when people understand how fresh food, good sleep, and active thinking protect their brain, they can build healthier daily habits and enjoy a sharper memory."
+      },
+      "conclusion": "In conclusion, declining memory is closely linked to stressful routines and smartphone dependence, and it requires practical steps such as mental exercise, physical activity, and healthier daily habits. Therefore, both individuals and communities need to take steady actions to protect brain health in the long run.",
+      "reusedVocab": [
+        "allow their brain to exercise",
+        "raise public awareness of healthy lifestyle and diseases",
+        "tight deadlines",
+        "feel more energetic",
+        "choosing fresh food and keeping regular exercise",
+        "building affordable sports spaces"
+      ],
+      "extraVocab": [
+        "[+] mental exercise",
+        "[+] blood flow",
+        "[+] sharper memory"
+      ]
+    }
+  }
+]

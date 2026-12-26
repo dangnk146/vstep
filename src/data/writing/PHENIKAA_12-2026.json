@@ -16,7 +16,7 @@
     "group": "Đề thi thực tế PHENIKAA 13/12/2026 (Sáng)",
     "title": "Task 1.1: Informal Email Advising a Friend on Preparing for a Gap Year",
     "content": "You have received an email from your English-speaking friend who is planning to take a gap year before university. Read part of the email:\n\n\"I am thinking about taking a gap year before starting university. What should I prepare before going on my gap year? How can I manage my time effectively during the year? Also, what preparations should I make before returning to school?\"\n\nWrite an informal email responding to your friend.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-15T18:30:00+07:00",
     "hint": {
       "part": "writing-task1",
@@ -85,7 +85,7 @@
     "group": "Đề thi thực tế PHENIKAA 13/12/2026 (Sáng)",
     "title": "Task 2.1: Discussing Factors That Influence Job Satisfaction",
     "content": "Read the following statement:\n\n\"Today, job satisfaction is considered one of the most important things in a person's working life, yet people have different opinions about what truly makes a job satisfying.\"\n\nWrite an essay to an educated reader discussing the main factors that contribute to job satisfaction. Support your arguments with specific reasons and examples.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-15T18:30:00+07:00",
     "hint": {
       "part": "writing-task2",
@@ -141,7 +141,7 @@
     "group": "Đề thi thực tế PHENIKAA 13/12/2026 (Ca 2)",
     "title": "Task 1.2: Informal Email About Preparing for a Birthday Party",
     "content": "You have received an email from your English-speaking friend asking about the birthday party you are organizing. Read part of the email:\n\n\"I heard you are preparing a special birthday party this weekend! Who is the party for, and where will it take place? What have you prepared for the food and activities? Also, is there anything I can bring or help you with?\"\n\nWrite an informal email responding to your friend.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-15T18:45:00+07:00",
     "hint": {
       "part": "writing-task1",
@@ -211,7 +211,7 @@
     "group": "Đề thi thực tế PHENIKAA 13/12/2026 (Ca 2)",
     "title": "Task 2.2: Causes and Effects of Climate Change",
     "content": "Read the following statement:\n\n\"Climate change has become one of the most serious environmental challenges facing our planet today, affecting both nature and human life.\"\n\nWrite an essay to an educated reader discussing the main causes and effects of climate change. Support your arguments with specific reasons and examples.",
-    "isNew": true,
+    "isNew": false,
     "addedAt": "2026-12-15T18:45:00+07:00",
     "hint": {
       "part": "writing-task2",
@@ -254,4 +254,3 @@
     }
   }
 ]
-

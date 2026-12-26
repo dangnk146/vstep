@@ -1,0 +1,130 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "uef12-writing-task1-1",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UEF 12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 1.1: Replying to a Friend About Playing Sports Together",
+    "Nội dung chi tiết": "You have received an email from your friend who wants to play sports together with you this weekend. Read part of the email below:\n\n\"I want to get healthier and exercise more, so I was wondering if we could play sports together this weekend! Which sport would you like to play, and where should we play it? Also, do you like doing yoga or would you prefer another sport? Finally, where should we meet before we start?\"\n\nWrite an email replying to your friend.",
+    "Mã trường": "UEF",
+    "Đợt thi": "12/2026",
+    "id": "uef12-writing-task1-1",
+    "skill": "writing",
+    "school": "UEF",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UEF 12/2026 (Ca 2)",
+    "title": "Task 1.1: Replying to a Friend About Playing Sports Together",
+    "content": "You have received an email from your friend who wants to play sports together with you this weekend. Read part of the email below:\n\n\"I want to get healthier and exercise more, so I was wondering if we could play sports together this weekend! Which sport would you like to play, and where should we play it? Also, do you like doing yoga or would you prefer another sport? Finally, where should we meet before we start?\"\n\nWrite an email replying to your friend.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task1",
+      "letterType": "Informal",
+      "purpose": "Accept Sports Invitation + Choose Sport, Venue, Yoga Preference & Meeting Point",
+      "opening": {
+        "template": "Informal",
+        "fill": "our plan to play sports together this weekend"
+      },
+      "body": [
+        {
+          "requirement": "Say which sport you want to play and where to play it",
+          "frame": "A. Câu dẫn cảm xúc (I'm happy to hear...) + G. Suggestion (Why don't we...?)",
+          "answer": "I'm so happy to hear that you want to exercise together this weekend! Why don't we play badminton at the local sports court near Central Park?",
+          "reason": "Playing badminton is beneficial to our physical health because it helps us keep fit, stay energetic, and relieve stress after a busy week, and the court fee fits comfortably within our budget.",
+          "example": "I already have two extra rackets and shuttlecocks at home, so you do not need to buy anything."
+        },
+        {
+          "requirement": "Answer whether you like yoga or prefer another sport",
+          "frame": "H. Provide Opinion (From my point of view, I think that...)",
+          "answer": "About yoga, I think yoga is great for relaxation, but personally I prefer active team sports like badminton or jogging.",
+          "reason": "Moving around fast with a friend makes exercising much more fun and helps me feel motivated to push through a workout.",
+          "example": "Still, we can do ten minutes of light yoga stretching after playing badminton to relax our muscles."
+        },
+        {
+          "requirement": "Suggest where to meet before starting",
+          "frame": "G. Provide Instruction / Suggestion (I believe we should...)",
+          "answer": "I believe we should meet at the main gate of Central Park at 7:00 AM on Saturday morning.",
+          "reason": "The morning air is cool and fresh, and the gate is easy to find so neither of us gets lost.",
+          "example": "After playing for an hour, we can grab a healthy breakfast and iced coffee together nearby."
+        }
+      ],
+      "closing": {
+        "template": "Informal",
+        "topic": "our weekend sports plan"
+      },
+      "reusedVocab": [
+        "I'm happy to hear",
+        "Why don't you",
+        "From my point of view, I think that",
+        "I believe you should",
+        "beneficial to my physical health",
+        "keep fit and stay healthy",
+        "relieve stress",
+        "fit comfortably within my budget"
+      ],
+      "extraVocab": [
+        "[+] sports court",
+        "[+] rackets and shuttlecocks",
+        "[+] yoga stretching"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "uef12-writing-task2-1",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UEF 12/2026 (Ca 2)",
+    "Tiêu đề đề bài": "Task 2.1: Benefits of Modern Technology in Daily Life",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Modern technology such as smartphones, high-speed internet, and smart home appliances has completely changed the way people live, study, and work.\"\n\nWrite an essay to an educated reader discussing the benefits of modern technology in daily life. Support your arguments with specific reasons and examples.",
+    "Mã trường": "UEF",
+    "Đợt thi": "12/2026",
+    "id": "uef12-writing-task2-1",
+    "skill": "writing",
+    "school": "UEF",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UEF 12/2026 (Ca 2)",
+    "title": "Task 2.1: Benefits of Modern Technology in Daily Life",
+    "content": "Read the following statement:\n\n\"Modern technology such as smartphones, high-speed internet, and smart home appliances has completely changed the way people live, study, and work.\"\n\nWrite an essay to an educated reader discussing the benefits of modern technology in daily life. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "writing-task2",
+      "essayType": "Agree or Disagree",
+      "reusedSource": "Dạng 2 (Benefits only) + Mini-essay #5 (AI & Modern Skills) + Cụm đa năng (#1, #4, #8, #18)",
+      "intro": {
+        "debai": "modern technology in daily life",
+        "ld1": "save time and improve daily convenience and productivity",
+        "ld2": "make learning and global communication faster and more accessible"
+      },
+      "body1": {
+        "focus": "Benefit 1: Tiết kiệm thời gian, tăng năng suất làm việc và sự tiện lợi trong sinh hoạt (thanh toán số, mua sắm, thiết bị thông minh)",
+        "frame": "Mở: First and foremost, people should recognize that modern technology saves a great deal of time and improves daily convenience | Ruột ĐOẠN 1 | Chốt: Clearly, higher convenience and productivity bring undeniable value in modern life.",
+        "point": "A very important point to consider is that modern technology is fast and convenient for busy people in modern-day society. This means that smart household appliances, mobile banking apps, and online delivery services help families finish daily chores in minutes instead of hours. Another point I would like to make is that workers can make the most of new technology to improve productivity. This is because of the fact that computers, cloud storage, and smart software allow employees to complete complex tasks accurately and reach a healthier balance between work and family time.",
+        "example": "For instance, my brother was spending hours every month waiting in line at the bank to pay utility bills and transfer money. Therefore, he decided to switch to mobile banking apps on his smartphone. As a result, he finally finishes all his monthly payments in two minutes from home and has more free time to rest. If he had not used modern banking technology, he would not have saved so much time and effort."
+      },
+      "body2": {
+        "focus": "Benefit 2: Mở rộng cơ hội học tập (tài liệu online, AI hỗ trợ học ngoại ngữ) và kết nối gia đình, bạn bè xuyên biên giới",
+        "frame": "Mở: Secondly, there are further arguments in support of the idea that modern technology makes education and communication much easier | Ruột ĐOẠN 2 | Chốt: It is clear that better access to knowledge and connection plays an essential role in improving our living standard.",
+        "point": "In fact, modern technology gives learners of all ages easy access to useful knowledge and new skills. This happens because with online courses and AI study tools, students can practice English anytime, get instant feedback, and broaden their horizons at a very affordable cost. In addition, high-speed internet and video calling apps help family members stay closely connected even when they study or work in different cities or countries.",
+        "example": "For example, I was struggling to practice English speaking before my university exam because private tutors were too expensive. For this reason, I got to use free online speaking apps and AI practice tools every evening after dinner. If I had not used these digital tools, I would not have been able to improve my pronunciation and confidence so quickly."
+      },
+      "conclusion": "In conclusion, modern technology brings clear and practical benefits to daily life, mainly because it saves time, boosts productivity, and makes learning and communication much easier. Therefore, both individuals and organizations should make the most of modern technology responsibly to improve people's living standards.",
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "make the most of new technology to improve productivity",
+        "reach a healthy balance between work and family time",
+        "plays an essential role in",
+        "improve people's living standard",
+        "broaden their mind",
+        "instant feedback"
+      ],
+      "extraVocab": [
+        "[+] smart household appliances",
+        "[+] mobile banking apps",
+        "[+] cloud storage"
+      ]
+    }
+  }
+]

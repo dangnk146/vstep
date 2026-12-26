@@ -1,0 +1,1145 @@
+[
+  {
+    "STT": "1",
+    "Mã câu hỏi": "ftu12-speaking-part1-1",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Topic 1: Hometown",
+    "Nội dung chi tiết": "1. Where is your hometown?\n2. What do you like most about your hometown?\n3. Is there anything you dislike about your hometown?",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-speaking-part1-1",
+    "skill": "speaking",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 1)",
+    "title": "Topic 1: Hometown",
+    "content": "1. Where is your hometown?\n2. What do you like most about your hometown?\n3. Is there anything you dislike about your hometown?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Hometown",
+      "reusedSource": "Bộ đề 2 gốc (Hometown)",
+      "questions": [
+        {
+          "q": "Where is your hometown?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I was born and grew up in Hanoi, which is located in the North of Vietnam.",
+          "reason": "It is a lively, historic city famous for its old streets, green lakes, and rich traditional culture.",
+          "example": "I still live there with my family and love visiting the Old Quarter on weekends."
+        },
+        {
+          "q": "What do you like most about your hometown?",
+          "pillar": "Bộ đề gốc",
+          "answer": "What I like most about my hometown is the diverse, delicious cuisine and the friendly, hospitable people.",
+          "reason": "Local dishes are flavorful and affordable, and neighbors are always kind and willing to help each other.",
+          "example": "Whenever my friends visit from other cities, I always take them out for a hot bowl of Pho and iced tea by the lake."
+        },
+        {
+          "q": "Is there anything you dislike about your hometown?",
+          "pillar": "Bộ đề gốc",
+          "answer": "If there is one thing I dislike, it is the heavy traffic congestion and air pollution during rush hours.",
+          "reason": "Too many motorbikes and cars on narrow roads make commuting stressful and tiring every morning.",
+          "example": "On rainy days, a short 15-minute ride to school can easily take nearly an hour."
+        }
+      ],
+      "reusedVocab": [
+        "I was born and grew up in",
+        "diverse, flavorful, unique, lots of delicious dishes",
+        "kind, helpful, friendly, hospitable",
+        "traffic congestion",
+        "environmental pollution"
+      ],
+      "extraVocab": [
+        "[+] historic city",
+        "[+] rush hours"
+      ]
+    }
+  },
+  {
+    "STT": "2",
+    "Mã câu hỏi": "ftu12-speaking-part1-2",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Topic 2: Free Time",
+    "Nội dung chi tiết": "1. What do you usually do in your free time?\n2. Do you prefer spending your free time alone or with others?\n3. Has your way of spending free time changed since you were a child?",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-speaking-part1-2",
+    "skill": "speaking",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 1)",
+    "title": "Topic 2: Free Time",
+    "content": "1. What do you usually do in your free time?\n2. Do you prefer spending your free time alone or with others?\n3. Has your way of spending free time changed since you were a child?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Free Time",
+      "reusedSource": "Bộ đề 1 gốc (Leisure Activities) + Trục Mental health & Physical health",
+      "questions": [
+        {
+          "q": "What do you usually do in your free time?",
+          "pillar": "Bộ đề gốc",
+          "answer": "In my spare time, I am a big fan of reading books, listening to music, and playing badminton.",
+          "reason": "These activities are advantageous to my mental health because they help me relax my mind and recharge my batteries, while badminton keeps me fit and healthy.",
+          "example": "Every Sunday afternoon, I play badminton with my close friends at a local park near my house."
+        },
+        {
+          "q": "Do you prefer spending your free time alone or with others?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I enjoy both, but I feel the most comfortable when I have some quiet time alone on weekdays and meet friends on weekends.",
+          "reason": "Being alone gives me personal privacy to read and put my feet up, while hanging out with friends strengthens our social bonds.",
+          "example": "I read novels alone at night, and on Saturdays I go out for coffee or movies with my university friends."
+        },
+        {
+          "q": "Has your way of spending free time changed since you were a child?",
+          "pillar": "Mental health",
+          "answer": "Certainly, it has changed quite a lot as I grew up.",
+          "reason": "When I was a child, I had plenty of free time to play outdoor games and watch cartoons, whereas now I am busier with study and prefer relaxing, practical hobbies.",
+          "example": "Nowadays, I spend more spare time exercising, learning English, and resting quietly instead of running around the neighborhood."
+        }
+      ],
+      "reusedVocab": [
+        "a big fan of",
+        "advantageous to my mental health",
+        "recharge my batteries",
+        "keep fit and stay healthy",
+        "personal privacy",
+        "strengthen bonds"
+      ],
+      "extraVocab": [
+        "[+] outdoor games",
+        "[+] practical hobbies"
+      ]
+    }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "ftu12-speaking-part2-1",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Part 2 - Situation 1: Choosing a School Activity",
+    "Nội dung chi tiết": "Situation: Your school is planning to organize a special activity for students this semester. There are three options:\n- Organizing a school fair\n- Organizing a sports competition\n- Organizing a music show\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-speaking-part2-1",
+    "skill": "speaking",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 1)",
+    "title": "Part 2 - Situation 1: Choosing a School Activity",
+    "content": "Situation: Your school is planning to organize a special activity for students this semester. There are three options:\n- Organizing a school fair\n- Organizing a sports competition\n- Organizing a music show\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My school is planning a special student activity and has to choose among three options: organizing a school fair, a sports competition, or a music show.",
+      "chosen": {
+        "option": "Organizing a school fair",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable because every single student—whether athletic, musical, or shy—can join easily, share good food, and chat comfortably without needing special talents.",
+        "khen2Pillar": "Social",
+        "khen2ARE": {
+          "answer": "A school fair brings the whole campus together, teaches practical teamwork skills, and raises money for charity.",
+          "reason": "Each class can run a small stall selling handmade crafts, snacks, or second-hand books, which builds a strong sense of belonging and gives students real experience in planning and communication.",
+          "example": "Last year, my class ran a milk tea and bookstore stall at our school fair, and we had great fun while donating our profits to local children."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to help all students forget about exam pressure, refresh their minds, and take meaningful photos together."
+      },
+      "rejected": [
+        {
+          "option": "Organizing a sports competition",
+          "cheCode": "CUSTOM",
+          "reason": "A sports competition mainly attracts athletic students, while less sporty students only sit and watch, and outdoor games also carry a risk of minor injuries or bad weather."
+        },
+        {
+          "option": "Organizing a music show",
+          "cheCode": "CHÊ-1",
+          "reason": "Setting up a big stage, sound system, and lighting costs too much money and requires weeks of tiring rehearsal, yet only a small number of talented singers can actually perform."
+        }
+      ],
+      "reusedVocab": [
+        "build a strong sense of belonging",
+        "provide knowledge and experience in",
+        "forget about work pressure, refresh our minds, and take meaningful photos together",
+        "costs too much money"
+      ],
+      "extraVocab": [
+        "[+] handmade crafts",
+        "[+] raise money for charity",
+        "[+] sound system"
+      ]
+    }
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "ftu12-speaking-part3-1",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 1)",
+    "Tiêu đề đề bài": "Part 3 - Topic 1: The Importance of Learning New Skills",
+    "Nội dung chi tiết": "Topic: The importance of learning new skills\nSuggestions:\n- Career development\n- Personal confidence\n- Social relationships\n- [Your own ideas]\n\nFollow-up questions:\n1. What new skill would you like to learn in the future and why?\n2. Do you think it is harder for older people to learn new skills than young people?\n3. How can schools and companies encourage people to keep learning new skills?",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-speaking-part3-1",
+    "skill": "speaking",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 1)",
+    "title": "Part 3 - Topic 1: The Importance of Learning New Skills",
+    "content": "Topic: The importance of learning new skills\nSuggestions:\n- Career development\n- Personal confidence\n- Social relationships\n- [Your own ideas]\n\nFollow-up questions:\n1. What new skill would you like to learn in the future and why?\n2. Do you think it is harder for older people to learn new skills than young people?\n3. How can schools and companies encourage people to keep learning new skills?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "education",
+      "coreTopic": "the importance of learning new skills",
+      "mindmapPoints": [
+        {
+          "cue": "Career development",
+          "wordForm": "N",
+          "sentence": "Learning new skills plays an essential role in career development.",
+          "expand": "because workers who keep pace with modern technology and foreign languages have better job opportunities and are not easily replaced during layoffs",
+          "impact": "good for higher income and improving people's living standard"
+        },
+        {
+          "cue": "Personal confidence",
+          "wordForm": "Adj+N",
+          "sentence": "Mastering new abilities helps people gain strong personal confidence.",
+          "expand": "For example, when a student learns public speaking or coding, they feel proud of themselves and ready to face daily challenges calmly",
+          "impact": "beneficial to mental health and self-development"
+        },
+        {
+          "cue": "Social relationships",
+          "wordForm": "Adj+N",
+          "sentence": "Learning new skills helps people expand their social relationships.",
+          "expand": "This is because joining workshops, language clubs, or sports classes lets us meet like-minded people who share common interests",
+          "impact": "positive effects on our social network and overall well-being"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What new skill would you like to learn in the future and why?",
+          "formula": "what",
+          "answer": "There are some skills I want to learn, especially data analysis and fluent public speaking.",
+          "reason": "Making the most of digital tools and presenting ideas clearly will help me stand out in job interviews and work more productively.",
+          "example": "I plan to take a short evening online course right after finishing my VSTEP exam."
+        },
+        {
+          "q": "Do you think it is harder for older people to learn new skills than young people?",
+          "formula": "do you think",
+          "answer": "Yes, I think it can be a little harder for older people, mainly because they have busy family routines and learn new tech more slowly.",
+          "reason": "However, older learners are often more patient and disciplined, so with clear guidance they can still master useful skills.",
+          "example": "My mom learned how to use online banking and video calls smoothly after I practiced with her for one weekend."
+        },
+        {
+          "q": "How can schools and companies encourage people to keep learning new skills?",
+          "formula": "should/how",
+          "answer": "I think both individuals and schools or companies have a role to play.",
+          "reason": "On a personal level, people should stay curious and set aside time each week to practice. At the same time, schools and companies can support them by offering free workshops, flexible study hours, and clear career rewards.",
+          "example": "Many companies now pay for their employees' English or IT certificates to boost team productivity."
+        }
+      ],
+      "reusedVocab": [
+        "plays an essential role in",
+        "keep pace with the fast-paced development of modern science",
+        "improve people's living standard",
+        "is a gateway to self-discovery and self-development",
+        "meet like-minded people",
+        "make the most of new technology to improve productivity"
+      ],
+      "extraVocab": [
+        "[+] public speaking",
+        "[+] data analysis",
+        "[+] career rewards"
+      ]
+    }
+  },
+  {
+    "STT": "5",
+    "Mã câu hỏi": "ftu12-speaking-part1-3",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Topic 3: Childhood",
+    "Nội dung chi tiết": "1. What do you remember most about your childhood?\n2. Do you think childhood experiences affect future decisions?\n3. Did you have a happy childhood?",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-speaking-part1-3",
+    "skill": "speaking",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 2)",
+    "title": "Topic 3: Childhood",
+    "content": "1. What do you remember most about your childhood?\n2. Do you think childhood experiences affect future decisions?\n3. Did you have a happy childhood?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Childhood",
+      "reusedSource": "Bộ đề 1 (Family) + Trục Mental health & Social",
+      "questions": [
+        {
+          "q": "What do you remember most about your childhood?",
+          "pillar": "Mental health",
+          "answer": "What I remember most about my childhood are the summer afternoons playing hide-and-seek and riding bikes with my neighborhood friends.",
+          "reason": "Back then, we had no exam pressure or smartphones, so we felt completely carefree, happy, and full of energy.",
+          "example": "Every summer holiday, my cousins and I also visited my grandparents' countryside house to fly kites."
+        },
+        {
+          "q": "Do you think childhood experiences affect future decisions?",
+          "pillar": "Knowledge",
+          "answer": "Yes, I strongly believe childhood experiences play an essential role in shaping our future choices.",
+          "reason": "The habits, values, and confidence we learn from our parents and teachers early on guide how we choose careers, friends, and solve daily problems.",
+          "example": "Because my mom always encouraged me to read books as a kid, I grew up loving learning and chose a university major I truly enjoy."
+        },
+        {
+          "q": "Did you have a happy childhood?",
+          "pillar": "Social",
+          "answer": "Of course, I had a very warm and happy childhood.",
+          "reason": "My parents loved me unconditionally, spent quality time with me, and always supported me whenever I faced difficulties.",
+          "example": "Even though our family was not rich, eating dinner together every evening made me feel safe and loved."
+        }
+      ],
+      "reusedVocab": [
+        "plays an essential role in",
+        "love me unconditionally",
+        "teach me important values & life skills",
+        "spend quality time with family",
+        "always beside me when I face difficulties"
+      ],
+      "extraVocab": [
+        "[+] hide-and-seek",
+        "[+] fly kites",
+        "[+] carefree"
+      ]
+    }
+  },
+  {
+    "STT": "6",
+    "Mã câu hỏi": "ftu12-speaking-part1-4",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Topic 4: Health",
+    "Nội dung chi tiết": "1. Do you think you are a healthy person? Why or why not?\n2. What is the best way to keep fit?\n3. What unhealthy habits do you want to change?",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-speaking-part1-4",
+    "skill": "speaking",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 2)",
+    "title": "Topic 4: Health",
+    "content": "1. Do you think you are a healthy person? Why or why not?\n2. What is the best way to keep fit?\n3. What unhealthy habits do you want to change?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Health",
+      "reusedSource": "Trục 1 (Improve Physical Health) + Mẫu A-R-E #1 (Fresh food)",
+      "questions": [
+        {
+          "q": "Do you think you are a healthy person? Why or why not?",
+          "pillar": "Physical health",
+          "answer": "Yes, I think I am fairly healthy overall.",
+          "reason": "I try to eat fresh home-cooked meals with plenty of vegetables and do regular exercise, which strengthens my immune system and helps me feel energetic.",
+          "example": "I rarely get sick and usually jog in the nearby park three evenings a week."
+        },
+        {
+          "q": "What is the best way to keep fit?",
+          "pillar": "Physical health",
+          "answer": "In my opinion, the best way to keep fit is combining regular daily exercise with a balanced diet and enough sleep.",
+          "reason": "Working out helps us get into good shape and relieve stress, while clean food provides natural vitamins and prevents common illnesses.",
+          "example": "Simply walking for 30 minutes a day and drinking more water instead of sugary milk tea makes a big difference."
+        },
+        {
+          "q": "What unhealthy habits do you want to change?",
+          "pillar": "Physical health",
+          "answer": "I really want to stop staying up late scrolling on my smartphone.",
+          "reason": "Lack of sleep makes me feel tired and unfocused the next morning, which is harmful to both my physical and mental health.",
+          "example": "From this month, I am trying to put my phone away at 10:30 p.m. and read a paper book before bed."
+        }
+      ],
+      "reusedVocab": [
+        "beneficial to my physical health",
+        "keep fit and stay healthy",
+        "strengthen my immune system",
+        "get into good shape",
+        "feel more energetic",
+        "provides vitamins & prevents common illnesses",
+        "limiting daily screen time"
+      ],
+      "extraVocab": [
+        "[+] home-cooked meals",
+        "[+] sugary milk tea",
+        "[+] staying up late"
+      ]
+    }
+  },
+  {
+    "STT": "7",
+    "Mã câu hỏi": "ftu12-speaking-part2-2",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Part 2 - Situation 2: Choosing a Summer Destination in Vietnam for a British Friend",
+    "Nội dung chi tiết": "Situation: A British friend is visiting Vietnam for a few days in the summer and asks you to recommend a destination. There are three options:\n- An ancient town\n- A coastal city\n- A mountainous town\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-speaking-part2-2",
+    "skill": "speaking",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 2)",
+    "title": "Part 2 - Situation 2: Choosing a Summer Destination in Vietnam for a British Friend",
+    "content": "Situation: A British friend is visiting Vietnam for a few days in the summer and asks you to recommend a destination. There are three options:\n- An ancient town\n- A coastal city\n- A mountainous town\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My British friend is visiting Vietnam for a few days in the summer, and I need to recommend one destination among three options: an ancient town, a coastal city, or a mountainous town.",
+      "chosen": {
+        "option": "A coastal city",
+        "khen1Code": "KHEN-1",
+        "khen1Text": "In the first place, it is convenient and suitable for a short summer trip because major coastal cities like Da Nang have direct flights, comfortable hotels, and easy transport without long, tiring road journeys.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "Visiting a coastal city lets my British friend escape the boiling-hot summer heat, swim in clean blue water, and enjoy fresh seafood.",
+          "reason": "Since Vietnam is very hot and humid in summer, cool sea breezes and relaxing on the beach are advantageous to mental and physical health, while nearby sights also broaden his understanding of Vietnamese culture.",
+          "example": "In Da Nang, we can swim at My Khe Beach in the morning, taste authentic local noodles, and even take a quick 30-minute ride to see Hoi An lanterns at night."
+        },
+        "khen3Code": "KHEN-1",
+        "khen3Text": "Finally, it is the best way to help my friend forget about work pressure, refresh his mind, and take meaningful summer photos together."
+      },
+      "rejected": [
+        {
+          "option": "An ancient town",
+          "cheCode": "CUSTOM",
+          "reason": "Walking outdoors in an ancient town during the boiling-hot summer afternoon can be exhausting, and the narrow streets are often too crowded with tourists for a relaxed trip."
+        },
+        {
+          "option": "A mountainous town",
+          "cheCode": "CHÊ-6",
+          "reason": "Travelling to a mountainous town takes many hours on winding roads, and summer heavy rain can cause slippery paths or landslides, which is not safe for a short stay."
+        }
+      ],
+      "reusedVocab": [
+        "boiling-hot and humid",
+        "coastal cities, swimming",
+        "advantageous to my mental health",
+        "deeper understanding of people, culture, and tradition",
+        "forget about work pressure, refresh our minds, and take meaningful photos together",
+        "when it rains heavily"
+      ],
+      "extraVocab": [
+        "[+] sea breezes",
+        "[+] direct flights",
+        "[+] winding roads"
+      ]
+    }
+  },
+  {
+    "STT": "8",
+    "Mã câu hỏi": "ftu12-speaking-part3-2",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 2)",
+    "Tiêu đề đề bài": "Part 3 - Topic 2: Women Are Encouraged to Become Good Leaders",
+    "Nội dung chi tiết": "Topic: Women are encouraged to become good leaders\nSuggestions:\n- Effective teamwork skills\n- Can complete different tasks at a time\n- Good at communication skills\n- [Your own ideas]\n\nFollow-up questions:\n1. Is society fair to successful women in the workplace?\n2. What challenges do female leaders often face?\n3. What can companies and families do to support women in leadership roles?",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-speaking-part3-2",
+    "skill": "speaking",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 2)",
+    "title": "Part 3 - Topic 2: Women Are Encouraged to Become Good Leaders",
+    "content": "Topic: Women are encouraged to become good leaders\nSuggestions:\n- Effective teamwork skills\n- Can complete different tasks at a time\n- Good at communication skills\n- [Your own ideas]\n\nFollow-up questions:\n1. Is society fair to successful women in the workplace?\n2. What challenges do female leaders often face?\n3. What can companies and families do to support women in leadership roles?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "why women are encouraged to become good leaders",
+      "mindmapPoints": [
+        {
+          "cue": "Effective teamwork skills",
+          "wordForm": "Adj+N",
+          "sentence": "Women often bring effective teamwork skills to the workplace.",
+          "expand": "because they tend to listen patiently to every member's opinion and encourage fair cooperation instead of controlling everything alone",
+          "impact": "good for building a strong sense of belonging in the team"
+        },
+        {
+          "cue": "Can complete different tasks at a time",
+          "wordForm": "V",
+          "sentence": "Female leaders can manage different tasks at the same time smoothly.",
+          "expand": "For example, many women successfully organize company projects, handle client requests, and balance family schedules without panicking",
+          "impact": "beneficial to company productivity and smooth daily operations"
+        },
+        {
+          "cue": "Good at communication skills",
+          "wordForm": "Adj",
+          "sentence": "Women are usually very good at communication and empathy.",
+          "expand": "This is because they explain goals clearly and solve workplace conflicts calmly through respectful face-to-face dialogue",
+          "impact": "positive effects on employee motivation and workplace harmony"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Is society fair to successful women in the workplace?",
+          "formula": "do you think",
+          "answer": "I think society has improved a lot, but it is still not completely fair to successful women.",
+          "reason": "Even when women achieve high positions, some people still expect them to do most of the housework or doubt their leadership compared to men.",
+          "example": "Female managers are sometimes asked about their family plans during job interviews, while male candidates rarely face those questions."
+        },
+        {
+          "q": "What challenges do female leaders often face?",
+          "formula": "what",
+          "answer": "There are some common challenges, such as balancing career with family care and overcoming traditional stereotypes.",
+          "reason": "Working long hours while raising young children can create heavy mental stress if husbands do not share household chores.",
+          "example": "A female director may feel guilty missing a family dinner when she has to stay late for an urgent deadline."
+        },
+        {
+          "q": "What can companies and families do to support women in leadership roles?",
+          "formula": "should/how",
+          "answer": "I think both families and companies have a role to play.",
+          "reason": "At home, husbands and children should share daily housework fairly so mothers do not carry the entire burden alone. At the same time, companies can support women by offering flexible working policies and fair promotion standards.",
+          "example": "Providing childcare support and judging staff purely by their work results helps more talented women succeed."
+        }
+      ],
+      "reusedVocab": [
+        "build a strong sense of belonging",
+        "face-to-face interaction",
+        "reach a healthy balance between work and family time",
+        "Sharing daily housework prevents mothers from carrying the entire family burden alone",
+        "providing flexible policies"
+      ],
+      "extraVocab": [
+        "[+] traditional stereotypes",
+        "[+] workplace harmony",
+        "[+] fair promotion standards"
+      ]
+    }
+  },
+  {
+    "STT": "9",
+    "Mã câu hỏi": "ftu12-speaking-part1-5",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 3)",
+    "Tiêu đề đề bài": "Topic 5: Smartwatches",
+    "Nội dung chi tiết": "1. Do you use a smartwatch?\n2. What features of a smartwatch do you think are most useful?\n3. Do you prefer smartwatches or traditional watches?",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-speaking-part1-5",
+    "skill": "speaking",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 3)",
+    "title": "Topic 5: Smartwatches",
+    "content": "1. Do you use a smartwatch?\n2. What features of a smartwatch do you think are most useful?\n3. Do you prefer smartwatches or traditional watches?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Smartwatches",
+      "reusedSource": "Trục Physical health + Cụm đa năng (#8, #18)",
+      "questions": [
+        {
+          "q": "Do you use a smartwatch?",
+          "pillar": "Physical health",
+          "answer": "Yes, I wear a simple smartwatch every day, especially when I go to school or exercise.",
+          "reason": "It is fast and convenient for busy people in modern-day society because I can check the time, notifications, and daily steps at a quick glance.",
+          "example": "I bought an affordable fitness band last year and it has become part of my daily routine."
+        },
+        {
+          "q": "What features of a smartwatch do you think are most useful?",
+          "pillar": "Physical health",
+          "answer": "In my opinion, the most useful features are health tracking—like counting steps, checking heart rate, and sleep reminders.",
+          "reason": "These tools make it easy to monitor my physical health and motivate me to keep fit and stay active every day.",
+          "example": "Whenever I sit at my desk studying for too long, my watch buzzes gently to remind me to stand up and stretch."
+        },
+        {
+          "q": "Do you prefer smartwatches or traditional watches?",
+          "pillar": "Mental health",
+          "answer": "I prefer smartwatches for daily life, although traditional watches look nicer for formal events.",
+          "reason": "Smartwatches offer many practical functions that help me manage my schedule, whereas a classic watch is stylish and never needs daily charging.",
+          "example": "I wear my smartwatch when jogging or going to class, and switch to a leather traditional watch for weddings or job interviews."
+        }
+      ],
+      "reusedVocab": [
+        "fast, convenient for busy people in modern-day society",
+        "beneficial to my physical health",
+        "keep fit and stay healthy",
+        "make the most of new technology"
+      ],
+      "extraVocab": [
+        "[+] health tracking",
+        "[+] fitness band",
+        "[+] daily charging"
+      ]
+    }
+  },
+  {
+    "STT": "10",
+    "Mã câu hỏi": "ftu12-speaking-part3-3",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 3)",
+    "Tiêu đề đề bài": "Part 3 - Topic 3: Importance of Body Language in Communication",
+    "Nội dung chi tiết": "Topic: The importance of body language in communication\nSuggestions:\n- Expressing real emotions\n- Building trust and confidence\n- Enhancing verbal messages\n- [Your own ideas]\n\nFollow-up questions:\n1. What kinds of body language are considered polite or impolite in your country?\n2. Do you think body language is less important today because of online communication?\n3. How can people improve their body language for job interviews or presentations?",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-speaking-part3-3",
+    "skill": "speaking",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 3)",
+    "title": "Part 3 - Topic 3: Importance of Body Language in Communication",
+    "content": "Topic: The importance of body language in communication\nSuggestions:\n- Expressing real emotions\n- Building trust and confidence\n- Enhancing verbal messages\n- [Your own ideas]\n\nFollow-up questions:\n1. What kinds of body language are considered polite or impolite in your country?\n2. Do you think body language is less important today because of online communication?\n3. How can people improve their body language for job interviews or presentations?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "the importance of body language in communication",
+      "mindmapPoints": [
+        {
+          "cue": "Expressing real emotions",
+          "wordForm": "V",
+          "sentence": "Body language helps people express their real emotions naturally.",
+          "expand": "because facial expressions, a warm smile, or eye contact often show how someone truly feels even when they say very few words",
+          "impact": "good for helping people truly understand each other"
+        },
+        {
+          "cue": "Building trust and confidence",
+          "wordForm": "V",
+          "sentence": "Good body language plays a key role in building trust and confidence.",
+          "expand": "For example, standing straight, nodding politely, and making steady eye contact make a speaker look honest and professional",
+          "impact": "beneficial to job interviews, teamwork, and social relationships"
+        },
+        {
+          "cue": "Enhancing verbal messages",
+          "wordForm": "V",
+          "sentence": "Using natural hand gestures enhances our spoken messages clearly.",
+          "expand": "This is because clear movements keep listeners focused and prevent misunderstandings during important conversations",
+          "impact": "positive effects on effective face-to-face communication"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What kinds of body language are considered polite or impolite in your country?",
+          "formula": "what",
+          "answer": "There are some clear rules in Vietnam: smiling warmly, nodding, and using both hands to give something to older people are very polite.",
+          "reason": "On the other hand, crossing your arms tightly, pointing a finger directly at someone, or looking at your phone while talking is considered rude.",
+          "example": "When greeting a teacher or elder, bowing your head slightly shows sincere respect."
+        },
+        {
+          "q": "Do you think body language is less important today because of online communication?",
+          "formula": "do you think",
+          "answer": "No, I don't think body language is less important today.",
+          "reason": "Even though people text a lot, important moments like job interviews, business meetings, and close friendships still rely on face-to-face interaction or video calls where facial expressions matter greatly.",
+          "example": "A short text message can easily sound cold or angry, whereas a friendly smile on a video call avoids confusion immediately."
+        },
+        {
+          "q": "How can people improve their body language for job interviews or presentations?",
+          "formula": "should/how",
+          "answer": "I think both individuals and schools have a role to play.",
+          "reason": "On a personal level, people should practice speaking in front of a mirror, keep calm eye contact, and avoid nervous habits. At the same time, schools can support students by organizing presentation workshops and giving practical feedback.",
+          "example": "Recording a two-minute practice video on a smartphone helps learners quickly notice and fix stiff posture."
+        }
+      ],
+      "reusedVocab": [
+        "help us truly understand each other through face-to-face interaction",
+        "plays an essential role in",
+        "offering clear guidance and useful support"
+      ],
+      "extraVocab": [
+        "[+] eye contact",
+        "[+] hand gestures",
+        "[+] stiff posture"
+      ]
+    }
+  },
+  {
+    "STT": "11",
+    "Mã câu hỏi": "ftu12-speaking-part1-6",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 4)",
+    "Tiêu đề đề bài": "Topic 6: Shopping",
+    "Nội dung chi tiết": "1. Do you like going shopping? Why or why not?\n2. Do you prefer shopping online or in physical stores?\n3. What do you usually buy when you go shopping?",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-speaking-part1-6",
+    "skill": "speaking",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 4)",
+    "title": "Topic 6: Shopping",
+    "content": "1. Do you like going shopping? Why or why not?\n2. Do you prefer shopping online or in physical stores?\n3. What do you usually buy when you go shopping?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Shopping",
+      "reusedSource": "Trục Mental health + Câu luận điểm #10 (Mua sắm online) + Cụm đa năng (#18, #21)",
+      "questions": [
+        {
+          "q": "Do you like going shopping? Why or why not?",
+          "pillar": "Mental health",
+          "answer": "Yes, I quite enjoy going shopping from time to time, especially on weekends with my close friends.",
+          "reason": "Walking around stores helps me relieve stress, elevate my mood, and spend quality time chatting with friends.",
+          "example": "I usually go to a local shopping mall once a month to buy essentials and grab a cup of coffee."
+        },
+        {
+          "q": "Do you prefer shopping online or in physical stores?",
+          "pillar": "Knowledge",
+          "answer": "It depends on the item, but I generally prefer shopping in physical stores for clothes and shoes.",
+          "reason": "Although online apps are fast and convenient for busy people, they often tempt buyers to waste money on items that look nothing like the advertised photos.",
+          "example": "In a real shop, I can try on a jacket to check the size and fabric quality right away so I stay on the safe side."
+        },
+        {
+          "q": "What do you usually buy when you go shopping?",
+          "pillar": "Mental health",
+          "answer": "I mostly buy everyday necessities like fresh food, books, notebooks, and simple casual clothes.",
+          "reason": "I try to make a short shopping list beforehand so everything fits comfortably within my student budget.",
+          "example": "Last weekend, I bought two English practice books and a warm hoodie for the winter weather."
+        }
+      ],
+      "reusedVocab": [
+        "relieve stress",
+        "elevate my mood",
+        "fast, convenient for busy people",
+        "Shopping on e-commerce apps often tempts buyers to waste money on cheap items that look nothing like the advertised photos",
+        "fit comfortably within my budget",
+        "stay on the safe side"
+      ],
+      "extraVocab": [
+        "[+] physical stores",
+        "[+] fabric quality",
+        "[+] shopping list"
+      ]
+    }
+  },
+  {
+    "STT": "12",
+    "Mã câu hỏi": "ftu12-speaking-part1-7",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 4)",
+    "Tiêu đề đề bài": "Topic 7: Family",
+    "Nội dung chi tiết": "1. Do you have a big or small family?\n2. Who are you closest to in your family?\n3. What activities do your family members enjoy doing together?",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-speaking-part1-7",
+    "skill": "speaking",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 4)",
+    "title": "Topic 7: Family",
+    "content": "1. Do you have a big or small family?\n2. Who are you closest to in your family?\n3. What activities do your family members enjoy doing together?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Family",
+      "reusedSource": "Bộ đề 1 gốc (Family)",
+      "questions": [
+        {
+          "q": "Do you have a big or small family?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I have a small, cozy family of four people: my parents, my younger brother, and me.",
+          "reason": "My family means the world to me because we get on well with each other and always support one another.",
+          "example": "Even though everyone is busy during the week, we always have dinner together at home."
+        },
+        {
+          "q": "Who are you closest to in your family?",
+          "pillar": "Bộ đề gốc",
+          "answer": "I am closest to my mom.",
+          "reason": "She is very understanding and supportive, loves me unconditionally, and is always beside me when I face difficulties.",
+          "example": "I share everything about my study and friends with her, and she always gives me calm, helpful advice."
+        },
+        {
+          "q": "What activities do your family members enjoy doing together?",
+          "pillar": "Bộ đề gốc",
+          "answer": "My family loves cooking meals, watching comedy movies, and going on short weekend picnics together.",
+          "reason": "Doing these activities is great for our mental health because it strengthens family bonds and lets us openly share our thoughts.",
+          "example": "Every Sunday, we cook hotpot together and laugh while talking about our week."
+        }
+      ],
+      "reusedVocab": [
+        "My family means the world to me",
+        "get on well with each other",
+        "understanding / supportive",
+        "love me unconditionally",
+        "always beside me when I face difficulties",
+        "strengthen bonds within a family"
+      ],
+      "extraVocab": [
+        "[+] cozy family",
+        "[+] cook hotpot"
+      ]
+    }
+  },
+  {
+    "STT": "13",
+    "Mã câu hỏi": "ftu12-speaking-part2-3",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 4)",
+    "Tiêu đề đề bài": "Part 2 - Situation 3: Choosing a Farewell Gift from a Friend Moving to the US",
+    "Nội dung chi tiết": "Situation: Your close friend is moving to the US with their family and wants to give you a farewell gift before leaving. There are three options:\n- A picture frame\n- A watch\n- A pair of headphones\n\nWhich gift would you like to choose and why?",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-speaking-part2-3",
+    "skill": "speaking",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 4)",
+    "title": "Part 2 - Situation 3: Choosing a Farewell Gift from a Friend Moving to the US",
+    "content": "Situation: Your close friend is moving to the US with their family and wants to give you a farewell gift before leaving. There are three options:\n- A picture frame\n- A watch\n- A pair of headphones\n\nWhich gift would you like to choose and why?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "My close friend is moving to the US with their family and wants to give me a farewell gift among three options: a picture frame, a watch, or a pair of headphones.",
+      "chosen": {
+        "option": "A picture frame",
+        "khen1Code": "KHEN-2",
+        "khen1Text": "In the first place, it is convenient and suitable because a picture frame is easy to find in local shops, fits my friend's budget, and I can place it on my desk and see it every single day in my house.",
+        "khen2Pillar": "Mental health",
+        "khen2ARE": {
+          "answer": "A picture frame holding our best photo together is the most sentimental farewell gift before my friend moves far away.",
+          "reason": "Unlike electronic items that break or wear out over time, a framed photo brings back warm memories, elevates my mood when I miss my friend, and strengthens our emotional bond across the distance.",
+          "example": "I can put our favorite graduation photo inside the frame and keep it right next to my bed so I smile whenever I look at it."
+        },
+        "khen3Code": "KHEN-2",
+        "khen3Text": "Finally, it is a warm and meaningful keepsake that reminds me of our care and sincere friendship for many years to come."
+      },
+      "rejected": [
+        {
+          "option": "A watch",
+          "cheCode": "CHÊ-2",
+          "reason": "A good watch can be quite expensive, so asking my friend to spend too much money on it would burden their pocket and make me feel embarrassed to accept it."
+        },
+        {
+          "option": "A pair of headphones",
+          "cheCode": "CUSTOM",
+          "reason": "Headphones are electronic devices whose batteries and cushions wear out after a year or two, and I already own earbuds, so they do not feel as personal or lasting as a framed memory."
+        }
+      ],
+      "reusedVocab": [
+        "easy to find in local shops, fits our budget, and the receiver can use or see it every day in their house",
+        "a warm and meaningful keepsake that reminds the person of our care and sincere friendship for many years to come",
+        "elevate my mood",
+        "spending too much money on a luxury brand item will burden our pockets, and the receiver might feel embarrassed"
+      ],
+      "extraVocab": [
+        "[+] farewell gift",
+        "[+] sentimental",
+        "[+] wear out"
+      ]
+    }
+  },
+  {
+    "STT": "14",
+    "Mã câu hỏi": "ftu12-speaking-part3-4",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 4)",
+    "Tiêu đề đề bài": "Part 3 - Topic 4: Teamwork Plays an Important Role",
+    "Nội dung chi tiết": "Topic: Teamwork plays an important role\nSuggestions:\n- Cooperation\n- Leadership\n- Problem-solving\n- [Your own ideas]\n\nFollow-up questions:\n1. Do you prefer working in a team or working alone? Why?\n2. What problems can happen when people work in a team?\n3. How can schools help students develop better teamwork skills?",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-speaking-part3-4",
+    "skill": "speaking",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 4)",
+    "title": "Part 3 - Topic 4: Teamwork Plays an Important Role",
+    "content": "Topic: Teamwork plays an important role\nSuggestions:\n- Cooperation\n- Leadership\n- Problem-solving\n- [Your own ideas]\n\nFollow-up questions:\n1. Do you prefer working in a team or working alone? Why?\n2. What problems can happen when people work in a team?\n3. How can schools help students develop better teamwork skills?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "why teamwork plays an important role",
+      "mindmapPoints": [
+        {
+          "cue": "Cooperation",
+          "wordForm": "N",
+          "sentence": "Teamwork encourages strong cooperation among group members.",
+          "expand": "because when people divide a big task into smaller parts and support each other, they finish work faster and with less stress",
+          "impact": "good for building a strong sense of belonging and productivity"
+        },
+        {
+          "cue": "Leadership",
+          "wordForm": "N",
+          "sentence": "Working in teams helps people develop practical leadership skills.",
+          "expand": "For example, group leaders learn how to organize schedules, listen to different opinions, and motivate teammates to meet deadlines",
+          "impact": "beneficial to future career growth and personal confidence"
+        },
+        {
+          "cue": "Problem-solving",
+          "wordForm": "N",
+          "sentence": "Teamwork improves creative problem-solving.",
+          "expand": "This is because several minds bring diverse perspectives and experience, making it easier to spot mistakes and find smart solutions",
+          "impact": "positive effects on the quality of school projects and company results"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "Do you prefer working in a team or working alone? Why?",
+          "formula": "do you think",
+          "answer": "It depends on the task, but I generally enjoy working in a small, supportive team for big projects.",
+          "reason": "Sharing ideas with teammates broadens my perspective and makes hard tasks feel less lonely, although I still like working alone when I need quiet focus.",
+          "example": "Last semester, my four-person group created a much better marketing presentation together than I could have made alone."
+        },
+        {
+          "q": "What problems can happen when people work in a team?",
+          "formula": "what",
+          "answer": "There are some common problems, such as unfair task sharing, different opinions, and missed deadlines.",
+          "reason": "If one or two lazy members do not complete their part, the rest of the team feels stressed and arguments can easily break out.",
+          "example": "In university group projects, some students wait until the last night to send their slides, causing panic for everyone."
+        },
+        {
+          "q": "How can schools help students develop better teamwork skills?",
+          "formula": "should/how",
+          "answer": "I think both students and schools have a role to play.",
+          "reason": "On a personal level, students should respect deadlines and listen patiently to teammates. At the same time, schools can support them by assigning group projects, sports clubs, and grading individual contributions fairly.",
+          "example": "Asking each student to state what part they completed prevents lazy members from relying on others."
+        }
+      ],
+      "reusedVocab": [
+        "enhance problem-solving skills and teamwork",
+        "build a strong sense of belonging",
+        "broaden my horizons and perspectives",
+        "Break large tasks into small daily steps",
+        "offering clear guidance and useful support"
+      ],
+      "extraVocab": [
+        "[+] divide a big task",
+        "[+] unfair task sharing",
+        "[+] individual contributions"
+      ]
+    }
+  },
+  {
+    "STT": "15",
+    "Mã câu hỏi": "ftu12-speaking-part1-8",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 5)",
+    "Tiêu đề đề bài": "Topic 8: Favorite Subject in School",
+    "Nội dung chi tiết": "1. What was your favorite subject in school?\n2. Why did you enjoy studying that subject?\n3. Do you think that subject is still useful for your life or career today?",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-speaking-part1-8",
+    "skill": "speaking",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 5)",
+    "title": "Topic 8: Favorite Subject in School",
+    "content": "1. What was your favorite subject in school?\n2. Why did you enjoy studying that subject?\n3. Do you think that subject is still useful for your life or career today?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part1",
+      "topic": "Favorite Subject in School",
+      "reusedSource": "Trục Broaden Knowledge + Mẫu A-R-E #4 (English course)",
+      "questions": [
+        {
+          "q": "What was your favorite subject in school?",
+          "pillar": "Knowledge",
+          "answer": "My favorite subject in school was definitely English.",
+          "reason": "Unlike heavy memorization subjects, English classes were lively, interactive, and let me watch videos, listen to music, and talk with classmates.",
+          "example": "I always looked forward to our Friday English speaking lessons with my high school teacher."
+        },
+        {
+          "q": "Why did you enjoy studying that subject?",
+          "pillar": "Knowledge",
+          "answer": "I enjoyed it simply because it broadened my horizons and connected me to the outside world.",
+          "reason": "Learning English allowed me to read international articles, understand foreign movies, and gain a deeper understanding of other cultures.",
+          "example": "My teacher was super friendly and used fun group games instead of only giving boring grammar sheets."
+        },
+        {
+          "q": "Do you think that subject is still useful for your life or career today?",
+          "pillar": "Knowledge",
+          "answer": "Certainly, English is one of the most useful subjects for my future career.",
+          "reason": "Fluent English communication opens better job opportunities with higher income and helps improve my living standard.",
+          "example": "Right now, I am preparing for the VSTEP B2 exam so I can graduate smoothly and apply to international companies."
+        }
+      ],
+      "reusedVocab": [
+        "broaden my horizons",
+        "deeper understanding of people, culture, and tradition",
+        "improve people's living standard",
+        "Fluent communication opens better job opportunities with higher income"
+      ],
+      "extraVocab": [
+        "[+] heavy memorization",
+        "[+] interactive classes"
+      ]
+    }
+  },
+  {
+    "STT": "16",
+    "Mã câu hỏi": "ftu12-speaking-part2-4",
+    "Phần thi": "speaking-part2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 5)",
+    "Tiêu đề đề bài": "Part 2 - Situation 4: Choosing an Activity While Taking Care of Two Nephews",
+    "Nội dung chi tiết": "Situation: You have to take care of your two young nephews for a day and want to choose a suitable activity for them. There are three options:\n- Outdoor activities\n- Taking them to a game center\n- Organizing educational activities at home\n\nWhich option do you think is the best choice and why?",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-speaking-part2-4",
+    "skill": "speaking",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 5)",
+    "title": "Part 2 - Situation 4: Choosing an Activity While Taking Care of Two Nephews",
+    "content": "Situation: You have to take care of your two young nephews for a day and want to choose a suitable activity for them. There are three options:\n- Outdoor activities\n- Taking them to a game center\n- Organizing educational activities at home\n\nWhich option do you think is the best choice and why?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part2",
+      "situation": "I have to take care of my two young nephews for a day and need to choose an activity among three options: outdoor activities, taking them to a game center, or organizing educational activities at home.",
+      "chosen": {
+        "option": "Organizing educational activities at home",
+        "khen1Code": "KHEN-0",
+        "khen1Text": "In the first place, it is convenient and suitable because staying at home is super easy to start right away, completely safe, fits my budget, and lets me watch both kids closely without losing sight of them.",
+        "khen2Pillar": "Knowledge",
+        "khen2ARE": {
+          "answer": "Fun educational activities at home—like drawing, building puzzles, or reading storybooks—keep the boys entertained while allowing their brains to exercise creatively.",
+          "reason": "Combining play with simple learning broadens their minds, keeps them away from noisy screens, and helps us bond warmly in a quiet, cozy environment.",
+          "example": "We can build a paper model together, do a quick English word game, and bake simple cookies in the kitchen."
+        },
+        "khen3Code": "KHEN-0",
+        "khen3Text": "Finally, it is great for reducing mental pressure for me as a babysitter. Everything stays strictly under my control, allowing both my nephews and me to feel safe, happy, and relaxed."
+      },
+      "rejected": [
+        {
+          "option": "Outdoor activities",
+          "cheCode": "CHÊ-6",
+          "reason": "Taking two energetic young boys outdoors by myself can be risky and tiring, especially if they run in different directions, fall down, or if it suddenly rains heavily or gets boiling hot."
+        },
+        {
+          "option": "Taking them to a game center",
+          "cheCode": "CHÊ-1",
+          "reason": "A game center is crowded, noisy, and costs a lot of money for tokens, and too much screen time on arcade games can make young children overexcited and tired."
+        }
+      ],
+      "reusedVocab": [
+        "super easy to start right away without requiring any complicated preparation",
+        "allow their brain to exercise",
+        "broaden their mind",
+        "quiet, cozy environment",
+        "everything stays strictly under our control, allowing us to feel safe",
+        "screen time can affect health",
+        "when it rains heavily"
+      ],
+      "extraVocab": [
+        "[+] babysitter",
+        "[+] building puzzles",
+        "[+] arcade games"
+      ]
+    }
+  },
+  {
+    "STT": "17",
+    "Mã câu hỏi": "ftu12-speaking-part3-5",
+    "Phần thi": "speaking-part3",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 5)",
+    "Tiêu đề đề bài": "Part 3 - Topic 5: Hiring a Housemaid in Urban Families",
+    "Nội dung chi tiết": "Topic: Hiring a housemaid in urban families\nSuggestions:\n- Saving time for busy parents\n- Reducing household stress\n- Keeping the home clean and organized\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some disadvantages of hiring a housemaid?\n2. Do you think children in families with a housemaid become less independent?\n3. Should family members still share housework even if they can afford a housemaid?",
+    "Mã trường": "FTU",
+    "Đợt thi": "12/2026",
+    "id": "ftu12-speaking-part3-5",
+    "skill": "speaking",
+    "school": "FTU",
+    "batch": "12/2026",
+    "part": "part3",
+    "group": "Đề thi thực tế FTU 19/12/2026 (Sáng - Ca 5)",
+    "title": "Part 3 - Topic 5: Hiring a Housemaid in Urban Families",
+    "content": "Topic: Hiring a housemaid in urban families\nSuggestions:\n- Saving time for busy parents\n- Reducing household stress\n- Keeping the home clean and organized\n- [Your own ideas]\n\nFollow-up questions:\n1. What are some disadvantages of hiring a housemaid?\n2. Do you think children in families with a housemaid become less independent?\n3. Should family members still share housework even if they can afford a housemaid?",
+    "isNew": true,
+    "addedAt": "2026-12-26T14:30:00+07:00",
+    "hint": {
+      "part": "speaking-part3",
+      "macroTopic": "society",
+      "coreTopic": "hiring a housemaid in urban families",
+      "mindmapPoints": [
+        {
+          "cue": "Saving time for busy parents",
+          "wordForm": "V",
+          "sentence": "Hiring a housemaid helps busy city parents save a lot of time.",
+          "expand": "because urban parents often work long hours and face heavy traffic, so having help with cooking and laundry frees up time for their children",
+          "impact": "good for reaching a healthy balance between work and family time"
+        },
+        {
+          "cue": "Reducing household stress",
+          "wordForm": "V",
+          "sentence": "Having domestic help reduces daily household stress and family arguments.",
+          "expand": "For example, exhausted couples no longer have to argue over who washes the dishes or cleans the floor late at night",
+          "impact": "beneficial to mental health and family harmony"
+        },
+        {
+          "cue": "Keeping the home clean and organized",
+          "wordForm": "V",
+          "sentence": "A regular housemaid keeps the house clean, hygienic, and well organized.",
+          "expand": "This is because professional cleaners follow a steady routine, removing dust and keeping the kitchen fresh every day",
+          "impact": "positive effects on the whole family's physical health and comfort"
+        }
+      ],
+      "ownIdea": "I think that 3 ideas are comprehensive. I cannot think of other ideas.",
+      "followUps": [
+        {
+          "q": "What are some disadvantages of hiring a housemaid?",
+          "formula": "what",
+          "answer": "There are some drawbacks, such as high monthly costs, less personal privacy, and safety worries.",
+          "reason": "Paying a full-time maid can be expensive, and having a stranger live inside the home may make some family members feel uncomfortable.",
+          "example": "Many young couples now prefer hiring an hourly cleaner twice a week to save money and keep their privacy."
+        },
+        {
+          "q": "Do you think children in families with a housemaid become less independent?",
+          "formula": "do you think",
+          "answer": "Yes, I think children can easily become less independent if a housemaid does everything for them.",
+          "reason": "When kids never tidy their rooms or wash their own bowls, they miss out on basic life skills they will need when living away from home.",
+          "example": "Some university freshmen struggle to cook simple meals or do laundry because their family maid always handled those tasks."
+        },
+        {
+          "q": "Should family members still share housework even if they can afford a housemaid?",
+          "formula": "should/how",
+          "answer": "Yes, I think both parents and children should still share simple daily chores.",
+          "reason": "Sharing daily housework teaches children responsibility and practical life skills, while also building a strong sense of belonging at home.",
+          "example": "Even with a cleaner, kids can still make their own beds and help set the dinner table every evening."
+        }
+      ],
+      "reusedVocab": [
+        "reach a healthy balance between work and family time",
+        "relieve stress and reduce fatigue",
+        "personal privacy",
+        "Sharing daily housework teaches children practical life skills",
+        "build a strong sense of belonging"
+      ],
+      "extraVocab": [
+        "[+] domestic help",
+        "[+] hourly cleaner",
+        "[+] family harmony"
+      ]
+    }
+  }
+]
