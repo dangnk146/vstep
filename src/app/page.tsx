@@ -1,11 +1,17 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
-import { ArrowRight, Clock, Database, Heart, Lightbulb, Sparkles } from 'lucide-react';
-
-// Target: 08:00:00 sáng ngày mai 27/12/2026 (GMT+7) — Kỳ thi VSTEP tại DTHU
-const DTHU_EXAM_TARGET_MS = new Date('2026-12-27T08:00:00+07:00').getTime();
+import { ArrowRight, Database, Heart, Lightbulb, Sparkles } from 'lucide-react';
+import examIndex from '@/data/index.json';
+import {
+  FireworksCanvas,
+  type FireworksCanvasHandle,
+  formatAverage,
+  formatScore,
+  generateB2Scores,
+  type SkillScores,
+} from '@/components/FireworksScoreShow';
 
 /** Traditional Vietnamese geometric corner ornament (Hồi văn Tết góc khung) */
 function CornerOrnament({ className }: { className?: string }) {
@@ -14,7 +20,7 @@ function CornerOrnament({ className }: { className?: string }) {
       viewBox="0 0 96 96"
       fill="none"
       aria-hidden="true"
-      className={`pointer-events-none h-12 w-12 sm:h-20 sm:w-20 lg:h-24 lg:w-24 text-amber-200/80 select-none ${className ?? ''}`}
+      className={`pointer-events-none h-10 w-10 sm:h-16 sm:w-16 lg:h-24 lg:w-24 text-amber-200/80 select-none ${className ?? ''}`}
     >
       <path
         d="M4 92 V4 H92 M4 22 H22 V4 M22 22 H40 V12 H30 V30 H12 V48 H22"
@@ -72,7 +78,7 @@ function CardFestiveAccents() {
         viewBox="0 0 64 64"
         fill="none"
         aria-hidden="true"
-        className="pointer-events-none absolute top-16 right-10 sm:top-20 sm:right-20 h-10 w-10 sm:h-16 sm:w-16 text-amber-200/60 select-none"
+        className="pointer-events-none absolute top-14 right-8 sm:top-18 sm:right-20 h-9 w-9 sm:h-14 sm:w-14 text-amber-200/50 select-none"
       >
         {Array.from({ length: 12 }).map((_, i) => (
           <g key={i} transform={`rotate(${i * 30} 32 32)`}>
@@ -83,27 +89,12 @@ function CardFestiveAccents() {
         <circle cx="32" cy="32" r="4" stroke="currentColor" strokeWidth="1.2" />
       </svg>
 
-      {/* Delicate golden firework at bottom-left */}
-      <svg
-        viewBox="0 0 64 64"
-        fill="none"
-        aria-hidden="true"
-        className="pointer-events-none absolute bottom-12 left-12 sm:bottom-16 sm:left-28 h-10 w-10 sm:h-14 sm:w-14 text-amber-200/45 select-none hidden sm:block"
-      >
-        {Array.from({ length: 12 }).map((_, i) => (
-          <g key={i} transform={`rotate(${i * 30} 32 32)`}>
-            <line x1="32" y1="24" x2="32" y2="10" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
-            <circle cx="32" cy="7" r="1.4" fill="currentColor" />
-          </g>
-        ))}
-      </svg>
-
       {/* Delicate golden stylized apricot twig on card right edge */}
       <svg
         viewBox="0 0 150 110"
         fill="none"
         aria-hidden="true"
-        className="pointer-events-none absolute right-0 top-1/2 -translate-y-1/2 h-24 sm:h-36 lg:h-44 w-auto text-amber-100/85 select-none hidden sm:block"
+        className="pointer-events-none absolute right-0 top-1/2 -translate-y-1/2 h-24 sm:h-36 lg:h-44 w-auto text-amber-100/80 select-none hidden sm:block"
       >
         <path
           d="M150 42 C116 44, 88 54, 42 58 M96 50 C80 68, 66 80, 48 92 M116 46 C100 32, 86 24, 70 20"
@@ -123,7 +114,7 @@ function CardFestiveAccents() {
         viewBox="0 0 150 110"
         fill="none"
         aria-hidden="true"
-        className="pointer-events-none absolute left-0 bottom-8 h-24 sm:h-36 lg:h-44 w-auto text-amber-100/85 select-none hidden sm:block"
+        className="pointer-events-none absolute left-0 bottom-8 h-24 sm:h-36 lg:h-44 w-auto text-amber-100/80 select-none hidden sm:block"
       >
         <g transform="translate(150 0) scale(-1 1)">
           <path
@@ -142,125 +133,187 @@ function CardFestiveAccents() {
   );
 }
 
-interface CountdownState {
-  hours: string;
-  minutes: string;
-  seconds: string;
-  isDone: boolean;
-}
-
-function computeCountdown(nowMs: number): CountdownState {
-  const diff = Math.max(0, DTHU_EXAM_TARGET_MS - nowMs);
-  if (diff <= 0) {
-    return { hours: '00', minutes: '00', seconds: '00', isDone: true };
-  }
-  const totalSeconds = Math.floor(diff / 1000);
-  const hours = Math.floor(totalSeconds / 3600);
-  const minutes = Math.floor((totalSeconds % 3600) / 60);
-  const seconds = totalSeconds % 60;
-  return {
-    hours: String(hours).padStart(2, '0'),
-    minutes: String(minutes).padStart(2, '0'),
-    seconds: String(seconds).padStart(2, '0'),
-    isDone: false,
-  };
-}
-
-/** Cream-gold Tết Plaque showing real-time HH:MM:SS countdown to DTHU exam (08:00 AM tomorrow, 27/12/2026) */
-function DthuTetPlaqueCountdown() {
-  const [countdown, setCountdown] = useState<CountdownState | null>(null);
-
-  useEffect(() => {
-    const update = () => setCountdown(computeCountdown(Date.now()));
-    update();
-    const timer = window.setInterval(update, 1000);
-    return () => window.clearInterval(timer);
-  }, []);
-
-  const display = countdown ?? { hours: '--', minutes: '--', seconds: '--', isDone: false };
-
-  return (
-    <div className="tet-plaque mt-5 sm:mt-7 w-full max-w-[500px] rounded-full px-6 py-3 sm:px-9 sm:py-4 text-[#9e1c17]">
-      <div className="flex items-center justify-center gap-1.5 text-[10.5px] sm:text-xs font-bold uppercase tracking-[0.15em] text-[#9e1c17]/85">
-        <Clock className="h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0 text-[#b91c1c]" />
-        <span>Đếm ngược thi VSTEP tại DTHU · 08:00 sáng 27/12</span>
-      </div>
-
-      {display.isDone ? (
-        <div className="font-tet-display mt-1 flex items-center justify-center gap-1.5 text-xl sm:text-3xl font-bold uppercase tracking-wider text-[#9e1c17]">
-          <Sparkles className="h-5 w-5 shrink-0" />
-          <span>Chúc bạn thi DTHU chạm aim B2!</span>
-        </div>
-      ) : (
-        <div
-          aria-live="polite"
-          className="font-tet-display mt-1 flex items-baseline justify-center gap-1.5 sm:gap-2.5 tabular-nums text-[#9e1c17]"
-        >
-          <span className="text-3xl sm:text-5xl font-bold tracking-wider">
-            {display.hours}
-          </span>
-          <span className="text-[11px] sm:text-xs font-sans font-bold uppercase opacity-75">giờ</span>
-          <span className="text-2xl sm:text-4xl font-bold opacity-70">:</span>
-          <span className="text-3xl sm:text-5xl font-bold tracking-wider">
-            {display.minutes}
-          </span>
-          <span className="text-[11px] sm:text-xs font-sans font-bold uppercase opacity-75">phút</span>
-          <span className="text-2xl sm:text-4xl font-bold opacity-70">:</span>
-          <span className="text-3xl sm:text-5xl font-bold tracking-wider">
-            {display.seconds}
-          </span>
-          <span className="text-[11px] sm:text-xs font-sans font-bold uppercase opacity-75">giây</span>
-        </div>
-      )}
-    </div>
-  );
-}
+const SKILL_META: Array<{ key: 'listening' | 'reading' | 'writing' | 'speaking'; label: string }> = [
+  { key: 'listening', label: 'Listening' },
+  { key: 'reading', label: 'Reading' },
+  { key: 'writing', label: 'Writing' },
+  { key: 'speaking', label: 'Speaking' },
+];
 
 export default function Home() {
+  const fireworksRef = useRef<FireworksCanvasHandle | null>(null);
+  const [scores, setScores] = useState<SkillScores | null>(null);
+  const [revealedCount, setRevealedCount] = useState<number>(4);
+  const [salvoKey, setSalvoKey] = useState<number>(0);
+
+  const schoolsList = useMemo(() => {
+    const merged = new Set<string>(examIndex.schools);
+    for (const item of examIndex.speaking) merged.add(item.school);
+    for (const item of examIndex.writing) merged.add(item.school);
+    return Array.from(merged);
+  }, []);
+
+  const totalSpeaking = useMemo(
+    () => examIndex.speaking.reduce((sum, item) => sum + item.count, 0),
+    []
+  );
+  const totalWriting = useMemo(
+    () => examIndex.writing.reduce((sum, item) => sum + item.count, 0),
+    []
+  );
+
+  const triggerFireworks = useCallback(() => {
+    const next = generateB2Scores();
+    setScores(next);
+    setSalvoKey((k) => k + 1);
+    const reduced =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) {
+      setRevealedCount(4);
+      return;
+    }
+    setRevealedCount(0);
+    fireworksRef.current?.launchSalvo(4);
+  }, []);
+
+  const handleBurst = useCallback((burstIndex: number) => {
+    setRevealedCount((prev) => Math.max(prev, Math.min(4, burstIndex)));
+  }, []);
+
+  useEffect(() => {
+    triggerFireworks();
+    const interval = window.setInterval(() => {
+      triggerFireworks();
+    }, 7500);
+    return () => window.clearInterval(interval);
+  }, [triggerFireworks]);
+
+  const showAverage = revealedCount >= 4 && scores !== null;
+
   return (
     <section
       aria-label="Trang chủ VSTEP Prep - Tết Nguyên Đán"
-      className="fixed inset-x-0 top-0 bottom-12 z-40 flex flex-col items-center justify-center overflow-hidden overscroll-none p-2.5 sm:p-5 lg:p-7 pt-[calc(env(safe-area-inset-top)+0.625rem)] text-center animate-fade-in bg-[#f5f5f7] dark:bg-[#0f0f11]"
+      className="fixed inset-x-0 top-0 bottom-12 z-40 flex flex-col items-center justify-center overflow-hidden overscroll-none p-2 sm:p-4 lg:p-6 pt-[calc(env(safe-area-inset-top)+0.5rem)] text-center animate-fade-in bg-[#f5f5f7] dark:bg-[#0f0f11]"
     >
       {/* Full-canvas Key Visual Crimson Red Tết Card framed by bright spring sky */}
-      <div className="tet-hero-card relative z-10 flex h-full w-full flex-col items-center justify-center overflow-hidden rounded-[22px] sm:rounded-[30px] px-5 py-6 sm:px-12 sm:py-10 text-amber-50">
-        {/* 4 Classic Tết Corner Ornaments */}
-        <CornerOrnament className="absolute top-3 left-3 sm:top-5 sm:left-5" />
-        <CornerOrnament className="absolute top-3 right-3 sm:top-5 sm:right-5 rotate-90" />
-        <CornerOrnament className="absolute bottom-3 right-3 sm:bottom-5 sm:right-5 rotate-180" />
-        <CornerOrnament className="absolute bottom-3 left-3 sm:bottom-5 sm:left-5 -rotate-90" />
+      <div className="tet-hero-card relative z-10 flex h-full w-full flex-col items-center justify-center overflow-y-auto rounded-[22px] sm:rounded-[30px] px-4 py-4 sm:px-10 sm:py-7 text-amber-50">
+        {/* Real-time upward fireworks bursting inside the hero card */}
+        <FireworksCanvas ref={fireworksRef} onBurst={handleBurst} />
 
-        {/* Subtle golden clouds, fireworks & stylized apricot twigs inside the card */}
+        {/* 4 Classic Tết Corner Ornaments */}
+        <CornerOrnament className="absolute top-2.5 left-2.5 sm:top-5 sm:left-5" />
+        <CornerOrnament className="absolute top-2.5 right-2.5 sm:top-5 sm:right-5 rotate-90" />
+        <CornerOrnament className="absolute bottom-2.5 right-2.5 sm:bottom-5 sm:right-5 rotate-180" />
+        <CornerOrnament className="absolute bottom-2.5 left-2.5 sm:bottom-5 sm:left-5 -rotate-90" />
+
+        {/* Subtle golden clouds & stylized apricot twigs inside the card */}
         <CardFestiveAccents />
 
-        {/* Handwritten Vietnamese Script Kicker (matching "Thiết kế" in reference) */}
-        <p className="font-tet-script relative z-10 text-3xl sm:text-5xl lg:text-[3.5rem] text-white drop-shadow-[0_3px_12px_rgba(0,0,0,0.28)] leading-none -mb-1 sm:-mb-2">
+        {/* Handwritten Vietnamese Script Kicker */}
+        <p className="font-tet-script relative z-10 text-2xl sm:text-4xl lg:text-[3.1rem] text-white drop-shadow-[0_3px_12px_rgba(0,0,0,0.28)] leading-none -mb-1 sm:-mb-1.5">
           Trợ lý chạm aim
         </p>
 
-        {/* Tall Condensed Cream-Gold Display Title (matching "KEY VISUAL" in reference) */}
-        <h1 className="font-tet-display relative z-10 text-6xl sm:text-8xl lg:text-[7rem] font-bold uppercase tracking-[0.06em] leading-[1.0] text-vstep-gradient drop-shadow-[0_5px_18px_rgba(80,10,10,0.38)]">
+        {/* Tall Condensed Cream-Gold Display Title */}
+        <h1 className="font-tet-display relative z-10 text-5xl sm:text-7xl lg:text-[5.5rem] font-bold uppercase tracking-[0.06em] leading-[1.0] text-vstep-gradient drop-shadow-[0_5px_18px_rgba(80,10,10,0.38)]">
           VSTEP B1–B2
         </h1>
 
-        {/* Cream-Gold Tết Plaque Countdown (matching "TẾT NGUYÊN ĐÁN" banner in reference) */}
-        <div className="relative z-10 flex w-full justify-center">
-          <DthuTetPlaqueCountdown />
+        {/* Cream-Gold Tết Plaque: Interactive Fireworks 4-Skill B2 Score Reveal */}
+        <div className="relative z-10 mt-3 sm:mt-5 flex w-full max-w-[580px] justify-center">
+          <div
+            role="button"
+            tabIndex={0}
+            onClick={triggerFireworks}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                triggerFireworks();
+              }
+            }}
+            aria-label="Bắn pháo hoa nhận 4 điểm kỹ năng VSTEP mục tiêu B2"
+            className="tet-plaque w-full cursor-pointer rounded-2xl sm:rounded-3xl px-4 py-3 sm:px-6 sm:py-4 text-[#9e1c17] transition-transform duration-200 hover:scale-[1.015] active:scale-[0.99]"
+          >
+            <div className="flex items-center justify-between gap-2 text-[10px] sm:text-xs font-bold uppercase tracking-[0.12em] text-[#9e1c17]/85">
+              <span className="inline-flex items-center gap-1.5">
+                <Sparkles className="h-3.5 w-3.5 shrink-0 text-[#b91c1c]" />
+                <span>Pháo hoa 4 kỹ năng B2</span>
+              </span>
+              <span className="rounded-full bg-[#9e1c17]/10 px-2 py-0.5 text-[10px] font-extrabold text-[#9e1c17] hover:bg-[#9e1c17]/20">
+                Bắn lại ✨
+              </span>
+            </div>
+
+            <div className="mt-2.5 grid grid-cols-4 gap-2 sm:gap-3" key={salvoKey}>
+              {SKILL_META.map((skill, idx) => {
+                const isVisible = scores !== null && idx < revealedCount;
+                const value = scores ? formatScore(scores[skill.key]) : '--';
+                return (
+                  <div
+                    key={skill.key}
+                    className={`flex flex-col items-center justify-center rounded-xl border border-[#9e1c17]/20 bg-white/65 px-1.5 py-2 sm:py-2.5 shadow-sm transition-all duration-300 ${
+                      isVisible ? 'scale-100 opacity-100' : 'scale-90 opacity-40'
+                    }`}
+                  >
+                    <span className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wide text-[#9e1c17]/75">
+                      {skill.label}
+                    </span>
+                    <span className="font-tet-display mt-0.5 text-2xl sm:text-4xl font-bold leading-none tabular-nums text-[#9e1c17]">
+                      {isVisible ? value : '•'}
+                    </span>
+                  </div>
+                );
+              })}
+            </div>
+
+            <div
+              aria-live="polite"
+              className="mt-2.5 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-xs sm:text-sm font-bold text-[#9e1c17]"
+            >
+              {showAverage && scores ? (
+                <>
+                  <span className="tabular-nums">
+                    Trung bình:{' '}
+                    <strong className="font-black text-[#7f1d1d]">
+                      {formatAverage(scores.average)}
+                    </strong>
+                  </span>
+                  <span className="rounded-full bg-[#9e1c17] px-2.5 py-0.5 text-[10.5px] sm:text-xs font-black tracking-wide text-amber-50">
+                    VSTEP {formatScore(scores.vstepRounded)} · B2
+                  </span>
+                </>
+              ) : (
+                <span className="opacity-75">Đang bắn pháo hoa mở điểm...</span>
+              )}
+            </div>
+          </div>
         </div>
 
-        {/* Clean concise subtitle inside the crimson card */}
-        <p className="relative z-10 mt-4 sm:mt-6 max-w-xl text-xs sm:text-[15px] leading-relaxed text-amber-100/92 font-medium">
-          Ngân hàng đề thi thực tế
-          <br />
-          Mindmap từ vựng xu hướng · Anki · Không tài khoản, không lưu dữ liệu
-        </p>
+        {/* All available schools dynamically loaded from src/data/index.json */}
+        <div className="relative z-10 mt-3 sm:mt-4 w-full max-w-3xl">
+          <p className="mb-1.5 text-[11px] sm:text-xs font-bold uppercase tracking-[0.12em] text-amber-100/95">
+            {schoolsList.length} trường · {totalSpeaking} Speaking · {totalWriting} Writing
+          </p>
+          <div className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2">
+            {schoolsList.map((school) => (
+              <Link
+                key={school}
+                href={`/prompts?school=${encodeURIComponent(school)}`}
+                className="rounded-full border border-amber-200/45 bg-white/12 px-2.5 py-0.5 sm:px-3 sm:py-1 text-[10.5px] sm:text-xs font-bold tracking-wide text-amber-50 backdrop-blur-sm transition-all duration-150 hover:-translate-y-0.5 hover:bg-amber-100 hover:text-[#9e1c17] hover:border-amber-100"
+              >
+                {school}
+              </Link>
+            ))}
+          </div>
+        </div>
 
         {/* 3 Clean CTA Buttons */}
-        <div className="relative z-10 mt-5 sm:mt-8 flex w-full max-w-2xl flex-col sm:flex-row items-stretch sm:items-center justify-center gap-2.5 sm:gap-3.5">
+        <div className="relative z-10 mt-4 sm:mt-6 flex w-full max-w-2xl flex-col sm:flex-row items-stretch sm:items-center justify-center gap-2 sm:gap-3.5">
           {/* 1. Trang Đề Thi (Cream-Gold Button with Crimson Text) */}
           <Link
             href="/prompts"
-            className="btn-vstep-hero group inline-flex h-11 sm:h-12.5 items-center justify-center gap-2 rounded-xl px-6 sm:px-7 text-xs sm:text-sm font-black tracking-tight transition-all duration-200 hover:-translate-y-0.5 hover:brightness-105 active:scale-96 cursor-pointer"
+            className="btn-vstep-hero group inline-flex h-10 sm:h-12 items-center justify-center gap-2 rounded-xl px-6 sm:px-7 text-xs sm:text-sm font-black tracking-tight transition-all duration-200 hover:-translate-y-0.5 hover:brightness-105 active:scale-96 cursor-pointer"
           >
             <Database className="h-4 w-4 shrink-0" />
             <span>Trang Đề Thi</span>
@@ -270,7 +323,7 @@ export default function Home() {
           {/* 2. Trang Mindmap (Translucent Glass with Cream-Gold Trim) */}
           <Link
             href="/mindmap"
-            className="group inline-flex h-11 sm:h-12.5 items-center justify-center gap-2 rounded-xl border border-amber-200/60 bg-white/12 px-6 sm:px-7 text-xs sm:text-sm font-black tracking-tight text-amber-50 backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-white/22 hover:border-amber-200 active:scale-96 cursor-pointer"
+            className="group inline-flex h-10 sm:h-12 items-center justify-center gap-2 rounded-xl border border-amber-200/60 bg-white/12 px-6 sm:px-7 text-xs sm:text-sm font-black tracking-tight text-amber-50 backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-white/22 hover:border-amber-200 active:scale-96 cursor-pointer"
           >
             <Lightbulb className="h-4 w-4 shrink-0 text-amber-200 transition-transform duration-300 group-hover:scale-115 group-hover:rotate-6" />
             <span>Trang Mindmap</span>
@@ -279,7 +332,7 @@ export default function Home() {
           {/* 3. Trang Dating (Spring Blossom Pink + White Heart) */}
           <Link
             href="/dating"
-            className="btn-dating-pink group inline-flex h-11 sm:h-12.5 items-center justify-center gap-2 rounded-xl px-6 sm:px-7 text-xs sm:text-sm font-black tracking-tight transition-all duration-200 hover:-translate-y-0.5 hover:brightness-110 active:scale-96 cursor-pointer"
+            className="btn-dating-pink group inline-flex h-10 sm:h-12 items-center justify-center gap-2 rounded-xl px-6 sm:px-7 text-xs sm:text-sm font-black tracking-tight transition-all duration-200 hover:-translate-y-0.5 hover:brightness-110 active:scale-96 cursor-pointer"
           >
             <Heart className="h-4 w-4 shrink-0 fill-white text-white transition-transform duration-300 group-hover:scale-115" />
             <span>Trang Dating</span>

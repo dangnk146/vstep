@@ -125,5 +125,45 @@
         "[+] clean-water shortages"
       ]
     }
+  },
+  {
+    "STT": "3",
+    "Mã câu hỏi": "ufl12-writing-task1-2",
+    "Phần thi": "writing-task1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFL 20/12/2026",
+    "Tiêu đề đề bài": "Task 1: Informal Email Advising Anna on Places to Visit and Transportation",
+    "Nội dung chi tiết": "Your friend, Anna, is planning a trip and asks for your advice since you travel often. Write an informal email answering her questions:\n- What kinds of places should she visit?\n- What means of transportation should she use to get around?",
+    "Mã trường": "UFL",
+    "Đợt thi": "12/2026",
+    "id": "ufl12-writing-task1-2",
+    "skill": "writing",
+    "school": "UFL",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế UFL 20/12/2026",
+    "title": "Task 1: Informal Email Advising Anna on Places to Visit and Transportation",
+    "content": "Your friend, Anna, is planning a trip and asks for your advice since you travel often. Write an informal email answering her questions:\n- What kinds of places should she visit?\n- What means of transportation should she use to get around?",
+    "isNew": true,
+    "addedAt": "2026-12-31T22:08:00+07:00"
+  },
+  {
+    "STT": "4",
+    "Mã câu hỏi": "ufl12-writing-task2-2",
+    "Phần thi": "writing-task2",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế UFL 20/12/2026",
+    "Tiêu đề đề bài": "Task 2: Social Media Harms Mental Health — Agree or Disagree",
+    "Nội dung chi tiết": "Read the following statement:\n\n\"Social media has negative impacts on people's mental health.\"\n\nWrite an essay to an educated reader stating whether you agree or disagree with this view. Support your arguments with specific reasons and examples.",
+    "Mã trường": "UFL",
+    "Đợt thi": "12/2026",
+    "id": "ufl12-writing-task2-2",
+    "skill": "writing",
+    "school": "UFL",
+    "batch": "12/2026",
+    "part": "part2",
+    "group": "Đề thi thực tế UFL 20/12/2026",
+    "title": "Task 2: Social Media Harms Mental Health — Agree or Disagree",
+    "content": "Read the following statement:\n\n\"Social media has negative impacts on people's mental health.\"\n\nWrite an essay to an educated reader stating whether you agree or disagree with this view. Support your arguments with specific reasons and examples.",
+    "isNew": true,
+    "addedAt": "2026-12-31T22:08:00+07:00"
   }
 ]

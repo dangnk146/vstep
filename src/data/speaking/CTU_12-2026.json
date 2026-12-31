@@ -2910,5 +2910,45 @@
         "[+] clear mentors"
       ]
     }
+  },
+  {
+    "STT": "44",
+    "Mã câu hỏi": "ctu12-speaking-part1-22",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 12/2026",
+    "Tiêu đề đề bài": "Topic: Eating Out & Local Food",
+    "Nội dung chi tiết": "1. Do you often eat out?\n2. Do you prefer eating at home or eating out?\n3. What kind of food do you think should be added or become more popular where you live?",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-speaking-part1-22",
+    "skill": "speaking",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế CTU 12/2026",
+    "title": "Topic: Eating Out & Local Food",
+    "content": "1. Do you often eat out?\n2. Do you prefer eating at home or eating out?\n3. What kind of food do you think should be added or become more popular where you live?",
+    "isNew": true,
+    "addedAt": "2026-12-31T21:59:00+07:00"
+  },
+  {
+    "STT": "45",
+    "Mã câu hỏi": "ctu12-speaking-part1-23",
+    "Phần thi": "speaking-part1",
+    "Bộ đề / Nhóm chủ đề": "Đề thi thực tế CTU 12/2026",
+    "Tiêu đề đề bài": "Topic: Celebrities & Idols",
+    "Nội dung chi tiết": "1. Who is your idol or favorite celebrity?\n2. Have you ever met your idol in person?\n3. Would you like to become famous yourself? Why or why not?",
+    "Mã trường": "CTU",
+    "Đợt thi": "12/2026",
+    "id": "ctu12-speaking-part1-23",
+    "skill": "speaking",
+    "school": "CTU",
+    "batch": "12/2026",
+    "part": "part1",
+    "group": "Đề thi thực tế CTU 12/2026",
+    "title": "Topic: Celebrities & Idols",
+    "content": "1. Who is your idol or favorite celebrity?\n2. Have you ever met your idol in person?\n3. Would you like to become famous yourself? Why or why not?",
+    "isNew": true,
+    "addedAt": "2026-12-31T21:59:00+07:00"
   }
 ]
